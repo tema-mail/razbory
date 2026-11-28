@@ -79,10 +79,48 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Скажи, каким его видишь: размер, цвет глаз, характер анимации.</li>
 <li>Придумай имя – дальше буду звать его имением в чатах и в коде.</li>
 </ul>
+<h2>Как бот станет пультом задач – план (изучено, ждёт твоего «да»)</h2>
+<p>Вывод: всё нужное уже существует – писать с нуля почти нечего. Голос берём из whisper.cpp, маршруты задач – через готовые CLI, канал «питомец ↔ агент» уже обкатан Громом.</p>
+<h3>Техника: цепочка от голоса до задачи</h3>
+<pre><code>Микрофон → whisper.cpp (Metal, локально) → текст задачи
+   → маршрутизатор в боте:
+      · claude -p (папка проекта) – задачи по проектам/агентам ZCode
+      · codex exec – Codex
+      · kimi (Kimi Code CLI) – Kimi
+      · инбокс Штаба (inbox.md) – просто записать без запуска
+      · ssh → очередь Грома на VPS – опция
+   → очередь с статусами → бот показывает результат
+</code></pre>
+<ul>
+<li>Распознавание: <a href="https://github.com/ggerganov/whisper.cpp">whisper.cpp</a> (MIT) – модель <code>large-v3-turbo</code> в сжатии q5_0 (~574 МБ), работает на GPU мака через Metal, быстрее реального времени. Для русского turbo критичен: small-класс галлюцинирует, turbo держит ~95% точности big-модели при 8× скорости.</li>
+<li>Озвучка ответов: Piper с русским голосом Dmitri уже стоит в системе (им голосуют артефакты) – бот заговорит без новых затрат.</li>
+<li>Все три исполнителя CLI-управляемы: <code>claude</code> и <code>codex</code> уже в системе, <a href="https://github.com/MoonshotAI/kimi-code">Kimi Code CLI</a> (MIT) ставится одной командой npm – нужен твой ключ от Kimi.</li>
+<li>Перебивание, VAD, «не слышит сам себя» – в <a href="https://github.com/Open-LLM-VTuber/Open-LLM-VTuber">Open-LLM-VTuber</a> (MIT) это решено; берём паттерны, не тянем их Python-сервер – наш стек компактнее.</li>
+<li>Канал «настольный питомец ↔ бот-агент» уже обкатан Громом (state + очередь через ssh) – при желании бот сможет ставить задачи и ему.</li>
+</ul>
+<h3>Безопасность</h3>
+<ul>
+<li>Задача перед запуском показывается текстом: «Пустить / Отмена» – голос не выполняет ничего молча.</li>
+<li>Деструктивное и платное – всегда через подтверждение; боевой сервер не трогается вовсе.</li>
+</ul>
+<h3>Визуал: как это будет выглядеть</h3>
+<ul>
+<li>Вызов голоса: клик-молния по боту или хоткей – вокруг бота волна, глаза шире, бейдж пульсирует: «слушаю».</li>
+<li>Пока работаешь: бот «думает» – глаза бегают, над ним пузырь со статусом.</li>
+<li>Результат: пузырь с текстом «Записал: … → Поставил в Codex ✓», бейдж вспыхивает.</li>
+<li>В панели свойств (двойной клик) появится вкладка «Задачи»: последние 5, статус, повтор/отмена.</li>
+</ul>
+<h3>Шаги внедрения</h3>
+<ol>
+<li>Шаг 4: микрофон + whisper.cpp – бот понимает речь и показывает распознанное в пузыре (проверка на твоём голосе).</li>
+<li>Шаг 5: маршрутизатор + очередь + подтверждения – задача реально уходит claude/codex, статус в пузыре.</li>
+<li>Шаг 6: маршрут Kimi (после установки CLI) и голосовые ответы Piper.</li>
+</ol>
 <h2>Что раскрыть</h2>
 <ul>
-<li>Голосовые команды: как ловить микрофон и передавать задачи агентам – следующий шаг, когда одобришь визуал.</li>
 <li>Автозапуск при входе в систему и сборка в .app, чтобы не запускать скриптом.</li>
+<li>Готов ли ставить Kimi Code CLI и логиниться ключом – нужен для маршрута Kimi.</li>
+<li>Приоритет маршрутов: что чаще – задачи агентам или записи в инбокс.</li>
 </ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
