@@ -42,19 +42,20 @@ html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!impor
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Своя иконка для ZCode в доке</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p>Заменил иконку приложения ZCode на свою – синий сквиркл с глазами, гладкий, без пикселей. Файл собран, подменён в <code>/Applications/ZCode.app</code>, оригинал в бэкапе. В доке она появится после перезапуска ZCode – сам я приложение перезапускать не могу, я внутри него работаю.</p>
+<p>Заменил иконку приложения ZCode на свою – синий сквиркл с глазами по референсу Артёма: приглушённый индиго, круглые углы, кремовые глаза. Файл собран, подменён в <code>/Applications/ZCode.app</code>, оригинал в бэкапе. В доке она появится после перезапуска ZCode – сам я приложение перезапускать не могу, я внутри него работаю.</p>
 <h2>Как дошли до варианта</h2>
 <p>Рисовал по шагам, каждый вариант показывал:</p>
 <ol>
 <li>«З» белая на чёрном, монограмма «А», морда робота – оказались не тем.</li>
 <li>Тёмный бабл «ZCode» с хвостиком, как плашка-подсказка с скрина Артёма – не то.</li>
-<li>Финальный референс – синий квадрат с двумя глазами с его скрина, «только не пиксельный». Так и сделал: сквиркл с лёгким градиентом для объёма, рисовал в 4096 px с суперсэмплингом, края гладкие.</li>
+<li>Синий с глазами – уже близко, но Артём прислал свой референс: «вот такой, только не пиксельный».</li>
+<li>Финал – перерисовал точно по его референсу: приглушённый индиго с градиентом, углы круглее (радиус 31% стороны), глаза шире и кремово-белые. Рисовал в 4096 px с суперсэмплингом, края гладкие.</li>
 </ol>
-<p><img loading="lazy" alt="Итоговая иконка" src="itog-ikona.webp" /></p>
+<p><img loading="lazy" alt="Итоговая иконка" src="itog-2.webp" /></p>
 <p><img loading="lazy" alt="Промежуточный вариант – бабл" src="babl-cherny.webp" /></p>
 <h2>Как поставлено и что проверено</h2>
 <ul>
-<li>Из 1024 px собрал <code>icon.iconset</code> на 10 размеров (от 16 до 1024) через <code>sips</code> и <code>iconutil</code> – итог <code>icon-new.icns</code>, 123 КБ.</li>
+<li>Из 1024 px собрал <code>icon.iconset</code> на 10 размеров (от 16 до 1024) через <code>sips</code> и <code>iconutil</code> – итог <code>icon-new.icns</code>, 134 КБ (финальная иконка).</li>
 <li>Оригинал сохранён: <code>ikona/icon-orig.icns</code> в рабочей папке чата.</li>
 <li>Новый icns лежит в <code>/Applications/ZCode.app/Contents/Resources/icon.icns</code>, sha256 суммы оригинала и нового различаются – подмена реальная.</li>
 <li>Кэш иконок сброшен (<code>com.apple.iconservices.store</code>), бандл тронут (<code>touch</code>), док перезапущен.</li>
