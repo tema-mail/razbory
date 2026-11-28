@@ -177,7 +177,8 @@
 @keyframes stDot{0%,100%{opacity:.25}50%{opacity:1}}
 @keyframes stRed{0%{opacity:.9;transform:scale(.92)}100%{opacity:0;transform:scale(1.12)}}
 .dlg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.dlg{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:12px;text-align:center}
+.dlg{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:12px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.dlg-b{margin-bottom:8px}
 .dlg-b{position:relative;display:inline-block;background:var(--card);border:1.5px solid #34d399;color:var(--tx);font:13.5px/1.45 -apple-system,system-ui,sans-serif;border-radius:14px;padding:9px 12px;max-width:100%;text-align:left}
 .dlg-b:before{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-7px;border:8px solid transparent;border-top-color:#34d399;border-bottom:0}
 .dlg svg{width:74px;height:78px;overflow:visible;margin-top:10px}
