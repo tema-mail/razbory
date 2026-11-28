@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f3f5f2">
+  <meta name="description" content="Единая база услуг Balance по клубам для нейросетей: 42 записи, статусы подтверждения, источники и ограничения исходного XLS">
+  <title>Услуги Balance по клубам для нейросетей</title>
+  <script>
+    (() => {
+      let saved = null;
+      try { saved = localStorage.getItem('kimi-report-theme'); } catch (_) {}
+      const hour = new Date().getHours();
+      const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || ((hour >= 19 || hour < 7 || systemDark) ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+  <header class="page hero">
+    <div class="topline">
+      <a class="back-link" href="../">Все разборы Артёма</a>
+      <button id="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button>
+    </div>
+    <div>
+      <p class="eyebrow">Общая база знаний · 28.11.2026</p>
+      <h1>Услуги Balance по клубам для нейросетей</h1>
+      <p class="lead">42 записи с привязкой к Империалу, Абрикосово и Адмиралу. Подключено к глобальным справочникам Kimi, Claude и Codex.</p>
+      <p class="meta">Исходный XLS, матрица услуг клубов, JSON Schema-проверка, глобальные правила и независимая проверка.</p>
+    </div>
+    <aside class="audio-panel" aria-labelledby="audio-title">
+      <p class="eyebrow">Голосовой итог</p>
+      <h2 id="audio-title">Главное за минуту</h2>
+      <p>Русский голос Dmitri, создан локально без сети.</p>
+      <audio controls preload="metadata" src="itog.mp3">Ваш браузер не поддерживает аудио. <a href="itog.mp3">Скачать MP3</a>.</audio>
+      <p><a href="itog.mp3" download>Скачать аудио</a></p>
+      <details>
+        <summary>Текст озвучки</summary>
+        <p class="transcript">Единая база услуг Balance готова и подключена к общим справочникам нейросетей.<br><br>В исходном файле 37 услуг в семи категориях, но нет привязки к клубам и точных цен. Я перенёс их в существующую матрицу клубов и добавил пять направлений: Cycle, кафе, спа, Детский клуб и кроссфит. Теперь в базе 42 записи.<br><br>Подтверждено восемнадцать услуг Империала, девятнадцать Абрикосово и пятнадцать Адмирала. Для остальных стоит статус unknown. Это не значит, что услуги нет: это значит, что её наличие сначала нужно подтвердить у клуба.<br><br>Каноническая база лежит в `~/.claude/znaniya/balance-uslugi-klubov.json` и подключена к правилам Kimi, Claude и Codex. JSON, таблица и глобальные файлы проверены.<br><br>Что дальше: для неизвестных услуг нужен ответ клуба, а для прайса – точные цены и единицы измерения. Без них новые темы и публикации не придумываем.</p>
+      </details>
+    </aside>
+  </header>
+
+  <main id="main-content">
+    <div class="page facts" aria-label="Ключевые цифры"><div class="fact"><b>42</b><span>записи в общей базе</span></div><div class="fact"><b>18</b><span>подтверждено Империал</span></div><div class="fact"><b>19</b><span>подтверждено Абрикосово</span></div><div class="fact"><b>15</b><span>подтверждено Адмирал</span></div></div>
+    <section class="page section" id="report">
+      <div class="section-head">
+        <p class="eyebrow">Результат</p>
+        <h2>Услуги привязаны к клубам и источникам</h2>
+        <p>Нейросети получают не просто список, а статусы: что подтверждено и что сначала уточнить.</p>
+      </div>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Состав базы">
+        <table>
+          <thead><tr><th>Контур</th><th>Результат</th><th>Статус</th></tr></thead>
+          <tbody><tr><td class="cell-name">База</td><td class="cell-description">37 исходных услуг и 5 дополнений по материалам клубов, с категорией, описанием и источником.</td><td class="cell-action"><a href="balance-uslugi-klubov.json">Скачать JSON</a></td></tr>
+<tr><td class="cell-name">Статусы</td><td class="cell-description">confirmed – подтверждено, unknown – уточнить у клуба. Неизвестное не считается отсутствием.</td><td class="cell-action">Проверено</td></tr>
+<tr><td class="cell-name">Доступ</td><td class="cell-description">Общий справочник ~/.claude/znaniya и правила Kimi, Claude, Codex.</td><td class="cell-action">Подключено</td></tr></tbody>
+        </table>
+      </div>
+      <div class="report-body"><p><strong>Главный вывод:</strong> исходный <code>услуги я.карты.xls</code> разобран и сохранён как единая база из 42 записей с привязкой к Империалу, Абрикосово и Адмиралу. Она подключена к глобальным справочникам Kimi, Claude и Codex.</p>
+<p><strong>Главное ограничение:</strong> в исходнике нет привязки к клубам и точных цен. Поэтому база хранит не только услугу, но и статус её подтверждения и источник. <code>unknown</code> не означает, что услуги нет.</p>
+<h2>Что сделано</h2>
+<ul>
+<li>37 исходных услуг в 7 категориях и 5 дополнений: Cycle, Balance кафе, Balance спа, Детский клуб и кроссфит.</li>
+<li>Каноническая JSON-база: <code>~/.claude/znaniya/balance-uslugi-klubov.json</code>.</li>
+<li>Человекочитаемая таблица: <code>~/.claude/znaniya/balance-uslugi-klubov.md</code>.</li>
+<li>Подключены <code>~/.kimi-code/AGENTS.md</code>, <code>~/.claude/CLAUDE.md</code> и <code>~/.codex/AGENTS.md</code>.</li>
+<li>Проверки JSON и глобальных файлов пройдены.</li>
+</ul>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Таблица отчёта"><table>
+<thead>
+<tr>
+<th>Клуб</th>
+<th style="text-align: right;">Подтверждено</th>
+<th style="text-align: right;">Неизвестно</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Империал</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>Абрикосово</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">23</td>
+</tr>
+<tr>
+<td>Адмирал</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">27</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Что нельзя делать автоматически:</strong> ставить неизвестные услуги в статьи и прайс, придумывать цены или считать неподтверждённое отсутствие услуги. Сначала новый источник или ответ клуба.</p>
+<p><a href="balance-uslugi-klubov.json">Скачать JSON базы</a> · <a href="balance-uslugi-klubov.md">Открыть таблицу Markdown</a></p>
+<h2>Полный реестр услуг</h2>
+<p>Обновлено: 2026-11-28. Источник: <code>услуги я.карты.xls</code>, 37 услуг в 7 категориях и 5 дополнений по материалам клубов.</p>
+<p><strong>Правило чтения:</strong> <code>confirmed</code> – услуга подтверждена, <code>unknown</code> – наличие неизвестно и требует уточнения, а не отсутствует. Точных цен в исходнике нет.</p>
+<p>Канонический машиночитаемый файл: <code>~/.claude/znaniya/balance-uslugi-klubov.json</code>.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Таблица отчёта"><table>
+<thead>
+<tr>
+<th>Категория</th>
+<th>Услуга</th>
+<th>Империал</th>
+<th>Абрикосово</th>
+<th>Адмирал</th>
+<th>Примечание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Групповые тренировки</td>
+<td>Йога</td>
+<td>unknown</td>
+<td>confirmed</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>Пилатес</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>Пилатес на реформере – от 500 ₽</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>от 500 ₽ – это не точная цена для прайса</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>Стретчинг</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>Функциональная растяжка</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>TRX и функциональный тренинг</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>Круговые тренировки</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>Степ-аэробика</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые тренировки</td>
+<td>Силовые тренировки</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Единоборства</td>
+<td>Смешанные единоборства</td>
+<td>confirmed</td>
+<td>unknown</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Единоборства</td>
+<td>Бокс для начинающих</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Персональные тренировки</td>
+<td>Персональные тренировки с тренером</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Персональные тренировки</td>
+<td>Тренировки для подростков</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Персональные тренировки</td>
+<td>Тренировки для беременных</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Персональные тренировки</td>
+<td>Тренировки для людей 60+</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Коррекция фигуры и восстановление</td>
+<td>Восстановление после родов</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Коррекция фигуры и восстановление</td>
+<td>Реабилитация и ЛФК после травм</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Коррекция фигуры и восстановление</td>
+<td>Коррекция осанки</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Коррекция фигуры и восстановление</td>
+<td>Снижение веса и жиросжигание</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Коррекция фигуры и восстановление</td>
+<td>Набор мышечной массы</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Коррекция фигуры и восстановление</td>
+<td>Антистресс-программы</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Плавание и аква-направления</td>
+<td>Плавание для взрослых – обучение с нуля</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Плавание и аква-направления</td>
+<td>Плавание для детей</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Плавание и аква-направления</td>
+<td>Аквааэробика</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Плавание и аква-направления</td>
+<td>Аквааэробика для беременных</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Плавание и аква-направления</td>
+<td>Аква-ЛФК и восстановление в воде</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Плавание и аква-направления</td>
+<td>Обучение технике плавания</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Плавание и аква-направления</td>
+<td>Подготовка к заплывам – водная и сухая подготовка</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Детские и семейные программы</td>
+<td>Детские секции</td>
+<td>unknown</td>
+<td>confirmed</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Детские и семейные программы</td>
+<td>Семейные тренировки – родитель и ребёнок</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Дополнительные услуги и зоны</td>
+<td>Зона функционального тренинга</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Дополнительные услуги и зоны</td>
+<td>Кардиозона с ТВ и видом</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Дополнительные услуги и зоны</td>
+<td>Студия групповых программ</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Дополнительные услуги и зоны</td>
+<td>Бассейн</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Дополнительные услуги и зоны</td>
+<td>Сауна и хаммам</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Дополнительные услуги и зоны</td>
+<td>Массаж и миофасциальный релиз</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Дополнительные услуги и зоны</td>
+<td>Консультация фитнес-диагноста – от 500 ₽</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>от 500 ₽ – это не точная цена для прайса</td>
+</tr>
+<tr>
+<td>Групповые программы</td>
+<td>Сайкл</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Питание</td>
+<td>Balance кафе</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Салон красоты и восстановление</td>
+<td>Balance спа</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Детские и семейные программы</td>
+<td>Детский клуб</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>confirmed</td>
+<td>Цена не подтверждена</td>
+</tr>
+<tr>
+<td>Групповые программы</td>
+<td>Кроссфит</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>unknown</td>
+<td>Цена не подтверждена</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Проверка</h2>
+<p>Всего 42 записей: 37 исходных и 5 дополнений.
+Подтверждено: Империал 18, Абрикосово 19, Адмирал 15.
+Неизвестно: Империал 24, Абрикосово 23, Адмирал 27.</p>
+<p>Перед использованием <code>unknown</code> в статье, прайсе или истории нужен новый источник или ответ клуба.</p></div>
+    </section>
+  </main>
+
+  <footer class="page footer">Kimi Code · 28.11.2026 · JSON и глобальные правила проверены · Локальная озвучка Piper Dmitri</footer>
+  <script>
+    (() => {
+      const button = document.getElementById('theme-toggle');
+      const updateTheme = () => {
+        const dark = document.documentElement.dataset.theme === 'dark';
+        button.textContent = dark ? 'Светлая тема' : 'Тёмная тема';
+        button.setAttribute('aria-pressed', String(dark));
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#0c1210' : '#f3f5f2';
+      };
+      button.addEventListener('click', () => {
+        document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('kimi-report-theme', document.documentElement.dataset.theme); } catch (_) {}
+        updateTheme();
+      });
+      updateTheme();
+    })();
+  </script>
+</body>
+</html>

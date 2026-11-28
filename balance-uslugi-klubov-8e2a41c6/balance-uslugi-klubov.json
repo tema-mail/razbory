@@ -1,0 +1,929 @@
+{
+ "updated": "2026-11-28",
+ "source": {
+  "file": "услуги я.карты.xls",
+  "rows": 37,
+  "categories": 7,
+  "limitations": "В исходнике нет привязки услуг к клубам и точных цен. Знак «?» означает неизвестно, а не отсутствие услуги.",
+  "mapping": "/Users/artemgalimov/Sites/balance-stati/geo/tz/TZ-istorii-uslugi.md:108-150"
+ },
+ "status_rules": {
+  "confirmed": "Услуга подтверждена источником, можно использовать в контенте с учётом клуба.",
+  "unknown": "Наличие не подтверждено. Не писать «есть» или «нет»: сначала уточнить у клуба.",
+  "not_listed": "В исходном файле отсутствует. Это не доказательство отсутствия услуги в клубе."
+ },
+ "clubs": {
+  "imperial": {
+   "name": "Balance Империал",
+   "city": "Краснодар",
+   "blog": "/imperial/blog"
+  },
+  "abricosovo": {
+   "name": "Balance Абрикосово",
+   "city": "Краснодар",
+   "blog": "/abricosovo/blog"
+  },
+  "admiral": {
+   "name": "Balance Адмирал",
+   "city": "Туапсе",
+   "blog": "/admiral/blog"
+  }
+ },
+ "services": [
+  {
+   "category": "Групповые тренировки",
+   "name": "Йога",
+   "description": "Занятия йогой для начинающих и опытных, развитие гибкости, баланса и расслабления.",
+   "short_description": "Йога для любого уровня подготовки",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "Пилатес",
+   "description": "Тренировки для укрепления мышц, улучшения осанки и развития гибкости.",
+   "short_description": "Укрепление мышц и гибкость",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "Пилатес на реформере – от 500 ₽",
+   "description": "Занятия на реформере для укрепления мышц, развития координации и улучшения подвижности.",
+   "short_description": "Пилатес на специальном тренажёре",
+   "price_note": "от 500 ₽ – это не точная цена для прайса",
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "Стретчинг",
+   "description": "Тренировки на растяжку для улучшения гибкости и подвижности суставов.",
+   "short_description": "Растяжка и развитие гибкости",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "Функциональная растяжка",
+   "description": "Упражнения для развития гибкости, подвижности и свободы движений.",
+   "short_description": "Гибкость и свобода движений",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "TRX и функциональный тренинг",
+   "description": "Тренировки с петлями TRX и функциональными упражнениями для развития силы и выносливости.",
+   "short_description": "TRX и функциональная силовая нагрузка",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "Круговые тренировки",
+   "description": "Комплекс упражнений на разные группы мышц для развития силы и выносливости.",
+   "short_description": "Сила и общая выносливость",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "Степ-аэробика",
+   "description": "Энергичные тренировки на степ-платформе для развития выносливости и укрепления мышц.",
+   "short_description": "Кардиотренировка на степ-платформе",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые тренировки",
+   "name": "Силовые тренировки",
+   "description": "Занятия с отягощениями и собственным весом для укрепления мышц и развития силы.",
+   "short_description": "Силовые упражнения для всего тела",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Единоборства",
+   "name": "Смешанные единоборства",
+   "description": "Тренировки по ММА для освоения боевых техник, развития силы, координации и выносливости.",
+   "short_description": "Тренировки по смешанным единоборствам",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Единоборства",
+   "name": "Бокс для начинающих",
+   "description": "Обучение основам бокса, постановке ударов, защите и правильной технике движений.",
+   "short_description": "Основы бокса для начинающих",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Персональные тренировки",
+   "name": "Персональные тренировки с тренером",
+   "description": "Индивидуальные занятия с тренером с учётом целей, уровня подготовки и физических возможностей.",
+   "short_description": "Индивидуальные занятия с тренером",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Персональные тренировки",
+   "name": "Тренировки для подростков",
+   "description": "Занятия для подростков с акцентом на физическое развитие, силу, координацию и выносливость.",
+   "short_description": "Фитнес для подростков",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Персональные тренировки",
+   "name": "Тренировки для беременных",
+   "description": "Физическая активность во время беременности с учётом срока, самочувствия и рекомендаций врача.",
+   "short_description": "Безопасная активность во время беременности",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Персональные тренировки",
+   "name": "Тренировки для людей 60+",
+   "description": "Умеренные тренировки для поддержания активности, подвижности, равновесия и мышечного тонуса.",
+   "short_description": "Поддержание активности и подвижности",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Коррекция фигуры и восстановление",
+   "name": "Восстановление после родов",
+   "description": "Занятия для постепенного возвращения к физической активности после родов с учётом индивидуальных особенностей.",
+   "short_description": "Восстановление физической формы после родов",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Коррекция фигуры и восстановление",
+   "name": "Реабилитация и ЛФК после травм",
+   "description": "Индивидуально подобранные упражнения для восстановления подвижности и двигательных функций после травм.",
+   "short_description": "ЛФК после травм",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Коррекция фигуры и восстановление",
+   "name": "Коррекция осанки",
+   "description": "Упражнения для укрепления мышц спины и корпуса, развития подвижности и улучшения осанки.",
+   "short_description": "Упражнения для правильной осанки",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Коррекция фигуры и восстановление",
+   "name": "Снижение веса и жиросжигание",
+   "description": "Тренировки для повышения активности, расхода энергии и достижения целей по снижению веса.",
+   "short_description": "Тренировки для снижения веса",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Коррекция фигуры и восстановление",
+   "name": "Набор мышечной массы",
+   "description": "Силовые тренировки для развития мышц с учётом уровня подготовки и индивидуальных целей.",
+   "short_description": "Силовые тренировки для роста мышц",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Коррекция фигуры и восстановление",
+   "name": "Антистресс-программы",
+   "description": "Занятия для расслабления, снятия напряжения и восстановления эмоционального баланса.",
+   "short_description": "Расслабление и снятие напряжения",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Плавание и аква-направления",
+   "name": "Плавание для взрослых – обучение с нуля",
+   "description": "Обучение плаванию взрослых с нуля: освоение техники, дыхания и уверенного поведения в воде.",
+   "short_description": "Обучение плаванию взрослых с нуля",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Плавание и аква-направления",
+   "name": "Плавание для детей",
+   "description": "Занятия для детей с обучением плаванию, освоением водной среды и развитием навыков безопасности.",
+   "short_description": "Обучение плаванию детей",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Плавание и аква-направления",
+   "name": "Аквааэробика",
+   "description": "Тренировки в воде для развития выносливости, укрепления мышц и поддержания физической формы.",
+   "short_description": "Фитнес-тренировки в воде",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Плавание и аква-направления",
+   "name": "Аквааэробика для беременных",
+   "description": "Мягкие тренировки в воде для поддержания активности во время беременности при отсутствии противопоказаний.",
+   "short_description": "Аквааэробика для будущих мам",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Плавание и аква-направления",
+   "name": "Аква-ЛФК и восстановление в воде",
+   "description": "Упражнения в воде для мягкой двигательной активности и восстановления подвижности по индивидуальной программе.",
+   "short_description": "Восстановительные упражнения в воде",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Плавание и аква-направления",
+   "name": "Обучение технике плавания",
+   "description": "Занятия для освоения и совершенствования техники плавания, дыхания и координации движений.",
+   "short_description": "Совершенствование техники плавания",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Плавание и аква-направления",
+   "name": "Подготовка к заплывам – водная и сухая подготовка",
+   "description": "Комплекс тренировок в бассейне и на суше для развития выносливости и подготовки к заплывам.",
+   "short_description": "Подготовка к плавательным заплывам",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Детские и семейные программы",
+   "name": "Детские секции",
+   "description": "Спортивные занятия для детей с развитием координации, силы, выносливости и двигательных навыков.",
+   "short_description": "Спортивные занятия для детей",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Детские и семейные программы",
+   "name": "Семейные тренировки – родитель и ребёнок",
+   "description": "Совместные занятия для родителей и детей, которые помогают укреплять здоровье и проводить время активно.",
+   "short_description": "Совместные тренировки родителей и детей",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Дополнительные услуги и зоны",
+   "name": "Зона функционального тренинга",
+   "description": "Пространство для самостоятельных и персональных тренировок на силу, выносливость и координацию.",
+   "short_description": "Зона для функциональных тренировок",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Дополнительные услуги и зоны",
+   "name": "Кардиозона с ТВ и видом",
+   "description": "Кардиотренажёры для ходьбы, бега и развития выносливости с просмотром ТВ и приятным видом.",
+   "short_description": "Кардиотренажёры с ТВ и видом",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Дополнительные услуги и зоны",
+   "name": "Студия групповых программ",
+   "description": "Пространство для групповых занятий фитнесом, растяжкой, йогой и другими направлениями.",
+   "short_description": "Студия групповых фитнес-занятий",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Дополнительные услуги и зоны",
+   "name": "Бассейн",
+   "description": "Бассейн для плавания, тренировок в воде и занятий для взрослых и детей.",
+   "short_description": "Бассейн для плавания и тренировок",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Дополнительные услуги и зоны",
+   "name": "Сауна и хаммам",
+   "description": "Зона отдыха с сауной и хаммамом для расслабления после тренировки.",
+   "short_description": "Сауна и хаммам для отдыха",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Дополнительные услуги и зоны",
+   "name": "Массаж и миофасциальный релиз",
+   "description": "Массажные и миофасциальные техники для расслабления мышц и уменьшения ощущения напряжения.",
+   "short_description": "Массаж и расслабление мышц",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Дополнительные услуги и зоны",
+   "name": "Консультация фитнес-диагноста – от 500 ₽",
+   "description": "Консультация специалиста для оценки физической формы и подбора рекомендаций по тренировкам.",
+   "short_description": "Оценка физической формы и рекомендации",
+   "price_note": "от 500 ₽ – это не точная цена для прайса",
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "geo/tz/TZ-istorii-uslugi.md:108-150"
+    }
+   }
+  },
+  {
+   "category": "Групповые программы",
+   "name": "Сайкл",
+   "description": "Кардиотренировка на велотренажёре по групповому расписанию.",
+   "short_description": "Cycle для начинающих и продолжающих",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    }
+   }
+  },
+  {
+   "category": "Питание",
+   "name": "Balance кафе",
+   "description": "Блюда и перекусы до и после тренировки, у всех блюд расписаны КБЖУ.",
+   "short_description": "Питание с указанием КБЖУ",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    }
+   }
+  },
+  {
+   "category": "Салон красоты и восстановление",
+   "name": "Balance спа",
+   "description": "Массаж, косметология, ногтевой сервис, солярий и спа-программы.",
+   "short_description": "Спа и восстановление",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    }
+   }
+  },
+  {
+   "category": "Детские и семейные программы",
+   "name": "Детский клуб",
+   "description": "Спортивные, творческие и развивающие занятия для детей.",
+   "short_description": "Дети занимаются, родители тренируются",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "abricosovo": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "admiral": {
+     "status": "confirmed",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    }
+   }
+  },
+  {
+   "category": "Групповые программы",
+   "name": "Кроссфит",
+   "description": "Функциональные тренировки на силу и выносливость.",
+   "short_description": "Функциональная высокоинтенсивная тренировка",
+   "price_note": null,
+   "clubs": {
+    "imperial": {
+     "status": "unknown",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "abricosovo": {
+     "status": "unknown",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    },
+    "admiral": {
+     "status": "unknown",
+     "source": "дополнение по страницам клубов и реестру материалов"
+    }
+   }
+  }
+ ],
+ "counts": {
+  "services_total": 42,
+  "confirmed_by_club": {
+   "imperial": 18,
+   "abricosovo": 19,
+   "admiral": 15
+  },
+  "unknown_by_club": {
+   "imperial": 24,
+   "abricosovo": 23,
+   "admiral": 27
+  }
+ }
+}
