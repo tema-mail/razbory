@@ -1,0 +1,335 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>30 статей Balance: превью и SEO-паспорта</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>30 статей Balance: превью и SEO-паспорта</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод:</strong> первая партия из 30 статей собрана, проверена и загружена в AI Завод для правок Артёма. На боевом сайте статьи не опубликованы.</p>
+<h2>Что проверено</h2>
+<ul>
+<li>30 превью и 120 изображений отвечают HTTP 200, проверка 29.11.2026.</li>
+<li>В заводе 30 материалов <code>statya/sayt</code> на 1–10.12.2026: по 3 в день, все в статусе <code>gotovo</code>.</li>
+<li>Общий lint: 65 файлов, 0 ошибок. Четыре SEO-теста шаблона пройдены.</li>
+<li>У каждой статьи есть title, description, keywords, H1, H2, H3, четыре alt, прямой ответ, FAQ, GEO-адрес и CTA только в свой клуб.</li>
+<li>Изображения: принятые простые Gemini-кадры и реальные фотографии соответствующего клуба. Сложные повторные генерации отменены по решению Артёма.</li>
+</ul>
+<h2>Статьи, ключи, AEO, GEO и CTA</h2>
+<h3>1 декабря</h3>
+<ol start="36">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/skolko-shagov-v-den-krasnodar.html">Сколько шагов в день нужно и как увеличить ежедневную активность</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: сколько шагов в день; сколько нужно шагов в день; ежедневная активность; вводная тренировка.
+   - AEO: Обязательных 10 000 нет. Начните с текущего уровня и добавляйте обычную ходьбу постепенно, учитывая здоровье и цель.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: тренажёрный зал Абрикосово, вводная тренировка.
+   - CTA: Вводная персональная тренировка и подбор активности в Balance Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/narashchivanie-nogtey-krasnodar.html">Наращивание ногтей: материалы, форма и уход после процедуры</a>
+   - Клуб: Balance Империал.
+   - Ключи: наращивание ногтей; наращивание ногтей гелем; коррекция ногтей; ногтевой сервис Краснодар.
+   - AEO: Наращивание подходит не всем: оцените состояние ногтей, длину и уход. В Balance спа сначала выбирают форму и материал.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: наращивание и коррекция ногтей в Balance спа.
+   - CTA: Наращивание и коррекция ногтей в Balance спа клуба Империал.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/kak-nauchitsya-podtyagivatsya-tuapse.html">Как научиться подтягиваться с нуля</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: как научиться подтягиваться; как научиться подтягиваться на турнике; программа подтягиваний; вводная тренировка.
+   - AEO: Начните с тяги резинкой, висов и негативных повторов. Не дёргайте шею и не делайте максимум на первом занятии.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал Адмирала, вводная тренировка.
+   - CTA: Вводная персональная тренировка и разбор подтягиваний в Balance Адмирал.</p>
+</li>
+</ol>
+<h3>2 декабря</h3>
+<ol start="39">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/kakoy-protein-vybrat-krasnodar.html">Какой протеин выбрать и нужен ли он вообще</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: какой протеин лучше; какой протеин выбрать; сывороточный протеин; белок после тренировки.
+   - AEO: Сначала оцените белок в рационе. Если его не хватает, выбирайте протеин по составу и переносимости, а не по рекламе. В Balance кафе можно сравнить блюда по КБЖУ.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: Balance кафе Абрикосово (КБЖУ блюд).
+   - CTA: Balance кафе с КБЖУ и вводная персональная тренировка в Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/kutikula-uhod-krasnodar.html">Кутикула: как ухаживать дома и что делают в салоне</a>
+   - Клуб: Balance Империал.
+   - Ключи: кутикула; масло для кутикулы; ремувер для кутикулы; маникюр Краснодар.
+   - AEO: Не обрезайте кутикулу до крови. Смягчение, аккуратная обработка и стерильность важнее глубокого среза.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: маникюр в Balance спа.
+   - CTA: Маникюр и уход за кутикулой в Balance спа клуба Империал.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/tabata-trenirovka-tuapse.html">Табата: что это и как собрать тренировку на 4 минуты</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: табата; табата тренировка; табата таймер; групповые тренировки Туапсе.
+   - AEO: 20 секунд работы и 10 отдыха – только формат, не обязательство гнаться за скоростью. Выбирайте простые движения и уровень.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: групповые программы Адмирала.
+   - CTA: Групповые программы и вводная персональная тренировка в Balance Адмирал.</p>
+</li>
+</ol>
+<h3>3 декабря</h3>
+<ol start="42">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/myshtsy-kora-uprazhneniya-krasnodar.html">Мышцы кора: что это и 6 упражнений для их укрепления</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: мышцы кора; упражнения на мышцы кора; глубокие мышцы кора; пилатес Краснодар.
+   - AEO: Кор – мышцы стабилизации корпуса, а не только пресс. Начните с дыхания и нейтрального положения, затем добавляйте планку и антиротационные движения.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: студия пилатеса и функциональная зона Абрикосово.
+   - CTA: Студия пилатеса, функциональная зона и вводная тренировка в Balance Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/spa-den-krasnodar.html">Спа-день: как составить маршрут и отдохнуть с пользой</a>
+   - Клуб: Balance Империал.
+   - Ключи: спа день; спа программы Краснодар; спа для женщин; массаж и бассейн.
+   - AEO: Выберите 1–2 процедуры, еду и отдых без расписания на всё. Спа день – восстановление, а не марафон процедур.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: Balance спа.
+   - CTA: Бассейн, банные зоны, массаж и Balance спа в клубе Империал.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/kak-sest-na-shpagat-vzroslomu-tuapse.html">Как сесть на шпагат взрослому</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: как сесть на шпагат; шпагат для начинающих; растяжка взрослым; персональная тренировка.
+   - AEO: Не тяните через боль. Развивайте подвижность тазобедренных суставов постепенно и держите таз ровно.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал Адмирала, вводная тренировка.
+   - CTA: Зона стретчинга и вводная персональная тренировка в Balance Адмирал.</p>
+</li>
+</ol>
+<h3>4 декабря</h3>
+<ol start="45">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/massazh-dlya-pohudeniya-krasnodar.html">Массаж для похудения: что он может, а что нет</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: массаж для похудения; массаж живота для похудения; лимфодренажный массаж; восстановление после тренировки.
+   - AEO: Массаж не сжигает жир. Он может дополнить восстановление, а основное – питание и активность.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: массажный кабинет Абрикосово.
+   - CTA: Массажный кабинет Абрикосово и Balance кафе с указанным КБЖУ.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/mozhno-li-v-bassejn-pri-prostude-krasnodar.html">Можно ли в бассейн при простуде</a>
+   - Клуб: Balance Империал.
+   - Ключи: можно ли в бассейн при простуде; можно ли плавать в бассейне при простуде; бассейн после болезни; плавание в Краснодаре.
+   - AEO: При температуре и слабости бассейн откладывают. После выздоровления начинайте с короткого спокойного плавания.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: бассейн Империала.
+   - CTA: Бассейн и вводная персональная тренировка по плаванию в Империале.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/krugovaya-trenirovka-tuapse.html">Круговая тренировка: что это и готовая схема</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: круговая тренировка; круговая тренировка в зале; упражнения для круговой тренировки; круговая силовая тренировка.
+   - AEO: Несколько упражнений подряд с паузами по уровню. Не превращайте круг в проверку на выносливость.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал Адмирала, вводная тренировка.
+   - CTA: Тренажёрный зал Адмирала и вводная персональная тренировка.</p>
+</li>
+</ol>
+<h3>5 декабря</h3>
+<ol start="48">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/kreatin-dlya-chego-nuzhen-krasnodar.html">Креатин: для чего нужен и кому он не нужен</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: креатин для чего нужен; для чего нужен креатин в спорте; креатин для женщин; силовые тренировки.
+   - AEO: Креатин помогает силовой работе, но не всем нужен. Сначала еда и режим, затем вопросы врача при ограничениях.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: Balance кафе Абрикосово (КБЖУ блюд).
+   - CTA: Вводная персональная тренировка и Balance кафе Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/massazh-nog-krasnodar.html">Массаж ног: виды, польза и противопоказания</a>
+   - Клуб: Balance Империал.
+   - Ключи: массаж ног; лимфодренажный массаж ног; как делать массаж ног; массаж в Краснодаре.
+   - AEO: Массаж ног выбирают по задаче: усталость, отёки или расслабление. При острой боли, воспалении и сосудистых проблемах – сначала врач.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: массаж в Balance спа.
+   - CTA: Массаж в Balance спа Империала.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/procent-zhira-v-organizme-tuapse.html">Процент жира в организме: норма и способы измерения</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: процент жира в организме; как узнать процент жира в организме; как определить процент жира в организме; фитнес-диагностика.
+   - AEO: Норма зависит от пола и возраста. Сравнивайте динамику одним методом, а не одно число со случайной таблицей.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: фитнес-диагностика ScanMe Адмирала.
+   - CTA: Фитнес-диагностика ScanMe и вводная персональная тренировка Адмирала.</p>
+</li>
+</ol>
+<h3>6 декабря</h3>
+<ol start="51">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/massazh-dlya-muzhchin-krasnodar.html">Массаж для мужчин: как выбрать формат после работы и тренировок</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: массаж для мужчин; спортивный массаж; расслабляющий массаж; массаж в Краснодаре.
+   - AEO: Мужской массаж выбирают по задаче: восстановление после нагрузки, расслабление или работа с напряжением, а не по полу.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: массажный кабинет Абрикосово.
+   - CTA: Массажный кабинет Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/smeshannye-edinoborstva-krasnodar.html">Смешанные единоборства: что будет на первой тренировке</a>
+   - Клуб: Balance Империал.
+   - Ключи: смешанные единоборства; ММА в Краснодаре; единоборства для начинающих; тренировка по ММА.
+   - AEO: ММА сочетает технику, силу и координацию. Новичку начинают с основ и контроля, а не боя на полную.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: смешанные единоборства в Империале.
+   - CTA: Смешанные единоборства в Империале.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/planka-uprazhnenie-tuapse.html">Планка: как стоять правильно и сколько</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: планка упражнение; упражнение планка как правильно; сколько стоять в планке; планка для начинающих.
+   - AEO: Таз нейтральный, пресс и ягодицы активны, дыхание не задерживается. Начните с 15–30 секунд и не растите время через боль.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал Адмирала, вводная тренировка.
+   - CTA: Тренажёрный зал Адмирала и вводная персональная тренировка.</p>
+</li>
+</ol>
+<h3>7 декабря</h3>
+<ol start="54">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/step-aerobika-krasnodar.html">Степ-аэробика: как проходит занятие для начинающих</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: степ-аэробика; степ-аэробика в Краснодаре; степ-аэробика для начинающих; занятие на степ-платформе.
+   - AEO: Степ-платформа, базовые связки и посильный темп. Новичку важно не гнаться за группой и не пропускать опору.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: степ-аэробика в Абрикосово.
+   - CTA: Степ-аэробика и групповые программы Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/kontrastnyj-dush-krasnodar.html">Контрастный душ: как принимать и кому нельзя</a>
+   - Клуб: Balance Империал.
+   - Ключи: контрастный душ; как принимать контрастный душ; контрастный душ как правильно; душ Шарко.
+   - AEO: Начинайте с небольшого контраста и короткого времени. При сердечно-сосудистых ограничениях сначала врач.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: акватермальная зона Империала.
+   - CTA: Акватермальная зона Империала и душ Шарко в Balance спа.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/razminka-pered-trenirovkoj-tuapse.html">Разминка перед тренировкой: готовая схема на 7 минут</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: разминка перед тренировкой; разминка перед тренировкой в зале; разминка в тренажёрном зале; подготовка к тренировке.
+   - AEO: Сначала общий пульс и суставы, затем лёгкая версия основных движений. 7 минут достаточно для старта большинству.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал Адмирала, вводная тренировка.
+   - CTA: Тренажёрный зал Адмирала и вводная персональная тренировка.</p>
+</li>
+</ol>
+<h3>8 декабря</h3>
+<ol start="57">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/pravilnoe-pitanie-dlya-pohudeniya-krasnodar.html">Правильное питание для похудения: меню на неделю</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: правильное питание для похудения; правильное питание для похудения меню; правильное питание на неделю для похудения; меню без подсчёта калорий.
+   - AEO: Не нужно считать каждый грамм: соберите режим с белком, овощами, водой и понятным КБЖУ.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: Balance кафе Абрикосово (КБЖУ блюд).
+   - CTA: Balance кафе Абрикосово и вводная персональная тренировка.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/french-manikyur-krasnodar.html">Френч маникюр: классика и новые варианты на зиму</a>
+   - Клуб: Balance Империал.
+   - Ключи: френч маникюр; маникюр френч миндаль; френч на короткие ногти; маникюр в Краснодаре.
+   - AEO: Френч можно сделать классическим, цветным или минималистичным. Выбирайте по длине и образу жизни, а не только тренду.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: маникюр в Balance спа.
+   - CTA: Маникюр в Balance спа Империала.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/trenirovka-posle-bolezni-tuapse.html">Тренировка после болезни: когда можно и с чего начать</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: тренировка после болезни; первая тренировка после болезни; возвращение в зал после болезни; нагрузка после простуды.
+   - AEO: Возвращайтесь после улучшения и разрешения врача при необходимости. Начните с уменьшенной нагрузки и следите за симптомами.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал и бассейн Адмирала.
+   - CTA: Тренажёрный зал и бассейн Адмирала, вводная персональная тренировка.</p>
+</li>
+</ol>
+<h3>9 декабря</h3>
+<ol start="60">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/mozhno-li-v-banyu-pri-prostude-krasnodar.html">Можно ли в баню при простуде</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: можно ли в баню при простуде; можно ли париться в бане при простуде; баня после болезни; хаммам в Краснодаре.
+   - AEO: При температуре и плохом самочувствии баню откладывают. После выздоровления возвращаются постепенно и не заменяют ею лечение.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: акватермальный комплекс Абрикосово.
+   - CTA: Акватермальный комплекс Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/akvatornado-krasnodar.html">Акваторнадо: что это и как проходит процедура</a>
+   - Клуб: Balance Империал.
+   - Ключи: акваторнадо; акваторнадо в Краснодаре; гидромассажная процедура; Balance спа.
+   - AEO: Это гидромассажная технология Balance спа с физическими факторами. Подбирают по состоянию и противопоказаниям, а не как универсальное лечение.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: Акваторнадо в Balance спа.
+   - CTA: Акваторнадо в Balance спа Империала.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/krossovki-dlya-zala-tuapse.html">Кроссовки для зала: как выбрать</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: кроссовки для зала; кроссовки для тренажёрного зала; кроссовки для занятий в зале; обувь для тренировок.
+   - AEO: Выбирайте устойчивость, посадку и гибкость под ваши движения, а не только цвет и мягкость подошвы.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал Адмирала, вводная тренировка.
+   - CTA: Тренажёрный зал и групповые программы Адмирала, вводная тренировка.</p>
+</li>
+</ol>
+<h3>10 декабря</h3>
+<ol start="63">
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/vosstanovlenie-posle-trenirovki-krasnodar.html">Восстановление после тренировки: сон, еда, бассейн и сауна</a>
+   - Клуб: Balance Абрикосово.
+   - Ключи: восстановление после тренировки; восстановление после тренировок; восстановление мышц после тренировки; что пить после тренировки.
+   - AEO: Сон, еда и спокойная нагрузка важнее новых упражнений. Бассейн и сауна – только дополнение.
+   - GEO: Краснодар, ул. Героя Бочарникова, 4, стр. Б; услуга: тренажёрный зал Абрикосово, вводная тренировка.
+   - CTA: Вводная персональная тренировка, бассейн, массажный кабинет и Balance кафе Абрикосово.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/apparatnyj-pedikyur-krasnodar.html">Аппаратный педикюр: плюсы и как проходит процедура</a>
+   - Клуб: Balance Империал.
+   - Ключи: аппаратный педикюр; аппаратный педикюр пошагово; аппаратный педикюр пяток; педикюр в Краснодаре.
+   - AEO: Аппаратная обработка подходит для аккуратного ухода и огрубевшей кожи. Важны стерильность, режим и чувствительность.
+   - GEO: Краснодар, ул. Бородинская, 137, корп. 2; услуга: Balance спа.
+   - CTA: Педикюр в Balance спа Империала.</p>
+</li>
+<li>
+<p><a href="https://tema-mail.github.io/balance-stati/kak-nakachat-spinu-tuapse.html">Как накачать спину: упражнения для зала</a>
+   - Клуб: Balance Адмирал.
+   - Ключи: как накачать спину; как накачать мышцы спины; как накачать спину в зале; упражнения для спины.
+   - AEO: Тяги, разгибания и работа лопаток без рывка. Не превращайте тренировку спины в максимальный вес.
+   - GEO: Туапсе, ул. Портовиков, 39, лит. 5; услуга: тренажёрный зал Адмирала, вводная тренировка.
+   - CTA: Тренажёрный зал Адмирала и вводная персональная тренировка.</p>
+</li>
+</ol>
+<h2>Нужно от тебя</h2>
+<p>Проверь статьи и оставь правки в заводе. После их разбора обновлю стандарты и начну следующие 60 статей.</p>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Причины выбора тем и источники спроса.</li>
+<li>Как устроены SEO, AEO и GEO в каждой статье.</li>
+<li>Какие изображения взяты из фотобанка, а какие созданы через Gemini.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
