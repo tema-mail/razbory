@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>TEYES Case Studio: база работает, AI, Telegram и Tilda отключены</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>TEYES Case Studio: Telegram восстановлен, Suzuki Swift сохранён</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
 main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
 h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
@@ -41,78 +41,81 @@ html[data-theme=dark] img{filter:brightness(.92)}
 html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
-document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>TEYES Case Studio: база работает, AI, Telegram и Tilda отключены</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Итог:</strong> рабочая ссылка – <a href="https://cases.168.113.179.49.nip.io/">открыть Case Studio</a>. Само приложение и база отвечают, но полный цикл сейчас не работает: Telegram не принимает кейсы, AI-обработчик выключен, серверная публикация в Tilda недоступна. Проверка – 29.11.2026.</p>
-<h2>Что работает</h2>
-<ul>
-<li>Новый адрес снаружи возвращает ожидаемый <code>401</code> без логина и пароля. Публичная фотография отдаётся с <code>200</code>.</li>
-<li>Внутри production авторизованные запросы подтвердили главную страницу, список кейсов, отдельную карточку, HTML и CSV-экспорт. Все проверенные запросы вернули <code>200</code>.</li>
-<li>В базе 379 кейсов и 114 статей с HTML. Из них 108 <code>approved</code>, 6 <code>generated</code>; статус <code>published</code> имеют 109 карточек.</li>
-<li>App-контейнер работает 12 дней. Проверенные файлы <code>app.py</code>, <code>bot.py</code> и worker совпадают по SHA-256 с локальной копией.</li>
-</ul>
-<h2>Что не работает</h2>
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>TEYES Case Studio: Telegram восстановлен, Suzuki Swift сохранён</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Итог:</strong> приём кейсов полностью восстановлен. <a href="https://cases.168.113.179.49.nip.io/?case=388">Suzuki Swift №388</a> прошёл цепочку от Telegram до Яндекс Диска, все 5 файлов совпали при обратной сверке. AI-обработчик и серверная публикация в Tilda остаются отключёнными. Проверка – 29.11.2026.</p>
+<h2>Suzuki Swift: вся цепочка работает</h2>
 <div class="tw"><table>
 <thead>
 <tr>
-<th>Контур</th>
-<th>Текущий результат</th>
-<th>Причина или доказательство</th>
+<th>Этап</th>
+<th>Подтверждённый результат</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Старый домен</td>
-<td><strong>FAIL</strong></td>
-<td><code>cases.сеоконтентзавод.рф</code> даёт SSL-ошибку. В действующем Caddy остался только новый адрес <code>cases.168.113.179.49.nip.io</code>.</td>
-</tr>
-<tr>
 <td>Telegram</td>
-<td><strong>FAIL</strong></td>
-<td>Bot <code>unhealthy</code>, <code>poll-health-stale</code>, повторяются ошибки <code>getUpdates</code>. SSH-туннель до промежуточного сервера не поднимается, соединение с Telegram отклоняется.</td>
+<td>Исходное сообщение 3262 принято после повторной отправки владельцем.</td>
 </tr>
 <tr>
-<td>AI-обработка</td>
-<td><strong>FAIL</strong></td>
-<td>Worker <code>offline</code>, последний сигнал 24.10.2026. LaunchAgent отсутствует, журнал остановился 05.11.2026 на SSL-таймаутах. Старый путь к Codex больше не существует.</td>
+<td>Case Studio</td>
+<td>Создан кейс №388 <code>Suzuki Swift</code>, работа <code>CC2, камера заднего вида, микрофон</code>.</td>
 </tr>
 <tr>
-<td>Публикация в Tilda</td>
-<td><strong>FAIL</strong></td>
-<td>Health показывает <code>browser=false</code>, <code>authenticated=false</code>, <code>feed=false</code>. Очередь сохраняется, но опубликовать не может.</td>
+<td>Сервер</td>
+<td>Сохранены 4 JPG и <code>case.json</code>.</td>
 </tr>
 <tr>
-<td>Старые медиассылки</td>
-<td><strong>FAIL</strong></td>
-<td>На проверенной странице Subaru Forester найдено 5 ссылок на старый домен. Проверенный media URL на нём не открывается.</td>
+<td>Подтверждение</td>
+<td>В Telegram установлена реакция <code>👍</code>.</td>
 </tr>
 <tr>
 <td>Яндекс Диск</td>
-<td><strong>НЕ ПРОВЕРЕНО</strong></td>
-<td>Текущий статус <code>idle</code>. Новая синхронизация не запускалась, чтобы не менять данные.</td>
+<td>Создана папка <code>/TEYES Case Studio/Кейсы из Telegram/388_Suzuki Swift</code>, загружены 4 фото и manifest.</td>
+</tr>
+<tr>
+<td>Обратное чтение</td>
+<td>На сервере и Диске одинаковые 5 файлов. Нет отсутствующих и лишних. Размер, MD5 и SHA-256 совпали у всех.</td>
+</tr>
+<tr>
+<td>Текущее здоровье</td>
+<td>Bot <code>healthy</code>, tg-tunnel <code>healthy</code>, свежие опросы Telegram проходят.</td>
 </tr>
 </tbody>
 </table></div>
-<p>Автоанализ фотографий через OpenRouter отключён настройкой. Это текущий режим, а не самостоятельный сбой.</p>
-<h2>На каких нейросетях всё работает</h2>
+<p>Карточка пока находится в <code>review</code>: роли фотографий не назначены, статья не генерировалась и не публиковалась. Это отдельный редакционный этап, а не сбой приёма.</p>
+<h2>Что было сломано и как починено</h2>
+<p>Приёмом управляет собственный <code>bot.py</code> в Docker на FirstVDS, не GPT. Туннель завис на стартовом <code>apk add openssh-client</code> почти на трое суток. SSH-процесс не запускался, поэтому бот не получал обновления Telegram.</p>
+<p>После restore point туннель перезапущен и связь восстановлена. Затем рабочий контейнер сохранён как локальный образ <code>teyes-case-studio-tg-tunnel:20261129</code>. Compose обновлён:</p>
 <ul>
-<li><strong>Первичная статья:</strong> собирается обычным HTML-шаблоном в браузере, без отдельного вызова нейросети.</li>
-<li><strong>Улучшение и перегенерация текста:</strong> ChatGPT/Codex CLI на Маке. В текущей конфигурации Codex указан <code>gpt-5.6-terra</code>, но worker не закрепляет модель в команде. Поэтому это текущий дефолт, а не гарантированная модель всех старых результатов.</li>
-<li><strong>Обложки и генерируемое фото «ДО»:</strong> Codex вызывает <code>imagegen</code>. Точная модель изображений в проекте не указана.</li>
-<li><strong>Необязательный анализ фото:</strong> в коде задан <code>google/gemini-3.5-flash</code> через OpenRouter. На production эта функция и OpenRouter сейчас отключены.</li>
-<li><strong>Сама панель:</strong> Python, JavaScript, JSON и Docker, это не нейросеть.</li>
+<li>SSH запускается сразу, без установки пакета при каждом старте.</li>
+<li><code>restart: unless-stopped</code> восстанавливает процесс после завершения.</li>
+<li><code>ServerAlive</code> и <code>ExitOnForwardFailure</code> завершают проблемный SSH вместо скрытого зависания.</li>
+<li>Healthcheck проверяет listener <code>127.0.0.1:443</code>.</li>
+<li>Внешние порты не открывались, секреты не менялись.</li>
 </ul>
-<h2>Границы проверки</h2>
-<p>Авторизованный визуальный интерфейс не проверен во встроенном браузере: он не поддерживает HTTP Basic. Страницу нужно открыть в обычном браузере. Backend, база и экспорт проверены авторизованными GET-запросами внутри контейнера.</p>
-<p>Новые AI-задания, реальный Telegram-кейс, запись в Tilda и синхронизация Диска не запускались. Платных вызовов и изменений данных не было.</p>
-<h2>Почему не забрался Suzuki Swift</h2>
-<p>Suzuki Swift не найден ни в одной части системы: ни в живых карточках Case Studio, ни в папках сервера, ни в событиях бота, ни на Яндекс Диске. Во внутренней очереди его также нет. GPT здесь не виноват: он не забирает сообщения из Telegram и получает работу только после создания карточки.</p>
-<p>Приёмом управляет наш <code>bot.py</code> в Docker на FirstVDS. Его запускает Docker Compose с политикой <code>restart: unless-stopped</code>. Healthcheck каждые 30 секунд отмечает <code>unhealthy</code>, но автоматического восстановления в конфигурации нет.</p>
-<p>Последний успешный опрос Telegram был 27.11.2026 в 04:07 по Новосибирску. Сейчас контейнер туннеля завис на стартовом <code>apk add openssh-client</code>: SSH-процесс не запущен почти трое суток. Поэтому Docker видит <code>running</code>, но Telegram фактически недоступен. Промежуточный сервер уже снова отвечает из FirstVDS, однако зависший контейнер сам не восстановился.</p>
-<p>Яндекс Диск доступен: API вернул <code>200</code>, в папке 420 разделов. Последний успешно скопированный кейс – №387 Lexus rx350 от 25.11.2026. Диск не является причиной пропажи Swift.</p>
+<p>Restore point: <code>/opt/teyes-case-studio/backups/telegram-tunnel-recovery-20261129T192252Z/</code>. Коммит исправления: <code>cc2ac4e</code>.</p>
+<h2>Проверки</h2>
+<ul>
+<li>Все 128 локальных тестов – <code>PASS</code>.</li>
+<li>Независимый change-reviewer – <code>PASS</code>.</li>
+<li>Production <code>docker compose config --quiet</code> – <code>PASS</code>.</li>
+<li>Bot и tunnel после пересоздания – <code>healthy</code>.</li>
+<li>HTTPS до Telegram – <code>302</code>.</li>
+<li>Swift: полный сценарий от входящего сообщения до совпадающих хешей на Диске – <code>PASS</code>.</li>
+</ul>
+<p>Остаточный технический риск: образ туннеля создан через <code>docker commit</code> и пока не воспроизводится из отдельного Dockerfile. На текущем сервере он сохранён и пересоздание проверено. Для чистого сервера потребуется отдельный Dockerfile. Тяжёлая сборка не выполнялась из-за ограничения памяти VPS.</p>
+<h2>Что ещё не работает</h2>
+<ul>
+<li>Старый домен <code>cases.сеоконтентзавод.рф</code> не отвечает. Использовать <a href="https://cases.168.113.179.49.nip.io/">текущий вход</a>.</li>
+<li>На проверенной публичной странице Subaru Forester осталось 5 ссылок на старый медиадомен.</li>
+<li>AI worker <code>offline</code>: улучшение и перегенерация текстов, обложки и генерируемое фото «ДО» не выполняются.</li>
+<li>Публикация в Tilda недоступна: <code>browser=false</code>, <code>authenticated=false</code>, <code>feed=false</code>.</li>
+<li>Автоанализ фото через OpenRouter отключён настройкой.</li>
+</ul>
 <h2>Нужно от тебя</h2>
-<p>Нужно отдельное разрешение на восстановление. Предлагаемый порядок: сначала вернуть старый домен или заменить медиассылки, затем пересоздать Telegram-туннель и проверить приём, обновить путь и автозапуск worker, подключить браузер Tilda. После каждого шага – одна контролируемая end-to-end проверка.</p>
+<p>Для восстановления приёма больше ничего не требуется. Следующие кейсы можно отправлять в Telegram как обычно. Ремонт старого домена, AI worker и Tilda – отдельные этапы, их я в эту задачу не включал.</p>
 <h2>Что раскрыть</h2>
-<p>Можно отдельно показать технический журнал каждого сбоя, список публичных страниц со старыми медиассылками или подготовить план восстановления с проверками и откатом.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Можно отдельно проверить следующий новый кейс, подготовить воспроизводимый Dockerfile туннеля или восстановить AI worker и публикацию в Tilda.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
