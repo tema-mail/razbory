@@ -1,0 +1,114 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Скиллы и агенты Claude – починены, все грузятся</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Скиллы и агенты Claude – починены, все грузятся</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод:</strong> у Claude снова рабочие все 62 агента и 95 скиллов. 20 из них не грузились из-за одной ошибки в заголовке, теперь их видно. Список скиллов больше не обрезается, правило про платное записано для всех сред. Главное, что нашёл Фёдор: <strong>Claude по расписанию на маке стоит с 25.11</strong> – аккаунт на паузе, поэтому 11 дней не было отчётов, статей Автобалла и рекомендаций EV.</p>
+<p>Первая часть, свод сред и проектов: <a href="https://tema-mail.github.io/razbory/sredy-ii-svod-a1e2d98a/">sredy-ii-svod</a>.</p>
+<hr />
+<h2>1. 20 агентов и скиллов не грузились – починил</h2>
+<p><strong>Причина одна:</strong> в описании стояло двоеточие с пробелом («Не для: …»). Для заголовка файла это ломает разбор, и Claude молча пропускал такой файл. Агента нельзя было позвать, скилл не срабатывал на твои слова.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Сколько</th>
+<th>Кто</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Агенты</td>
+<td>17</td>
+<td>ad-copy-creator, blog-writer, dzen, vk, instagram, sayt-seo, ii-fotograf, teyes-avtor-pishet, teyes-seo-semantika, подбор-teyes и 7 агентов исследования бренда (сбор выдачи и рынка, портфель, интервьюер, стратег, критик, редактор)</td>
+</tr>
+<tr>
+<td>Скиллы</td>
+<td>3</td>
+<td>script, исследование-бренда, подбор-teyes</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Текст описаний не менял, только оформление строки. Старые файлы лежат в <code>~/.claude/backups/frontmatter-2026-11-30/</code>.</li>
+<li><strong>Проверено 30.11:</strong> все 157 файлов (62 агента и 95 скиллов) прочитаны разборщиком – ошибок 0. В новой сессии ad-copy-creator и blog-writer появились в списке агентов.</li>
+</ul>
+<h2>2. Список скиллов больше не обрезается</h2>
+<ul>
+<li>Claude показывает себе описания скиллов в пределах доли контекста. Скиллов стало 95, и хвост списка срезался: часть скиллов была видна без описаний и не срабатывала на твои слова.</li>
+<li>Поднял долю до 3% (<code>skillListingBudgetFraction</code> в <code>~/.claude/settings.json</code>). <strong>Проверено:</strong> в этом новом чате видны описания всех скиллов, включая последние по алфавиту.</li>
+</ul>
+<h2>3. Платное – только по твоему «да», для всех сред</h2>
+<p>Записал в общие правила Claude дословно по твоему слову 30.11:</p>
+<ul>
+<li>картинки – через подписки (ChatGPT и Codex, Gemini);</li>
+<li>любые платные картинки и голоса (Segmind, платные модели OpenRouter, твой голос) – только с ценой до вызова, после твоего «да», и с расходом после;</li>
+<li>голоса weston и Brian бесплатные, ими озвучиваем черновики и отчёты;</li>
+<li>XMLRiver – как было: до 150 ₽ на задачу без согласования.</li>
+</ul>
+<p>Правила Codex, Kimi и ZCode не трогал, как ты сказал, – «постепенно решим».</p>
+<h2>4. Штаб</h2>
+<p><strong>Claude по расписанию на маке стоит с 25.11 – это главное.</strong> Каждый запуск в 09:00 отвечает «Your account is on hold and can't use Claude Code». Проверил по логам сам: так отвечают Фёдор, Секретарь, ведение Автобалла, РУКИ и сводка Автобалла. Этот чат в VS Code работает – пауза висит на том входе, под которым залогинен CLI <code>claude</code>. Снять её можно только на claude.ai/restricted.</p>
+<ul>
+<li><strong>Почему 11 дней никто не знал:</strong> в скрипте Фёдора на ветке отказа нет <code>avariya.sh</code>. Фёдор сегодня отправил тебе аварию ботом Евы и сводку всех незакрытых.</li>
+<li><strong>Что из-за этого встало:</strong> новый город Автобалла не открывается с 19.11 (Воронеж уже снят), РУКИ за 11 дней выпустили одну статью, сегодня 0 из 14. Автовыкладка статей EV и BY стоит с 13.11, у EV отставание 82 статьи.</li>
+<li><strong>Реестр обновлён</strong> (коммит <code>c668566</code>, <a href="https://tema-mail.github.io/shtab-view/">страница Штаба</a> отвечает новыми данными): новые карточки 105 ИИ-консультант, 106 Запись в Яндекс Картах, 107 Бот на столе, 108 SNDC Travel; 15 папок разнесены по проектам. Новое поле «Среда» – у 72 карточек; Ева, Гром, Тренер и Заметки отмечены как Kimi, Фёдор проверил это на сервере.</li>
+<li><strong>Место:</strong> на маке 12 ГБ свободно, это ниже порога 15 ГБ.</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<ol>
+<li><strong>Скиллы из Codex.</strong> У Codex 59 скиллов, которых нет у Claude, список – в <code>~/.claude/znaniya/katalog-skillov-i-agentov.md</code>. Скажи, какие ставить, – буду по несколько за раз.</li>
+<li><strong>Сервер claude-vps.</strong> Там лежит старый CLAUDE.md на 48 строк. Обновить его до нынешнего – да или пока нет?</li>
+<li><strong>Главное – вернуть Claude по расписанию:</strong> зайти на claude.ai/restricted под аккаунтом, которым залогинен CLI на маке, и снять паузу или подать апелляцию. Пока этого нет, не работают отчёты Фёдора и Секретаря, Автобалл и рекомендации EV.</li>
+<li><strong>Место на маке</strong> – позвать Завхоза?</li>
+<li><strong>Фёдор спрашивает</strong> в журнале Штаба за 30.11: что за папки пунктуация, avto-panel-reference, apple-nsk на claude-vps, к какой карточке отнести аварию Case Studio 29.11 и проект Kimi «Deford».</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Список 59 скиллов Codex с одной строкой о каждом.</li>
+<li>Чем отличаются правила Kimi, ZCode и Codex от Claude сейчас.</li>
+<li>Почему двоеточие ломало заголовок – на примере одного файла.</li>
+<li>Все скрипты по расписанию, у которых нет <code>avariya.sh</code> на отказе, – список и починка.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
