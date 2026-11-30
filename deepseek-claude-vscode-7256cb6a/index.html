@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>DeepSeek можно встроить в существующий Claude Code в VS Code</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>DeepSeek подключён к Claude в VS Code, но ключ отклонён</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
 main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
 h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
@@ -41,61 +41,56 @@ html[data-theme=dark] img{filter:brightness(.92)}
 html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
-document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>DeepSeek можно встроить в существующий Claude Code в VS Code</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Сохраняем весь ваш Claude и меняем только поставщика модели.</strong> Новый плагин не нужен: официальное расширение Claude Code направляется на Anthropic-совместимый API DeepSeek. Файлы проектов, правила, скиллы, агенты, hooks, MCP и локальная история не переносятся и не пересоздаются – они остаются на месте.</p>
-<p>Пока выполнен только разбор. Настройки Claude, VS Code, ключи и транскрипты не изменялись.</p>
-<h2>Что именно сохранится</h2>
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>DeepSeek подключён к Claude в VS Code, но ключ отклонён</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Интеграция выполнена с присланным ключом, но запросы не работают: официальный DeepSeek отвечает HTTP 401 <code>authentication_error</code>.</strong> Это проверено дважды: прямым API-запросом и из прежней сессии расширения VS Code. Проблема не в отсутствии настройки и не в старой авторизации Anthropic.</p>
+<p>По требованию Артёма присланный ключ не заменялся. Текущая конфигурация с ним оставлена активной. Значение ключа в отчёт не включено.</p>
+<h2>Что сделано</h2>
 <ul>
-<li>Текущее расширение <code>anthropic.claude-code</code> и его графический интерфейс.</li>
-<li>Глобальные <code>~/.claude/CLAUDE.md</code>, <code>settings.json</code>, агенты, скиллы, hooks, plugins и MCP.</li>
-<li>Проектные файлы и локальные транскрипты в <code>~/.claude/projects</code>.</li>
-<li>Сохранённая авторизация Anthropic для возможного возврата. Выход из аккаунта и удаление учётных данных не требуются.</li>
+<li>Сохранены и сверены по SHA-256 пять резервных копий настроек в <code>~/.claude/backups/deepseek-vscode-20261130-022245</code>.</li>
+<li>Отдельно сохранена прежняя сессия <code>ab837c30-1d21-438b-8928-e36594d55a74</code> до перезапуска.</li>
+<li>В машинных настройках VS Code включён <code>claudeCode.disableLoginPrompt</code>.</li>
+<li>В <code>claudeCode.environmentVariables</code> добавлены официальные параметры DeepSeek: <code>https://api.deepseek.com/anthropic</code>, присланный токен, <code>deepseek-flash[1m]</code>, модели Opus/Sonnet/Haiku, подагенты, effort <code>max</code> и окно автосжатия <code>786432</code>.</li>
+<li>VS Code перезагружен через <code>Developer: Reload Window</code>. Прежняя локальная сессия открыта, доверие к домашней папке включено для загрузки <code>CLAUDE.md</code>, настроек и hooks.</li>
+<li>Из прежней сессии отправлен запрос «Ответь только OK». После девяти ответов 401 запрос вручную остановлен.</li>
 </ul>
-<p>На этом компьютере 30.11.2026 обнаружены Claude Code и расширение VS Code версии <code>2.1.331</code>, а также 1058 локальных транскриптов в 11 папках проектов. Это подтверждает наличие локальной истории, но не заменяет проверку запуска конкретной сессии.</p>
-<h2>Как я предлагаю настроить</h2>
-<ol>
-<li>Сделать резервные копии настроек Claude и VS Code. Не трогать <code>.credentials.json</code>, <code>~/.claude.json</code> и файлы транскриптов.</li>
-<li>В машинных настройках расширения VS Code включить <code>claudeCode.disableLoginPrompt</code>, чтобы заблокированный вход Anthropic не перехватывал запуск.</li>
-<li>Только для процесса Claude в VS Code задать <code>claudeCode.environmentVariables</code> по официальной инструкции DeepSeek. Глобальный Claude CLI в других проектах при этом не переключается.</li>
-<li>Перезапустить VS Code, открыть прежний разговор через «Session history» и проверить реальный ответ, чтение файла, ограниченную правку, инструменты и списание в кабинете DeepSeek.</li>
-</ol>
-<p>Фрагмент настройки, который будет добавлен без затирания остальных параметров:</p>
-<pre><code class="language-json">&quot;claudeCode.disableLoginPrompt&quot;: true,
-&quot;claudeCode.environmentVariables&quot;: [
-  { &quot;name&quot;: &quot;ANTHROPIC_BASE_URL&quot;, &quot;value&quot;: &quot;https://api.deepseek.com/anthropic&quot; },
-  { &quot;name&quot;: &quot;ANTHROPIC_AUTH_TOKEN&quot;, &quot;value&quot;: &quot;КЛЮЧ_DEEPSEEK&quot; },
-  { &quot;name&quot;: &quot;ANTHROPIC_MODEL&quot;, &quot;value&quot;: &quot;deepseek-flash[1m]&quot; },
-  { &quot;name&quot;: &quot;ANTHROPIC_DEFAULT_OPUS_MODEL&quot;, &quot;value&quot;: &quot;deepseek-flash[1m]&quot; },
-  { &quot;name&quot;: &quot;ANTHROPIC_DEFAULT_SONNET_MODEL&quot;, &quot;value&quot;: &quot;deepseek-flash[1m]&quot; },
-  { &quot;name&quot;: &quot;ANTHROPIC_DEFAULT_HAIKU_MODEL&quot;, &quot;value&quot;: &quot;deepseek-flash&quot; },
-  { &quot;name&quot;: &quot;CLAUDE_CODE_SUBAGENT_MODEL&quot;, &quot;value&quot;: &quot;deepseek-flash&quot; },
-  { &quot;name&quot;: &quot;CLAUDE_CODE_EFFORT_LEVEL&quot;, &quot;value&quot;: &quot;max&quot; },
-  { &quot;name&quot;: &quot;CLAUDE_CODE_AUTO_COMPACT_WINDOW&quot;, &quot;value&quot;: &quot;786432&quot; }
-]
+<p>Глобальный Claude CLI не переключался. Файлы проектов не изменялись. В старую историю добавлены только тестовые сообщения.</p>
+<h2>Доказательства живой проверки</h2>
+<p>В расширении отображается <code>deepseek-flash[1m] Max</code>. Журнал подтверждает загрузку пользовательских hooks, запуск обращения к <code>/anthropic/v1/messages</code> и ответы DeepSeek:</p>
+<pre><code class="language-text">[API REQUEST] /anthropic/v1/messages source=sdk
+[ERROR] API error (attempt 1/11): 401
+Authentication Fails, Your api key: ****d669 is invalid
+...
+[ERROR] API error (attempt 9/11): 401
 </code></pre>
-<p>Настройка <code>claudeCode.environmentVariables</code> имеет область <code>machine</code> в установленном расширении. Ключ не попадёт в файлы проекта и Git, но будет храниться локально в настройках VS Code. В отчёте и командах настоящий ключ не показывается.</p>
-<h2>Что будет со старой неавторизованной сессией</h2>
-<p>Это не оживление заблокированного аккаунта Anthropic. Claude Code начнёт отправлять новые запросы в DeepSeek с отдельным API-ключом и отдельной оплатой.</p>
-<p>Открытый процесс нужно перезапустить, чтобы он получил новые переменные. Сам разговор удалять не нужно: официальная документация подтверждает восстановление локальных разговоров из «Session history» после перезапуска VS Code. Старый текст останется, а следующий ответ должен пойти через DeepSeek. Именно этот сценарий ещё предстоит проверить живым запросом после настройки.</p>
-<h2>Ограничения и возврат</h2>
+<p>Источник 30.11.2026: <code>~/Library/Application Support/Code/logs/20261130T022022/window1/exthost/Anthropic.claude-code/Claude VSCode.log</code>, строки 3397–3511. Ключ в журнале маскируется самим DeepSeek.</p>
+<h2>Проверка через Ofox</h2>
+<p>Тот же ключ проверен и через Ofox, поскольку исходная статья находится на этом сайте:</p>
 <ul>
-<li>Архитектура Claude Code сохраняется, но качество ответов DeepSeek и совместимость каждого сложного навыка нельзя считать заранее доказанными.</li>
-<li>Функции, которым нужен аккаунт claude.ai, будут недоступны: облачные сессии, плановые шкалы использования, голосовой ввод. Remote Control отключается при нестандартном <code>ANTHROPIC_BASE_URL</code>.</li>
-<li>Первый запрос после смены модели заново читает контекст без прежнего prompt cache.</li>
-<li>Возврат выполняется удалением добавленных переменных и отключением <code>disableLoginPrompt</code>, затем перезапуском. Сохранённая авторизация Anthropic при настройке не удаляется.</li>
+<li><code>https://api.ofox.ai/anthropic/v1/messages</code> ответил HTTP 401 <code>Invalid or expired API key</code> при обоих вариантах авторизации: <code>Authorization: Bearer</code> и <code>x-api-key</code>.</li>
+<li><code>https://api.ofox.ai/v1/models</code> возвращает 134 модели, но этот список публичный: HTTP 200 получен также без ключа и с заведомо неверным ключом. Он не доказывает действительность учётных данных.</li>
 </ul>
+<p>Таким образом, данный ключ отклонён обоими проверенными провайдерами. Другие сервисы ключ не получал.</p>
+<h2>Что сохранено</h2>
+<ul>
+<li>Расширение <code>anthropic.claude-code</code> версии <code>2.1.332</code> и его графический интерфейс.</li>
+<li><code>~/.claude/CLAUDE.md</code>, настройки, агенты, скиллы, hooks, plugins и MCP.</li>
+<li>Локальные транскрипты и прежний разговор.</li>
+<li>Сохранённая авторизация Anthropic для возврата. Выход из аккаунта и удаление учётных данных не выполнялись.</li>
+</ul>
+<p>Старая архитектура действительно загружается с DeepSeek: журнал показывает выполнение пользовательских hooks и передачу skills. Но успешный ответ модели, работа с файлами и списание API не проверены, потому что авторизация не проходит.</p>
+<h2>Текущее состояние и возврат</h2>
+<p>Активные настройки оставлены с присланным ключом, как потребовал Артём. Для успешной работы необходим действующий API-ключ соответствующего провайдера; его отсутствие нельзя обойти изменением Claude Code.</p>
+<p>Возврат к прежнему состоянию: восстановить файлы из резервной папки и перезагрузить VS Code. Автоматический возврат не выполнялся.</p>
 <h2>Источники</h2>
 <p>Проверено 30.11.2026:</p>
 <ul>
 <li><a href="https://ofox.ai/ru/blog/deepseek-v4-1-flash-claude-code-setup/">Статья Ofox, присланная Артёмом</a>.</li>
 <li><a href="https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code/">Официальная интеграция DeepSeek с Claude Code</a>.</li>
+<li><a href="https://ofox.ai/ru/docs/integrations/claude-code">Настройка Ofox для Claude Code</a>.</li>
 <li><a href="https://code.claude.com/docs/en/vs-code">Claude Code в VS Code: настройки, сторонние провайдеры и история</a>.</li>
 <li><a href="https://code.claude.com/docs/en/env-vars">Переменные окружения Claude Code</a>.</li>
-<li><a href="https://api-docs.deepseek.com/quick_start/pricing/">Модели и цены DeepSeek</a>.</li>
-<li>Локально: версии CLI и расширения, структура настроек без вывода секретов, количество транскриптов и схема параметров установленного расширения.</li>
-</ul>
-<h2>Нужно от тебя</h2>
-<p>Подтвердить само переключение и дать возможность использовать API-ключ DeepSeek, не публикуя его в отчёте. После настройки потребуется перезапуск VS Code и один небольшой платный API-запрос для проверки. До твоего подтверждения конфигурация остаётся прежней.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<li>Локальные запросы API, настройки, журнал расширения и визуальная проверка второго монитора.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
