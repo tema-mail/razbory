@@ -85,7 +85,25 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>В маршрутизации INCY выбери <strong>«Весь трафик» / Global</strong>, если этот режим доступен. Не используй для проверки профиль, отправляющий часть адресов напрямую.</li>
 <li>Если IP снова российский или INCY покажет таймаут, нужен скрин <strong>«Настройки → Отладка → Логи туннеля»</strong> сразу после ошибки. По нему можно отделить обрыв Network Extension от DNS и маршрутизации.</li>
 </ol>
-<p>Настройки VPS и kill-switch во время диагностики не менялись.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Настройки VPS и kill-switch во время диагностики не менялись.</p>
+<h2>Уточнение по нестабильному REALITY</h2>
+<p><strong>Вывод:</strong> одинаковый ключ на двух устройствах не подтверждён как первопричина. Mac падал и без телефона; журнал показывает сбой REALITY handshake.</p>
+<p>Что исправлено на Mac:</p>
+<ul>
+<li><code>autoConnect=false</code>, чтобы INCY не включал VPN сам после ручного Off;</li>
+<li><code>killSwitch=false</code>, чтобы сбой туннеля не блокировал физический интернет;</li>
+<li>включён debug-журнал;</li>
+<li>после чистого Off подтверждён маршрут <code>en0</code> и прямой IP, остаточного TUN нет.</li>
+</ul>
+<p>Что подтверждено 30.11.2026:</p>
+<ul>
+<li>Mac отдельно прошёл 15 проверок из 15 за 75 секунд: NL и Claude <code>401</code>.</li>
+<li>Во время последующего сбоя журнал INCY содержал <code>REALITY handshake ... timed out after 16s</code>, <code>early eof</code> и <code>inbound idle timeout while preparing route</code>.</li>
+<li>VPS в это время работал без перезапусков; IPv4 до Google, Claude и DNS над HTTPS отвечал с самого сервера.</li>
+<li>Официальный Xray <code>26.11.9</code> с тем же ключом, но без INCY и TUN, прошёл 36 запросов из 36: ipinfo, Google и Claude. Это доказывает работоспособность ключа и серверного REALITY на момент проверки.</li>
+<li>Запущен дифференциальный мониторинг: при следующем сбое будет видно, отказал только INCY или также официальный Xray. До его результата окончательная первопричина не объявляется.</li>
+</ul>
+<p>Встроенный Kill Switch на Mac сейчас выключен. Отдельный kill-switch helper не устанавливался и не запускался.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
