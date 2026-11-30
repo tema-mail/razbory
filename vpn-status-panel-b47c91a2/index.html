@@ -106,7 +106,17 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Для репутации IP и дополнительных утечек используй кнопку Net.Coffee.</li>
 <li>Окно создано через системные Cocoa и WebKit, без сторонних зависимостей. ATS-исключения ограничены локальными адресами.</li>
 <li>Независимое ревью упаковки: PASS.</li>
-</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+</ul>
+<h2>Исправление светлой темы 30.11.2026</h2>
+<p><strong>Вывод:</strong> белый список текста и чёрный прямоугольник были вызваны не Cocoa, а ошибкой вложенности CSS в <code>widget.html</code>.</p>
+<ul>
+<li>Почти все основные стили оказались внутри <code>@media(prefers-color-scheme:dark)</code>: сетка, размеры текста, кнопки и SVG. В светлой теме они не применялись.</li>
+<li>Основные стили возвращены на верхний уровень; внутри media-правила оставлены только цвета тёмной темы. Логика VPN и kill-switch не менялась.</li>
+<li>Статическая проверка: скобки CSS сбалансированы, <code>.top</code> и базовый <code>.status</code> находятся вне media-правила.</li>
+<li>Встроенный браузер при <code>160×160</code> подтвердил тёмную тему: флаг, текст, KS и иконка размещены правильно, чёрного блока нет.</li>
+<li>После перезапуска только <code>VPNStatus</code> снимок реального рабочего стола подтвердил светлую тему: скругления и прозрачная подложка на месте, текст и иконка не переполнены.</li>
+</ul>
+<p>Приложение перезапущено с исправленным шаблоном. VPN при этом не переключался.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
