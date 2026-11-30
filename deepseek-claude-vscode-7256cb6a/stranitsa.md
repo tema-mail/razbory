@@ -53,6 +53,20 @@ Authentication Fails, Your api key: ****d669 is invalid
 
 Возврат к прежнему состоянию: восстановить файлы из резервной папки и перезагрузить VS Code. Автоматический возврат не выполнялся.
 
+## Kimi вместо DeepSeek – можно использовать подписку
+
+Kimi официально поддерживает работу внутри Claude Code. Для этого сохраняется та же архитектура расширения и локальная история, но меняются API-адрес, ключ и модель.
+
+Главное различие:
+
+- **Технически** подключение выполняется через Anthropic-совместимый API и отдельный ключ из Kimi Code Console.
+- **По оплате** ключ Kimi Code использует квоту действующей подписки Kimi. Запросы из Claude Code, Kimi CLI, VS Code и Desktop делят эту квоту. Это не отдельный pay-as-you-go аккаунт Moonshot.
+- Если включён `Extra Usage`, после исчерпания квоты может расходоваться дополнительный денежный баланс. У этой функции можно установить месячный лимит расходов.
+
+Для Европы официальный Anthropic-совместимый Base URL – `https://api.kimi.ai/coding/`. В Claude Code используется `ANTHROPIC_API_KEY`, а не присланный токен DeepSeek. Доступные модели зависят от тарифа: K3.1 Pro доступен на Plus/Moderato и выше, контекст 1M и HighSpeed – на Pro/Allegretto и выше. Полный идентификатор модели – `k3.1-pro`, вариант с ускорением – `k3.1-pro-highspeed`.
+
+Kimi не подключался и текущая конфигурация VS Code не изменялась. Для настройки потребуется отдельный ключ из Kimi Code Console.
+
 ## Источники
 
 Проверено 30.11.2026:
@@ -62,4 +76,7 @@ Authentication Fails, Your api key: ****d669 is invalid
 - [Настройка Ofox для Claude Code](https://ofox.ai/ru/docs/integrations/claude-code).
 - [Claude Code в VS Code: настройки, сторонние провайдеры и история](https://code.claude.com/docs/en/vs-code).
 - [Переменные окружения Claude Code](https://code.claude.com/docs/en/env-vars).
+- [Официальное подключение Kimi Code к Claude Code](https://www.kimi.com/code/docs/en/third-party-tools/other-coding-agents.html).
+- [Kimi Code: модели, API и отличие подписки от платформы](https://www.kimi.com/code/docs/en/).
+- [Kimi Code: общая квота подписки и Extra Usage](https://www.kimi.com/code/docs/en/kimi-code/membership.html).
 - Локальные запросы API, настройки, журнал расширения и визуальная проверка второго монитора.

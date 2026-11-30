@@ -81,6 +81,16 @@ Authentication Fails, Your api key: ****d669 is invalid
 <h2>Текущее состояние и возврат</h2>
 <p>Активные настройки оставлены с присланным ключом, как потребовал Артём. Для успешной работы необходим действующий API-ключ соответствующего провайдера; его отсутствие нельзя обойти изменением Claude Code.</p>
 <p>Возврат к прежнему состоянию: восстановить файлы из резервной папки и перезагрузить VS Code. Автоматический возврат не выполнялся.</p>
+<h2>Kimi вместо DeepSeek – можно использовать подписку</h2>
+<p>Kimi официально поддерживает работу внутри Claude Code. Для этого сохраняется та же архитектура расширения и локальная история, но меняются API-адрес, ключ и модель.</p>
+<p>Главное различие:</p>
+<ul>
+<li><strong>Технически</strong> подключение выполняется через Anthropic-совместимый API и отдельный ключ из Kimi Code Console.</li>
+<li><strong>По оплате</strong> ключ Kimi Code использует квоту действующей подписки Kimi. Запросы из Claude Code, Kimi CLI, VS Code и Desktop делят эту квоту. Это не отдельный pay-as-you-go аккаунт Moonshot.</li>
+<li>Если включён <code>Extra Usage</code>, после исчерпания квоты может расходоваться дополнительный денежный баланс. У этой функции можно установить месячный лимит расходов.</li>
+</ul>
+<p>Для Европы официальный Anthropic-совместимый Base URL – <code>https://api.kimi.ai/coding/</code>. В Claude Code используется <code>ANTHROPIC_API_KEY</code>, а не присланный токен DeepSeek. Доступные модели зависят от тарифа: K3.1 Pro доступен на Plus/Moderato и выше, контекст 1M и HighSpeed – на Pro/Allegretto и выше. Полный идентификатор модели – <code>k3.1-pro</code>, вариант с ускорением – <code>k3.1-pro-highspeed</code>.</p>
+<p>Kimi не подключался и текущая конфигурация VS Code не изменялась. Для настройки потребуется отдельный ключ из Kimi Code Console.</p>
 <h2>Источники</h2>
 <p>Проверено 30.11.2026:</p>
 <ul>
@@ -89,6 +99,9 @@ Authentication Fails, Your api key: ****d669 is invalid
 <li><a href="https://ofox.ai/ru/docs/integrations/claude-code">Настройка Ofox для Claude Code</a>.</li>
 <li><a href="https://code.claude.com/docs/en/vs-code">Claude Code в VS Code: настройки, сторонние провайдеры и история</a>.</li>
 <li><a href="https://code.claude.com/docs/en/env-vars">Переменные окружения Claude Code</a>.</li>
+<li><a href="https://www.kimi.com/code/docs/en/third-party-tools/other-coding-agents.html">Официальное подключение Kimi Code к Claude Code</a>.</li>
+<li><a href="https://www.kimi.com/code/docs/en/">Kimi Code: модели, API и отличие подписки от платформы</a>.</li>
+<li><a href="https://www.kimi.com/code/docs/en/kimi-code/membership.html">Kimi Code: общая квота подписки и Extra Usage</a>.</li>
 <li>Локальные запросы API, настройки, журнал расширения и визуальная проверка второго монитора.</li>
 </ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
