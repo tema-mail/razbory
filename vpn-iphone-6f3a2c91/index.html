@@ -69,7 +69,23 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Kill-switch на телефоне пока не включай.</li>
 <li>Если IP отличается, не используй подключение как рабочее и напиши мне.</li>
 </ul>
-<p>Проверено 30.11.2026: Telegram принял исправленный ключ, ID <code>504</code>. Стабильность подключения на iPhone после замены ключа ещё не подтверждена.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Проверено 30.11.2026: Telegram принял исправленный ключ, ID <code>504</code>. Стабильность подключения на iPhone после замены ключа ещё не подтверждена.</p>
+<h2>Диагностика таймаута на iPhone</h2>
+<p><strong>Вывод:</strong> VPS и ключ рабочие. Проблема локализована в туннеле INCY на iPhone или его маршрутизации; точная первопричина пока не подтверждена.</p>
+<p>Факты на 30.11.2026:</p>
+<ul>
+<li>Xray на VPS работает без перезапусков, порт <code>8443</code> доступен извне.</li>
+<li>Mac в это же время получает внешний IP <code>132.243.114.150</code>, страну NL и ответ Claude API <code>401</code>.</li>
+<li>Журнал Xray подтверждает четыре принятых соединения с IP телефона около 13:49 НСК: Google, <code>8.8.8.8</code> и два подключения Telegram. Значит, iPhone смог использовать REALITY.</li>
+<li>На скрине 13:51 НСК INCY показывает «Таймаут», а Net.Coffee – прямой российский IP. Запросов телефона к Net.Coffee и Claude в журнале VPS нет.</li>
+</ul>
+<h3>Как разделить причины</h3>
+<ol>
+<li>Подключи iPhone к Wi-Fi вместо LTE, переподключи профиль и заново обнови Net.Coffee. Если NL появился и соединение стабильно, следующий шаг – диагностика мобильной сети.</li>
+<li>В маршрутизации INCY выбери <strong>«Весь трафик» / Global</strong>, если этот режим доступен. Не используй для проверки профиль, отправляющий часть адресов напрямую.</li>
+<li>Если IP снова российский или INCY покажет таймаут, нужен скрин <strong>«Настройки → Отладка → Логи туннеля»</strong> сразу после ошибки. По нему можно отделить обрыв Network Extension от DNS и маршрутизации.</li>
+</ol>
+<p>Настройки VPS и kill-switch во время диагностики не менялись.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
