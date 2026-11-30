@@ -42,17 +42,18 @@ html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!impor
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Настройка того же VPN на iPhone</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Вывод:</strong> данные для INCY отправлены Евой двумя отдельными сообщениями. Секретный ключ не публикуется здесь.</p>
+<p><strong>Вывод:</strong> исправленный ключ для INCY отправлен Евой отдельным сообщением. Секретный ключ не публикуется здесь.</p>
 <h2>Что уже отправлено</h2>
 <ul>
-<li>Сообщение <code>502</code>: сама строка VLESS + REALITY для профиля <code>NL-Claude-VPS-Reality</code>.</li>
+<li>Сообщение <code>504</code>: исправленная строка VLESS + REALITY для профиля <code>NL-Claude-VPS-Reality</code>.</li>
+<li>В ключ добавлено недостающее поле <code>encryption=none</code>; остальные параметры сервера не менялись.</li>
 <li>Сообщение <code>503</code>: пошаговая инструкция для iPhone.</li>
 </ul>
 <h2>Что сделать на iPhone</h2>
 <ol>
-<li>Открой сообщение <code>502</code> и скопируй всю строку ключа целиком, без пробелов и переносов.</li>
-<li>Открой INCY и выбери <strong>«Добавить»</strong> или <strong>«Вставить»</strong>.</li>
-<li>Вставь ключ из буфера.</li>
+<li>Открой сообщение <code>504</code> и скопируй всю строку ключа целиком, без пробелов и переносов.</li>
+<li>Открой INCY и удали старый профиль <strong>NL-Claude-VPS-Reality</strong>.</li>
+<li>Выбери <strong>«Добавить»</strong> или <strong>«Вставить»</strong> и вставь новый ключ из буфера.</li>
 <li>Выбери профиль <strong>NL-Claude-VPS-Reality</strong> и включи его.</li>
 <li>Открой <a href="https://ip.net.coffee/claude/">Net.Coffee</a>.</li>
 </ol>
@@ -68,7 +69,7 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Kill-switch на телефоне пока не включай.</li>
 <li>Если IP отличается, не используй подключение как рабочее и напиши мне.</li>
 </ul>
-<p>Проверено 30.11.2026: Telegram принял оба сообщения, ID <code>502</code> и <code>503</code>.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Проверено 30.11.2026: Telegram принял исправленный ключ, ID <code>504</code>. Стабильность подключения на iPhone после замены ключа ещё не подтверждена.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
