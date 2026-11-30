@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Kimi работает в Claude Code в VS Code; DeepSeek-ключ отклонён</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Kimi работает в Claude Code в VS Code; контекст старой сессии перенесён</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
 main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
 h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
@@ -41,8 +41,8 @@ html[data-theme=dark] img{filter:brightness(.92)}
 html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
-document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Kimi работает в Claude Code в VS Code; DeepSeek-ключ отклонён</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Kimi подключён к расширению и успешно читает файлы по квоте существующей подписки.</strong> Новая сессия VS Code получила <code>OK</code> и правильный заголовок из реального <code>docs/plan-zavod.md</code>. Прежняя сессия сохранена, но её полный запуск в расширении пока возвращает 400; через bare CLI она отвечает на Kimi.</p>
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Kimi работает в Claude Code в VS Code; контекст старой сессии перенесён</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Kimi подключён к расширению и успешно читает файлы по квоте существующей подписки.</strong> После локализации ошибки 400 контекст прежней <code>БалансЯК</code> перенесён в нативную сессию <code>БалансЯК: гео-карты Balance</code>. Она приняла выжимку и на следующий запрос ответила <code>OK</code>. Исходный транскрипт сохранён без изменений.</p>
 <p>DeepSeek проверен с присланным ключом отдельно: официальный API отвечает HTTP 401 <code>authentication_error</code>. После нового поручения Артёма расширение переключено с DeepSeek на Kimi. Значения ключей и OAuth-токенов в отчёт не включены.</p>
 <h2>Что сделано</h2>
 <ul>
@@ -99,6 +99,14 @@ Authentication Fails, Your api key: ****d669 is invalid
 <li>Журнал новой сессии подтверждает загрузку 130 skills и выполнение пользовательских hooks. Старые файлы и транскрипты не удалены. Текущая копия прежней сессии дополнительно сохранена в резервной папке Kimi.</li>
 </ul>
 <p>OAuth-вариант проверен локально, но не заменяет документированную Kimi схему с API-ключом. Для обновления OAuth-файла Kimi Code должен оставаться авторизованным; после выхода из аккаунта потребуется восстановить вход.</p>
+<h3>Исправление исходного сценария после ошибки 400</h3>
+<ul>
+<li>Повторная проверка подтвердила: старая <code>БалансЯК</code> с полной историей падает с 400, а с <code>--disable-slash-commands</code> отвечает <code>OK</code>. Новая нативная сессия работает с полным набором skills. Сбой относится к сочетанию старых технических записей и текущего контекста, а не к авторизации Kimi.</li>
+<li>Kimi подготовил подробную выжимку старой истории: цели, решения владельца, ожидания, точные пути, команды и ошибки. Она сохранена локально в резервной папке Kimi.</li>
+<li>CLI-сессия с выжимкой при переносе в расширение также дала 400, поэтому технические CLI-записи не использовались. Вместо них создана чистая нативная сессия непосредственно в VS Code, куда вставлен только текст выжимки.</li>
+<li>Итоговая вкладка <code>БалансЯК: гео-карты Balance</code> приняла контекст и на второй запрос ответила <code>OK</code>. Журнал подтверждает <code>kimi-for-coding</code>, 95 загруженных skills, выполненные пользовательские hooks и успешное завершение ответа без API-ошибки.</li>
+<li>Это восстановление рабочего контекста в новой сессии, а не исправление исходного session ID. Старый ID и полный транскрипт сохранены для возврата и поиска.</li>
+</ul>
 <h2>Источники</h2>
 <p>Проверено 30.11.2026:</p>
 <ul>
