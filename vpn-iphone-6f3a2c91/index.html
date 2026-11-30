@@ -112,7 +112,21 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>После выключения телефона Mac отдельно снова включён и проверен: внешний IP <code>132.243.114.150</code>, Google <code>204</code>, Claude <code>401</code>, Telegram <code>302</code>.</li>
 <li>Тестовая загрузка 1 МБ через VPN заняла 1,70 секунды, средняя скорость около <code>0,59 МБ/с</code>. Это не замер максимальной полосы, но подтверждает работоспособность для обычных задач.</li>
 </ul>
-<p>iPhone сейчас выключен по решению Артёма. Стабильная одновременная работа двух устройств ещё не подтверждена. Следующий диагностический шаг – логи туннеля iPhone и отдельная проверка его REALITY handshake.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>iPhone сейчас выключен по решению Артёма. Стабильная одновременная работа двух устройств ещё не подтверждена. Следующий диагностический шаг – логи туннеля iPhone и отдельная проверка его REALITY handshake.</p>
+<h2>Подтверждение на iPhone по скриншотам</h2>
+<p><strong>Вывод:</strong> после перехода на порт <code>2087</code> и обновления INCY до актуальной версии iPhone получил рабочий выход через Нидерланды.</p>
+<p>Ева передала пять скриншотов, снятых 30.11.2026 в 16:51–16:52 НСК. Они сохранены локально в <code>vpn-status/eva-screenshots/eva-514.jpg</code> – <code>eva-518.jpg</code> и не публикуются в отчёте.</p>
+<p>На них подтверждено:</p>
+<ul>
+<li>Cloudflare, Claude AI и общий выход IPv4 показывают один IP <code>132.243.114.150</code>;</li>
+<li>страна – The Netherlands, город – Amsterdam;</li>
+<li><code>claude.ai</code> – нормально, задержка <code>196 мс</code>;</li>
+<li>Trust Score – <code>68</code>, оценка «хорошо», отмечен лишь небольшой риск hosting IP;</li>
+<li>DNS утечек не обнаружено, WebRTC отключён или утечек нет;</li>
+<li>anthropic.com, claude.ai, chatgpt.com, openai.com и другие международные сайты видят тот же NL IP.</li>
+</ul>
+<p>Отдельные проверки Cloudflare China, Medium и Quora показали <code>Fetch is aborted</code>. Это не общий обрыв VPN: остальные сайты и Claude на тех же скринах работают. Предупреждения о разнице часового пояса и языка не являются сетевой ошибкой.</p>
+<p>Что именно устранило исходный сбой – смена порта, обновление INCY или оба изменения вместе – отдельно не проверялось. Долговременная стабильность iPhone ещё должна подтвердиться обычным использованием.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
