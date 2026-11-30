@@ -103,7 +103,16 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Официальный Xray <code>26.11.9</code> с тем же ключом, но без INCY и TUN, прошёл 36 запросов из 36: ipinfo, Google и Claude. Это доказывает работоспособность ключа и серверного REALITY на момент проверки.</li>
 <li>Запущен дифференциальный мониторинг: при следующем сбое будет видно, отказал только INCY или также официальный Xray. До его результата окончательная первопричина не объявляется.</li>
 </ul>
-<p>Встроенный Kill Switch на Mac сейчас выключен. Отдельный kill-switch helper не устанавливался и не запускался.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Встроенный Kill Switch на Mac сейчас выключен. Отдельный kill-switch helper не устанавливался и не запускался.</p>
+<h2>Текущее рабочее состояние Mac</h2>
+<p><strong>Вывод:</strong> нехватка скорости из-за двух устройств не подтверждена. Во время совместного теста VPS не зарегистрировал подключений iPhone, то есть полосу с ним Mac не делил.</p>
+<ul>
+<li>Контроль Mac без телефона: 75/75 успешных проверок за 7,5 минуты у INCY и официального Xray.</li>
+<li>Совместный тест: 24/24 успешных проверки Mac за 2 минуты. Серверных accepted-событий от iPhone не поступило.</li>
+<li>После выключения телефона Mac отдельно снова включён и проверен: внешний IP <code>132.243.114.150</code>, Google <code>204</code>, Claude <code>401</code>, Telegram <code>302</code>.</li>
+<li>Тестовая загрузка 1 МБ через VPN заняла 1,70 секунды, средняя скорость около <code>0,59 МБ/с</code>. Это не замер максимальной полосы, но подтверждает работоспособность для обычных задач.</li>
+</ul>
+<p>iPhone сейчас выключен по решению Артёма. Стабильная одновременная работа двух устройств ещё не подтверждена. Следующий диагностический шаг – логи туннеля iPhone и отдельная проверка его REALITY handshake.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
