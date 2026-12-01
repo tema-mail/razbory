@@ -116,7 +116,32 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Встроенный браузер при <code>160×160</code> подтвердил тёмную тему: флаг, текст, KS и иконка размещены правильно, чёрного блока нет.</li>
 <li>После перезапуска только <code>VPNStatus</code> снимок реального рабочего стола подтвердил светлую тему: скругления и прозрачная подложка на месте, текст и иконка не переполнены.</li>
 </ul>
-<p>Приложение перезапущено с исправленным шаблоном. VPN при этом не переключался.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Приложение перезапущено с исправленным шаблоном. VPN при этом не переключался.</p>
+<h2>Исправление ложного «Стоп» 01.12.2026</h2>
+<p><strong>Вывод:</strong> VPN был исправен, а панель ошибочно превращала сбой внешней проверки IP в красный статус.</p>
+<p>Подтверждённые причины:</p>
+<ul>
+<li><code>ipinfo.io</code> вернул HTTP <code>429 Too Many Requests</code>; старый код приравнивал отсутствие ответа к несовпадению IP.</li>
+<li>Дополнительно чтение <code>ProtectedStorage/selected_config_fingerprint.json</code> из контейнера INCY могло блокироваться на системном <code>open()</code>. Это необязательное чтение названия профиля задерживало весь <code>/api/status</code>.</li>
+</ul>
+<p>Что изменено:</p>
+<ul>
+<li>Добавлены резервные независимые проверки IP через <code>ifconfig.co</code> и <code>ipapi.co</code>.</li>
+<li>Успешный ответ IP кэшируется на 60 секунд; после <code>429</code> повторный запрос к ipinfo откладывается на 5 минут.</li>
+<li>Если все сервисы проверки недоступны, <code>ipMatches=null</code> и показывается «IP не проверен» / «VPN подключён», а не «Стоп». Реально отличающийся IP по-прежнему считается опасным.</li>
+<li>Одновременные окна используют одну свежую проверку вместо очереди одинаковых внешних запросов.</li>
+<li>Блокирующееся чтение ProtectedStorage убрано; профиль обозначен как «Мой сервер».</li>
+<li>Для подтверждённого адреса VPS показывается известное расположение <code>NL, Amsterdam</code>, а не противоречивая геолокация резервной базы.</li>
+</ul>
+<p>Проверки:</p>
+<ul>
+<li>Сценарий <code>ipinfo 429 → ifconfig.co</code>: PASS; повторный запрос обслужен кэшем.</li>
+<li>Отказ всех сервисов IP: PASS – <code>warn</code>, не <code>stop</code>.</li>
+<li>8 одновременных окон в контролируемом тесте: одна внешняя проверка вместо восьми.</li>
+<li>Живой API после перезапуска: 6 одновременных запросов за <code>0,04 с</code>, <code>status=good</code>, правильный NL IP, Claude <code>401</code>.</li>
+<li>Кубик и развёрнутая панель визуально проверены в браузере: «Работает» / «VPN работает», правильный IP и страна.</li>
+</ul>
+<p>VPN, маршруты и kill-switch этой правкой не менялись. Приложение перезапущено с новым кодом.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
