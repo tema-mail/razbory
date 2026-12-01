@@ -1,0 +1,266 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Кто что делает: Claude, Kimi, Gemini, Codex, DeepSeek и скрипты</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Кто что делает: Claude, Kimi, Gemini, Codex, DeepSeek и скрипты</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод:</strong> по расписанию Claude больше не работает. В чате он делает только тяжёлую работу и заготовки наперёд, а всё по расписанию уходит на Kimi через одну общую прослойку с запасными нейросетями. Картинки рисует Gemini. Всё, что отдаём заказчикам, работает на их собственном ключе. Какую нейросеть давать заказчику, решаем испытанием: 5 одинаковых задач на 4 нейросетях.</p>
+<p>Прошлая страница по расписаниям: <a href="https://tema-mail.github.io/razbory/claude-po-raspisaniyu-ac2467ae/">claude-po-raspisaniyu</a>.</p>
+<hr />
+<h2>1. Четыре слоя работы и кто на каком</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Слой</th>
+<th>Что это</th>
+<th>Кто делает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Скрипт без нейросети</strong></td>
+<td>сбор цифр Метрики и Вебмастера, сторож, сверка ссылок завода, выкладка готовых статей по дате, бэкапы, проверка ключей</td>
+<td>Python и shell, бесплатно; нейросеть сюда не пускаем</td>
+</tr>
+<tr>
+<td><strong>Рутина с нейросетью</strong></td>
+<td>Секретарь, Фёдор, ведение и сводка Автобалла, отчёты недели, SEO-отчёт месяца, рекомендации EV, боты</td>
+<td><strong>Kimi</strong> (Max, оплачен ещё ~25 дней); запасные – DeepSeek, потом OpenRouter</td>
+</tr>
+<tr>
+<td><strong>Тяжёлая работа</strong></td>
+<td>стратегия, код, тексты клиентам и на сайт, ревью, заготовки статей на месяцы вперёд</td>
+<td><strong>Claude</strong> в чате, по подписке Pro</td>
+</tr>
+<tr>
+<td><strong>Картинки</strong></td>
+<td>обложки и иллюстрации статей, кадры для карт и соцсетей</td>
+<td><strong>Gemini</strong> (Pro на год); запас – Codex; проверка кадра по моему чек-листу – Kimi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Главный принцип: <strong>нейросеть зовём только там, где нужна голова.</strong> Всё, что можно собрать по шаблону, собирает скрипт.</p>
+<h2>2. Что работает по расписанию сейчас и куда переносим</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Задача</th>
+<th>Когда</th>
+<th>Сейчас</th>
+<th>Куда</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Секретарь</td>
+<td>каждый день 21:30 по маку (03:30 НСК)</td>
+<td>Claude Sonnet</td>
+<td>Kimi</td>
+</tr>
+<tr>
+<td>Фёдор</td>
+<td>выключен, по команде</td>
+<td>Claude Sonnet</td>
+<td>сверку адресов и коммитов – скриптом, итог дня – Kimi</td>
+</tr>
+<tr>
+<td>Ведение Автобалла</td>
+<td>выключено</td>
+<td>Claude Opus</td>
+<td>Kimi</td>
+</tr>
+<tr>
+<td>РУКИ – статьи Автобалла</td>
+<td>выключены</td>
+<td>Claude Opus, по статье в день</td>
+<td>Claude пишет пачку наперёд, скрипт выкладывает по дате (как уже сделано у статей Баланса)</td>
+</tr>
+<tr>
+<td>Сводка Автобалла</td>
+<td>суббота</td>
+<td>Claude Sonnet</td>
+<td>Kimi</td>
+</tr>
+<tr>
+<td><strong>Картинки Автобалла</strong></td>
+<td><strong>каждый день 13:00, работает</strong></td>
+<td><strong>Claude Opus придумывает сцены</strong>, Codex рисует</td>
+<td>Kimi придумывает сцены, Gemini рисует, Codex в запасе</td>
+</tr>
+<tr>
+<td>Отчёты недели клиентам</td>
+<td>воскресенье 20:00</td>
+<td>Claude Opus</td>
+<td>Kimi собирает; клиенту уходит только после твоей кнопки, как сейчас</td>
+</tr>
+<tr>
+<td>SEO-отчёт месяца</td>
+<td>1-го числа</td>
+<td>Claude Opus</td>
+<td>Kimi, данные уже готовые</td>
+</tr>
+<tr>
+<td>Рекомендации EV</td>
+<td>пн–ср</td>
+<td>Claude Opus</td>
+<td>Kimi</td>
+</tr>
+<tr>
+<td>Боты Ева, Гром, Тренер, Заметки</td>
+<td>постоянно</td>
+<td><strong>уже на Kimi</strong> с 27.11</td>
+<td>без изменений</td>
+</tr>
+</tbody>
+</table></div>
+<p>Находка: <strong>картинки Автобалла каждый день вызывают Claude Opus</strong>, хотя в прошлый подсчёт расхода они не попали. Это первое, что снимаем.</p>
+<h2>3. Одна прослойка вместо прямых вызовов Claude</h2>
+<p>Сейчас в 9 скриптах напрямую написано <code>claude -p</code>. Каждая смена нейросети – правка во всех скриптах.</p>
+<p><strong>Делаю одну общую команду <code>ii &lt;роль&gt; &lt;задание&gt;</code></strong> и таблицу «роль → какая нейросеть, какие запасные»:</p>
+<ul>
+<li>скрипт просит, например, «секретарь», а кто сделает, решает таблица: Kimi → DeepSeek → OpenRouter;</li>
+<li>перед запуском – та же проверка «живой ли», что сейчас у Claude: пауза, лимит, нет сети;</li>
+<li>первая нейросеть не ответила – задачу берёт следующая, тебе одна авария в день;</li>
+<li>в журнал пишется, кто сделал задачу и сколько это стоило.</li>
+</ul>
+<p>Через 25 дней Kimi кончится – меняем <strong>одну строку в таблице</strong>, скрипты не трогаем. Kimi из скрипта проверен сегодня: ответил за 11 секунд, модель k3.1-pro.</p>
+<h2>4. Claude работает наперёд, другие только оформляют</h2>
+<p>Твоя идея ложится как есть:</p>
+<ol>
+<li><strong>Claude в чате</strong> пишет пачку: например, статьи Автобалла по контент-плану на 3 месяца. Сначала 5 статей – замерю, сколько лимита уходит на одну, и посчитаю, сколько статей влезает в одно пятичасовое окно.</li>
+<li><strong>Kimi по расписанию</strong> берёт статью дня, придумывает сцены для картинок, заказывает их у Gemini и проверяет каждый кадр по чек-листу, который пишу я: живой кадр, номера скрыты, нет лишних пальцев и мусора, совпадает с текстом.</li>
+<li><strong>Скрипт</strong> выкладывает готовое по дате, без нейросети.</li>
+</ol>
+<p>Я лимит не трачу: забираю у других нейросетей готовое и проверяю выборочно.</p>
+<p>Ограничение: наперёд пишем только вечнозелёное. Цены, новости и акции Kimi пишет в день выхода.</p>
+<h2>5. Заказчики – только на своём ключе</h2>
+<p><strong>Завод уже так устроен:</strong> у каждого сайта своя настройка нейросети и ключ клиента. Нет ключа – задача встаёт на паузу, а не уходит тихо на твою подписку. Сейчас там два варианта: OpenRouter и Claude API клиента. По умолчанию в OpenRouter стоит Opus 5.5 – для клиента это дорого.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Вариант для заказчика</th>
+<th>Плюс</th>
+<th>Минус</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>А. Свой ключ API напрямую</strong> (DeepSeek, Kimi, GLM от ZCode)</td>
+<td>дешевле всего, платит за то, что потратил, на сервере работает стабильно</td>
+<td>у каждой нейросети свой кабинет</td>
+</tr>
+<tr>
+<td><strong>Б. Свой ключ OpenRouter</strong></td>
+<td>один ключ на все нейросети, сменить – одна настройка</td>
+<td>наценка OpenRouter сверху</td>
+</tr>
+<tr>
+<td><strong>В. Своя подписка</strong> (Codex, ZCode, Kimi)</td>
+<td>фиксированная цена в месяц</td>
+<td>вход на сервере слетает, лимиты, подписки обычно для личной работы, а не для сервиса – для завода ненадёжно</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Моя рекомендация:</strong> заказчику – А или Б. Подписку В – только если заказчик сам работает руками в своём Codex или ZCode.</p>
+<h2>6. Испытание: кого отдаём заказчику и что оплачивать после Kimi</h2>
+<p>Одни и те же <strong>5 задач из реальной работы</strong> даю каждой нейросети:</p>
+<ol>
+<li>статья блога по строке плана (TEYES или Автобалл);</li>
+<li>пост для ВК или Дзена по паспорту темы;</li>
+<li>текст блока страницы услуги и мета;</li>
+<li>маленькая правка кода сайта на Astro с проверкой;</li>
+<li>сводка или отчёт из готовых цифр.</li>
+</ol>
+<p><strong>Участники:</strong> Kimi, DeepSeek, GLM (ZCode), Codex. <strong>Эталон:</strong> Claude Opus, по твоему правилу «новую задачу на лёгкую модель – только после сверки с Opus».</p>
+<p><strong>Оцениваем:</strong> прошла ли проверка кодом (стиль без нейросетевых штампов, факты, структура), твой выбор вслепую из пар, время, <strong>цена одной задачи в рублях</strong>.</p>
+<p>Прогоняет скрипт, мой лимит уходит только на итоговую сверку. На выходе таблица «нейросеть × задача» и решение: что даём заказчику, нужна ли ZCode за 20 $ и продлевать ли Kimi.</p>
+<h2>7. План по шагам</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Шаг</th>
+<th>Что</th>
+<th>Срок</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Прослойка <code>ii</code> + Секретарь на Kimi. Сегодня за 01.12 Секретарь пишет отчёт дважды, на Sonnet и на Kimi; завтра сравниваю</td>
+<td>01–02.12</td>
+</tr>
+<tr>
+<td>2</td>
+<td>На Kimi остальное: картинки-сцены, сводка, отчёты недели, SEO-отчёт, рекомендации EV, ведение и Фёдор (по команде)</td>
+<td>02–04.12</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Gemini: рисует ли по подписке из скрипта. Если нет – картинки остаются на Codex</td>
+<td>до 05.12</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Испытание 5 задач × 4 нейросети, таблица и решение</td>
+<td>до 08.12</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Claude наперёд: 5 статей Автобалла, замер лимита, план пачек на 3 месяца</td>
+<td>после шага 2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Завод: прямые ключи DeepSeek и Kimi для клиентов, модель по умолчанию – по итогам испытания</td>
+<td>после шага 4</td>
+</tr>
+</tbody>
+</table></div>
+<h2>8. Что нужно от тебя</h2>
+<ul>
+<li><strong>«Да» на схему</strong> – и начинаю с шага 1 сегодня.</li>
+<li><strong>Gemini:</strong> на каком Google-аккаунте подписка. Картинки из скрипта по подписке могут не работать – это проверю в шаге 3.</li>
+<li><strong>DeepSeek:</strong> где лежит ключ (в ~/.config не нашёл) и какой бюджет на испытание. Предлагаю до 300 ₽.</li>
+<li><strong>ZCode за 20 $</strong> – решаем после испытания, сейчас не платить.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
