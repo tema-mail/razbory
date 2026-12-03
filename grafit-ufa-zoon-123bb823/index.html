@@ -43,7 +43,7 @@ html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!impor
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>GRAFIT Уфа: почему grafit-servis.ru выше нашего поддомена</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
 <p><strong>Вывод: grafit-servis.ru выше только в Google, и причина не в силе этого сайта. Google вообще не знает ufa.grafit-service.ru – у поддомена 0 страниц в индексе. А grafit-servis.ru – визитка того же сервиса, которую Zoon сам собрал по своей карточке и завёл в поиск. В Яндексе Уфы наш поддомен, наоборот, выше почти по всем запросам.</strong></p>
-<p>Съём 02.12.2026, XMLRiver: Яндекс (Уфа) и Google (Уфа), 20 запросов + проверка индекса. Потрачено 1,80 ₽ (с дополнением про цены).</p>
+<p>Съём 02.12.2026, XMLRiver: Яндекс (Уфа) и Google (Уфа), 20 запросов + проверка индекса. Потрачено 2,10 ₽ (с дополнениями про цены и спрос).</p>
 <h2>1. Google не видит поддомен Уфы совсем</h2>
 <div class="tw"><table>
 <thead>
@@ -329,9 +329,81 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li><strong>6 страниц закрыты в robots.txt</strong>, хотя стоят в sitemap: русификация Lixiang L6, L7, L8, L9 и Voyah Dream, Free. Их закрывают правила для хабов <code>/russification/lixiang/</code> и <code>/russification/voyah/</code>, а сами хабы ещё и стоят в noindex.</li>
 <li><strong>У 4 страниц canonical указывает на 404</strong>: русификация Zeekr 007, 009, 7X, X. Canonical прописан без слэша в конце (<code>/russification/zeekr/007</code>), а такой адрес отдаёт 404. Поисковик видит: «главная версия этой страницы – несуществующая» и страницу не берёт.</li>
 <li><strong>Дубль главной</strong> /page262023309.html: тот же текст, свой canonical, стоит в sitemap.</li>
-<li><strong>5 битых внутренних ссылок</strong> ведут на 404: те же Zeekr без слэша и /russification/zeekr/zeekr-001/.</li>
+<li><strong>1 битая внутренняя ссылка</strong>: на странице /russification/zeekr/ ссылка на /russification/zeekr/zeekr-001/ ведёт на 404 (правильный адрес /russification/zeekr/001/). Первый подсчёт показал 5 битых ссылок, но 4 из них оказались теми же canonical из пункта 2.</li>
 </ol>
 <p>Вне sitemap, и так и надо: политика и согласие (noindex). Починка всех четырёх пунктов – в настройках страниц Тильды и robots, около часа работы.</p>
+<h2>Спрос в Уфе: сколько людей за этими запросами (дополнение 03.12)</h2>
+<p><strong>Вывод: в Уфе ищут бренд и модели, а не «ремонт китайских авто». Самый крупный запрос, который наш – «графит уфа», 159 в месяц, и в Google его сейчас забирает Zoon-сайт.</strong></p>
+<p>Вордстат, регион Уфа, показы в месяц, 03.12.2026:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th>В месяц</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>графит уфа</td>
+<td>159</td>
+</tr>
+<tr>
+<td>voyah уфа</td>
+<td>105</td>
+</tr>
+<tr>
+<td>русификация уфа</td>
+<td>92</td>
+</tr>
+<tr>
+<td>zeekr уфа</td>
+<td>78</td>
+</tr>
+<tr>
+<td>лисян уфа + lixiang уфа</td>
+<td>52 + 43</td>
+</tr>
+<tr>
+<td>avatr уфа</td>
+<td>26</td>
+</tr>
+<tr>
+<td>автосервис китайских автомобилей (весь)</td>
+<td>27, из них «в уфе» 8</td>
+</tr>
+<tr>
+<td>ремонт китайских автомобилей (весь)</td>
+<td>19, из них «в уфе» 9</td>
+</tr>
+<tr>
+<td>ремонт электромобилей / ремонт гибридов</td>
+<td>13 / 9</td>
+</tr>
+</tbody>
+</table></div>
+<p>Что из этого следует:</p>
+<ul>
+<li>Общие запросы «ремонт / автосервис китайских» в Уфе почти пустые, меньше 30 в месяц. Бороться за них дорого и бессмысленно.</li>
+<li>Спрос идёт через модели: Zeekr 9X (460 по Уфе на всё про модель), 8X (381), Voyah Free (747), Lixiang L9 (163). Страницы «сервис / ТО / русификация + модель» на поддомене – правильная ставка.</li>
+<li>«Графит уфа» – 159 в месяц. Это люди, которые уже знают сервис. Вернуть Google-часть этого запроса на свой сайт – самое дешёвое из всего: подключить поддомен к Search Console.</li>
+</ul>
+<h2>ТЗ программисту Тильды (дополнение 03.12)</h2>
+<p>По убыванию выгоды. Всё делается в настройках сайта и страниц Тильды, без вёрстки.</p>
+<p><strong>Поддомен ufa.grafit-service.ru</strong></p>
+<ol>
+<li>Настройки сайта → Аналитика и SEO → Google Search Console: добавить ресурс <code>https://ufa.grafit-service.ru/</code>, подтвердить мета-тегом, отправить <code>sitemap.xml</code>, запросить индексацию главной и 6 страниц марок.</li>
+<li>В заголовке главной поддомена и в подвале – адрес «Уфа, ул. 50 лет СССР, 39к11» и телефон +7 347 285-22-55.</li>
+</ol>
+<p><strong>Главный grafit-service.ru</strong></p>
+<ol start="3">
+<li>В меню или подвале добавить пункт «Уфа» со ссылкой на <code>https://ufa.grafit-service.ru/</code>.</li>
+<li>Title главной: убрать «Уфе и Краснодаре», оставить Москву.</li>
+<li>Robots.txt: удалить строки <code>Disallow: /russification/lixiang/</code> и <code>Disallow: /russification/voyah/</code>. В настройках этих двух страниц снять галочку «Запретить индексацию».</li>
+<li>Канонические адреса русификации Zeekr 007, 009, 7X, X: в настройках каждой страницы → SEO → canonical поставить адрес со слэшем на конце (<code>https://grafit-service.ru/russification/zeekr/007/</code> и так далее) или очистить поле.</li>
+<li>Страница /page262023309.html (копия главной): снять с публикации или поставить ей canonical <code>https://grafit-service.ru/</code> и убрать из sitemap.</li>
+<li>На странице /russification/zeekr/ заменить ссылку <code>/russification/zeekr/zeekr-001/</code> на <code>/russification/zeekr/001/</code>.</li>
+</ol>
+<p>Проверка после правок: все адреса из пунктов 5–8 отдают 200, у каждой страницы canonical указывает на неё саму, поддомен в Search Console показывает «Отправлено».</p>
 <h2>Что делать, по выгоде</h2>
 <ol>
 <li><strong>Подключить ufa.grafit-service.ru к Google Search Console</strong> (мета-тег в настройках Тильды), отправить sitemap, запросить индексацию главной и 6 страниц марок. 15 минут работы, поддомен появится в Google за 1–3 недели и заберёт бренд у Zoon-сайта.</li>
