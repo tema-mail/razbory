@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>KitAccess: фид Google Merchant и GA4 e-commerce готовы, ждут выкладки</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>KitAccess: фид Google Merchant и GA4 e-commerce работают на kitaccess.by</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
 main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
 h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
@@ -41,8 +41,15 @@ html[data-theme=dark] img{filter:brightness(.92)}
 html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
-document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>KitAccess: фид Google Merchant и GA4 e-commerce готовы, ждут выкладки</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p>Всё по ТЗ клиента сделано в коде сайта и проверено на сборке. На kitaccess.by пока не выложено: живой репо <strong>Deford2027/kitaccess</strong>, у tema-mail нет права записи. После выкладки сайт сам соберёт фид и начнёт слать события в течение часа.</p>
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>KitAccess: фид Google Merchant и GA4 e-commerce работают на kitaccess.by</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>03.12 в 12:00 по Москве выложено прямо на сайт. Фид: <strong>https://kitaccess.by/feed/google.xml</strong>, 114 товаров. Проверка событий на живом сайте – 12 из 12. Предыдущая версия сайта сохранена, откат за секунду.</p>
+<p><strong>Что передать рекламщику:</strong>
+- фид – <code>https://kitaccess.by/feed/google.xml</code> (основной, по ТЗ);
+- если Merchant Center уже настроен на старый <code>https://kitaccess.by/feed-fb.csv</code> – он тоже работает, данные те же, но лучше переключить на XML;
+- контейнер GTM – GTM-KL47L2BZ, в нём уже есть тег GA4 на события; триггер <code>^(view_item|add_to_cart|view_cart|begin_checkout|purchase)$</code>;
+- в фиде 114 товаров с ценой, 362 запчасти без цены не входят: Google такие отклоняет;
+- исключить тестовую покупку №261203-120000 (03.12, hostname localhost).</p>
+<p><strong>Важно:</strong> сервер сам пересобирает сайт из репо Deford2027/kitaccess, когда туда приходит код или меняются цены и остатки в МойСкладе. Такая сборка уберёт фид и события, пока их нет в репо. Поэтому всё равно нужно добавить tema-mail соавтором в Deford2027/kitaccess.</p>
 <h2>Что было в Тильде и что сломалось при переезде</h2>
 <ul>
 <li>В Тильде был фид <code>kitaccess.by/feed-fb.csv</code>. По этому адресу Merchant Center забирал товары.</li>
@@ -80,8 +87,8 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 </ul>
 <h2>Нужно от тебя</h2>
 <ol>
-<li>Добавить <strong>tema-mail</strong> соавтором с правом записи в <strong>Deford2027/kitaccess</strong>, как уже сделано в evolution-service-minsk. После этого я выложу всё за 10 минут.</li>
-<li>Передать клиенту: фид <code>https://kitaccess.by/feed/google.xml</code>, контейнер GTM-KL47L2BZ, в фиде 114 товаров, у запчастей нужны цены.</li>
+<li>Добавить <strong>tema-mail</strong> соавтором с правом записи в <strong>Deford2027/kitaccess</strong>, как уже сделано в evolution-service-minsk. Без этого первая же автосборка (смена цен в МойСкладе) уберёт фид с сайта.</li>
+<li>Передать рекламщику список из начала страницы, клиенту – что для запчастей нужны цены.</li>
 </ol>
 <h2>Что раскрыть</h2>
 <ul>
