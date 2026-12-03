@@ -275,6 +275,63 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li><strong>Google</strong> цену как фактор не считает. Помогает другое: в тексте есть слова «цена» и «стоимость», а цифра попадает в сниппет, и по такому сниппету чаще кликают. Работает это только у сайта, который уже в индексе.</li>
 <li>Лучше всего работает отдельная страница «работа + модель + цена» с ценой в title (например, «ТО Lixiang L7 в Уфе – от 9 900 ₽»), а не общий прайс одной таблицей. Это матрица из прототипа от 03.11, её же держат лидеры Москвы.</li>
 </ul>
+<h2>Сколько страниц на grafit-service.ru без блога и поддоменов (дополнение 03.12)</h2>
+<p><strong>Вывод: в sitemap 45 страниц, но работать в поиске могут только 34, из них про сервис 33. Ещё 11 выпадают из-за наших же ошибок: 6 закрыты в robots, у 4 canonical ведёт на 404, 1 дублирует главную.</strong></p>
+<p>Обход 03.12.2026: sitemap (62 адреса, из них блог 17) и все внутренние ссылки со страниц не из блога.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Группа</th>
+<th>Страниц</th>
+<th>Что с ними</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Главная</td>
+<td>1</td>
+<td>+ дубль /page262023309.html в sitemap</td>
+</tr>
+<tr>
+<td>Марки, сервис (/lixiang-service, /zeekr-, /voyah-, /avatr-, /lynk-co-service)</td>
+<td>5</td>
+<td>ок</td>
+</tr>
+<tr>
+<td>Модели, сервис (/service/&lt;марка&gt;/&lt;модель&gt;/)</td>
+<td>16</td>
+<td>ок: Zeekr 7, Lixiang 4, Avatr 3, Voyah 2</td>
+</tr>
+<tr>
+<td>Русификация: хабы /russification и /russification/zeekr/</td>
+<td>2</td>
+<td>ок</td>
+</tr>
+<tr>
+<td>Русификация: модели</td>
+<td>16</td>
+<td><strong>10 из 16 не работают</strong></td>
+</tr>
+<tr>
+<td>Контакты, отзывы, детейлинг, франшиза</td>
+<td>4</td>
+<td>ок, франшиза – отдельный лендинг</td>
+</tr>
+<tr>
+<td><strong>Итого в sitemap</strong></td>
+<td><strong>45</strong></td>
+<td>все отвечают 200</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ошибки, из-за которых страницы выпадают:</p>
+<ol>
+<li><strong>6 страниц закрыты в robots.txt</strong>, хотя стоят в sitemap: русификация Lixiang L6, L7, L8, L9 и Voyah Dream, Free. Их закрывают правила для хабов <code>/russification/lixiang/</code> и <code>/russification/voyah/</code>, а сами хабы ещё и стоят в noindex.</li>
+<li><strong>У 4 страниц canonical указывает на 404</strong>: русификация Zeekr 007, 009, 7X, X. Canonical прописан без слэша в конце (<code>/russification/zeekr/007</code>), а такой адрес отдаёт 404. Поисковик видит: «главная версия этой страницы – несуществующая» и страницу не берёт.</li>
+<li><strong>Дубль главной</strong> /page262023309.html: тот же текст, свой canonical, стоит в sitemap.</li>
+<li><strong>5 битых внутренних ссылок</strong> ведут на 404: те же Zeekr без слэша и /russification/zeekr/zeekr-001/.</li>
+</ol>
+<p>Вне sitemap, и так и надо: политика и согласие (noindex). Починка всех четырёх пунктов – в настройках страниц Тильды и robots, около часа работы.</p>
 <h2>Что делать, по выгоде</h2>
 <ol>
 <li><strong>Подключить ufa.grafit-service.ru к Google Search Console</strong> (мета-тег в настройках Тильды), отправить sitemap, запросить индексацию главной и 6 страниц марок. 15 минут работы, поддомен появится в Google за 1–3 недели и заберёт бренд у Zoon-сайта.</li>
