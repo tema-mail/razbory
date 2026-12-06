@@ -141,7 +141,30 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Живой API после перезапуска: 6 одновременных запросов за <code>0,04 с</code>, <code>status=good</code>, правильный NL IP, Claude <code>401</code>.</li>
 <li>Кубик и развёрнутая панель визуально проверены в браузере: «Работает» / «VPN работает», правильный IP и страна.</li>
 </ul>
-<p>VPN, маршруты и kill-switch этой правкой не менялись. Приложение перезапущено с новым кодом.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>VPN, маршруты и kill-switch этой правкой не менялись. Приложение перезапущено с новым кодом.</p>
+<h2>Автоперезапуск локального сервера 06.12.2026</h2>
+<p><strong>Вывод:</strong> VPN был исправен, а «Нет связи» означало остановку локального сервера виджета на <code>127.0.0.1:8765</code>.</p>
+<p>Факты:</p>
+<ul>
+<li>Процесс <code>VPNStatus</code> работал, но <code>server.py</code> отсутствовал и порт <code>8765</code> не слушал.</li>
+<li><code>/health</code>, <code>/api/status</code> и <code>/widget</code> получали <code>Connection refused</code>.</li>
+<li>В это время внешняя проверка VPN проходила: IP-сервис вернул HTTP <code>200</code>, Claude – <code>401</code>.</li>
+</ul>
+<p>Что изменено:</p>
+<ul>
+<li>Запуск сервера вынесен в отдельный метод <code>startServer</code>.</li>
+<li>При завершении <code>NSTask</code> приложение автоматически запускает новый сервер через 2 секунды.</li>
+<li>При завершении самого <code>VPNStatus</code> автоперезапуск отключается, чтобы приложение не оставляло фоновый процесс.</li>
+<li>Приложение пересобрано, ad hoc-подпись проверена, обновлён <code>/Users/artemgalimov/Documents/VPNStatus.app</code>.</li>
+</ul>
+<p>Проверка исходного сценария:</p>
+<ol>
+<li>Приложение запущено, сервер получил PID <code>63255</code>.</li>
+<li>Только сервер был намеренно остановлен; <code>VPNStatus</code> остался работать.</li>
+<li>Приложение само подняло сервер с PID <code>63281</code>.</li>
+<li><code>/api/status</code> после восстановления вернул <code>good</code>, правильный NL IP и Claude <code>401</code>.</li>
+</ol>
+<p>Причина самого первого завершения сервера не сохранена в журнале. Подтверждённая непосредственная причина пустого виджета – отсутствие локального сервера; автоперезапуск устраняет необходимость вручную перезапускать всё приложение при повторении.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
