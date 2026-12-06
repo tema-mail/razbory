@@ -164,7 +164,101 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Приложение само подняло сервер с PID <code>63281</code>.</li>
 <li><code>/api/status</code> после восстановления вернул <code>good</code>, правильный NL IP и Claude <code>401</code>.</li>
 </ol>
-<p>Причина самого первого завершения сервера не сохранена в журнале. Подтверждённая непосредственная причина пустого виджета – отсутствие локального сервера; автоперезапуск устраняет необходимость вручную перезапускать всё приложение при повторении.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Причина самого первого завершения сервера не сохранена в журнале. Подтверждённая непосредственная причина пустого виджета – отсутствие локального сервера; автоперезапуск устраняет необходимость вручную перезапускать всё приложение при повторении.</p>
+<h2>Полная повторная проверка 06.12.2026</h2>
+<p><strong>Вывод:</strong> текущий контур VPN работает на VPS, Mac и iPhone. Виджет получает правильный статус. Проверка выполнена после сообщения Артёма об оплате серверов; сам биллинг и факт оплаты не проверялись.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Узел</th>
+<th>Проверка</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VPS</td>
+<td>SSH и аптайм</td>
+<td>PASS, сервер доступен</td>
+</tr>
+<tr>
+<td>Xray</td>
+<td>systemd</td>
+<td><code>active</code>, <code>NRestarts=0</code>, работает с 30.11</td>
+</tr>
+<tr>
+<td>REALITY</td>
+<td>Порты</td>
+<td><code>8443</code> и <code>2087</code> слушают</td>
+</tr>
+<tr>
+<td>Журнал Xray</td>
+<td>Ошибки за 24 часа</td>
+<td>Нет записей уровня error</td>
+</tr>
+<tr>
+<td>Mac</td>
+<td>INCY и TUN</td>
+<td>Процессы работают, маршрут через <code>utun244</code></td>
+</tr>
+<tr>
+<td>Внешний IP</td>
+<td>ipinfo</td>
+<td><code>132.243.114.150</code>, Amsterdam, NL</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Реальный HTTPS-запрос</td>
+<td>HTTP <code>204</code>, около <code>0,45 с</code></td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>Реальный HTTPS-запрос</td>
+<td>HTTP <code>401</code>, около <code>0,57 с</code></td>
+</tr>
+<tr>
+<td>Telegram</td>
+<td>Реальный HTTPS-запрос</td>
+<td>HTTP <code>302</code>, около <code>0,51 с</code></td>
+</tr>
+<tr>
+<td>Net.Coffee</td>
+<td>Проверка сайта</td>
+<td>HTTP <code>200</code>, около <code>0,57 с</code></td>
+</tr>
+<tr>
+<td>Скорость</td>
+<td>Загрузка 1 МБ</td>
+<td><code>1,59 с</code>, около <code>0,63 МБ/с</code></td>
+</tr>
+<tr>
+<td>Виджет</td>
+<td><code>/health</code> и <code>/api/status</code></td>
+<td>PASS, <code>good</code>, <code>allGood=true</code>, NL IP, Claude <code>401</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3>iPhone</h3>
+<p>Свежие серверные данные подтверждают мобильное подключение:</p>
+<ul>
+<li>6281 accepted-событие с мобильного диапазона за 48 часов;</li>
+<li>последние события – 06.12.2026 в 10:19 CET;</li>
+<li>среди них Google и Apple, а также Telegram за проверяемый период;</li>
+<li>Mac отдельно подтверждён 784 accepted-событиями за 15 минут с текущего домашнего IP.</li>
+</ul>
+<p>Свежий Net.Coffee-скриншот iPhone сегодня не делался. Тем не менее мобильные запросы реально принимаются тем же Xray на VPS, поэтому используется тот же внешний выход.</p>
+<h3>Остальные основные сервисы VPS</h3>
+<ul>
+<li>Caddy, Docker, Sirius, zavod-api и zavod-worker – <code>active</code>.</li>
+<li>Docker-контейнеры работают около 10 дней; API, PostgreSQL, Redis, sandbox и pgvector имеют статус healthy там, где healthcheck настроен.</li>
+<li>На диске свободно 18 ГБ из 59 ГБ; доступной памяти около 1,5 ГБ.</li>
+</ul>
+<h3>Смежные предупреждения, не влияющие на VPN</h3>
+<ul>
+<li><code>omni-monitor.service</code> завершился с <code>status=alert</code>: Sirius активен, контейнеры healthy, перезапусков нет, использовано 88 из 100 вопросов; уведомление монитор сам не отправлял. Это отдельный мониторинг Sirius, не VPN.</li>
+<li><code>php-fpm74.service</code> находится в failed с 26.11; свежих записей в журнале нет. Caddy и основные сервисы при этом активны.</li>
+</ul>
+<p>Эти два сервиса не изменялись: они не входят в цепочку VPN. Проверка не является полным функциональным аудитом всех бизнес-приложений и их форм.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
