@@ -1,0 +1,240 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>BYCARS: почему страница ТО электромобиля попадает в ИИ-ответы</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>BYCARS: почему страница ТО электромобиля попадает в ИИ-ответы</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод: скрытых промтов на странице нет. Её делает конвейер по жёсткому шаблону, где каждый блок отвечает на один вопрос, а модели такие блоки забирают целиком. Плюс микроразметка услуги, цены и FAQ и перелинковка на соседние услуги.</strong></p>
+<p>Разобрана страница <a href="https://bycars.by/services/tekhnicheskoe-obsluzhivanie-elektromobiley/servis--i-remont-elektroavto/servisnoe-obsluzhivanie-elektromobilja-to/">ТО электромобиля</a> и для сверки ещё 5 услуг сайта: тормоза, предпродажная диагностика, обновление ПО, тонировка BYD, кондиционер. Снято 07.12.2026.</p>
+<h2>1. Никаких инструкций для ИИ на странице нет</h2>
+<ul>
+<li><code>llms.txt</code> и <code>llms-full.txt</code> – 404.</li>
+<li>Скрытого текста нет: ни <code>display:none</code>, ни <code>sr-only</code>, ни слов «ChatGPT», «нейросеть», «prompt».</li>
+<li>В HTML-комментариях только служебные метки кэша Битрикса.</li>
+<li>JSON-LD нет, разметка вся в микроданных (<code>itemprop</code>).</li>
+</ul>
+<p>Значит, ИИ цитирует страницу из-за самого текста и того, как он размечен. Подсказок для робота там нет.</p>
+<h2>2. Все услуги собраны по одному скелету</h2>
+<p>H2 на 5 из 6 страниц совпадают почти дословно, меняется только название услуги. Скелет такой:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Блок</th>
+<th>Как назван на странице ТО</th>
+<th>Что берёт из него ИИ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>H1 «Услуга + город»</td>
+<td>Сервисное обслуживание электромобиля (ТО) в Минске</td>
+<td>совпадение с запросом</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Анонс: ответ одной фразой</td>
+<td>«Плановое ТО в BYCARS: … Результат – письменный отчёт …»</td>
+<td>готовый ответ на «что это и что получу»</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Проблема + марки + плашка «На заметку»</td>
+<td>BYD, Zeekr, Voyah, Avatr; 1,5–2 часа</td>
+<td>марки и сроки</td>
+</tr>
+<tr>
+<td>4</td>
+<td>«Чем отличается от …»</td>
+<td>Чем ТО электромобиля отличается от ДВС</td>
+<td>определения: BMS, OBC, инвертор, тепловой насос</td>
+</tr>
+<tr>
+<td>5</td>
+<td>«Что проверяем», по H3 на каждый узел</td>
+<td>Диагностика, батарея, жидкости, ходовая, сезон</td>
+<td>список работ</td>
+</tr>
+<tr>
+<td>6</td>
+<td>«Где заканчивается услуга и начинаются другие задачи»</td>
+<td>Как ТО связано с другими задачами</td>
+<td>ссылки на соседние услуги</td>
+</tr>
+<tr>
+<td>7</td>
+<td>«Что не входит»</td>
+<td>Балансировка ячеек, ремонт HV, кузов</td>
+<td>границы: на «входит ли X» ответ «нет»</td>
+</tr>
+<tr>
+<td>8</td>
+<td>«Как проверяем перед» + «Что подготовить»</td>
+<td>Заряд 20–80 %, жалобы, дата ТО</td>
+<td>инструкция клиенту</td>
+</tr>
+<tr>
+<td>9</td>
+<td>«Что проверяем после» + плашка «Гарантия»</td>
+<td>Контрольная диагностика, 12 месяцев</td>
+<td>гарантия и отчёт</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Таблица «До и после»</td>
+<td>5 строк «было – стало»</td>
+<td>сравнение в таблице</td>
+</tr>
+<tr>
+<td>11</td>
+<td>«Этапы работы», 5 шагов</td>
+<td>Приёмка → диагностика → работы → контроль → отчёт</td>
+<td>порядок по шагам</td>
+</tr>
+<tr>
+<td>12</td>
+<td>FAQ, 5–7 вопросов, разметка FAQPage</td>
+<td>«Входит ли обновление ПО?», «Видны ли следы?»</td>
+<td>пары «вопрос – ответ»</td>
+</tr>
+<tr>
+<td>13</td>
+<td>«Как записаться на услугу в городе»</td>
+<td>Что прислать менеджеру</td>
+<td>следующий шаг</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Карточка эксперта со ссылкой на его страницу</td>
+<td>Артём, ведущий технический специалист</td>
+<td>автор и опыт</td>
+</tr>
+<tr>
+<td>15</td>
+<td>«Другие услуги» с ценами</td>
+<td>ПО от 120, инженерное меню от 80</td>
+<td>цены соседних услуг</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. Текст написан под извлечение, а не под чтение подряд</h2>
+<ul>
+<li><strong>Первая фраза – готовый ответ.</strong> «Услуга в BYCARS: что делаем. Результат – что получите». Модель может взять её без правок.</li>
+<li><strong>Цифры в каждом блоке:</strong> от 150 BYN, 1,5–2 часа, гарантия 12 месяцев, заряд 20–80 %, пробег от 80 000 км.</li>
+<li><strong>Термины с расшифровкой:</strong> BMS (Battery Management System), OBC (On-Board Charger), SOH – под вопросы «что такое …».</li>
+<li><strong>Явные границы:</strong> блок «Что не входит» и FAQ с ответами «Нет, это отдельная услуга». ИИ ищет как раз такие однозначные ответы.</li>
+<li><strong>Абзацы самодостаточны:</strong> в каждом есть подлежащее («ТО электромобиля», «BMS»), ссылок вида «как сказано выше» нет. Блок можно вырезать отдельно, и он не теряет смысл.</li>
+<li><strong>Плашки</strong> «На заметку», «Внимание», «Гарантия» – в <code>div.alert</code>, выделены и вёрсткой, и словом.</li>
+<li>Объём – около 1 400 слов: хватает на полный ответ, но без воды.</li>
+</ul>
+<h2>4. Техника: Битрикс, свой конвейер и микроразметка</h2>
+<ul>
+<li><strong>Метка конвейера в коде:</strong> <code>data-evm-release="EVM-R3-CORPUS-CMS_BYCARS_E5328"</code>, у блоков версии <code>v33</code>, <code>data-r8-page</code>, <code>data-r10-heading-fit</code>, <code>data-r13-native-hero</code>, <code>data-r18-hero-copy</code>. Это автоматическая система с номерами выпусков, которая заливает сгенерированный корпус страниц в CMS. Ручной копирайтинг так не выглядит.</li>
+<li><strong>Две версии шаблона:</strong> старая (как ТО) – чистый HTML в описании элемента Битрикса; новая R3 (предпродажная диагностика) – bento-карточки с иконками, <code>evm-r3-note</code>, <code>car-managed-table</code>.</li>
+<li><strong>Микроразметка:</strong> <code>Service</code> + <code>Offer</code> (цена 150, BYN), <code>FAQPage</code> (6 вопросов), <code>BreadcrumbList</code>, <code>category</code> с путём раздела.</li>
+<li><strong>Перелинковка:</strong> в теле 4 ссылки с анкором-запросом («обновление ПО электроавто», «компьютерная диагностика»), снизу 3 услуги с ценой и всё меню раздела.</li>
+<li><strong>Масштаб:</strong> в sitemap 263 адреса услуг, есть страницы по маркам: русификация, тонировка, плёнка, диагностика × BYD, Zeekr, Li Auto и т. д. Страница ТО в sitemap обновлена 24.09.2026.</li>
+</ul>
+<p><strong>Слабые места у них</strong> (нам их не повторять):</p>
+<ul>
+<li>Короткий адрес без раздела отдаёт 200, то есть это дубль, хотя canonical стоит на длинный.</li>
+<li><code>keywords</code> мусорные: «продажа авто из китая».</li>
+<li>У картинок в теле нет alt, даты «обновлено» на странице нет.</li>
+<li>Страница эксперта – общий текст без опыта и кейсов.</li>
+</ul>
+<h2>Шаблон, восстановленный по странице (наш вариант промта)</h2>
+<p>Это реконструкция по результату, исходного промта BYCARS мы не видели. Блоки и правила совпадают с тем, что стоит на всех 6 страницах.</p>
+<pre><code>Роль: технический редактор сервиса &lt;компания&gt;, &lt;город&gt;. Пишешь страницу услуги &lt;услуга&gt;.
+Вход: факты сервиса (цена от, срок, гарантия, марки, оборудование, что не делаем,
+соседние услуги с адресами, эксперт). Ничего вне фактов не придумывать.
+
+Структура строго:
+1. H1: &quot;&lt;Услуга&gt; в &lt;городе&gt;&quot;.
+2. Анонс 1–2 фразы: &quot;&lt;Услуга&gt; в &lt;компания&gt;: &lt;3–4 работы через запятую&gt;.
+   Результат – &lt;что клиент получает на руки&gt;.&quot;
+3. Абзац: для каких марок, почему у них это особенно важно, чем грозит пропуск.
+   Плашка &quot;На заметку:&quot; – от чего зависит состав и сколько длится визит.
+4. H2 &quot;Чем &lt;услуга&gt; отличается от &lt;привычного аналога&gt;&quot; – список узлов,
+   каждый &quot;Термин (расшифровка) – что делает и что проверяем&quot;.
+5. H2 &quot;Что проверяем/делаем&quot; – H3 на каждую систему, 2–4 фразы с параметрами.
+6. H2 &quot;Где заканчивается &lt;услуга&gt; и начинаются другие задачи&quot; – 2–3 соседние
+   услуги ссылками с анкором-запросом. Плашка &quot;Внимание:&quot; – что сообщить на приёмке.
+7. H2 &quot;Что не входит в &lt;услугу&gt;&quot; – 4–5 пунктов, у каждого &quot;когда нужно&quot;.
+   Финал: &quot;ничего не делается без согласования&quot;.
+8. H2 &quot;Как проверяем перед&quot; + список &quot;Что подготовить&quot; с цифрами.
+9. H2 &quot;Что проверяем после&quot; + плашка &quot;Гарантия:&quot; срок и отчёт.
+10. H2 &quot;До и после &lt;услуги&gt;&quot; – таблица 5 строк &quot;было – стало&quot;.
+11. H2 &quot;Этапы работы&quot; – 5 шагов: название + 1–2 фразы.
+12. H2 &quot;Частые вопросы по &lt;услуге&gt;&quot; – 5–7 вопросов; минимум 2 ответа &quot;Нет, это
+    отдельная услуга…&quot;; один вопрос &quot;что прислать для записи&quot;.
+13. H2 &quot;Как записаться на &lt;услугу&gt; в &lt;городе&gt;&quot; – каналы и что подготовить.
+
+Правила текста: каждый абзац понятен без соседних (подлежащее в каждом, без
+&quot;как сказано выше&quot;); цифра в каждом блоке; первая фраза блока – ответ;
+термин при первом упоминании с расшифровкой; без оценок &quot;лучший&quot;, &quot;качественно&quot;.
+Разметка: Service + Offer (цена, валюта) + FAQPage + BreadcrumbList.
+</code></pre>
+<h2>Что берём себе</h2>
+<ul>
+<li>Скелет из 13 блоков и правила абзацев – в шаблон страниц услуг контент-завода: EV Sibir, Evolution Минск, TEYES.</li>
+<li>Блок «Что не входит» и FAQ с ответами «нет» – на всех страницах услуг, этого у нас почти нигде нет.</li>
+<li>Микроразметка Service + Offer + FAQPage – обязательна, у нас на Astro лучше сразу в JSON-LD.</li>
+<li>Их дыры (дубль адреса, нет даты, слабый эксперт) закрываем у себя с первого дня.</li>
+</ul>
+<h2>Что не проверено</h2>
+<ul>
+<li>Сам ответ Алисы и Нейро по запросу «ТО электромобиля Минск»: Яндекс с IP VPS отдал капчу. Что страница попадает в ИИ-ответы, взято со слов Артёма.</li>
+<li>Позиции и трафик BYCARS – нужна выгрузка через XMLRiver (до 150 ₽, в пределах правила).</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<ul>
+<li>Решить, на каком проекте первым ставим этот шаблон. Предлагаю Evolution Минск: тот же рынок и те же электромобили, прямой конкурент BYCARS.</li>
+</ul>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Снять XMLRiver позиции BYCARS и наших минских проектов по 20 запросам услуг и сравнить.</li>
+<li>Разобрать новую версию шаблона R3 (bento) по предпродажной диагностике отдельно.</li>
+<li>Сделать из промта выше рабочий промт завода и проверить его на 3–5 реальных услугах.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
