@@ -1,0 +1,6060 @@
+[
+ {
+  "name": "list_projects",
+  "title": "List projects",
+  "description": "Get a list of Semantica projects. Semantica staff API keys (admin, team-lead, sales-manager, geo-specialist) automatically return ALL projects across all users – no clientId needed. Pass clientId to list a specific agency client's projects. Use domain to find a project by its domain (partial match, e.g. \"os-mena.com\").",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "description": "Agency: client user id (UUID) or client email. If set, returns that client's projects (via X-Client-Id). Staff users may omit this to see all projects.",
+     "type": "string"
+    },
+    "domain": {
+     "description": "Filter projects by domain (partial match). E.g. \"os-mena.com\" or \"mena\".",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "List projects",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_project",
+  "title": "Get project",
+  "description": "Get details of a Semantica project by ID. Response includes effective prompts (queries), trackedCompetitors (favorites), and mentionedSitesAndBrands (domains/brands inferred from scan citations). Semantica staff (admin, team-lead, sales-manager, geo-specialist) can access any project without clientId.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional). Required when the project belongs to an agency client. Staff users may omit this.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Get project",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_project_competitors",
+  "title": "Get project competitors",
+  "description": "Get competitor data for a project: tracked (starred) competitors and mention-derived sites/brands from scans. Same payload as the competitors block inside get_project, as a dedicated call.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get project competitors",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_project_competitor",
+  "title": "Add competitor",
+  "description": "Add a competitor to a project's tracked (starred) competitors list (writes to Semantica tracked_competitors). Provide domain and/or brandVariants (brand name synonyms – alternate spellings/names the AI models might use) – at least one is required. If a competitor with the same domain or brand already exists, it is merged (brandVariants unioned) rather than duplicated.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "domain": {
+     "description": "Primary competitor domain, e.g. \"competitor.com\".",
+     "type": "string"
+    },
+    "brandName": {
+     "description": "Competitor brand name.",
+     "type": "string"
+    },
+    "brandVariants": {
+     "description": "Synonyms/variants of the brand name to also match in AI responses, e.g. [\"Competitor Inc\", \"Компетитор\"].",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "topicIds": {
+     "description": "Restrict this competitor's visibility tracking to these topic IDs only (omit to track across all topics).",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Add competitor",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "update_project_competitor",
+  "title": "Update competitor",
+  "description": "Update an existing tracked competitor: brand name, brand variants (synonyms), additional domains, or topic scoping. Only the fields you pass are changed – brandVariants/additionalDomains/topicIds fully replace the existing list (pass the complete desired list, not just the delta).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "competitorId": {
+     "type": "string",
+     "description": "Tracked competitor ID (from get_project_competitors / add_project_competitor)."
+    },
+    "brandName": {
+     "description": "New brand name.",
+     "type": "string"
+    },
+    "brandVariants": {
+     "description": "Full replacement list of brand name synonyms/variants.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalDomains": {
+     "description": "Full replacement list of additional competitor domains (besides the primary domain).",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "topicIds": {
+     "description": "Full replacement list of topic IDs to scope visibility tracking to (empty array clears scoping).",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "competitorId"
+   ]
+  },
+  "annotations": {
+   "title": "Update competitor",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "remove_project_competitor",
+  "title": "Remove competitor",
+  "description": "Remove a competitor from a project's tracked (starred) competitors list.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "competitorId": {
+     "type": "string",
+     "description": "Tracked competitor ID (from get_project_competitors)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "competitorId"
+   ]
+  },
+  "annotations": {
+   "title": "Remove competitor",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "append_project_topics_prompts",
+  "title": "Append topics & prompts",
+  "description": "Bulk-add topics and/or prompts to an existing project (writes to Semantica topics + prompt_topics). Does not start a scan – schedule or run a scan from the app. Use topics[], promptsByTopic map, and/or flat queries[] (goes to the default topic, stored under the literal title «Основные запросы»). location/siteLanguage apply to NEWLY created topics only – to change geo/language of existing topics use update_project_topics. tags are created on demand and added to the prompts of that block. Limits per call: 100 topics, 500 prompts. Duplicates are never added: a prompt that already exists in the project or repeats within the call (compared case-, ё- and trailing-punctuation-insensitively, across all topics) is skipped and listed in `duplicates` (reason \"existing\" or \"batch\", with the matched prompt and its topic). When the user hands you a list of prompts, call with dryRun: true first, tell them \"N unique, M duplicates\" and show which ones, then on their confirmation call again without dryRun to load only the unique prompts.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "topics": {
+     "description": "Explicit topics with prompt lists.",
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string",
+        "minLength": 1
+       },
+       "description": {
+        "type": "string"
+       },
+       "prompts": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1
+        }
+       },
+       "location": {
+        "description": "Geo for this topic if it is created now: SerpApi canonical location, e.g. \"Moscow, Russia\".",
+        "anyOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "siteLanguage": {
+        "description": "Answer language for this topic if it is created now, e.g. \"ru\", \"en\".",
+        "anyOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "tags": {
+        "description": "Tags to attach to this block's prompts (created if missing).",
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      },
+      "required": [
+       "title",
+       "prompts"
+      ]
+     }
+    },
+    "promptsByTopic": {
+     "description": "Map of topic title → prompt strings (merged with topics by title).",
+     "type": "object",
+     "propertyNames": {
+      "type": "string"
+     },
+     "additionalProperties": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "queries": {
+     "description": "Flat prompts added under the default topic (its stored title is the literal «Основные запросы»).",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "location": {
+     "description": "Default geo (SerpApi canonical location) for topics created by this call.",
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "siteLanguage": {
+     "description": "Default answer language for topics created by this call, e.g. \"ru\".",
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "tags": {
+     "description": "Tags applied to every prompt added by this call (created if missing).",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "dryRun": {
+     "description": "true – write nothing, only return the duplicates report: totalPrompts, uniquePrompts, duplicates[].",
+     "type": "boolean"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Append topics & prompts",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_project_topics_prompts",
+  "title": "List topics & prompts",
+  "description": "List a project's topics with their prompts, tags and locale: per-topic geo/language override plus the effective values after inheriting from the project. frozenAt is set when the topic is frozen (null = active). Returns topicId and promptId – call this first to get the IDs needed by update_project_topics, delete_project_topics, update_project_prompts and delete_project_prompts. Also returns the project tag dictionary.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "List topics & prompts",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "update_project_topics",
+  "title": "Update topics",
+  "description": "Bulk-update topics of a project: rename, change description, set geo location and answer language, freeze or unfreeze. Geo and language live on the TOPIC (prompts inherit them): location is a SerpApi canonical location like \"Moscow, Russia\", siteLanguage is a code like \"ru\"/\"en\". Pass null to clear the override so the topic inherits the project settings. frozen: true freezes the topic – its prompts stop being scanned and leave dashboard metrics at once, past answers stay; frozen: false unfreezes it. A frozen topic keeps its place in the project prompt limit until the project's next scheduled scan (at most 7 days after frozenAt), so freezing does not free room for new prompts right away. Unfreezing fails with unfreeze_blocked_quota / unfreeze_blocked_quota_full when the prompt limit has no room. Confirm with the user before freezing. Address each topic by topicId (from list_project_topics_prompts) or by its current topicTitle. Max 100 topics per call; per-topic failures come back in errors[] without aborting the rest.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "topics": {
+     "minItems": 1,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "topicId": {
+        "description": "Topic ID (preferred).",
+        "type": "string"
+       },
+       "topicTitle": {
+        "description": "Current topic title – alternative to topicId.",
+        "type": "string"
+       },
+       "title": {
+        "description": "New title (rename).",
+        "type": "string",
+        "minLength": 1
+       },
+       "description": {
+        "type": "string"
+       },
+       "location": {
+        "description": "SerpApi canonical location, e.g. \"Moscow, Russia\"; null = inherit project.",
+        "anyOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "siteLanguage": {
+        "description": "Answer language code, e.g. \"ru\"; null = inherit project.",
+        "anyOf": [
+         {
+          "type": "string"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "frozen": {
+        "description": "true = freeze the topic, false = unfreeze it. Omit to leave as is.",
+        "type": "boolean"
+       }
+      }
+     },
+     "description": "Topics to update, each addressed by topicId or topicTitle."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "topics"
+   ]
+  },
+  "annotations": {
+   "title": "Update topics",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "delete_project_topics",
+  "title": "Delete topics",
+  "description": "Bulk-delete topics of a project. Deleting a topic also deletes ALL its prompts and their scan history stays orphaned – confirm with the user first. Address topics by topicIds (preferred) and/or topicTitles. Max 100 per call.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "topicIds": {
+     "description": "Topic IDs from list_project_topics_prompts.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "topicTitles": {
+     "description": "Topic titles – alternative to topicIds.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Delete topics",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "update_project_prompts",
+  "title": "Update prompts",
+  "description": "Bulk-edit prompts: change text, move to another topic, and set tags. Address each prompt by promptId (from list_project_topics_prompts) or by promptText (add topicId/topicTitle when the same text exists in several topics). tags fully REPLACE the prompt's tags (empty array clears them); unknown tag names are created in the project. Changing the text resets that prompt's scan history, same as in the app. Moving a prompt into or out of a frozen topic fails with topic_frozen – unfreeze the topic first. Geo and language are not prompt-level – set them per topic with update_project_topics. Max 500 prompts per call; per-prompt failures come back in errors[].",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "prompts": {
+     "minItems": 1,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "promptId": {
+        "description": "Prompt ID (preferred).",
+        "type": "string"
+       },
+       "promptText": {
+        "description": "Current prompt text – alternative to promptId.",
+        "type": "string"
+       },
+       "topicId": {
+        "description": "Topic of the prompt – disambiguates promptText.",
+        "type": "string"
+       },
+       "topicTitle": {
+        "description": "Topic title – disambiguates promptText.",
+        "type": "string"
+       },
+       "newText": {
+        "description": "New prompt text (resets this prompt's scan history).",
+        "type": "string",
+        "minLength": 1
+       },
+       "moveToTopicId": {
+        "description": "Move the prompt to this topic.",
+        "type": "string"
+       },
+       "moveToTopicTitle": {
+        "description": "Move the prompt to the topic with this title.",
+        "type": "string"
+       },
+       "tags": {
+        "description": "Full replacement list of tag names (empty array removes all tags).",
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "description": "Prompts to update."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "prompts"
+   ]
+  },
+  "annotations": {
+   "title": "Update prompts",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "delete_project_prompts",
+  "title": "Delete prompts",
+  "description": "Bulk-delete prompts from a project. Address each prompt by promptId (from list_project_topics_prompts) or by promptText (add topicId/topicTitle when the same text exists in several topics). Removed prompts stop being scanned; their past scan results stay in history. Max 500 per call; per-prompt failures come back in errors[].",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "prompts": {
+     "minItems": 1,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "promptId": {
+        "description": "Prompt ID (preferred).",
+        "type": "string"
+       },
+       "promptText": {
+        "description": "Prompt text – alternative to promptId.",
+        "type": "string"
+       },
+       "topicId": {
+        "description": "Topic of the prompt – disambiguates promptText.",
+        "type": "string"
+       },
+       "topicTitle": {
+        "description": "Topic title – disambiguates promptText.",
+        "type": "string"
+       }
+      }
+     },
+     "description": "Prompts to delete."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when updating a client project.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "prompts"
+   ]
+  },
+  "annotations": {
+   "title": "Delete prompts",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_all_projects",
+  "title": "List all projects",
+  "description": "Get ALL projects: your own projects plus all agency clients' projects combined. Semantica AI staff keys must pass agencyUserId so the API knows which agency to aggregate.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "agencyUserId": {
+     "description": "For Semantica AI staff API keys: UUID of the agency whose clients' projects to include.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "List all projects",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_project_settings",
+  "title": "Get project settings",
+  "description": "Project settings as in the dashboard: additional domains counted as the brand's own, brand name synonyms, selected AI providers, country/location, site languages and the weekly scan schedule.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get project settings",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "update_project_settings",
+  "title": "Update project settings",
+  "description": "Update project settings. Only the fields you pass are changed; list fields (additionalDomains, brandSynonyms, selectedProviders, siteLanguages) fully REPLACE the current list – pass the complete desired list, not just the delta. Changing additionalDomains or brandSynonyms recalculates mentions over existing scans, so the response may carry a recalculation summary.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "additionalDomains": {
+     "description": "Domains counted as the brand's own besides the main one (e.g. regional sites).",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "brandSynonyms": {
+     "description": "Alternate spellings/names of the brand that AI answers may use.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "selectedProviders": {
+     "description": "AI providers scanned for this project (e.g. [\"chatgpt\", \"perplexity\", \"gemini\"]). The base id (e.g. \"claude\") is the default model; an extra model version is a separate id \"<provider>@<model>\" (e.g. \"claude@claude-opus-5.5\") scanned in its own column next to the default. Only Go accounts may change versions; Enterprise accounts get 403 and should ask their manager.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "country": {
+     "description": "Country of the scan geo; null clears it.",
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "location": {
+     "description": "City/region of the scan geo; null clears it. Topic-level geo overrides this.",
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "siteLanguages": {
+     "description": "Site language codes (e.g. [\"ru\", \"en\"]).",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "scheduledScanWeekday": {
+     "description": "Weekday of the scheduled scan, 0 = Sunday … 6 = Saturday; null clears it.",
+     "anyOf": [
+      {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 6
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "scheduledScanHour": {
+     "description": "Hour (MSK) of the scheduled scan; null clears it.",
+     "anyOf": [
+      {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 23
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Update project settings",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_scan_model_options",
+  "title": "List scan model versions",
+  "description": "Model versions that can be scanned next to each AI provider's default model. Returns canChange (false for Enterprise accounts: versions are set up by their manager) and, per provider, the default model and the available versions with their ids. Add a version id (e.g. \"claude@claude-opus-5.5\") to selectedProviders via update_project_settings; results then show it as a separate provider next to the base one.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "description": "Agency: client UUID or email when working on behalf of an agency client.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "List scan model versions",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_scans",
+  "title": "List scans",
+  "description": "List brand visibility scans with pagination.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "limit": {
+     "default": 20,
+     "description": "Number of scans to return (1–100, default 20).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "offset": {
+     "default": 0,
+     "description": "Pagination offset (default 0).",
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 9007199254740991
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional). Lists this client's scans.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "List scans",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "run_project_scan",
+  "title": "Run project scan",
+  "description": "Start a scan of an existing project across its topics and prompts – the \"Scan\" button in the dashboard. Optionally limit it to specific providers. Returns alreadyQueued: true when a scan of this project is already waiting for a slot (no duplicate is created – do not retry, poll get_active_scans instead). The scan runs in the background: follow it with get_active_scans, then read results with get_latest_scan.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "providers": {
+     "description": "Limit the run to these providers (e.g. [\"chatgpt\", \"perplexity\"]). Omit to scan every provider selected in project settings.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Run project scan",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "rescan_missing_pairs",
+  "title": "Rescan missing pairs",
+  "description": "Scan only the missing prompt × provider pairs of a project, based on the current prompt set and the last completed scans – the \"Rescan missing\" action in the dashboard. Cheaper than a full run: use it when prompts were added or some providers failed. Runs in the background.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "providers": {
+     "description": "Limit the top-up to these providers. Omit for all providers of the project.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Rescan missing pairs",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "get_project_scan_info",
+  "title": "Get project scan info",
+  "description": "Scan schedule of a project: when it was last scanned and when the next scheduled scan runs. Same data as the scan schedule line in the dashboard.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get project scan info",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_active_scans",
+  "title": "Get active scans",
+  "description": "Scans that are running right now, with progress (completed vs total prompt × provider pairs). Use it to follow a run started by run_project_scan or rescan_missing_pairs instead of polling results. With waitSeconds the tool waits for the run and streams a terminal-style progress bar meanwhile – always pass a wait when the user asked to watch the scan. It returns before the run is over when the wait runs out (a client that does not read progress notifications would otherwise drop the call): the answer then holds the current panel and asks you to call again – do call again, that repetition is the live view. The answer opens with a monospace panel per running scan: show it to the user verbatim in a code block. An empty list means nothing is running – the scan either finished (read it with get_latest_scan) or was never started.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "description": "Limit to one project (UUID). Omit to see every running scan of the account.",
+     "type": "string"
+    },
+    "waitSeconds": {
+     "description": "Wait until no scan is running any more, up to this many seconds (max 600). Omit or 0 – return the current state at once; the tool may also come back earlier with the current panel, and then you call it again.",
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 600
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Get active scans",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_scan_limits",
+  "title": "Get scan limits",
+  "description": "Scanning limits of the account: how many prompts per project are still available this week and when the window resets. Check it before a large run – the same limit applies in the dashboard.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Get scan limits",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_competitor_suggestions",
+  "title": "Get competitor suggestions",
+  "description": "Competitors Semantica AI suggests tracking for a project – the same card the dashboard shows after a scan: the AI groups the brands and domains that came up in the scan answers next to this brand. Offer it right after the first scan: the user picks who to track, and every later report compares their visibility with those competitors. status: ready – suggestions are in `suggestions`; has_tracked – competitors were already added by hand (read them with get_project_competitors); accepted / dismissed – the card was closed, pass refresh: true to rebuild it; insufficient_data – the scan has too little to go on. The answer opens with a monospace panel: show it to the user verbatim in a code block, the numbers in it are what they answer with. Add the chosen ones with track_competitor_suggestions.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "refresh": {
+     "description": "Rebuild the suggestions instead of reading the cached ones (the cache lives a day). Use it after a new scan or when the card was closed earlier.",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get competitor suggestions",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "track_competitor_suggestions",
+  "title": "Track suggested competitors",
+  "description": "Accept the suggested competitors – the \"Add\" button of the dashboard card: each chosen one goes to the project's tracked competitors with its brand variants and extra domains, and the card stops being offered. Pass competitors to take only some of them (domain or brand name as printed in get_competitor_suggestions), omit it to take all. dismiss: true hides the card without adding anyone – use it when the user says the suggestions are not relevant.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "competitors": {
+     "description": "Domains or brand names to track, exactly as get_competitor_suggestions printed them. Omit to track every suggestion.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "dismiss": {
+     "description": "Hide the suggestion card without adding anyone.",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Track suggested competitors",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_insights",
+  "title": "Get insights",
+  "description": "Semantica AI insights – the \"Insights\" section of the dashboard: what the scans mean and where the growth is. Returns the current visibility with its change since the previous scan, how many answers name any company at all, the topics where competitors out-mention this brand, the pages of this site the AI models already cite, broken (404) cited pages, ranked action items and content ideas built from competitor and UGC citations. Call it right after the first scan results and the competitor step: it is the closing move of onboarding. The answer opens with a monospace panel – show it to the user verbatim in a code block – and then asks you to write the conclusions yourself, in the user's language, from the JSON below it.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "description": "Project ID (UUID). Omit to use the account's onboarding project.",
+     "type": "string"
+    },
+    "refresh": {
+     "description": "Recompute instead of serving the cached plan. Slow on large projects – use it only when the user has just finished a new scan and the numbers look stale.",
+     "type": "boolean"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Get insights",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_pr_facts",
+  "title": "List PR facts",
+  "description": "Semantica AI fact-checking – facts about the brand extracted from AI scan answers (same data as the dashboard «Fact-checking» tab). Each row is one claim the models made about the project: text, prompt, AI provider, scan date, cited sources, confidence, needsVerification, verificationReason and contextIssues (contradictions vs the company context from Content Hub / writing context). Returns counts of questionable facts in the human intro.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "limit": {
+     "description": "Max facts to return (default 100, cap 200).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 200
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "List PR facts",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_pr_fact_source_response",
+  "title": "Get PR fact source response",
+  "description": "Full text of the AI answer where a fact-check row was found – same scan, prompt and provider as in list_pr_facts. Pass scanResultId plus query and provider from the fact row (required for legacy scan keys).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "scanResultId": {
+     "type": "string",
+     "description": "scanResultId from the fact row."
+    },
+    "query": {
+     "description": "Prompt text from the fact row (required for legacy composite scanResultId).",
+     "type": "string"
+    },
+    "provider": {
+     "description": "Provider id from the fact row (required for legacy composite scanResultId).",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "scanResultId"
+   ]
+  },
+  "annotations": {
+   "title": "Get PR fact source response",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_pr_fact_theme_groups",
+  "title": "List PR fact theme groups",
+  "description": "Semantic theme groups («islands») for the fact-checking list – same grouping as in the dashboard fact-checking UI.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "List PR fact theme groups",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_pr_facts_new_count",
+  "title": "Get PR facts new count",
+  "description": "Badge counter of new fact-check items since the user last opened the fact-checking tab (same as the dashboard menu badge).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get PR facts new count",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "recheck_pr_facts_context",
+  "title": "Recheck PR facts context",
+  "description": "Re-run context check for recent project facts against the current company writing context (notes, files). Updates which facts surface as contextIssues / questionable at the top of the list – same as the dashboard recheck action.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Recheck PR facts context",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "mark_pr_fact_incorrect",
+  "title": "Mark PR fact incorrect",
+  "description": "Mark a fact-check row as incorrect (specialist workflow – same as the dashboard «Mark incorrect»).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "factKey": {
+     "type": "string",
+     "description": "factKey from list_pr_facts."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "factKey"
+   ]
+  },
+  "annotations": {
+   "title": "Mark PR fact incorrect",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "unmark_pr_fact_incorrect",
+  "title": "Unmark PR fact incorrect",
+  "description": "Remove the «incorrect» mark from a fact-check row.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "factKey": {
+     "type": "string",
+     "description": "factKey from list_pr_facts."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "factKey"
+   ]
+  },
+  "annotations": {
+   "title": "Unmark PR fact incorrect",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_publications",
+  "title": "List publications",
+  "description": "List all tracked publications (articles, pages) for a project.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "List publications",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_publication",
+  "title": "Add publication",
+  "description": "Add a publication URL to tracking for a project. The system will monitor AI responses for mentions of this URL. The AI arbiter also checks within ~10 minutes whether the article is advertising under Russian law 38-FZ and whether it carries an erid – see list_publication_ad_checks.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "url": {
+     "type": "string",
+     "format": "uri",
+     "description": "Publication URL to track."
+    },
+    "title": {
+     "description": "Optional title for the publication.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "url"
+   ]
+  },
+  "annotations": {
+   "title": "Add publication",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "delete_publication",
+  "title": "Delete publication",
+  "description": "Remove a publication from tracking for a project.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "publicationId": {
+     "type": "string",
+     "description": "Publication ID to remove."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "publicationId"
+   ]
+  },
+  "annotations": {
+   "title": "Delete publication",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_publication_mentions",
+  "title": "List publication mentions",
+  "description": "Get AI-response mentions of tracked publications for a project.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "limit": {
+     "default": 100,
+     "description": "Max number of mention records to return (default 100).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 500
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "List publication mentions",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_publications_tracking",
+  "title": "Publications tracking overview",
+  "description": "Start here for publication tracking – the \"Publications tracking\" page in one call. summary counts all tracked links: cited (AI answers cite the link), notCited (checked against scans, not cited yet), awaitingScan (not checked yet), mentions (all citations). publications: one row per link, cited first and most cited on top. mentionCount is complete; yandexIndexStatus/googleIndexStatus: indexed, not_indexed, error or pending (not checked yet); viewsCount is the public view counter of the page, viewsError views_not_found = the site shows no counter; adState is the Russian ad-law status (needs_erid = advertising without erid, a violation to fix; marked, not_ad, queued, failed, not_checked; Russian-audience projects only), summary.adStates counts them. Page with offset/limit while nextOffset is not null. Next: get_publication_citations (where a link is cited), list_publication_ad_checks with publicationId or state (why a link is advertising).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "offset": {
+     "default": 0,
+     "description": "Rows to skip (default 0).",
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 9007199254740991
+    },
+    "limit": {
+     "default": 100,
+     "description": "Rows per page (default and max 100).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publications tracking overview",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_publication_citations",
+  "title": "Publication citations by prompt",
+  "description": "Where one tracked link is cited: every prompt whose AI answers cite it, with mentionIdByProvider (AI model → mentionId). Complete: one entry per prompt × AI model pair, as counted in mentionCount. Pass a mentionId to get_publication_mention_answer for the full answer.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "publicationId": {
+     "type": "string",
+     "description": "Publication ID from get_publications_tracking."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "publicationId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication citations by prompt",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_publication_mention_answer",
+  "title": "Publication mention: full AI answer",
+  "description": "Full AI answer that cited a tracked link, with the sources the AI model listed (citations). mentionId comes from get_publication_citations.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "mentionId": {
+     "type": "string",
+     "description": "Mention ID from get_publication_citations."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "mentionId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication mention: full AI answer",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_publication_views_history",
+  "title": "Publication views history",
+  "description": "Monthly public view counts of tracked links: views at the end of each month and delta vs the previous month. Only links whose site shows a view counter are returned.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "months": {
+     "description": "Months back (default 12, max 60).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 60
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication views history",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "refresh_publication_views",
+  "title": "Publication views: refresh",
+  "description": "Re-read the public view counters of all tracked links from their pages now (paid plan; at most once per 5 minutes – throttled: true means it was skipped).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication views: refresh",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "get_publication_views_report",
+  "title": "Publication views report: get settings",
+  "description": "Settings of the monthly email report on publication views: trackingEnabled, enabled, recipients, dayOfMonth (Moscow time), last sent period and next report date.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication views report: get settings",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "save_publication_views_report",
+  "title": "Publication views report: save settings",
+  "description": "Overwrite all settings of the monthly email report on publication views. Read the current ones with get_publication_views_report first and pass every field. enabled requires at least one recipient; an enabled report also turns on view tracking.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "trackingEnabled": {
+     "type": "boolean",
+     "description": "Count views monthly even without the email report."
+    },
+    "enabled": {
+     "type": "boolean",
+     "description": "Send the email report every month."
+    },
+    "recipients": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Report recipients (emails)."
+    },
+    "dayOfMonth": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 31,
+     "description": "Day of month to send, Moscow time."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "trackingEnabled",
+    "enabled",
+    "recipients",
+    "dayOfMonth"
+   ]
+  },
+  "annotations": {
+   "title": "Publication views report: save settings",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "send_publication_views_report",
+  "title": "Publication views report: send now",
+  "description": "Send the publication views report to the saved recipients now (paid plan). Refreshes view counters first; does not change the monthly schedule.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication views report: send now",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "set_publication_indexing_engines",
+  "title": "Publication indexing: set search engines",
+  "description": "Choose search engines for the index check of tracked links: [\"yandex\"], [\"google\"], both, [] (off) or null (automatic: by the AI models selected in the project). Returns the engines now in effect.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "engines": {
+     "anyOf": [
+      {
+       "maxItems": 2,
+       "type": "array",
+       "items": {
+        "type": "string",
+        "enum": [
+         "yandex",
+         "google"
+        ]
+       }
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "Search engines, or null for automatic."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "engines"
+   ]
+  },
+  "annotations": {
+   "title": "Publication indexing: set search engines",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "import_publications",
+  "title": "Import publications list",
+  "description": "Add a list of links to publication tracking in one call (the \"Import list\" button), up to 500. Duplicates and invalid URLs come back in skipped with the reason. Returns id and url of every added link.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "items": {
+     "minItems": 1,
+     "maxItems": 500,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "url": {
+        "type": "string",
+        "description": "Publication URL."
+       },
+       "title": {
+        "description": "Optional title.",
+        "type": "string"
+       }
+      },
+      "required": [
+       "url"
+      ]
+     },
+     "description": "Links to add."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "items"
+   ]
+  },
+  "annotations": {
+   "title": "Import publications list",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "rescan_publications",
+  "title": "Rescan publications",
+  "description": "Check all tracked links against the project's existing scans now (the \"Rescan\" button) and queue the search-engine index check. Without it new citations are found after the next scan. Returns totalNewMentions and indexing: queued, or the reason it was not (subscription_not_paid, indexing_disabled, no_publications, no_scan_anchor).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Rescan publications",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "upload_content_hub_image",
+  "title": "Content Hub: upload image",
+  "description": "Upload an authorized PNG or JPEG (max 10 MB) to Content Hub media. Pass exactly one of file (File Uploads, inline) or fileBase64 (raw base64 bytes). If the client does not send file bytes inline (Codex, Claude Code, Cursor), use create_content_hub_image_upload_url instead of base64. Returns a publicly readable media URL for inserting into a document. Does not edit a document or publish it. Local paths and remote URLs are not accepted.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "file": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 128
+      },
+      "name": {
+       "type": "string"
+      },
+      "mimeType": {
+       "type": "string"
+      },
+      "size": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 9007199254740991
+      },
+      "data": {
+       "description": "Base64 file bytes (sent by the client, not typed by the model).",
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "mimeType",
+      "size"
+     ],
+     "x-mcp-file": {
+      "accept": [
+       "image/jpeg",
+       "image/png"
+      ],
+      "maxSize": 10485760
+     }
+    },
+    "fileBase64": {
+     "description": "Raw base64 file bytes, without a data URL prefix. Alternative to file.",
+     "type": "string",
+     "maxLength": 13981016
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Content Hub: upload image",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "create_content_hub_image_upload_url",
+  "title": "Content Hub: image upload URL",
+  "description": "Get a one-time URL to upload a PNG or JPEG (max 10 MB) to Content Hub media when the client cannot send file bytes inline (Codex, Claude Code, Cursor and other agents with a shell). Upload with the returned curl command (PUT, raw bytes, token in the X-Upload-Token header); the response is {\"url\"} to insert into a document as ![alt](url). The URL expires in 10 minutes and works once; call again for each image.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Content Hub: image upload URL",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_content_hub_documents",
+  "title": "Content Hub: list documents",
+  "description": "List Content Hub documents of a project – the board in the dashboard. Each item carries status – the board column showing who holds the article: in_progress (the team is writing it) → editing (client is reviewing) → revising (the team is applying client comments) → approved (ready, waiting to be published) → published. Also title, published URL, mention_count (citations of the published page in AI answers) and update time. A column set by hand wins; until a card is moved by hand, its column follows facts (edits, publication).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "limit": {
+     "description": "Max documents (default 100).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 200
+    },
+    "archived": {
+     "description": "true – return archived documents instead of active ones.",
+     "type": "boolean"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: list documents",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_content_hub_document",
+  "title": "Content Hub: get document",
+  "description": "Get one Content Hub document with its content (HTML and Markdown), status, meta description and publication data.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: get document",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "create_content_hub_document",
+  "title": "Content Hub: create document",
+  "description": "Create a Content Hub document in a project. Pass the text as contentMarkdown (preferred for agents) or contentHtml. Use create_content_hub_document_from_generation instead when the text came from the built-in blog/HowTo generator – that keeps the link to the generation.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "title": {
+     "description": "Document title.",
+     "type": "string"
+    },
+    "metaDescription": {
+     "description": "Meta description for the future publication.",
+     "type": "string"
+    },
+    "contentMarkdown": {
+     "description": "Body in Markdown.",
+     "type": "string"
+    },
+    "contentHtml": {
+     "description": "Body in HTML (use when the exact markup matters).",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: create document",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "create_content_hub_document_from_generation",
+  "title": "Content Hub: import from generation",
+  "description": "Turn a finished generation (blog article or HowTo) into a Content Hub document – the \"Send to Content Hub\" action in the dashboard. generationId comes from the generation history.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "generationId": {
+     "type": "string",
+     "description": "Generation ID from the blog/HowTo history."
+    },
+    "contentType": {
+     "description": "Which generator produced it (defaults to blog).",
+     "type": "string",
+     "enum": [
+      "blog",
+      "howto"
+     ]
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "generationId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: import from generation",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "save_content_hub_document",
+  "title": "Content Hub: save document",
+  "description": "Save a new version of a Content Hub document. Only the fields you pass are changed; the previous text is kept as a revision (see get_content_hub_revisions). Saving text counts as an edit; it moves the document to \"editing\" only if nobody has placed the card in a column by hand.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "title": {
+     "type": "string"
+    },
+    "metaDescription": {
+     "type": "string"
+    },
+    "contentMarkdown": {
+     "description": "New body in Markdown.",
+     "type": "string"
+    },
+    "contentHtml": {
+     "description": "New body in HTML.",
+     "type": "string"
+    },
+    "label": {
+     "description": "Short label for this revision, e.g. \"Правки по тону\".",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: save document",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "set_content_hub_document_status",
+  "title": "Content Hub: set status",
+  "description": "Move a document to any board column, in either direction, exactly as dragging a card on the dashboard board: in_progress (the team is writing), editing (client is reviewing), revising (the team is applying client comments), approved (ready, waiting to be published), published. Open validation issues do not block the move.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "in_progress",
+      "editing",
+      "revising",
+      "approved",
+      "published"
+     ],
+     "description": "Target board column."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId",
+    "status"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: set status",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "set_content_hub_published_url",
+  "title": "Content Hub: set published URL",
+  "description": "Record where the document was published. The URL starts publication tracking: the document moves to \"published\", and mention_count grows once AI answers start citing that page. Pass null to clear it.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "url": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "Published page URL, or null to clear."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId",
+    "url"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: set published URL",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "get_content_hub_discussion",
+  "title": "Content Hub: get discussion",
+  "description": "Comments and suggested edits on a document: thread, anchors to fragments, who wrote what and what is still unresolved.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: get discussion",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_content_hub_comment",
+  "title": "Content Hub: add comment",
+  "description": "Add a comment to a document, optionally anchored to a quoted fragment. Use it for review notes that a human should act on; to propose a concrete rewrite use add_content_hub_suggestion instead.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "body": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Comment text."
+    },
+    "anchorQuote": {
+     "description": "Exact fragment of the document the comment refers to.",
+     "type": "string"
+    },
+    "parentId": {
+     "description": "Reply to this comment id.",
+     "type": "string"
+    },
+    "authorName": {
+     "description": "Name shown as the author (e.g. the assistant's name) – defaults to the account owner.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId",
+    "body"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: add comment",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "resolve_content_hub_comment",
+  "title": "Content Hub: resolve comment",
+  "description": "Mark a comment thread as resolved.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "commentId": {
+     "type": "string",
+     "description": "Comment id from get_content_hub_discussion."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId",
+    "commentId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: resolve comment",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_content_hub_suggestion",
+  "title": "Content Hub: suggest edit",
+  "description": "Propose a concrete rewrite of a fragment: selectedHtml is the current text, afterHtml is the replacement. The suggestion is not applied until a person accepts it in the dashboard – prefer this over save_content_hub_document when the text is under review.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "selectedHtml": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Current fragment, exactly as it appears in the document."
+    },
+    "afterHtml": {
+     "type": "string",
+     "description": "Proposed replacement for that fragment."
+    },
+    "comment": {
+     "description": "Why the change is proposed.",
+     "type": "string"
+    },
+    "authorName": {
+     "description": "Name shown as the author of the suggestion.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId",
+    "selectedHtml",
+    "afterHtml"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: suggest edit",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_content_hub_revisions",
+  "title": "Content Hub: get revisions",
+  "description": "Version history of a document: who saved what and when, with labels. Use it before overwriting someone else's text.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: get revisions",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "send_content_hub_document_to_publication",
+  "title": "Content Hub: send to publication",
+  "description": "Send an approved document to the publication step – the same action as \"Send to publication\" in the dashboard. From there it goes to the configured channel (WordPress, Tilda, LinkedIn).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "documentId": {
+     "type": "string",
+     "description": "Content Hub document ID."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "documentId"
+   ]
+  },
+  "annotations": {
+   "title": "Content Hub: send to publication",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "generate_content",
+  "title": "Generate content",
+  "description": "Generate content for a project with the built-in generators – the \"Promotion\" section of the dashboard. Required fields depend on type: blog needs projectId + topic; faq needs projectId + topicId + prompts; howto needs projectId + prompt; answer_capsules needs text (a passage to compress into quotable answers). Generation takes minutes and consumes the monthly quota of that generator (see get_content_generation_quota). The result is returned and also stored in history; send a finished piece to the Content Hub with create_content_hub_document_from_generation.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "type": {
+     "type": "string",
+     "enum": [
+      "blog",
+      "faq",
+      "howto",
+      "answer_capsules"
+     ],
+     "description": "Which generator to run."
+    },
+    "projectId": {
+     "description": "Project ID (UUID). Required for blog, faq, howto.",
+     "type": "string"
+    },
+    "topic": {
+     "description": "blog: what the article is about.",
+     "type": "string"
+    },
+    "topicId": {
+     "description": "faq: topic id the questions belong to.",
+     "type": "string"
+    },
+    "prompts": {
+     "description": "faq: prompts (questions) to answer.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "prompt": {
+     "description": "howto: the task the instruction should solve.",
+     "type": "string"
+    },
+    "text": {
+     "description": "answer_capsules: source passage to compress.",
+     "type": "string"
+    },
+    "toneOfVoice": {
+     "description": "blog: tone of voice (default professional).",
+     "type": "string",
+     "enum": [
+      "professional",
+      "friendly",
+      "formal",
+      "casual",
+      "creative",
+      "expert"
+     ]
+    },
+    "targetLength": {
+     "description": "blog: target length in characters (max 15000).",
+     "type": "integer",
+     "minimum": 500,
+     "maximum": 15000
+    },
+    "keywords": {
+     "description": "blog/howto: keywords to cover.",
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "stepsCount": {
+     "description": "howto: number of steps.",
+     "type": "integer",
+     "minimum": 2,
+     "maximum": 30
+    },
+    "domain": {
+     "description": "Override the project domain.",
+     "type": "string"
+    },
+    "brandName": {
+     "description": "Override the project brand name.",
+     "type": "string"
+    },
+    "language": {
+     "description": "Output language; \"auto\" (default) follows the project.",
+     "type": "string",
+     "enum": [
+      "ru",
+      "en",
+      "es",
+      "auto"
+     ]
+    },
+    "regenerationComment": {
+     "description": "What to change compared to the previous run (regeneration).",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "type"
+   ]
+  },
+  "annotations": {
+   "title": "Generate content",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_content_generations",
+  "title": "List content generations",
+  "description": "History of a generator: past runs with topics, status and ids. Use the id with get_blog_generation (full article) or create_content_hub_document_from_generation.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "type": {
+     "type": "string",
+     "enum": [
+      "blog",
+      "faq",
+      "howto",
+      "answer_capsules"
+     ],
+     "description": "Which generator."
+    },
+    "projectId": {
+     "description": "Limit to one project (UUID).",
+     "type": "string"
+    },
+    "limit": {
+     "description": "Max entries.",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "type"
+   ]
+  },
+  "annotations": {
+   "title": "List content generations",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_content_generation_quota",
+  "title": "Get generation quota",
+  "description": "Remaining monthly quota of a generator (blog, faq, howto have their own). Check it before a batch of runs – the same limit applies in the dashboard.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "type": {
+     "type": "string",
+     "enum": [
+      "blog",
+      "faq",
+      "howto"
+     ],
+     "description": "Which generator."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "type"
+   ]
+  },
+  "annotations": {
+   "title": "Get generation quota",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_blog_generation",
+  "title": "Get blog generation",
+  "description": "Get a finished blog article by generation id: full text, headings, meta description and images.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "generationId": {
+     "type": "string",
+     "description": "Generation id from list_content_generations."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "generationId"
+   ]
+  },
+  "annotations": {
+   "title": "Get blog generation",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "generate_llm_txt",
+  "title": "Generate llm.txt",
+  "description": "Generate an llm.txt for a site – the map of meanings AI crawlers read to understand what the site is about. Crawls the site, so it takes minutes; the result is stored and can be re-read with get_llm_txt.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "url": {
+     "type": "string",
+     "format": "uri",
+     "description": "Site URL, e.g. \"https://example.com\"."
+    },
+    "projectId": {
+     "description": "Attach the result to this project (UUID).",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "url"
+   ]
+  },
+  "annotations": {
+   "title": "Generate llm.txt",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "get_llm_txt",
+  "title": "Get llm.txt",
+  "description": "Get a previously generated llm.txt by id.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "llm.txt generation id."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Get llm.txt",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "run_schema_audit",
+  "title": "Run schema audit",
+  "description": "Audit the structured data (JSON-LD schema.org) of a site: what markup exists per page, what is missing, page-level scores and concrete suggestions. Crawls several pages, so it takes minutes.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "url": {
+     "type": "string",
+     "format": "uri",
+     "description": "Site or page URL to audit."
+    },
+    "projectId": {
+     "description": "Attach the audit to this project (UUID).",
+     "type": "string"
+    },
+    "maxPages": {
+     "description": "How many pages to analyze (default set by the service).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 50
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "url"
+   ]
+  },
+  "annotations": {
+   "title": "Run schema audit",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "get_schema_audit",
+  "title": "Get schema audit",
+  "description": "Get a finished structured-data audit by id.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Schema audit id."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Get schema audit",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "check_query_fan_out",
+  "title": "Check query fan-out",
+  "description": "Show how a search model expands one prompt into sub-queries (query fan-out) and which sources it pulls for them. Use it to see what a page must answer to be cited for that prompt. Takes a few minutes.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "prompt": {
+     "type": "string",
+     "minLength": 1,
+     "description": "The prompt to expand."
+    },
+    "projectId": {
+     "description": "Project (UUID) for context and history.",
+     "type": "string"
+    },
+    "domain": {
+     "description": "Override the project domain.",
+     "type": "string"
+    },
+    "brandName": {
+     "description": "Override the project brand name.",
+     "type": "string"
+    },
+    "language": {
+     "description": "Language of the prompt.",
+     "type": "string"
+    },
+    "provider": {
+     "description": "Which engine to model (default chatgpt).",
+     "type": "string",
+     "enum": [
+      "chatgpt",
+      "yandex_aeo"
+     ]
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "prompt"
+   ]
+  },
+  "annotations": {
+   "title": "Check query fan-out",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "get_publication_channel_settings",
+  "title": "Publication: get channel settings",
+  "description": "Publication channel settings of a project: where and under which account the content is published. Secrets (application password, API key, vc.ru password) are never returned – only whether the channel is configured.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "channel": {
+     "type": "string",
+     "enum": [
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel configured for the project. lovable = site on Lovable (WordPress REST + application password); vcru = blog on vc.ru; sostav = blog on Sostav.ru (login + password)."
+    },
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication: get channel settings",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "save_publication_channel_settings",
+  "title": "Publication: save channel settings",
+  "description": "Configure a publication channel. wordpress/lovable: siteUrl + username + applicationPassword (application password, not the account password), optional default category. tilda RSS: transportMode rss + feed title, description, siteUrl, authorName. tilda MCP/API: transportMode api + mcpKey + tildaProjectId + feedUid (+ optional mcpEndpoint, defaultStatus). linkedin: apiKey + platformId. vcru: email + password of the client's vc.ru account. sostav: username + password (+ optional blogId) of the client's Sostav.ru account. Credentials are checked by signing in; passwords are stored encrypted. Pass only the fields you want to change.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "channel": {
+     "type": "string",
+     "enum": [
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel configured for the project. lovable = site on Lovable (WordPress REST + application password); vcru = blog on vc.ru; sostav = blog on Sostav.ru (login + password)."
+    },
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "siteUrl": {
+     "description": "wordpress/lovable/tilda: site URL.",
+     "type": "string"
+    },
+    "username": {
+     "description": "wordpress/lovable: user login.",
+     "type": "string"
+    },
+    "applicationPassword": {
+     "description": "wordpress/lovable: application password generated in the site admin profile.",
+     "type": "string"
+    },
+    "defaultCategoryId": {
+     "description": "wordpress/lovable: default category id.",
+     "type": "integer",
+     "minimum": -9007199254740991,
+     "maximum": 9007199254740991
+    },
+    "defaultCategoryName": {
+     "description": "wordpress/lovable: default category name.",
+     "type": "string"
+    },
+    "transportMode": {
+     "description": "tilda: rss (feed URL) or api (MCP key into Feeds).",
+     "type": "string",
+     "enum": [
+      "rss",
+      "api"
+     ]
+    },
+    "title": {
+     "description": "tilda RSS: feed title.",
+     "type": "string"
+    },
+    "description": {
+     "description": "tilda RSS: feed description.",
+     "type": "string"
+    },
+    "authorName": {
+     "description": "tilda RSS: author shown in the feed.",
+     "type": "string"
+    },
+    "mcpKey": {
+     "description": "tilda MCP: API key from Tilda profile (Feeds MCP).",
+     "type": "string"
+    },
+    "mcpEndpoint": {
+     "description": "tilda MCP: override endpoint (default https://tilda.cc/api/mcp/).",
+     "type": "string"
+    },
+    "tildaProjectId": {
+     "description": "tilda MCP: numeric Tilda project id.",
+     "type": "string"
+    },
+    "feedUid": {
+     "description": "tilda MCP: selected feed uid from list feeds.",
+     "type": "string"
+    },
+    "feedTitle": {
+     "description": "tilda MCP: human-readable feed name (optional).",
+     "type": "string"
+    },
+    "defaultStatus": {
+     "description": "tilda MCP: default post status when publishing.",
+     "type": "string",
+     "enum": [
+      "publish",
+      "draft"
+     ]
+    },
+    "apiKey": {
+     "description": "linkedin: API key of the publishing integration.",
+     "type": "string"
+    },
+    "platformId": {
+     "description": "linkedin: target account/page id.",
+     "type": "string"
+    },
+    "includeReadMoreLink": {
+     "description": "linkedin: append a \"read more\" link to the post.",
+     "type": "boolean"
+    },
+    "email": {
+     "description": "vcru: email of the vc.ru account.",
+     "type": "string"
+    },
+    "password": {
+     "description": "vcru/sostav: account password.",
+     "type": "string"
+    },
+    "blogId": {
+     "description": "sostav: numeric blog id when the account has several blogs.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication: save channel settings",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "verify_publication_channel",
+  "title": "Publication: verify channel",
+  "description": "Check channel credentials before publishing. WordPress and LinkedIn – REST verify. vc.ru and Sostav.ru – sign in with saved credentials. Tilda MCP (transportMode api) – MCP key verify; RSS needs no check.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "channel": {
+     "type": "string",
+     "enum": [
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel configured for the project. lovable = site on Lovable (WordPress REST + application password); vcru = blog on vc.ru; sostav = blog on Sostav.ru (login + password)."
+    },
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "transportMode": {
+     "description": "tilda only: api runs MCP verify; rss skips check.",
+     "type": "string",
+     "enum": [
+      "rss",
+      "api"
+     ]
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication: verify channel",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "publish_generation_to_channel",
+  "title": "Publication: publish generation",
+  "description": "Publish a finished generation to a channel. generationId comes from list_content_generations. This publishes for real – confirm with the user first. After publishing, record the URL on the Content Hub document with set_content_hub_published_url so citation tracking starts. If the article is advertising under Russian law and ad marking is not ready, the call fails with AD_MARKING_BLOCKED (reason: not_configured | awaiting_erid | pending | failed) – see check_ad_marking and get_ad_marking_settings.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "channel": {
+     "type": "string",
+     "enum": [
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel configured for the project. lovable = site on Lovable (WordPress REST + application password); vcru = blog on vc.ru; sostav = blog on Sostav.ru (login + password)."
+    },
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "generationId": {
+     "type": "string",
+     "description": "Generation id to publish."
+    },
+    "categoryId": {
+     "description": "wordpress/lovable: category id.",
+     "type": "integer",
+     "minimum": -9007199254740991,
+     "maximum": 9007199254740991
+    },
+    "categoryName": {
+     "description": "wordpress/lovable: category name.",
+     "type": "string"
+    },
+    "coverImageUrl": {
+     "description": "wordpress/lovable/tilda/vcru/sostav: cover image URL.",
+     "type": "string"
+    },
+    "status": {
+     "description": "wordpress/lovable/tilda MCP / vcru / sostav: publish or keep as draft.",
+     "type": "string",
+     "enum": [
+      "publish",
+      "draft"
+     ]
+    },
+    "transportMode": {
+     "description": "tilda: force rss or api; default from project settings.",
+     "type": "string",
+     "enum": [
+      "rss",
+      "api"
+     ]
+    },
+    "includeReadMoreLink": {
+     "description": "linkedin: append a \"read more\" link.",
+     "type": "boolean"
+    },
+    "readMoreUrl": {
+     "description": "linkedin: URL for that link.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "projectId",
+    "generationId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication: publish generation",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "publish_custom_to_channel",
+  "title": "Publication: publish custom text",
+  "description": "Publish arbitrary text (not produced by the built-in generators) to a channel – the \"custom publication\" flow of the dashboard. This publishes for real – confirm with the user first. If the article is advertising under Russian law and ad marking is not ready, the call fails with AD_MARKING_BLOCKED (reason: not_configured | awaiting_erid | pending | failed) – see check_ad_marking and get_ad_marking_settings.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "channel": {
+     "type": "string",
+     "enum": [
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel configured for the project. lovable = site on Lovable (WordPress REST + application password); vcru = blog on vc.ru; sostav = blog on Sostav.ru (login + password)."
+    },
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "title": {
+     "type": "string",
+     "description": "Publication title."
+    },
+    "contentHtml": {
+     "type": "string",
+     "description": "Body in HTML."
+    },
+    "metaDescription": {
+     "description": "Meta description.",
+     "type": "string"
+    },
+    "customPublicationId": {
+     "description": "Id of an existing custom publication to update instead of creating a new one.",
+     "type": "string"
+    },
+    "categoryId": {
+     "description": "wordpress/lovable: category id.",
+     "type": "integer",
+     "minimum": -9007199254740991,
+     "maximum": 9007199254740991
+    },
+    "categoryName": {
+     "description": "wordpress/lovable: category name.",
+     "type": "string"
+    },
+    "coverImageUrl": {
+     "description": "wordpress/lovable/tilda/vcru/sostav: cover image URL.",
+     "type": "string"
+    },
+    "status": {
+     "description": "wordpress/lovable/tilda MCP / vcru / sostav: publish or keep as draft.",
+     "type": "string",
+     "enum": [
+      "publish",
+      "draft"
+     ]
+    },
+    "transportMode": {
+     "description": "tilda: force rss or api; default from project settings.",
+     "type": "string",
+     "enum": [
+      "rss",
+      "api"
+     ]
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "projectId",
+    "title",
+    "contentHtml"
+   ]
+  },
+  "annotations": {
+   "title": "Publication: publish custom text",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "list_channel_publications",
+  "title": "Publication: list channel history",
+  "description": "History of what was published to a channel for this project: titles, URLs, dates and status.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "channel": {
+     "type": "string",
+     "enum": [
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel configured for the project. lovable = site on Lovable (WordPress REST + application password); vcru = blog on vc.ru; sostav = blog on Sostav.ru (login + password)."
+    },
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "channel",
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Publication: list channel history",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "check_ad_marking",
+  "title": "Ad marking: check text",
+  "description": "AI arbiter: is this text advertising under Russian law (38-FZ \"On Advertising\") on the given channel, and why. Does not publish. Use before publishing to tell the user whether the article needs ad marking (label \"Реклама\", advertiser, erid).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "target": {
+     "type": "string",
+     "enum": [
+      "tupik",
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel: tupik (third-party platform to-pick.ru), vcru (third-party platform vc.ru), wordpress/lovable/tilda (client site), linkedin."
+    },
+    "title": {
+     "type": "string",
+     "description": "Article title."
+    },
+    "contentHtml": {
+     "type": "string",
+     "description": "Article body (HTML or plain text)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "target",
+    "title",
+    "contentHtml"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: check text",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_ad_marking_settings",
+  "title": "Ad marking: get settings",
+  "description": "Ad marking settings of a project: mode (off | manual erid | Yandex ORD API), advertiser details, KKTU codes and per-channel policy (auto = AI arbiter decides, ad, not_ad). The ORD token is never returned – only whether it is set.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: get settings",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "save_ad_marking_settings",
+  "title": "Ad marking: save settings",
+  "description": "Configure ad marking. mode: off | manual (the user pastes erid from their ORD cabinet for each text) | yandex_ord (we register creatives in Yandex ORD via API with the user's ORD token and get erid automatically). Required for manual/yandex_ord: advertiserName and advertiserInn (for ul/ip/fl); for yandex_ord also ordToken and kktuCodes (format 30.10.1). Pass only fields you change.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "mode": {
+     "type": "string",
+     "enum": [
+      "off",
+      "manual",
+      "yandex_ord"
+     ]
+    },
+    "ordToken": {
+     "description": "yandex_ord: API token of the Yandex ORD cabinet.",
+     "type": "string"
+    },
+    "ordSandbox": {
+     "description": "yandex_ord: use the ORD test environment.",
+     "type": "boolean"
+    },
+    "advertiserType": {
+     "description": "ul – company, ip – sole proprietor, fl – individual, ful/ffl – foreign.",
+     "type": "string",
+     "enum": [
+      "ul",
+      "ip",
+      "fl",
+      "ful",
+      "ffl"
+     ]
+    },
+    "advertiserInn": {
+     "type": "string"
+    },
+    "advertiserName": {
+     "type": "string"
+    },
+    "advertiserInfoUrl": {
+     "description": "Page with advertiser details (alternative to the name in the label).",
+     "type": "string"
+    },
+    "advertiserDomain": {
+     "description": "Advertiser site domain: erid is appended to links to it.",
+     "type": "string"
+    },
+    "kktuCodes": {
+     "description": "KKTU catalog codes of the advertised goods/services.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "creativeDescription": {
+     "description": "General description of the advertised object for ORD.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: save settings",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "set_channel_ad_policy",
+  "title": "Ad marking: channel policy",
+  "description": "Per-channel ad policy: auto (AI arbiter decides per article), ad (always advertising), not_ad (never – the user takes responsibility). platformUrl overrides the place registered in ORD (e.g. the author profile on to-pick.ru).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "target": {
+     "type": "string",
+     "enum": [
+      "tupik",
+      "wordpress",
+      "lovable",
+      "tilda",
+      "linkedin",
+      "vcru",
+      "sostav"
+     ],
+     "description": "Publication channel: tupik (third-party platform to-pick.ru), vcru (third-party platform vc.ru), wordpress/lovable/tilda (client site), linkedin."
+    },
+    "policy": {
+     "type": "string",
+     "enum": [
+      "auto",
+      "ad",
+      "not_ad"
+     ]
+    },
+    "platformUrl": {
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "target",
+    "policy"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: channel policy",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_publication_ad_checks",
+  "title": "Ad marking: published articles check",
+  "description": "Published articles of the project (from publication tracking) with the AI arbiter verdict under Russian ad law 38-FZ: state = needs_erid (advertising without erid – a violation to fix), marked (erid present), not_ad, queued, failed (page could not be read – decide manually), not_checked. Every new tracked URL is checked automatically. Filter by publicationId or state to keep the answer small; summary always counts all links.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "publicationId": {
+     "description": "Only this tracked publication (id from get_publications_tracking).",
+     "type": "string"
+    },
+    "state": {
+     "description": "Only links in this state, e.g. needs_erid.",
+     "type": "string",
+     "enum": [
+      "needs_erid",
+      "marked",
+      "not_ad",
+      "queued",
+      "failed",
+      "not_checked"
+     ]
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: published articles check",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "recheck_publication_ad",
+  "title": "Ad marking: recheck publication",
+  "description": "Queue a tracked publication for (re)checking by the AI arbiter: loads the page, decides whether it is advertising and looks for an erid on the page. Result appears within ~10 minutes in list_publication_ad_checks.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "publicationId": {
+     "type": "string",
+     "description": "Tracked publication id (from list_publication_ad_checks or list_publications)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "publicationId"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: recheck publication",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "set_publication_erid",
+  "title": "Ad marking: set publication erid",
+  "description": "Attach the erid the client obtained in their ORD cabinet to a published article from publication tracking. Creates or updates the ad creative for this URL; monthly impressions are then counted from the page view counter.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "publicationId": {
+     "type": "string"
+    },
+    "erid": {
+     "type": "string"
+    },
+    "firstShownAt": {
+     "description": "Publication date YYYY-MM-DD; defaults to the date the link was added.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "publicationId",
+    "erid"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: set publication erid",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "set_publication_ad_verdict",
+  "title": "Ad marking: set publication verdict",
+  "description": "Client decision over the AI arbiter for a published article: ad or not_ad (the client takes responsibility); null removes it.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "publicationId": {
+     "type": "string"
+    },
+    "verdict": {
+     "anyOf": [
+      {
+       "type": "string",
+       "enum": [
+        "ad",
+        "not_ad"
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "publicationId",
+    "verdict"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: set publication verdict",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_ad_creatives",
+  "title": "Ad marking: list creatives",
+  "description": "Registered ad creatives of a project: text, channel, erid, status (awaiting_erid, pending, registered, failed, superseded), publication URL and monthly impressions.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: list creatives",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_ad_marking_debts",
+  "title": "Ad marking: impressions debts",
+  "description": "Creatives shown last month without impressions data. By law impressions must reach ORD within 30 days after the month ends.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: impressions debts",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "set_ad_creative_erid",
+  "title": "Ad marking: set erid",
+  "description": "Manual mode: attach the erid the user obtained in their ORD cabinet for this exact text. After that, retry the publication.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "creativeId": {
+     "type": "string"
+    },
+    "erid": {
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "creativeId",
+    "erid"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: set erid",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_external_ad_creative",
+  "title": "Ad marking: add external article",
+  "description": "Register an ad article the client published outside Semantica AI (e.g. a sostav.ru blog) with an erid they obtained themselves. Monthly impressions are then counted from the page view counter (paying clients only); the client enters them in their ORD cabinet. Without erid the creative waits for the client to enter it (set_ad_creative_erid); we never take it from the page.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "url": {
+     "type": "string",
+     "format": "uri",
+     "description": "Article URL"
+    },
+    "title": {
+     "type": "string"
+    },
+    "erid": {
+     "description": "erid the client obtained in their ORD cabinet; without it the creative waits for it",
+     "type": "string"
+    },
+    "firstShownAt": {
+     "type": "string",
+     "description": "Publication date YYYY-MM-DD"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "url",
+    "firstShownAt"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: add external article",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "submit_ad_impressions",
+  "title": "Ad marking: submit impressions",
+  "description": "Monthly impressions of a published creative. Usually filled automatically from the page view counter (source auto_views); manual input overrides it. In yandex_ord mode we send them to ORD; in manual mode they are only recorded here (the user reports them in their ORD cabinet).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "creativeId": {
+     "type": "string"
+    },
+    "month": {
+     "type": "string",
+     "description": "YYYY-MM"
+    },
+    "impressions": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 9007199254740991
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "creativeId",
+    "month",
+    "impressions"
+   ]
+  },
+  "annotations": {
+   "title": "Ad marking: submit impressions",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "get_project_metrics_report",
+  "title": "Get project metrics report",
+  "description": "Authoritative Semantica AI project report matching the dashboard: overall and competitor visibility, mention rate by topic, top cited domains overall and by AI provider, and merged top brands. Use this tool for comprehensive client reports instead of recounting raw get_scan citations/results. Domain count = unique domain per AI response (not raw URLs); topic % = mention rate within the topic (not share of all project mentions); linked domains and brand variants are merged for brand/competitor metrics.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "limit": {
+     "default": 15,
+     "description": "Max top domains/brands per section (default 15, max 50).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 50
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get project metrics report",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_scan_results_bi",
+  "title": "Get scan results (BI)",
+  "description": "Get detailed per-prompt scan results for BI analysis – each row contains a prompt, provider, mention flag, sentiment score, and no_company_mention flag (true = AI response has no company/brand names; false = companies mentioned; null = not yet analyzed). Use onlyNoCompany=true to filter for purely informational responses without brand mentions.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "startDate": {
+     "description": "Filter from date. ISO 8601 date string (e.g. \"2024-01-01\").",
+     "type": "string"
+    },
+    "endDate": {
+     "description": "Filter to date. ISO 8601 date string (e.g. \"2024-01-01\").",
+     "type": "string"
+    },
+    "limit": {
+     "default": 1000,
+     "description": "Max rows to return (default 1000).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 10000
+    },
+    "onlyNoCompany": {
+     "description": "If true, return only responses where no companies or brand names are mentioned (no_company_mention = true).",
+     "type": "boolean"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get scan results (BI)",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_projects_summary",
+  "title": "Get projects summary",
+  "description": "Get a high-level summary for all projects: total scans, prompts, last scan date, domain. Use domain to find a project by its domain (partial match, e.g. \"os-mena.com\").",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    },
+    "domain": {
+     "description": "Filter projects by domain (partial match). E.g. \"os-mena.com\" or \"mena\".",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Get projects summary",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_visibility_change_drivers",
+  "title": "Get visibility change drivers",
+  "description": "Why visibility grew or dropped between the last two scans of a project. Same logic as the in-app Insights block \"What drove the change in visibility\": top prompts, topics and own-domain pages by mention delta, plus mentionRate / totalMentions delta. Returns { available: false, reason } when there is no baseline (one scan) or no aggregate change. Mentions are counted as in summary.totalMentions (hasMention || hasSiteMention || hasZeroClickMention). Pages are limited to project domain + additionalDomains.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get visibility change drivers",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_zero_click_positions",
+  "title": "Get zero-click positions",
+  "description": "Zero-click positions report: estimated rank of your brand (and tracked competitors) in ordered lists inside AI answers. Same prompts/providers as the dashboard Visibility report. Summary uses the latest full scan; byProvider gives the average position of your brand per AI provider ({ \"<provider>\": { averagePosition, orderedCount } }, same answers as averageOurPosition – the «Avg. zero-click position» column of the dashboard «Mentions by AI providers» table); chart uses recent dashboard columns. Optional topicId narrows the report to a single topic. By default the API returns the cached LLM result computed right after a scan; pass forceRefresh=true to re-run the LLM (heavy, 1–3 minutes).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID (UUID)."
+    },
+    "maxResponses": {
+     "description": "Max zero-click answers to analyze with the model (default 100).",
+     "type": "integer",
+     "minimum": 10,
+     "maximum": 180
+    },
+    "chartFullScans": {
+     "description": "Number of recent date columns on the chart (default 8).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 15
+    },
+    "forceRefresh": {
+     "description": "Re-run the LLM analysis instead of returning the cached result. Heavy: budget 1–3 min and bump client timeout accordingly. Default false (return cached snapshot computed right after the last scan).",
+     "type": "boolean"
+    },
+    "topicId": {
+     "description": "Topic UUID: restrict the report to prompts attached to this topic (mirrors the per-topic view in the app).",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get zero-click positions",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_agency_clients",
+  "title": "List agency clients",
+  "description": "List agency clients. Agency API key: lists your clients. Semantica staff API key (admin, team-lead, sales-manager, geo-specialist): pass agencyUserId (the agency account uuid); optional filter via resolve by email is a separate tool.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "agencyUserId": {
+     "description": "Required for Semantica AI staff keys: UUID of the agency account whose clients to list.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "List agency clients",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "resolve_agency_client_id_by_email",
+  "title": "Resolve client id by email",
+  "description": "Find user id by email: agency keys resolve among managed clients; Semantica AI staff keys resolve any registered user. Use the id as clientId or pass email directly as clientId / X-Client-Id.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "email": {
+     "type": "string",
+     "description": "Client email address as registered in Semantica AI."
+    }
+   },
+   "required": [
+    "email"
+   ]
+  },
+  "annotations": {
+   "title": "Resolve client id by email",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_client_projects",
+  "title": "Get client projects",
+  "description": "Get all projects belonging to a specific agency client. clientId accepts: UUID, email, domain (e.g. \"spiderworks.ae\"), or client name (e.g. \"John Smith\").",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "type": "string",
+     "description": "Client identifier: UUID, email, domain (e.g. \"spiderworks.ae\"), or name (e.g. \"John Smith\")."
+    }
+   },
+   "required": [
+    "clientId"
+   ]
+  },
+  "annotations": {
+   "title": "Get client projects",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_client_scans",
+  "title": "Get client scans",
+  "description": "Get scans for a specific agency client. clientId accepts: UUID, email, domain, or name.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "type": "string",
+     "description": "Client identifier: UUID, email, domain (e.g. \"spiderworks.ae\"), or name (e.g. \"John Smith\")."
+    },
+    "limit": {
+     "default": 20,
+     "description": "Number of scans to return (default 20).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "offset": {
+     "default": 0,
+     "description": "Pagination offset (default 0).",
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 9007199254740991
+    }
+   },
+   "required": [
+    "clientId"
+   ]
+  },
+  "annotations": {
+   "title": "Get client scans",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_mentioned_pages",
+  "title": "Get mentioned pages",
+  "description": "Get a list of pages/URLs cited in AI responses – for your project domain by default, or for a tracked competitor (competitorId) / arbitrary domain (domain). Optional topicId narrows the report to a single topic (same logic as the in-app topic-scoped competitor view). Results are sorted by citation frequency (highest first).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "competitorId": {
+     "description": "Tracked competitor ID (from Semantica AI project). When set, lists cited pages on that competitor's domain(s), not your site.",
+     "type": "string"
+    },
+    "domain": {
+     "description": "Filter by a specific domain (e.g. competitor.com). Use when the site is not in tracked competitors. Omit both competitorId and domain for your project's own domain(s).",
+     "type": "string"
+    },
+    "topicId": {
+     "description": "Topic UUID (from get_project / topics): restrict the report to prompts attached to this topic. Mirrors the per-topic competitor visibility view in the app.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get mentioned pages",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_mentioned_pages_cited_sites",
+  "title": "Get cited sites",
+  "description": "Catalog of cited sites for the project (second view of the \"Mentioned pages\" report in the app). Aggregates citation counts and pages per domain, optionally scoped to a tracked competitor / arbitrary domain / topic. Returns { items: [{ domain, count, urls?, promptProviders?, ourPages? }], isCompetitorView? }. Default limit is 100 top domains – increase for larger projects.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "competitorId": {
+     "description": "Tracked competitor ID – restrict the catalog to that competitor's context.",
+     "type": "string"
+    },
+    "domain": {
+     "description": "Arbitrary competitor domain (alternative to competitorId).",
+     "type": "string"
+    },
+    "topicId": {
+     "description": "Topic UUID: restrict the report to prompts attached to this topic.",
+     "type": "string"
+    },
+    "limit": {
+     "default": 100,
+     "description": "Max domains to return (default 100, max 1000). Increase for large projects.",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 1000
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get cited sites",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_mentioned_pages_occurrences",
+  "title": "Get URL occurrences",
+  "description": "Get detailed occurrences of a specific URL being mentioned in AI responses (e.g. \"https://competitor.com/page\"). url is required – use get_mentioned_pages to discover URLs first, then drill into one. Optional topicId narrows the lookup to a single topic.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "url": {
+     "type": "string",
+     "description": "URL to look up (required). Get URLs from get_mentioned_pages first."
+    },
+    "domain": {
+     "description": "Filter by domain (e.g. \"competitor.com\").",
+     "type": "string"
+    },
+    "competitorId": {
+     "description": "Filter by tracked competitor ID.",
+     "type": "string"
+    },
+    "topicId": {
+     "description": "Topic UUID: restrict the lookup to prompts attached to this topic.",
+     "type": "string"
+    },
+    "limit": {
+     "default": 50,
+     "description": "Max results (default 50).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 500
+    },
+    "scanLimit": {
+     "description": "Limit on number of scans to look back through.",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "url"
+   ]
+  },
+  "annotations": {
+   "title": "Get URL occurrences",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "analyze_competitor_sentiment",
+  "title": "Analyze competitor sentiment",
+  "description": "Analyze the sentiment of AI responses regarding specific competitors across given scans. Returns sentiment scores per competitor.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "scanIds": {
+     "minItems": 1,
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "List of scan IDs to analyze."
+    },
+    "competitors": {
+     "minItems": 1,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "domain": {
+        "description": "Competitor domain.",
+        "type": "string"
+       },
+       "brandName": {
+        "description": "Competitor brand name.",
+        "type": "string"
+       },
+       "brandVariants": {
+        "description": "Alternative spellings / brand name variants.",
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "additionalDomains": {
+        "description": "Additional domains belonging to this competitor.",
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "description": "List of competitors to analyze. Each needs at least domain or brandName."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId",
+    "scanIds",
+    "competitors"
+   ]
+  },
+  "annotations": {
+   "title": "Analyze competitor sentiment",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_wizard_overview",
+  "title": "Onboarding: overview",
+  "description": "Semantica AI – how to add a site and run the first scan right in this chat: the onboarding steps as in the web app and which tool to call for each. Read it when the user has no project yet or asks what this server can do. No parameters.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: overview",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_request_email_code",
+  "title": "Onboarding: request email code",
+  "description": "Dialog: ask user for email in chat, then call this. Semantica AI – registration step 1: send a 6-digit code to the email. Only without an Authorization header.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "email": {
+     "type": "string",
+     "format": "email",
+     "pattern": "^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$",
+     "description": "Email for the Semantica AI account."
+    },
+    "language": {
+     "description": "Language of the email with the code. Defaults to the language of the MCP connection.",
+     "type": "string",
+     "enum": [
+      "ru",
+      "en",
+      "es",
+      "ar",
+      "hi"
+     ]
+    }
+   },
+   "required": [
+    "email"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: request email code",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "onboarding_verify_email_code",
+  "title": "Onboarding: verify email code",
+  "description": "Dialog: optional after user tells you the 6-digit code. Semantica AI – verify the emailed code before asking for a password.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "email": {
+     "type": "string",
+     "format": "email",
+     "pattern": "^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$"
+    },
+    "code": {
+     "type": "string",
+     "minLength": 6,
+     "maxLength": 6,
+     "description": "The 6-digit code from the email."
+    }
+   },
+   "required": [
+    "email",
+    "code"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: verify email code",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_register",
+  "title": "Onboarding: register",
+  "description": "Dialog: after code + password from user in chat, call this. Semantica AI – registration step 2. The response carries accessToken – the user adds it as Bearer in their MCP settings. Immediately show the returned trial offer, Enterprise and Go options, payment methods and billing link to the user.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "email": {
+     "type": "string",
+     "format": "email",
+     "pattern": "^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$"
+    },
+    "password": {
+     "type": "string",
+     "minLength": 8,
+     "description": "Password, at least 8 characters."
+    },
+    "emailVerificationCode": {
+     "type": "string",
+     "minLength": 6,
+     "maxLength": 6,
+     "description": "The code from the email."
+    },
+    "firstName": {
+     "type": "string"
+    },
+    "lastName": {
+     "type": "string"
+    },
+    "language": {
+     "description": "Account interface language. Defaults to the language of the MCP connection.",
+     "type": "string",
+     "enum": [
+      "ru",
+      "en",
+      "es",
+      "ar",
+      "hi"
+     ]
+    },
+    "referralCode": {
+     "type": "string"
+    },
+    "promoCode": {
+     "type": "string"
+    },
+    "utmSource": {
+     "type": "string"
+    },
+    "utmMedium": {
+     "type": "string"
+    },
+    "utmCampaign": {
+     "type": "string"
+    },
+    "utmContent": {
+     "type": "string"
+    },
+    "utmTerm": {
+     "type": "string"
+    },
+    "registrationReferrer": {
+     "description": "Внешний Referer (URL страницы, с которой пришёл пользователь), если известен из чата.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "email",
+    "password",
+    "emailVerificationCode"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: register",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_list_providers",
+  "title": "Onboarding: list AI providers",
+  "description": "Semantica AI – choose AI models step: list all 11 providers and their enabled state. Ask the user to choose enabled IDs, then pass them to onboarding_start_scan.selectedProviders.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: list AI providers",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_validate_site",
+  "title": "Onboarding: validate site",
+  "description": "Semantica AI – setup step: domain validation (casino/scam and the like), same as the «Next» button in the UI.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "domain": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Domain without a scheme, e.g. example.com"
+    }
+   },
+   "required": [
+    "domain"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: validate site",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "onboarding_save_geo_analytics",
+  "title": "Onboarding: save geo analytics",
+  "description": "Semantica AI – setup step: save the name of the GEO-analytics service (optional, as in the UI).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "geoAnalyticsService": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "geoAnalyticsService"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: save geo analytics",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_get_wizard_context",
+  "title": "Onboarding: get wizard context",
+  "description": "Semantica AI – the checks the UI runs at the start of setup: whether a project exists, subscription, account profile (exists, subscription-info, account-profile).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: get wizard context",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_detect_languages",
+  "title": "Onboarding: detect languages",
+  "description": "Semantica AI – «Prompt language» step: detects site languages by domain and returns promptLanguageOptions – prompt language candidates from the market (sales country), the site and the account language, recommended first. More than one option: ask the user which one to use, then pass only that code as siteLanguages to the topics and prompts steps.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "domain": {
+     "type": "string",
+     "minLength": 1
+    },
+    "country": {
+     "description": "Sales country (ISO 3166-1 alpha-2 or \"worldwide\"): gives the market language.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "domain"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: detect languages",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "onboarding_generate_topics",
+  "title": "Onboarding: generate topics",
+  "description": "Semantica AI – «Topics» step: topic generation (as in the UI). Several languages = several requests with merged ids.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "domain": {
+     "type": "string",
+     "minLength": 1
+    },
+    "brandName": {
+     "type": "string"
+    },
+    "country": {
+     "type": "string",
+     "minLength": 1
+    },
+    "location": {
+     "type": "string"
+    },
+    "siteLanguages": {
+     "description": "The prompt language chosen on the language step, as a one-element list. Empty = a single pass without siteLanguage.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "domain",
+    "country"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: generate topics",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "onboarding_confirm_topics",
+  "title": "Onboarding: confirm topics",
+  "description": "Semantica AI – confirm topics step: accept the final topic list after generation (2-5 topics for v4). The user may rename, remove or add topics in chat; pass the complete edited list before generating prompts.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "topics": {
+     "minItems": 1,
+     "maxItems": 10,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1
+       },
+       "title": {
+        "type": "string",
+        "minLength": 1
+       },
+       "description": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id",
+       "title"
+      ],
+      "additionalProperties": {}
+     }
+    }
+   },
+   "required": [
+    "topics"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: confirm topics",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_generate_prompts",
+  "title": "Onboarding: generate prompts",
+  "description": "Semantica AI – «Prompts» step: generation per topic (as in the UI). For Go accounts the backend caps prompts to fit the current balance. For several siteLanguages – loop per language.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "topics": {
+     "minItems": 1,
+     "maxItems": 10,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "description": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id",
+       "title"
+      ],
+      "additionalProperties": {}
+     }
+    },
+    "domain": {
+     "type": "string"
+    },
+    "brandName": {
+     "type": "string"
+    },
+    "country": {
+     "type": "string",
+     "minLength": 1
+    },
+    "location": {
+     "type": "string"
+    },
+    "siteLanguages": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "regenerationComment": {
+     "type": "string"
+    },
+    "onlyTopicId": {
+     "description": "Regenerate a single topic only.",
+     "type": "string"
+    },
+    "providers": {
+     "description": "Planned scan providers for Go balance capping (default: chatgpt).",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "topics",
+    "country"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: generate prompts",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_confirm_prompts",
+  "title": "Onboarding: confirm prompts",
+  "description": "Semantica AI – confirm prompts step: accept the final prompts grouped by confirmed topic. For Go accounts verifies the prompt count fits the current balance before scan start.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "topics": {
+     "minItems": 1,
+     "maxItems": 10,
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1
+       },
+       "title": {
+        "type": "string",
+        "minLength": 1
+       },
+       "description": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id",
+       "title"
+      ],
+      "additionalProperties": {}
+     }
+    },
+    "promptsByTopic": {
+     "type": "object",
+     "propertyNames": {
+      "type": "string"
+     },
+     "additionalProperties": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "providers": {
+     "description": "Planned scan providers for Go balance verification (default: chatgpt).",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "topics",
+    "promptsByTopic"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: confirm prompts",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_get_scan_setup_info",
+  "title": "Onboarding: get scan setup info",
+  "description": "Semantica AI – before starting a scan: limits and provider config (same as OnboardingScan).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: get scan setup info",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_get_project_prompts",
+  "title": "Onboarding: review saved prompts",
+  "description": "Semantica AI – after onboarding: list saved prompts grouped with their topics for review. Use the project ID returned by onboarding_start_scan, then offer edits with onboarding_update_project_prompt.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "minLength": 1,
+     "description": "Project ID returned by onboarding_start_scan."
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: review saved prompts",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_update_project_prompt",
+  "title": "Onboarding: edit saved prompt",
+  "description": "Semantica AI – edit a saved onboarding prompt after the first scan. This is the same edit action as the dashboard; changing text resets that prompt scan history, so offer rescan_missing_pairs afterwards.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "topicId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "oldPromptText": {
+     "type": "string",
+     "minLength": 1
+    },
+    "newPromptText": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "topicId",
+    "oldPromptText",
+    "newPromptText"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: edit saved prompt",
+   "readOnlyHint": false,
+   "destructiveHint": true,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_whoami",
+  "title": "Onboarding: whoami",
+  "description": "Semantica AI – profile of the current user.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: whoami",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_set_account_type",
+  "title": "Onboarding: set account type",
+  "description": "Semantica AI – account type business / agency (setup step in the UI).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "userType": {
+     "type": "string",
+     "enum": [
+      "business",
+      "agency"
+     ]
+    }
+   },
+   "required": [
+    "userType"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: set account type",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_start_scan",
+  "title": "Onboarding: start scan",
+  "description": "Semantica AI – «Scan» step: create the project and start the crawl. Either queries, or topics+promptsByTopic (same order as the UI). userType is saved to the profile as in the UI.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "domain": {
+     "type": "string"
+    },
+    "brandName": {
+     "type": "string"
+    },
+    "queries": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "topics": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "description": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id",
+       "title"
+      ]
+     }
+    },
+    "promptsByTopic": {
+     "description": "Key – topic id, value – list of prompts.",
+     "type": "object",
+     "propertyNames": {
+      "type": "string"
+     },
+     "additionalProperties": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "selectedProviders": {
+     "minItems": 1,
+     "type": "array",
+     "items": {
+      "type": "string",
+      "enum": [
+       "chatgpt",
+       "perplexity",
+       "claude",
+       "yandexgpt",
+       "yandexaio",
+       "deepseek",
+       "google_ai_mode",
+       "google_aio",
+       "gemini",
+       "grok",
+       "gigachat"
+      ]
+     },
+     "description": "Providers; alice → yandexgpt."
+    },
+    "country": {
+     "type": "string"
+    },
+    "location": {
+     "type": "string"
+    },
+    "userType": {
+     "type": "string",
+     "enum": [
+      "business",
+      "agency"
+     ]
+    }
+   },
+   "required": [
+    "selectedProviders"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: start scan",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "onboarding_get_scan",
+  "title": "Onboarding: get scan",
+  "description": "Semantica AI – the scan report (/ai-check/:id): status, progress and results. With waitSeconds the tool waits for the scan on the server and streams a terminal-style progress bar meanwhile – use it instead of a polling loop of your own. It returns before the scan is over when the wait runs out (a client that does not read progress notifications would otherwise drop the call): the answer then holds the current panel and asks you to call again – do call again, that repetition is the live view. The answer opens with a monospace panel: show that panel to the user verbatim in a code block (it holds the progress, the brand mentions and the cited sources); the JSON below it is for you.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "reportId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "waitSeconds": {
+     "description": "Wait for the scan to finish, up to this many seconds (max 600). Omit or 0 – return the current state at once. A first scan usually takes a few minutes, so 300–600 is a reasonable ask; the tool may still come back earlier with the current panel, and then you call it again.",
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 600
+    }
+   },
+   "required": [
+    "reportId"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: get scan",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_complete",
+  "title": "Onboarding: complete",
+  "description": "Semantica AI – mark onboarding as completed (a flag in the profile).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: complete",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_start_trial",
+  "title": "Onboarding: start trial",
+  "description": "Semantica AI – same as the «7 days free» button in the UI: complete-onboarding + start-trial.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: start trial",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_choose_plan",
+  "title": "Onboarding: choose plan",
+  "description": "Semantica AI – record the approach the USER chose after registration: \"go\" (self-service, balance top-ups, usage-based) or \"enterprise\" (agency support, trial). Same as the two cards of the onboarding paywall in the UI; the team sees the choice in the CRM. Call only after the user explicitly picked one – never choose on their behalf. Agency clients (accounts managed by an agency) are always Enterprise: \"go\" is refused for them, do not offer self-service. An agency itself may choose either.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "plan": {
+     "type": "string",
+     "enum": [
+      "go",
+      "enterprise"
+     ]
+    }
+   },
+   "required": [
+    "plan"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: choose plan",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "onboarding_topup_checkout_url",
+  "title": "Onboarding: top-up checkout URL",
+  "description": "Semantica AI – Go balance top-up by card via Stripe (USD accounts): returns a Stripe Checkout url to open in a browser. Minimum $10. Accounts outside Russia start with a free starting balance and top up here when it runs out (see ACCOUNTS OUTSIDE RUSSIA). Russian (RUB) accounts top up on the billing page instead.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "amountUsd": {
+     "default": 10,
+     "description": "Top-up amount in USD, at least 10. The Stripe fee is added on top.",
+     "type": "number",
+     "minimum": 10,
+     "maximum": 10000
+    }
+   }
+  },
+  "annotations": {
+   "title": "Onboarding: top-up checkout URL",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "onboarding_subscription_checkout_url",
+  "title": "Onboarding: checkout URL",
+  "description": "Semantica AI – legacy basic/advanced subscription card checkout, NOT Go balance top-ups: complete-onboarding + create-subscription-checkout; returns the url to open in a browser. For Go, use the billing page from the registration response.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "planType": {
+     "type": "string",
+     "enum": [
+      "basic",
+      "advanced"
+     ]
+    }
+   },
+   "required": [
+    "planType"
+   ]
+  },
+  "annotations": {
+   "title": "Onboarding: checkout URL",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "onboarding_get_billing_plans",
+  "title": "Onboarding: get billing plans",
+  "description": "Semantica AI – legacy credit packages (GET /billing/plans), NOT Go or agency Enterprise pricing. Do not present these packages as the two product approaches. The backend does not require a JWT, but we call it with the user session.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Onboarding: get billing plans",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "yandex_wordstat_top",
+  "title": "Wordstat: top queries",
+  "description": "Yandex Wordstat (via Semantica): popular related search phrases and impression counts (~30 days). Pass several seeds at once in `phrases` (up to 20) instead of calling the tool once per phrase. Output per seed: total, top and associations as [phrase, count] pairs.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "phrase": {
+     "description": "One seed phrase. Use `phrases` for several.",
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 400
+    },
+    "phrases": {
+     "description": "Several seed phrases in one call (max 20).",
+     "minItems": 1,
+     "maxItems": 20,
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+     }
+    },
+    "numPhrases": {
+     "description": "Max phrases per seed (default 20).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 2000
+    },
+    "regions": {
+     "description": "Optional filter: region codes (max 100) or device enums, same as Yandex Search API Wordstat.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "devices": {
+     "description": "Optional filter: region codes (max 100) or device enums, same as Yandex Search API Wordstat.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "annotations": {
+   "title": "Wordstat: top queries",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "yandex_wordstat_dynamics",
+  "title": "Wordstat: dynamics",
+  "description": "Yandex Wordstat (via Semantica): time series of query volume for a phrase (daily / weekly / monthly). fromDate must be RFC3339 (e.g. 2024-01-01T00:00:00Z). For PERIOD_WEEKLY, use week boundaries (fromDate Sunday, toDate Saturday) per Yandex Search API docs.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "phrase": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 400,
+     "description": "Exact phrase to measure."
+    },
+    "period": {
+     "type": "string",
+     "enum": [
+      "PERIOD_DAILY",
+      "PERIOD_WEEKLY",
+      "PERIOD_MONTHLY"
+     ],
+     "description": "Aggregation: PERIOD_DAILY, PERIOD_WEEKLY, or PERIOD_MONTHLY."
+    },
+    "fromDate": {
+     "type": "string",
+     "minLength": 10,
+     "description": "Start instant, RFC3339 (e.g. 2024-01-01T00:00:00Z)."
+    },
+    "toDate": {
+     "description": "Optional end instant, RFC3339.",
+     "type": "string"
+    },
+    "regions": {
+     "description": "Optional filter: region codes (max 100) or device enums, same as Yandex Search API Wordstat.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "devices": {
+     "description": "Optional filter: region codes (max 100) or device enums, same as Yandex Search API Wordstat.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "phrase",
+    "period",
+    "fromDate"
+   ]
+  },
+  "annotations": {
+   "title": "Wordstat: dynamics",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "yandex_wordstat_regions",
+  "title": "Wordstat: regions",
+  "description": "Yandex Wordstat (via Semantica): distribution of query volume by region for a phrase over ~30 days. Each row has region (id), count, share, affinityIndex. Map ids to names with yandex_wordstat_regions_tree.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "phrase": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 400,
+     "description": "Phrase to analyze by geography."
+    },
+    "regions": {
+     "description": "Optional filter: region codes (max 100) or device enums, same as Yandex Search API Wordstat.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "devices": {
+     "description": "Optional filter: region codes (max 100) or device enums, same as Yandex Search API Wordstat.",
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "phrase"
+   ]
+  },
+  "annotations": {
+   "title": "Wordstat: regions",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "yandex_wordstat_regions_tree",
+  "title": "Wordstat: regions tree",
+  "description": "Yandex Wordstat (via Semantica): full hierarchical tree of region ids and labels supported by Wordstat. Large JSON – cache locally; use to resolve region codes from yandex_wordstat_regions.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {}
+  },
+  "annotations": {
+   "title": "Wordstat: regions tree",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "google_trends_related_queries",
+  "title": "Trends: related queries",
+  "description": "Google Trends (via Semantica): related search queries (top + rising) for a seed keyword. Relative interest 0–100. No API key required on Semantica server.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "keyword": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 400,
+     "description": "Seed keyword or phrase."
+    },
+    "geo": {
+     "description": "Optional geo code (e.g. US, RU, GB). Omit for worldwide.",
+     "type": "string"
+    },
+    "startDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "endDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "hl": {
+     "description": "Optional language code (defaults to English).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "keyword"
+   ]
+  },
+  "annotations": {
+   "title": "Trends: related queries",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "google_trends_interest_over_time",
+  "title": "Trends: interest over time",
+  "description": "Google Trends (via Semantica): relative search interest over time (0–100 scale, 100 = peak in period). Use for seasonality and demand dynamics.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "keyword": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 400,
+     "description": "Keyword to measure."
+    },
+    "geo": {
+     "description": "Optional geo code (e.g. US, RU).",
+     "type": "string"
+    },
+    "startDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "endDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "hl": {
+     "type": "string"
+    },
+    "granularTimeResolution": {
+     "description": "Finer resolution when range is under ~7 days.",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "keyword"
+   ]
+  },
+  "annotations": {
+   "title": "Trends: interest over time",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "google_trends_interest_by_region",
+  "title": "Trends: interest by region",
+  "description": "Google Trends (via Semantica): where a keyword is most popular (0–100 relative interest by region). Optional resolution: COUNTRY, REGION, CITY, DMA.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "keyword": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 400,
+     "description": "Keyword for geographic breakdown."
+    },
+    "geo": {
+     "description": "Optional parent geo to narrow search (e.g. US for US states).",
+     "type": "string"
+    },
+    "startDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "endDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "hl": {
+     "type": "string"
+    },
+    "resolution": {
+     "type": "string",
+     "enum": [
+      "COUNTRY",
+      "REGION",
+      "CITY",
+      "DMA"
+     ]
+    }
+   },
+   "required": [
+    "keyword"
+   ]
+  },
+  "annotations": {
+   "title": "Trends: interest by region",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "google_trends_related_topics",
+  "title": "Trends: related topics",
+  "description": "Google Trends (via Semantica): related topics (top + rising) for a keyword. Complements related_queries for semantic expansion.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "keyword": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 400,
+     "description": "Seed keyword."
+    },
+    "geo": {
+     "type": "string"
+    },
+    "startDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "endDate": {
+     "description": "Optional ISO date (e.g. 2024-01-01T00:00:00Z). Defaults: end = now, start = 90 days ago.",
+     "type": "string"
+    },
+    "hl": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "keyword"
+   ]
+  },
+  "annotations": {
+   "title": "Trends: related topics",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "ycp_feed_audit",
+  "title": "Commerce: feed audit",
+  "description": "AI Commerce: audit a YML product feed (Yandex Goods) for Yandex Commerce Protocol and Alice AI readiness. Deterministic analysis returns a feed score, systemic issues and a list of \"bad\" product cards (missing pictures, short descriptions, no params, out of stock, no price, etc.); the response also includes an LLM \"aiSummary\" (verdict, key problems, priority actions). Results are stored in audit history. Provide feedUrl, feedXml or feedFile.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "feedUrl": {
+     "description": "Public URL of the YML/Yandex Goods feed (yml_catalog). Either feedUrl or feedXml is required.",
+     "type": "string",
+     "format": "uri"
+    },
+    "feedXml": {
+     "description": "Raw YML/XML feed content. Either feedUrl or feedXml is required.",
+     "type": "string"
+    },
+    "feedFile": {
+     "description": "The feed as a file picked by the user (File Uploads). Alternative to feedUrl / feedXml.",
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 128
+      },
+      "name": {
+       "type": "string"
+      },
+      "mimeType": {
+       "type": "string"
+      },
+      "size": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 9007199254740991
+      },
+      "data": {
+       "description": "Base64 file bytes (sent by the client, not typed by the model).",
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "mimeType",
+      "size"
+     ],
+     "x-mcp-file": {
+      "accept": [
+       "application/xml",
+       "text/xml",
+       ".xml",
+       ".yml"
+      ],
+      "maxSize": 10485760
+     }
+    },
+    "projectId": {
+     "description": "Optional Semantica project UUID to attach the audit to.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional). Runs under this client's account.",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Commerce: feed audit",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "ycp_price_check",
+  "title": "Commerce: price check (start)",
+  "description": "AI Commerce: start a selective price check of feed products inside Alice AI (UI scan + vision parsing of the shopping block). Compares your price vs competitors shown in Alice and reports where you win/lose. Asynchronous: returns { id, total }; poll ycp_price_check_result with the id. Each product costs 1 scan (usage-based plans are billed accordingly). Provide either feedUrl or feedXml.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "feedUrl": {
+     "description": "Public URL of the YML/Yandex Goods feed. Either feedUrl or feedXml is required.",
+     "type": "string",
+     "format": "uri"
+    },
+    "feedXml": {
+     "description": "Raw YML/XML feed content. Either feedUrl or feedXml is required.",
+     "type": "string"
+    },
+    "count": {
+     "default": 5,
+     "description": "Number of products to sample and check in Alice (1–12, default 5).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 12
+    },
+    "projectId": {
+     "description": "Optional Semantica project UUID.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Commerce: price check (start)",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "ycp_market_listing",
+  "title": "Commerce: Yandex Market listing audit",
+  "description": "AI Commerce: analyze a Yandex Market product page by URL (market.yandex.ru). UI scan + vision – score, issues (price, description, photos, specs), AI summary. Synchronous. No YML feed required.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "marketUrl": {
+     "type": "string",
+     "format": "uri",
+     "description": "Direct URL to a product page on market.yandex.ru"
+    },
+    "projectId": {
+     "description": "Optional Semantica project UUID.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "marketUrl"
+   ]
+  },
+  "annotations": {
+   "title": "Commerce: Yandex Market listing audit",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "ycp_market_listing_result",
+  "title": "Commerce: Yandex Market listing audit result",
+  "description": "AI Commerce: get a saved Yandex Market listing audit by id (from ycp_market_listing).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Audit id returned by ycp_market_listing."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Commerce: Yandex Market listing audit result",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "ycp_market_alice_check",
+  "title": "Commerce: Alice check from Market URLs (start)",
+  "description": "AI Commerce: Alice price check from Yandex Market product URLs. Reads price from Market listing, then UI-scans Alice. Async: returns { id, total }; poll ycp_price_check_result. Each URL = 1 price check.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "marketUrls": {
+     "minItems": 1,
+     "maxItems": 12,
+     "type": "array",
+     "items": {
+      "type": "string",
+      "format": "uri"
+     },
+     "description": "1–12 market.yandex.ru product URLs"
+    },
+    "projectId": {
+     "description": "Optional Semantica project UUID.",
+     "type": "string"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "marketUrls"
+   ]
+  },
+  "annotations": {
+   "title": "Commerce: Alice check from Market URLs (start)",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "ycp_price_check_result",
+  "title": "Commerce: price check result",
+  "description": "AI Commerce: get the status and results of a price check started by ycp_price_check. Status: processing | completed | failed. When completed, returns per-product verdicts (we_win | we_lose | not_shown | no_offers), your price vs the cheapest competitor in Alice, and a summary (wins, losses, average gap, biggest loss).",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Price check id returned by ycp_price_check."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Commerce: price check result",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "agent_ready_check",
+  "title": "Agent Ready: run check",
+  "description": "Run an Agent Ready probe for a URL: checks whether major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, DeepSeek, YandexBot, etc.) can access the page – HTTP status, redirect chain, robots.txt blocks, and captcha/block heuristics. Returns passed, score (0–100), per-bot results, discoverability signals (robots.txt, sitemap hints), and recommendations. Monthly limits: unlimited for paid accounts; 3 checks/month for trial/frozen accounts.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "url": {
+     "type": "string",
+     "format": "uri",
+     "description": "Homepage URL to probe (e.g. \"https://example.com/\")."
+    },
+    "projectId": {
+     "description": "Semantica project UUID to attach this check to (optional, recommended for history grouping and nightly automation).",
+     "type": "string",
+     "format": "uuid",
+     "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional). Runs the check under this client's account.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "url"
+   ]
+  },
+  "annotations": {
+   "title": "Agent Ready: run check",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": true
+  }
+ },
+ {
+  "name": "agent_ready_history",
+  "title": "Agent Ready: history",
+  "description": "List past Agent Ready checks for the authenticated account, optionally filtered by project. Returns check summaries (id, url, passed, score, checkedAt). Use agent_ready_get_check to fetch the full per-bot snapshot of a specific entry.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "description": "Filter by Semantica project UUID (optional).",
+     "type": "string",
+     "format": "uuid",
+     "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+    },
+    "limit": {
+     "default": 20,
+     "description": "Max entries to return (1–100, default 20).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Agent Ready: history",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "agent_ready_get_check",
+  "title": "Agent Ready: get check",
+  "description": "Get the full stored snapshot of a specific Agent Ready check by its history ID (returned by agent_ready_check or agent_ready_history). Includes per-bot results, discoverability signals, recommendations, and request/response diagnostic logs.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "historyId": {
+     "type": "string",
+     "description": "History entry ID from agent_ready_check or agent_ready_history."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "historyId"
+   ]
+  },
+  "annotations": {
+   "title": "Agent Ready: get check",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_writing_context",
+  "title": "Get writing context",
+  "description": "Get the full company writing context for a project – the same aggregated block used in Content Hub validation and AI generation: notes, uploaded files (including site crawl), rules learned from past edits, Telegram chat takes, and extracted file takes. Returns promptBlock (ready to paste into prompts) plus structured sources.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID"
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email when the project belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get writing context",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "set_language",
+  "title": "Set language",
+  "description": "Switch the language of Semantica AI texts (scan panels, insights, errors, tool messages) when the user explicitly asks to change it, e.g. \"answer in English\", \"переключись на русский\". The choice is saved for this authorization permanently and overrides the project site language. Do not call it just because the user writes in another language.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "language": {
+     "type": "string",
+     "enum": [
+      "en",
+      "ru",
+      "es",
+      "ar",
+      "hi"
+     ],
+     "description": "Language code: en, ru, es, ar or hi."
+    }
+   },
+   "required": [
+    "language"
+   ]
+  },
+  "annotations": {
+   "title": "Set language",
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false,
+   "idempotentHint": true
+  }
+ },
+ {
+  "name": "get_visibility_metrics",
+  "title": "Get visibility metrics",
+  "description": "Get historical brand visibility rows by provider and scan date – full scans only, matching the dashboard visibility chart (top-up scans of missing prompt/provider pairs are excluded: their totals cover a subset of prompts and would read as false spikes and drops). For a comprehensive report matching the dashboard, use get_project_metrics_report.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "projectId": {
+     "type": "string",
+     "description": "Project ID."
+    },
+    "startDate": {
+     "description": "Filter from date. ISO 8601 date string (e.g. \"2024-01-01\").",
+     "type": "string"
+    },
+    "endDate": {
+     "description": "Filter to date. ISO 8601 date string (e.g. \"2024-01-01\").",
+     "type": "string"
+    },
+    "limit": {
+     "default": 100,
+     "description": "Max rows to return (default 100).",
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 10000
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   },
+   "required": [
+    "projectId"
+   ]
+  },
+  "annotations": {
+   "title": "Get visibility metrics",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  },
+  "_meta": {
+   "ui": {
+    "resourceUri": "ui://semantica/visibility-dashboard"
+   },
+   "ui/resourceUri": "ui://semantica/visibility-dashboard"
+  }
+ },
+ {
+  "name": "get_scan",
+  "title": "Get scan",
+  "description": "Get the full results of a scan by its ID. Renders an interactive results table in MCP Apps hosts (Claude). Includes mention rates, per-provider breakdown, citations, raw AI responses, and noCompanyMention flag per result. Summary totals come from the scan record behind the dashboard, so they match the cabinet. isPartial=true means a top-up scan covering a subset of prompts – its totals describe that subset only. Status values: pending | processing | completed | failed.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Scan ID returned by create_scan or list_scans."
+    },
+    "clientId": {
+     "description": "Agency: client UUID or email (optional). Required if the scan belongs to an agency client.",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id"
+   ]
+  },
+  "annotations": {
+   "title": "Get scan",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  },
+  "_meta": {
+   "ui": {
+    "resourceUri": "ui://semantica/scan-results"
+   },
+   "ui/resourceUri": "ui://semantica/scan-results"
+  }
+ },
+ {
+  "name": "get_latest_scan",
+  "title": "Get latest scan",
+  "description": "Get the most recent brand visibility scan with an interactive results table (prompts, AI providers, mentions). Same data as get_scan but automatically picks the latest scan – no scan ID required.",
+  "inputSchema": {
+   "type": "object",
+   "$schema": "https://json-schema.org/draft/2020-12/schema",
+   "properties": {
+    "clientId": {
+     "description": "Agency: client UUID or email (optional).",
+     "type": "string"
+    }
+   }
+  },
+  "annotations": {
+   "title": "Get latest scan",
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  },
+  "_meta": {
+   "ui": {
+    "resourceUri": "ui://semantica/scan-results"
+   },
+   "ui/resourceUri": "ui://semantica/scan-results"
+  }
+ }
+]
