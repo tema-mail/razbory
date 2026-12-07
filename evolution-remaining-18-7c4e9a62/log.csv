@@ -1,0 +1,58 @@
+service,target,status,attempts,started_at,finished_at,file,notes
+ChatGPT,batch 1: Voyah Passion + Geely Galaxy Starshine 8 + iCar 03,sent,1,2026-12-07T13:04:28.649669+01:00,,,
+ChatGPT,Voyah Passion,ACCEPTED,1,,2026-12-07T13:15:40.605541+01:00,model-voyah-passion.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,Geely Galaxy Starshine 8,ACCEPTED,1,,2026-12-07T13:15:40.605541+01:00,model-geely-galaxy-starshine-8.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,iCar 03,ACCEPTED,1,,2026-12-07T13:15:40.605541+01:00,model-icar-03.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,batch 2: Exeed Exlantix ET + M-Hero 917 + Avatr 12,sent,1,2026-12-07T13:19:30.923258+01:00,,,
+ChatGPT,Exeed Exlantix ET,ACCEPTED,1,,2026-12-07T13:26:00.413312+01:00,model-exeed-exlantix-et.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,M-Hero 917,ACCEPTED,1,,2026-12-07T13:26:00.413312+01:00,model-m-hero-917.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,Avatr 12,ACCEPTED,1,,2026-12-07T13:26:00.413312+01:00,model-avatr-12.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,batch 3: Li Auto i8 + Geely Geometry C + Omoda 7,sent,1,2026-12-07T13:30:14.874014+01:00,,,
+ChatGPT,Geely Geometry C,REJECTED,1,,2026-12-07T13:37:33.262136+01:00,,Вместо Geometry C получен лишний Avatr 12; нужна отдельная генерация по второму исходнику
+ChatGPT,batch 3 extra 2,DISCARDED,1,,2026-12-07T13:37:33.262136+01:00,,Лишний дубль или модель вне заказа
+ChatGPT,batch 3 extra 3,DISCARDED,1,,2026-12-07T13:37:33.262136+01:00,,Лишний дубль или модель вне заказа
+ChatGPT,batch 3 extra 4,DISCARDED,1,,2026-12-07T13:37:33.262136+01:00,,Лишний дубль или модель вне заказа
+ChatGPT,Li Auto i8,ACCEPTED,1,,2026-12-07T14:31:14.846401+01:00,model-lixiang-i8.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,Geely Geometry C,ACCEPTED,2,,2026-12-07T14:31:14.846401+01:00,model-geely-geometry-c.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,Omoda 7,ACCEPTED,1,,2026-12-07T14:31:14.846401+01:00,model-omoda-jaecoo-omoda-7.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,batch 4: Exeed RX + HiPhi X + iCar V27,sent,1,2026-12-07T14:40:33.059857+01:00,,,
+ChatGPT,Exeed RX,ACCEPTED,1,,2026-12-07T14:47:34.705756+01:00,model-exeed-rx.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,HiPhi X,ACCEPTED,1,,2026-12-07T14:47:34.705756+01:00,model-hiphi-x.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,iCar V27,ACCEPTED,1,,2026-12-07T14:47:34.705756+01:00,model-icar-v27.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,batch 5: Arcfox Alpha S5 + GAC Aion S + Avatr 06,sent,1,2026-12-07T14:52:06.033398+01:00,,,
+ChatGPT,Arcfox Alpha S5,ACCEPTED,1,,2026-12-07T14:58:05.731732+01:00,model-arcfox-alpha-s5.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,GAC Aion S,ACCEPTED,1,,2026-12-07T14:58:05.731732+01:00,model-gac-aion-s.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,Avatr 06,ACCEPTED,1,,2026-12-07T14:58:05.731732+01:00,model-avatr-06.webp,"Проверены полный кадр и крупный перед: модель, ширина, фары, исходный шильдик, пустая рамка, без людей"
+ChatGPT,batch 6: Zeekr 001 FR + Arcfox Alpha T5 + MG Cyberster,sent,1,2026-12-07T15:01:44.510803+01:00,,,
+ChatGPT,batch 6: Zeekr 001 FR + Arcfox Alpha T5 + MG Cyberster,LIMIT,1,,2026-12-07T15:05:39.635820+01:00,,Интерфейс: «Лимит создания изображений исчерпан. Попробуйте снова в 16:54». Изображения не созданы
+Drive,model-voyah-passion.webp,UPLOADED,1,,2026-12-07T15:13:24.212851+01:00,model-voyah-passion.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-geely-galaxy-starshine-8.webp,UPLOADED,1,,2026-12-07T15:13:24.212851+01:00,model-geely-galaxy-starshine-8.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-icar-03.webp,UPLOADED,1,,2026-12-07T15:13:24.212851+01:00,model-icar-03.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-exeed-exlantix-et.webp,UPLOADED,1,,2026-12-07T15:13:24.213361+01:00,model-exeed-exlantix-et.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-m-hero-917.webp,UPLOADED,1,,2026-12-07T15:13:24.213361+01:00,model-m-hero-917.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-avatr-12.webp,UPLOADED,1,,2026-12-07T15:13:24.213361+01:00,model-avatr-12.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-lixiang-i8.webp,UPLOADED,1,,2026-12-07T15:13:24.213424+01:00,model-lixiang-i8.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-geely-geometry-c.webp,UPLOADED,1,,2026-12-07T15:13:24.213424+01:00,model-geely-geometry-c.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-omoda-jaecoo-omoda-7.webp,UPLOADED,1,,2026-12-07T15:13:24.213424+01:00,model-omoda-jaecoo-omoda-7.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-exeed-rx.webp,UPLOADED,1,,2026-12-07T15:13:24.213470+01:00,model-exeed-rx.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-hiphi-x.webp,UPLOADED,1,,2026-12-07T15:13:24.213470+01:00,model-hiphi-x.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-icar-v27.webp,UPLOADED,1,,2026-12-07T15:13:24.213470+01:00,model-icar-v27.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-arcfox-alpha-s5.webp,UPLOADED,1,,2026-12-07T15:13:24.213510+01:00,model-arcfox-alpha-s5.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-gac-aion-s.webp,UPLOADED,1,,2026-12-07T15:13:24.213510+01:00,model-gac-aion-s.webp,Перечитано в основном списке Drive remaining-models
+Drive,model-avatr-06.webp,UPLOADED,1,,2026-12-07T15:13:24.213510+01:00,model-avatr-06.webp,Перечитано в основном списке Drive remaining-models
+Gemini,batch 6: Zeekr 001 FR + Arcfox Alpha T5 + MG Cyberster,sent,1,2026-12-07T15:22:14.946708+01:00,,,
+Gemini,batch 6: Zeekr 001 FR + Arcfox Alpha T5 + MG Cyberster,ERROR,1,,2026-12-07T15:24:11+01:00,,Режим Авто ответил «Я не могу помочь вам с этим, я просто языковая модель»; изображений нет. Включены «Создание изображений» и 16:9 для повтора
+Gemini,batch 6: Zeekr 001 FR + Arcfox Alpha T5 + MG Cyberster,sent,1,2026-12-07T15:28:01.359146+01:00,,,
+Gemini,Arcfox Alpha T5,ERROR,1,,2026-12-07T15:46:40+01:00,,Продолжение старого чата вернуло «I'm having a hard time fulfilling your request» без изображения; перенесено в чистый чат с двумя исходниками
+Gemini,MG Cyberster,REJECTED,1,,2026-12-07T15:46:40+01:00,,Первый кадр: диски отличаются от исходника; запущена одна точечная правка только дисков
+Gemini,MG Cyberster,ERROR,1,,2026-12-07T16:00:19+01:00,,Точечная правка дисков в том же чате вернула текстовый отказ без изображения
+Gemini,HiPhi Z,ERROR,1,,2026-12-07T16:00:19+01:00,,Новая модель внутри чата Arcfox: «I encountered an error»; изображения нет. Перенос в чистый чат
+Gemini,Moskvich 3e,ERROR,1,,2026-12-07T16:00:19+01:00,,Новая модель внутри чата MG: «I'm having a hard time fulfilling your request»; изображения нет. Перенос в чистый чат
+Gemini,Zeekr 001 FR,ACCEPTED,1,,2026-12-07T16:09:56.189803+01:00,model-zeekr-001-fr.webp,"Проверены полный кадр, крупный перед и исходник: модель, ширина, фары, шильдик, диски, пустая рамка, без людей"
+Gemini,Arcfox Alpha T5,ACCEPTED,1,,2026-12-07T16:09:56.189803+01:00,model-arcfox-alpha-t5.webp,"Проверены полный кадр, крупный перед и исходник: модель, ширина, фары, шильдик, диски, пустая рамка, без людей"
+Gemini,HiPhi Z,ACCEPTED,1,,2026-12-07T16:11:36.944212+01:00,model-hiphi-z.webp,"Проверены полный кадр, крупный перед и исходник: модель, ширина, фары, шильдик, диски, пустая рамка, без людей"
+Gemini,MG Cyberster,ERROR,1,,2026-12-07T16:11:36.944212+01:00,,"Повтор в чистом чате вернул «I'm having a hard time fulfilling your request» без изображения; не принят, новых попыток нет"
+Drive,model-zeekr-001-fr.webp,UPLOADED,1,,2026-12-07T16:14:01.969977+01:00,model-zeekr-001-fr.webp,Перечитано в основном списке Drive remaining-models; всего 18 файлов
+Drive,model-arcfox-alpha-t5.webp,UPLOADED,1,,2026-12-07T16:14:01.969977+01:00,model-arcfox-alpha-t5.webp,Перечитано в основном списке Drive remaining-models; всего 18 файлов
+Drive,model-hiphi-z.webp,UPLOADED,1,,2026-12-07T16:14:01.969977+01:00,model-hiphi-z.webp,Перечитано в основном списке Drive remaining-models; всего 18 файлов
+Gemini,batch 6: Zeekr 001 FR + Arcfox Alpha T5 + MG Cyberster,ERROR,1,,2026-12-07T15:24:42+01:00,,Повтор после включения «Создание изображений» в старом чате снова вернул текстовый отказ; изображений нет. Затем открыт чистый чат
