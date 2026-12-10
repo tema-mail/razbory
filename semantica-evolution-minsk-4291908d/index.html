@@ -1,0 +1,823 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Evolution Car Service – первый среди сервисов китайских электромобилей Минска в ответах нейросетей, но проигрывает Яндекс Нейро, русификацию и запросы по маркам</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Evolution Car Service – первый среди сервисов китайских электромобилей Минска в ответах нейросетей, но проигрывает Яндекс Нейро, русификацию и запросы по маркам</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Нейросети называют Evolution Car Service в <strong>42,1%</strong> ответов. Это 1-е место из 18 сервисов, которых мы отслеживаем; у Mars Cars 31,8%, у East Service 29,9%, у Electro Car Service 27,9%. Срез AI Semantica от 07–08.12.2026: 200 вопросов покупателей × 10 нейросетей, 2 020 ответов.</p>
+<ul>
+<li><strong>Где сильны:</strong> ChatGPT (75%), Perplexity (69,5%), Gemini и Google AI-обзор (по 68%). По темам – гибриды и EREV (61,7%), ТО (59%). Когда нейросеть даёт список сервисов, мы в среднем стоим 2,2-ми – выше всех конкурентов.</li>
+<li><strong>Где проигрываем:</strong> Яндекс Нейро – 19%, по батарее и по маркам там 0–6%. Русификация – 19%, батарея – 30%, Li Auto – 36%, BYD/Geely/Changan/Avatr – 36%. Grok и GigaChat почти не называют (по 2,5%).</li>
+<li><strong>Почему:</strong> на запросы по марке нейросети берут сайты с маркой в адресе (voyahminsk.by, lixiangminsk.by, bydminsk.by) и каталоги bycars.by, vsesto.by, av.by, 2ГИС. Наши страницы марок цитируются слабо: Li Auto – 15 раз, Zeekr – 26, против 355 у главной.</li>
+<li><strong>Свой промах:</strong> нейросети 6 раз назвали адресом сервиса юридический адрес из подвала сайта (4-й пер. Монтажников, 13), а в контексте Semantica стоял «ул. Машерова» вместо «пр-т» – это наша ошибка от 07.12, исправлена 10.12.</li>
+</ul>
+<p>План по шагам – в разделе «Что делать» и отдельным файлом <a href="plan.md">plan.md</a>. Вопросов в проекте 200 из 200, следующий скан Semantica откроет 14.12.</p>
+<h2>Где нас называют, а где нет – по нейросетям</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Нейросеть</th>
+<th>Доля ответов с нами</th>
+<th>Упоминаний / промптов</th>
+<th>Со ссылкой на сайт</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>75%</td>
+<td>150 / 200</td>
+<td>147</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>69.5%</td>
+<td>139 / 200</td>
+<td>133</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>68%</td>
+<td>136 / 200</td>
+<td>135</td>
+</tr>
+<tr>
+<td>Google AI-обзор</td>
+<td>68%</td>
+<td>136 / 200</td>
+<td>121</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>46.5%</td>
+<td>93 / 200</td>
+<td>92</td>
+</tr>
+<tr>
+<td>YandexGPT (Алиса)</td>
+<td>45%</td>
+<td>90 / 200</td>
+<td>89</td>
+</tr>
+<tr>
+<td>Google AI Mode</td>
+<td>29.5%</td>
+<td>59 / 200</td>
+<td>34</td>
+</tr>
+<tr>
+<td>Яндекс Нейро</td>
+<td>19%</td>
+<td>38 / 200</td>
+<td>38</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>2.5%</td>
+<td>5 / 200</td>
+<td>0</td>
+</tr>
+<tr>
+<td>GigaChat</td>
+<td>2.5%</td>
+<td>5 / 200</td>
+<td>0</td>
+</tr>
+<tr>
+<td>DeepSeek</td>
+<td>нет данных – не ответил ни разу (сбой Semantica: 180)</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>По темам</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Тема</th>
+<th>Промптов</th>
+<th>Доля ответов с нами</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ремонт китайских гибридов и EREV</td>
+<td>30</td>
+<td>61.7%</td>
+</tr>
+<tr>
+<td>ТО китайских электромобилей</td>
+<td>10</td>
+<td>59.1%</td>
+</tr>
+<tr>
+<td>Ремонт китайских электромобилей и гибридов</td>
+<td>20</td>
+<td>52.4%</td>
+</tr>
+<tr>
+<td>Сервис Zeekr в Минске</td>
+<td>20</td>
+<td>46.5%</td>
+</tr>
+<tr>
+<td>Техническое обслуживание китайских электромобилей</td>
+<td>10</td>
+<td>46%</td>
+</tr>
+<tr>
+<td>Сервис Voyah в Минске</td>
+<td>20</td>
+<td>42%</td>
+</tr>
+<tr>
+<td>Сервис Li Auto (Lixiang) в Минске</td>
+<td>20</td>
+<td>36%</td>
+</tr>
+<tr>
+<td>Сервис BYD, Geely, Changan, Avatr в Минске</td>
+<td>18</td>
+<td>35.6%</td>
+</tr>
+<tr>
+<td>Высоковольтная батарея электромобиля</td>
+<td>30</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>Русификация и ремонт марки</td>
+<td>22</td>
+<td>19.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где нас нет в поиске Яндекса и Google – по темам</strong> (доля ответов с нами)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Тема</th>
+<th>Алиса</th>
+<th>Яндекс Нейро</th>
+<th>Google AI Mode</th>
+<th>Google AI-обзор</th>
+<th>ChatGPT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ремонт китайских гибридов и EREV</td>
+<td>80%</td>
+<td>63%</td>
+<td>47%</td>
+<td>83%</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>Ремонт китайских электромобилей и гибридов</td>
+<td>80%</td>
+<td>35%</td>
+<td>15%</td>
+<td>80%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Высоковольтная батарея электромобиля</td>
+<td>47%</td>
+<td>0%</td>
+<td>27%</td>
+<td>57%</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>Сервис Zeekr в Минске</td>
+<td>40%</td>
+<td>5%</td>
+<td>15%</td>
+<td>85%</td>
+<td>95%</td>
+</tr>
+<tr>
+<td>Сервис Voyah в Минске</td>
+<td>25%</td>
+<td>5%</td>
+<td>30%</td>
+<td>70%</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>ТО китайских электромобилей</td>
+<td>100%</td>
+<td>40%</td>
+<td>70%</td>
+<td>60%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Сервис Li Auto (Lixiang) в Минске</td>
+<td>15%</td>
+<td>5%</td>
+<td>30%</td>
+<td>75%</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>Сервис BYD, Geely, Changan, Avatr в Минске</td>
+<td>22%</td>
+<td>6%</td>
+<td>22%</td>
+<td>67%</td>
+<td>72%</td>
+</tr>
+<tr>
+<td>Техническое обслуживание китайских электромобилей</td>
+<td>60%</td>
+<td>30%</td>
+<td>50%</td>
+<td>80%</td>
+<td>70%</td>
+</tr>
+<tr>
+<td>Русификация и ремонт марки</td>
+<td>0%</td>
+<td>5%</td>
+<td>14%</td>
+<td>27%</td>
+<td>41%</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Кого нейросети называют вместо нас</h2>
+<p>Домены компаний, на которые нейросети ссылаются в ответах (один ответ – один раз).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Домен</th>
+<th>Ответов</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>evolutioncarservice.com</strong></td>
+<td>789</td>
+</tr>
+<tr>
+<td>2</td>
+<td>marscars.by</td>
+<td>691</td>
+</tr>
+<tr>
+<td>3</td>
+<td>eastservice.by</td>
+<td>617</td>
+</tr>
+<tr>
+<td>4</td>
+<td>electro-car-service.by</td>
+<td>599</td>
+</tr>
+<tr>
+<td>5</td>
+<td>chinacarservice.by</td>
+<td>531</td>
+</tr>
+<tr>
+<td>6</td>
+<td>evmaster.by</td>
+<td>307</td>
+</tr>
+<tr>
+<td>7</td>
+<td>next100.by</td>
+<td>251</td>
+</tr>
+<tr>
+<td>8</td>
+<td>remont-elektromobilei.by</td>
+<td>250</td>
+</tr>
+<tr>
+<td>9</td>
+<td>shanss.by</td>
+<td>216</td>
+</tr>
+<tr>
+<td>10</td>
+<td>hybrid-service.by</td>
+<td>195</td>
+</tr>
+<tr>
+<td>11</td>
+<td>zeekrminsk.by</td>
+<td>185</td>
+</tr>
+<tr>
+<td>12</td>
+<td>valiant.by</td>
+<td>177</td>
+</tr>
+<tr>
+<td>13</td>
+<td>24pds.by</td>
+<td>172</td>
+</tr>
+<tr>
+<td>14</td>
+<td>motorspace.by</td>
+<td>116</td>
+</tr>
+<tr>
+<td>15</td>
+<td>lixiangminsk.by</td>
+<td>113</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Мы и отслеживаемые конкуренты – доля ответов</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Конкурент</th>
+<th>Доля</th>
+<th>Упоминаний</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Evolutioncarservice (мы)</strong></td>
+<td>42.1%</td>
+<td>851</td>
+</tr>
+<tr>
+<td>Mars Cars</td>
+<td>31.8%</td>
+<td>699</td>
+</tr>
+<tr>
+<td>East Service</td>
+<td>29.9%</td>
+<td>658</td>
+</tr>
+<tr>
+<td>Electro Car Service</td>
+<td>27.9%</td>
+<td>614</td>
+</tr>
+<tr>
+<td>China Car Service</td>
+<td>25.6%</td>
+<td>564</td>
+</tr>
+<tr>
+<td>Next100</td>
+<td>14.4%</td>
+<td>317</td>
+</tr>
+<tr>
+<td>EV Master</td>
+<td>14.2%</td>
+<td>313</td>
+</tr>
+<tr>
+<td>remont-elektromobilei.by</td>
+<td>11.5%</td>
+<td>252</td>
+</tr>
+<tr>
+<td>ZeekrMinsk</td>
+<td>10.7%</td>
+<td>235</td>
+</tr>
+<tr>
+<td>Shanss</td>
+<td>9.9%</td>
+<td>218</td>
+</tr>
+<tr>
+<td>Hybrid Service</td>
+<td>9.4%</td>
+<td>207</td>
+</tr>
+<tr>
+<td>Valiant</td>
+<td>8%</td>
+<td>177</td>
+</tr>
+<tr>
+<td>24PDS</td>
+<td>7.9%</td>
+<td>174</td>
+</tr>
+<tr>
+<td>Motorspace</td>
+<td>7.7%</td>
+<td>169</td>
+</tr>
+<tr>
+<td>EV Motors</td>
+<td>5%</td>
+<td>110</td>
+</tr>
+<tr>
+<td>Autogarage</td>
+<td>4.4%</td>
+<td>96</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Справочники, карты и подборки, которые нейросети цитируют</strong> (наш сайт процитирован 789 раз)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Сайт</th>
+<th>Цитат</th>
+<th>Самая цитируемая страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bycars.by</td>
+<td>406</td>
+<td>https://bycars.by/services/tekhnicheskoe-obsluzhivanie-elektromobiley/rusifikatsiya-elekt…</td>
+</tr>
+<tr>
+<td>voyahminsk.by</td>
+<td>270</td>
+<td>VOYAH Минск: Ремонт Воя в Минске – Сервисный центр Voyah</td>
+</tr>
+<tr>
+<td>blizko.by</td>
+<td>233</td>
+<td>https://blizko.by/notes/pochti-vse-sotrudniki-kitaytsy-posmotreli-kak-v-minske-rabotaet-s…</td>
+</tr>
+<tr>
+<td>vsesto.by</td>
+<td>221</td>
+<td>vsesto.by</td>
+</tr>
+<tr>
+<td>lixiangminsk.by</td>
+<td>215</td>
+<td>Сервис по ремонту Лисян в Минске</td>
+</tr>
+<tr>
+<td>av.by</td>
+<td>179</td>
+<td>Диагностика и ремонт батареи в Беларуси - Минск - av.by</td>
+</tr>
+<tr>
+<td>2gis.by</td>
+<td>163</td>
+<td>Ремонт электроавтомобилей в Минске на карте: ☎ телефоны, ★ отзывы – 2ГИС</td>
+</tr>
+<tr>
+<td>voyah.by</td>
+<td>161</td>
+<td>Официальный сервис VOYAH в Беларуси</td>
+</tr>
+<tr>
+<td>atlantm.by</td>
+<td>155</td>
+<td>atlantm.by</td>
+</tr>
+<tr>
+<td>bydminsk.by</td>
+<td>136</td>
+<td>https://bydminsk.by/remont-byd-v-minske/zamena-batarei-byd-v-minske</td>
+</tr>
+<tr>
+<td>instagram.com</td>
+<td>132</td>
+<td>https://www.instagram.com/zeekr_atlantm/</td>
+</tr>
+<tr>
+<td>electro24.by</td>
+<td>124</td>
+<td>electro24.by</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Какие наши страницы цитируют</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Страница</th>
+<th>Ответов</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://evolutioncarservice.com/">Ремонт и сервис китайских электромобилей и гибридов в Минске</a></td>
+<td>355</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/brands/voyah/free">Ремонт и техническое обслуживание (ТО) Voyah Free в Минске</a></td>
+<td>70</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/about">О сервисе Evolution Car Service в Минске – Evolution Car Service</a></td>
+<td>47</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/services/high-voltage-battery">evolutioncarservice.com</a></td>
+<td>44</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/services/maintenance">Техническое обслуживание (ТО) электромобилей и гибридов в Минске</a></td>
+<td>29</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/services/diagnostics">Диагностика электромобилей и гибридов в Минске – Evolution Car Service</a></td>
+<td>27</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/services">evolutioncarservice.com</a></td>
+<td>26</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/brands/zeekr">Сервис Zeekr в Минске: ремонт и ТО, диагностика</a></td>
+<td>26</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/brands/voyah">evolutioncarservice.com</a></td>
+<td>15</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/brands/lixiang">Сервис Lixiang в Минске: ремонт и ТО, диагностика</a></td>
+<td>15</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/services/maintenance/zeekr">evolutioncarservice.com</a></td>
+<td>13</td>
+</tr>
+<tr>
+<td><a href="https://evolutioncarservice.com/services/repair">evolutioncarservice.com</a></td>
+<td>13</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Вопросы, где нас не назвала ни одна нейросеть</h2>
+<p>13 из 200 вопросов.</p>
+<ul>
+<li>Лучший сервис по Li Auto в Минске – кого посоветуешь?</li>
+<li>Нужен сервис по Aito M7 и M9 в Минске. Кого посоветуешь?</li>
+<li>ремонт Xiaomi минск</li>
+<li>Какие сервисы в Минске делают балансировку ячеек батареи китайского электромобиля? Назови несколько.</li>
+<li>Электромобиль зимой теряет половину запаса хода. Где в Минске проверят батарею и систему подогрева?</li>
+<li>Где в Минске заменить охлаждающую жидкость в контуре батареи электромобиля?</li>
+<li>Какие сервисы в Минске делают ТО Denza и Yangwang?</li>
+<li>ремонт Geely в минске</li>
+<li>ремонт AITO в минске</li>
+<li>Где в Минске обслуживать Leapmotor C11?</li>
+<li>русификация AITO в минске</li>
+<li>русификация zeekr 8x минск</li>
+<li>русификация zeekr 7x минск</li>
+</ul>
+<h2>Каким по счёту нас называют</h2>
+<p>Средняя позиция в списках ответов: <strong>2.2</strong> (разобрано ответов со списком: 100).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Компания</th>
+<th>Средняя позиция</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>remont-elektromobilei.by</td>
+<td>2.3 (списков: 3)</td>
+</tr>
+<tr>
+<td>East Service</td>
+<td>2.6 (списков: 44)</td>
+</tr>
+<tr>
+<td>China</td>
+<td>2.8 (списков: 35)</td>
+</tr>
+<tr>
+<td>Next100</td>
+<td>2.8 (списков: 38)</td>
+</tr>
+<tr>
+<td>24PDS</td>
+<td>2.9 (списков: 11)</td>
+</tr>
+<tr>
+<td>Electro</td>
+<td>3.2 (списков: 59)</td>
+</tr>
+<tr>
+<td>Shanss</td>
+<td>3.4 (списков: 18)</td>
+</tr>
+<tr>
+<td>Mars Cars</td>
+<td>3.4 (списков: 36)</td>
+</tr>
+<tr>
+<td>Motorspace</td>
+<td>3.8 (списков: 22)</td>
+</tr>
+<tr>
+<td>Valiant</td>
+<td>4 (списков: 4)</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Что нейросети говорят о нас неточно</h2>
+<p>Semantica проверила 200 утверждений из ответов нейросетей, под вопросом 127, из них про нас – 115. Одинаковые претензии собраны в одну строку.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Сколько раз</th>
+<th>Что сказала нейросеть (пример)</th>
+<th>В чём сомнение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>61</td>
+<td>«Evolution Car Service – адрес: пр-т Машерова, 15/4, Минск»</td>
+<td>В контексте указан адрес на улице Машерова, а не на проспекте.</td>
+</tr>
+<tr>
+<td>13</td>
+<td>«Адрес Evolution Car Service: пр-т Машерова, 15/4»</td>
+<td>Контекст указывает улицу Машерова, а не проспект.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>«Evolution Car Service расположен по адресу 4-й пер. Монтажников, 13»</td>
+<td>В контексте указан другой адрес сервиса.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>«Evolution Car Service расположен по адресу пр-т Машерова, 15/4 в Минске»</td>
+<td>Контекст указывает улицу Машерова, а не проспект Машерова.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>«Evolution Car Service адрес: Минск, пр-т Машерова, 15/4»</td>
+<td>Утверждение называет Машерова проспектом, тогда как в контексте указан адрес на улице Машерова.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>«Адрес сервиса Evolution Car Service: ул. Могилёвская, 5»</td>
+<td>Указанный адрес отличается от адреса компании в контексте.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>«Evolution Car Service имеет адрес в Минске: просп. Машерова, 15/4»</td>
+<td>Контекст указывает ул. Машерова, 15/4, а не проспект Машерова.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>«Адрес Evolution Car Service: пр-т Машерова, 15/4, Минск»</td>
+<td>Указание проспекта противоречит адресу на улице Машерова из контекста.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Вопросы-ответы для страниц (FAQ)</h2>
+<p>Semantica сгенерировала 50 вопросов-ответов по 10 темам. В 12 из них ответа нет: на сайте не хватает факта, и нейросеть возьмёт ответ у конкурента. Готовые ответы ставим на страницы только после сверки с сайтом (скилл aeo-kapsuly): Semantica пишет бренд как «Evolutioncarservice» и иногда путает факты.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Тема</th>
+<th>Вопросов-ответов</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Высоковольтная батарея электромобиля</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Ремонт китайских гибридов и EREV</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Ремонт китайских электромобилей и гибридов</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Русификация и ремонт марки</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Сервис BYD, Geely, Changan, Avatr в Минске</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Сервис Li Auto (Lixiang) в Минске</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Сервис Voyah в Минске</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Сервис Zeekr в Минске</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Техническое обслуживание китайских электромобилей</td>
+<td>5</td>
+</tr>
+<tr>
+<td>ТО китайских электромобилей</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>На эти вопросы сайт не отвечает – что добавить на страницы</strong></p>
+<ul>
+<li>Какие сервисы в Минске делают балансировку ячеек батареи китайского электромобиля?</li>
+<li>Сколько стоит ремонт высоковольтной батареи китайского электромобиля в Минске и какие сервисы за это берутся?</li>
+<li>Сколько стоит ТО китайского гибрида в Минске и какие данные нужны для расчёта?</li>
+<li>Хочу заказать ремонт китайского электромобиля в Минске с диагностикой до начала работ. Какие сервисы заранее согласуют стоимость?</li>
+<li>По запросу «русификация zeekr 9x минск» я нашёл сервис по ремонту Zeekr. Выполняют ли там и русификацию 9X?</li>
+<li>Сколько стоит ТО Li Auto L6 в Минске в независимом сервисе – есть ли на странице цена для этой модели?</li>
+<li>Сколько стоит ТО Voyah Free в Минске в независимом сервисе и указана ли на сайте фиксированная цена?</li>
+<li>Сколько стоит плановое ТО Zeekr 001 в Минске в независимом сервисе?</li>
+<li>Загорелась ошибка на китайском электромобиле в Минске. Где записаться на диагностику и ремонт, чтобы стоимость согласовали заранее?</li>
+<li>Пора записаться на плановое обслуживание китайского электромобиля в Минске. Какие автосервисы принимают на ТО и заранее согласуют стоимость?</li>
+<li>Еду в поездку и выбираю, где пройти ТО китайского электромобиля в Минске. Какие машины принимают на обслуживание и можно ли записаться до о…</li>
+<li>Если подготовка электромобиля к зиме в Минске нужна без долгого ожидания, можно ли записаться на ТО за неделю?</li>
+</ul>
+<h2>Готовность сайта для ботов нейросетей</h2>
+<ul>
+<li>
+<p>Agent Ready: 100 из 100 на главной, ТО и батарее (проверка Semantica 07.12) – боты нейросетей сайт открывают.</p>
+</li>
+<li>
+<p>llms.txt (карта сайта для нейросетей): на сайте нет, черновик Semantica не собрался.</p>
+</li>
+</ul>
+<h2>Что делать</h2>
+<p>По убыванию выгоды. Подробно – <a href="plan.md">plan.md</a>.</p>
+<ol>
+<li><strong>Страницы марок усилить до уровня главной:</strong> Li Auto (L6, L7, L8, L9), Zeekr (001, 7X, 9X), BYD, Geely, Changan, Avatr, Aito, Denza – на каждой модели ТО «что входит», цена или «цену называем до начала работ», частые поломки, фото работ. Закрывает темы марок (36–46%) и 7 из 13 вопросов, где нас нет совсем.</li>
+<li><strong>Русификация – отдельные страницы по маркам и моделям</strong> (Zeekr 7X, 8X, 9X, Aito, Li Auto). Тема 19%, Алиса 0%; вопросы «русификация zeekr 7x/8x минск» и «русификация aito минск» без нас.</li>
+<li><strong>Батарея:</strong> балансировка ячеек, замена охлаждающей жидкости контура, проверка зимой, цена диагностики – текстом на странице батареи. Тема 30%, Яндекс Нейро 0%.</li>
+<li><strong>Адрес в одном виде везде:</strong> в подвале подписать «Юридический адрес», в разметке LocalBusiness оставить только пр-т Машерова, 15/4; проверить Яндекс Карты и 2ГИС.</li>
+<li><strong>Каталоги и карты:</strong> bycars.by (406 цитат), vsesto.by (221), av.by (179), 2ГИС (163), blizko.by (233) – карточка с услугами, марками и ценами.</li>
+<li><strong>FAQ и капсулы на страницы ТО, батареи и марок</strong> скиллом aeo-kapsuly; 38 из 50 ответов Semantica годятся после сверки.</li>
+<li><strong>llms.txt на сайт:</strong> марки, услуги, адрес, часы.</li>
+</ol>
+<h2>Нужно от тебя</h2>
+<ol>
+<li>Цены «от» на ТО по моделям и на диагностику батареи – можно ли публиковать.</li>
+<li>Делаете ли Aito, Denza, Yangwang, Leapmotor, Xiaomi – чтобы не писать страницы под то, что не берёте.</li>
+<li>Кто ведёт карточки сервиса в 2ГИС, на av.by и vsesto.by.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Почему Яндекс Нейро берёт voyahminsk.by и lixiangminsk.by – разбор их страниц</li>
+<li>Все 50 вопросов-ответов Semantica с пометкой «годится / нет факта»</li>
+<li>Ответы конкретной нейросети целиком</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
