@@ -6,7 +6,9 @@
 Вкладки: [Общие](https://tema-mail.github.io/razbory/evcar-faq-c7394c83/stranica/faq/) · [США](https://tema-mail.github.io/razbory/evcar-faq-c7394c83/stranica/faq/usa/) · [Китай](https://tema-mail.github.io/razbory/evcar-faq-c7394c83/stranica/faq/china/) · [Корея](https://tema-mail.github.io/razbory/evcar-faq-c7394c83/stranica/faq/korea/) · [Европа](https://tema-mail.github.io/razbory/evcar-faq-c7394c83/stranica/faq/europa/)
 На боевом будут адреса evolutioncar.by/faq/, /faq/usa/, /faq/china/, /faq/korea/, /faq/europa/.
 
-![Вкладка «Китай», 1440 px](v2-kitay-1440.webp)
+**Добавлено 10.12, вечер:** флаги стран во вкладках, как у конкурента: 🇺🇸 США, 🇨🇳 Китай, 🇰🇷 Корея, 🇪🇺 Европа. «Общие вопросы» – без флага.
+
+![Вкладки с флагами, 1440 px](v2-flagi-1440.webp)
 
 ## 1. Что поменялось
 
