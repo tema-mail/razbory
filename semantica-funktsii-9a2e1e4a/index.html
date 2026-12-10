@@ -1,0 +1,353 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>AI Semantica: что забираем себе – 16 функций берём, 7 у нас уже есть, ядро делается за неделю</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>AI Semantica: что забираем себе – 16 функций берём, 7 у нас уже есть, ядро делается за неделю</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод.</strong> Ценность Semantica – это ядро «задали вопросы 11 нейросетям → разобрали ответы → видно, где нас нет и кто вместо нас». Ядро и 15 функций вокруг него мы собираем сами примерно за 52 часа моей работы, с запасом до 73 часов, это ~2 недели по календарю. Себестоимость 52–73 тыс. ₽ один раз, плюс 17–50 тыс. ₽ в месяц на запросы к нейросетям за 5 проектов. У Semantica Enterprise те же 5 проектов стоят 80 000 ₽ в месяц, так что свой вариант окупается за 1–2 месяца. Генераторы текстов (FAQ, капсулы, статьи) повторять не надо: они у нас уже есть.</p>
+<p>Снято 10.12.2026 по нашим ключам Semantica (Balance, TEYES, EV Sibir, пригон, Минск): 38 страниц документации, 26 экранов кабинета. Платного ничего не запускал. Почта аккаунта на скринах закрыта.</p>
+<h2>Сводка: что берём, что нет</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Вердикт</th>
+<th>Функции</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Берём</strong> (16)</td>
+<td>Скан видимости · разбор ответа · промпты из спроса · конкуренты · упоминаемые страницы · позиции в списке · факт-чекинг · панель-отчёт · инсайты «что изменилось» · отслеживание публикаций · алерты · проверка текста по контексту компании · GEO-аутрич · Agent Ready · llms.txt · аудит разметки</td>
+</tr>
+<tr>
+<td><strong>Уже есть</strong> (7)</td>
+<td>FAQ и капсулы (скилл aeo-kapsuly) · статьи (завод, главред, Автор) · публикация в Тильду (MCP) · Wordstat (XMLRiver) · Google AI и Яндекс Нейро (XMLRiver) · отчёты страницей с голосом · ИИ-ассистент (<a href="https://ai-semantica.com/ru/docs/ai-assistant">у них</a>, у нас это Claude Code)</td>
+</tr>
+<tr>
+<td><strong>Позже</strong> (5)</td>
+<td>Query fan-out · «Ссылки» (краулер доноров) · AI Commerce (фид и цены в Алисе) · ручные сканы через интерфейс нейросетей · апелляции в редакции</td>
+</tr>
+<tr>
+<td><strong>Не берём</strong> (7)</td>
+<td>How-to страницы · маркировка рекламы · кабинет агентства и white label · виджет · BI, API, MCP наружу · онбординг, тарифы, рефералка · GSC «ИИ видимость»</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Фазы, сроки и деньги</h2>
+<p>Часы – моё активное время, по PERT (лучший + 4 × вероятный + худший) / 6. Себестоимость – 1000 ₽ за час.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Фаза</th>
+<th>Что входит</th>
+<th>Б / В / Д, ч</th>
+<th>PERT, ч</th>
+<th>Календарь</th>
+<th>Себестоимость</th>
+<th>Расход в месяц</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ф1. Дешёвые проверки</td>
+<td>Agent Ready, llms.txt, аудит разметки</td>
+<td>3 / 4,5 / 7,5</td>
+<td>4,7</td>
+<td>1 день</td>
+<td>~5 тыс. ₽</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Ф2. Ядро</td>
+<td>Скан, разбор, промпты, конкуренты, страницы, позиции, факт-чекинг, отчёт</td>
+<td>18 / 27 / 44</td>
+<td>28,3</td>
+<td>5–6 дней, с пилотным сканом</td>
+<td>~28 тыс. ₽</td>
+<td>17–50 тыс. ₽ за 5 проектов</td>
+</tr>
+<tr>
+<td>Ф3. Слежение</td>
+<td>Инсайты, публикации, алерты, проверка текста</td>
+<td>6 / 8,5 / 13</td>
+<td>8,9</td>
+<td>2 дня</td>
+<td>~9 тыс. ₽</td>
+<td>~1 тыс. ₽</td>
+</tr>
+<tr>
+<td>Ф4. GEO-аутрич</td>
+<td>Наводки, контакты, письма, переписка, проверка размещения</td>
+<td>6 / 10 / 16</td>
+<td>10,3</td>
+<td>3 дня + 2 недели ждём ответов авторов</td>
+<td>~10 тыс. ₽</td>
+<td>~1–2 тыс. ₽</td>
+</tr>
+<tr>
+<td><strong>Итого Ф1–Ф4</strong></td>
+<td></td>
+<td></td>
+<td><strong>52</strong></td>
+<td><strong>~2 недели</strong></td>
+<td><strong>52 тыс. ₽, с запасом ×1,4 – 73 тыс. ₽</strong></td>
+<td><strong>19–53 тыс. ₽</strong></td>
+</tr>
+<tr>
+<td>Ф5. По запросу</td>
+<td>Fan-out, ссылки, фид, цены в Алисе, UI-сканы</td>
+<td>10 / 15 / 24</td>
+<td>15,7</td>
+<td>по одной, 1–2 дня каждая</td>
+<td>~16 тыс. ₽</td>
+<td>по факту</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Расход в месяц, как считал.</strong> Один ответ нейросети с поиском – 1–3 ₽ (оценка, проверим пилотом). Полный скан 200 вопросов × 11 нейросетей = 2 200 ответов = 2–6 тыс. ₽ на проект. Режим: полный скан раз в месяц плюс короткий раз в неделю (50 главных вопросов × 7 нейросетей). Итого 5 проектов – 17–50 тыс. ₽ в месяц.</p>
+<p><strong>Сравнение с Semantica.</strong> Enterprise – 80 000 ₽ в месяц за 5 проектов. Тариф Go – около 9 600 ₽ за один полный скан проекта (23,91 USD за 50 вопросов по всем 11 нейросетям, у нас 200 вопросов), то есть 48 тыс. ₽ в месяц, если сканировать 5 проектов раз в месяц. Свой вариант – 52–73 тыс. ₽ один раз и 19–53 тыс. ₽ в месяц, и данные остаются у нас.</p>
+<p><strong>Чем свой хуже.</strong> Semantica берёт часть ответов через сам интерфейс нейросети, а мы – через API с веб-поиском. Ответы близкие, но не одинаковые. Это закрывают ручные UI-сканы в Ф5.</p>
+<p>Пошаговый план с проверками – <a href="plan.md">plan.md</a>.</p>
+<h2>Аналитика: ядро</h2>
+<h3>1. Скан видимости – Берём, Ф2, 10,3 ч</h3>
+<p><img loading="lazy" alt="Панель Semantica: видимость по нейросетям" src="s-dashboard.webp" /></p>
+<p><strong>Что это.</strong> Проект = сайт, бренд, город, темы и вопросы. Каждый вопрос раз в неделю задаётся 11 нейросетям: ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Google AI Overviews, Google AI Mode, Алиса, Яндекс Нейро, GigaChat. Результат – доля ответов, где нас назвали.</p>
+<p><strong>Зачем нам.</strong> На этом стоят все 5 отчётов, которые я отдал сегодня: Balance в Туапсе 74%, в Краснодаре 36,7% против 36,2% у XFIT. Без своего скана после 14.12 эти цифры обновлять нечем.</p>
+<p><strong>Как делаем.</strong> Скрипт на claude-vps: OpenRouter (ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok), XMLRiver (Google AI, Яндекс Нейро), Yandex Cloud (Алиса), GigaChat API. Ответы – в базу, повторный запуск досканирует пропуски.</p>
+<p><a href="https://ai-semantica.com/ru/docs/dashboard">Документация</a> · <a href="https://ai-semantica.com/ru/docs/getting-started">Начало работы</a></p>
+<h3>2. Разбор ответа – Берём, Ф2, 5,2 ч</h3>
+<p><img loading="lazy" alt="Последние ответы нейросетей с отметкой упоминания" src="s-prompts.webp" /></p>
+<p><strong>Что это.</strong> В каждом ответе ищут 4 вещи: назван ли бренд в тексте, стоит ли наш сайт в источниках, на каком месте мы в перечислении, хвалят или ругают. Плюс все чужие бренды и домены из ответа.</p>
+<p><strong>Зачем нам.</strong> Из этого получаются «вопросы без нас» и «кто вместо нас» – основа планов в отчётах. Пример: у Balance на общие вопросы о фитнесе без города – 3% ответов с нами.</p>
+<p><strong>Как делаем.</strong> Бренд и домен – поиском по тексту с синонимами. Позиция и тональность – дешёвой моделью по готовой схеме, проверяю на 50 ответах против ручной разметки.</p>
+<p><a href="https://ai-semantica.com/ru/docs/prompts">Документация</a> · <a href="https://ai-semantica.com/ru/docs/sentiment">Тональность</a></p>
+<h3>3. Промпты и темы из спроса – Берём, Ф2, 2,2 ч</h3>
+<p><strong>Что это.</strong> Темы (5–10 на проект) и вопросы внутри них. Сервис предлагает новые темы и вопросы по спросу Вордстата и по тому, что спрашивают у нейросетей.</p>
+<p><strong>Зачем нам.</strong> Вопросы решают всё: от них зависит, что мы вообще меряем. У Balance без брендовых вопросов картина другая, чем с ними, – это видно в отчёте.</p>
+<p><strong>Как делаем.</strong> Вордстат у нас через XMLRiver. Из частых запросов собираю вопросы живым языком («где в Краснодаре фитнес с бассейном и сколько стоит»), раскладываю по темам. Вордстат Semantica не трогаем: он списывает баланс.</p>
+<p><a href="https://ai-semantica.com/ru/docs/prompts">Документация</a> · <a href="https://ai-semantica.com/ru/docs/yandex-wordstat">Вордстат</a></p>
+<h3>4. Конкуренты – Берём, Ф2, 2 ч</h3>
+<p><img loading="lazy" alt="Конкуренты: доля упоминаний по брендам" src="s-competitors.webp" /></p>
+<p><strong>Что это.</strong> Список конкурентов, их доля упоминаний рядом с нашей, по темам и нейросетям. Сервис сам предлагает, кого добавить, по тем брендам, что чаще всего встречаются в ответах.</p>
+<p><strong>Зачем нам.</strong> Отвечает на вопрос клиента «кто нас обходит и где». TEYES и EV Sibir – разные соперники в разных темах, это видно только с такой таблицей.</p>
+<p><strong>Как делаем.</strong> Бренды из разбора ответа (п. 2) – считаем частоту, топ-10 предлагаем в конкуренты, дальше доля по темам.</p>
+<p><a href="https://ai-semantica.com/ru/docs/competitors">Документация</a></p>
+<h3>5. Упоминаемые страницы – Берём, Ф2, 1,7 ч</h3>
+<p><img loading="lazy" alt="Упоминаемые страницы: какие наши URL цитируют нейросети" src="s-pages.webp" /></p>
+<p><strong>Что это.</strong> Какие страницы нашего сайта нейросети ставят в источники и по каким вопросам.</p>
+<p><strong>Зачем нам.</strong> Видно, какие страницы уже работают на ИИ-ответы – их усиливаем, а не пишем новые. Видно и 404 среди цитируемых: нейросеть ссылается на страницу, которой уже нет.</p>
+<p><strong>Как делаем.</strong> Источники из ответов, фильтр по нашему домену, проверка кода ответа страницы.</p>
+<p><a href="https://ai-semantica.com/ru/docs/mentioned-pages">Документация</a></p>
+<h3>6. Позиции в списке (zero-click) – Берём, Ф2, 0,5 ч</h3>
+<p><strong>Что это.</strong> Когда нейросеть перечисляет «попробуйте A, B и C», на каком месте мы. Считается только там, где нас назвали текстом, а не одной ссылкой.</p>
+<p><strong>Зачем нам.</strong> Назвали третьим из пяти и назвали первым – разные вещи для звонка. В отчёте EV Sibir средняя позиция 1,6 – это как раз отсюда.</p>
+<p><strong>Как делаем.</strong> Уже есть в разборе ответа (п. 2), здесь только сводная таблица и динамика.</p>
+<p><a href="https://ai-semantica.com/ru/docs/zero-click-positions">Документация</a></p>
+<h3>7. Факт-чекинг – Берём, Ф2, 3,2 ч</h3>
+<p><img loading="lazy" alt="Факт-чекинг Balance: 51 кандидат на ошибку" src="s-factcheck.webp" /></p>
+<p><strong>Что это.</strong> Из ответов вытаскивают утверждения о компании (адрес, цены, часы, услуги) и сверяют с тем, что мы знаем. Ошибки помечаются «это правда / это ошибка». Отдельная вкладка «Апелляции» – контакты редакции, откуда нейросеть взяла ошибку, и черновик письма.</p>
+<p><strong>Зачем нам.</strong> Нейросеть может отправлять клиента по старому адресу или называть старую цену. У Balance сервис нашёл 51 кандидата на ошибку, например путаницу литеров на Портовиков, 39 в Туапсе. Это прямые потерянные визиты.</p>
+<p><strong>Как делаем.</strong> Карточка фактов компании (формат уже есть в скилле aeo-kapsuly) + дешёвая модель сравнивает утверждения из ответов с карточкой. Апелляции – в Ф5.</p>
+<p><a href="https://ai-semantica.com/ru/docs/pr-tools">Документация</a></p>
+<h3>8. Панель-отчёт – Берём, Ф2, 3,2 ч</h3>
+<p><strong>Что это.</strong> Одна панель: видимость по нейросетям, по темам, конкуренты, динамика по сканам.</p>
+<p><strong>Зачем нам.</strong> Отчёт клиенту и себе. У нас это уже страница с голосом – переносим туда цифры из своего скана вместо выгрузки Semantica.</p>
+<p><strong>Как делаем.</strong> Шаблоны semantica-otchet.py и semantica-po-temam.py уже есть, меняю только источник данных.</p>
+<p><a href="https://ai-semantica.com/ru/docs/dashboard">Документация</a></p>
+<h3>Тональность – входит в п. 2</h3>
+<p><img loading="lazy" alt="Тональность упоминаний" src="s-sentiment.webp" /></p>
+<p>Хвалят, нейтрально или ругают, с цитатой. Отдельной работы не требует.</p>
+<p><a href="https://ai-semantica.com/ru/docs/sentiment">Документация</a></p>
+<h2>Продвижение: слежение и аутрич</h2>
+<h3>9. Инсайты «что изменилось» – Берём, Ф3, 3,2 ч</h3>
+<p><img loading="lazy" alt="Инсайты: приоритетные действия" src="s-insights.webp" /></p>
+<p><strong>Что это.</strong> Экран «что делать дальше»: где конкуренты обходят, что поменялось с прошлого скана, какие страницы усиливать, какие новые вопросы добавить. У них это пока MVP.</p>
+<p><strong>Зачем нам.</strong> Это готовый «план работ» для отчёта недели клиенту – сейчас я собираю его руками.</p>
+<p><strong>Как делаем.</strong> Сравнение двух сканов: темы с падением доли, новые конкуренты, вопросы, где мы пропали. Вывод – строками в план.</p>
+<p><a href="https://ai-semantica.com/ru/docs/geo-action-plan">Документация</a></p>
+<h3>10. Отслеживание публикаций – Берём, Ф3, 2,6 ч</h3>
+<p><img loading="lazy" alt="Отслеживание публикаций" src="s-pubtrack.webp" /></p>
+<p><strong>Что это.</strong> Даём адрес своей статьи – сервис сообщает, когда нейросети впервые поставят её в источники, и по каким вопросам.</p>
+<p><strong>Зачем нам.</strong> Завод и Автор выпускают статьи пачками. Сейчас мы не знаем, какая из них попала в ИИ-ответы. Это единственный способ мерить отдачу от AEO-контента.</p>
+<p><strong>Как делаем.</strong> Список URL из реестров статей, после каждого скана – поиск их в источниках, уведомление Еве.</p>
+<p><a href="https://ai-semantica.com/ru/docs/publications-tracking">Документация</a></p>
+<h3>11. Алерты – Берём, Ф3, 2 ч</h3>
+<p><img loading="lazy" alt="Автоматизации и алерты" src="s-auto.webp" /></p>
+<p><strong>Что это.</strong> У них «Автоматизации»: сценарии по расписанию (статья по вторникам, статья → публикация → отслеживание) и алерты: о нас вышла публикация, 404 среди цитируемых страниц, новые упоминаемые страницы, сломался Agent Ready.</p>
+<p><strong>Зачем нам.</strong> Сценарии публикации у нас уже есть в заводе. Берём только алерты – они ловят поломки сами.</p>
+<p><strong>Как делаем.</strong> Проверки после скана, сообщение через avariya.sh или Еве.</p>
+<p><a href="https://ai-semantica.com/ru/docs/automations">Документация</a></p>
+<h3>12. Проверка текста по контексту компании – Берём, Ф3, 1,1 ч</h3>
+<p><img loading="lazy" alt="Контент-хаб: контекст компании" src="s-hub.webp" /></p>
+<p><strong>Что это.</strong> «Контент-хаб» – карточка компании (продукт, цены, отличия, адреса). Все генераторы и проверки сверяются с ней, а публикации о нас сверяются на противоречия.</p>
+<p><strong>Зачем нам.</strong> Одна карточка фактов на проект – и для факт-чекинга, и для текстов, и для аутрича. Это то, чего не хватает сейчас: факты разбросаны по проектам.</p>
+<p><strong>Как делаем.</strong> Файл фактов в проекте (формат уже есть у aeo-kapsuly), проверка текста против него.</p>
+<p><a href="https://ai-semantica.com/ru/docs/content-hub">Документация</a></p>
+<h3>13. GEO-аутрич – Берём, Ф4, 10,3 ч</h3>
+<p><img loading="lazy" alt="GEO-аутрич: наводки на статьи, которые цитируют нейросети" src="s-outreach.webp" /></p>
+<p><strong>Что это.</strong> Агент берёт статьи, которые нейросети цитируют по нашим вопросам, где есть конкуренты, а нас нет. Находит контакт автора, пишет письмо и готовую вставку, ведёт переписку и проверяет, добавили ли нас. Воронка: найдено → есть почта → отправлено → ответили → добавили.</p>
+<p><strong>Зачем нам.</strong> Самый прямой путь попасть в ответ: нейросеть уже доверяет этой статье. Пример с экрана TEYES: подборка «ТОП-50: установка автосигнализаций в Новосибирске» на novosibirsk.jsprav.ru – её цитируют Perplexity и Grok по 16 вопросам. Агент нашёл почту автора и предложил место: новая карточка в общем списке после «АвтоТемы», с услугой «установка сигнализации с автозапуском».</p>
+<p><strong>Как делаем.</strong> Источники из скана → отбор статей с конкурентами → поиск контакта → черновик письма. Отправляет только Артём, по «да». Работает в паре с агентом linkbilding.</p>
+<p>Документации у Semantica нет – только экран в кабинете.</p>
+<h2>Продвижение: генераторы – у нас уже есть</h2>
+<h3>FAQ и капсулы – Уже есть</h3>
+<p><img loading="lazy" alt="Генератор FAQ" src="s-faq.webp" />
+<img loading="lazy" alt="Answer capsules" src="s-capsules.webp" /></p>
+<p><strong>Что это.</strong> FAQ на 5–10 вопросов под реальные вопросы к нейросетям и «капсула» – короткая справка о компании списком «термин: факт».</p>
+<p><strong>Почему не делаем заново.</strong> 08.12 разобрал 5 капсул и 21 FAQ из Semantica и сделал скилл aeo-kapsuly: тот же принцип, факты сверяются кодом, разметка FAQPage.</p>
+<p><a href="https://ai-semantica.com/ru/docs/faq-generation">FAQ</a> · <a href="https://ai-semantica.com/ru/docs/answer-capsules">Капсулы</a></p>
+<h3>Статьи блога – Уже есть</h3>
+<p><img loading="lazy" alt="Генератор статей" src="s-blog.webp" /></p>
+<p><strong>Что это.</strong> Генератор статей «ансамблем»: 3 модели пишут, четвёртая сводит.</p>
+<p><strong>Почему не делаем заново.</strong> Статьи пишут завод, главред, Автор TEYES и sayt-seo, со своими проверками и голосом. Идею ансамбля можно взять в завод, отдельный генератор не нужен.</p>
+<p><a href="https://ai-semantica.com/ru/docs/blog-articles">Документация</a></p>
+<h3>Публикация – Уже есть частично</h3>
+<p><img loading="lazy" alt="Публикация на площадки" src="s-publication.webp" /></p>
+<p><strong>Что это.</strong> Выкладка готового текста: Тупик (to-pick.ru), LinkedIn, WordPress, Lovable, Тильда, vc.ru, Sostav.</p>
+<p><strong>Почему не делаем заново.</strong> Тильда у нас через MCP, Дзен и ВК – через главреда. Тупик стоит проверить как бесплатную площадку для упоминаний – это задача linkbilding, не разработки.</p>
+<p><a href="https://ai-semantica.com/ru/docs/publication">Документация</a></p>
+<h3>How-to страницы – Не берём</h3>
+<p><img loading="lazy" alt="Генератор How-to" src="s-howto.webp" /></p>
+<p>Страницы-инструкции с разметкой HowTo. Google убрал HowTo-сниппеты из выдачи в 2023, а для услуг инструкции «сделай сам» не ведут к заявке.</p>
+<p><a href="https://ai-semantica.com/ru/docs/howto-pages">Документация</a></p>
+<h2>Техника сайта: Ф1, самое дешёвое</h2>
+<h3>14. Agent Ready – Берём, Ф1, 1 ч</h3>
+<p><img loading="lazy" alt="Проверка Agent Ready" src="s-agentready.webp" /></p>
+<p><strong>Что это.</strong> Проверка, может ли ИИ-агент прочитать сайт: пускает ли robots.txt ботов нейросетей, отдаётся ли текст без JavaScript, нет ли капчи и блокировок.</p>
+<p><strong>Зачем нам.</strong> Если сайт закрыт от GPTBot или отдаёт пустую страницу без JS – никакой контент не поможет. Проверка на 5 минут на проект.</p>
+<p><strong>Как делаем.</strong> Скрипт: robots.txt по списку ботов, загрузка страниц без JS, коды ответов.</p>
+<p><a href="https://ai-semantica.com/ru/docs/agent-ready-check">Документация</a></p>
+<h3>15. llms.txt – Берём, Ф1, 1,1 ч</h3>
+<p><img loading="lazy" alt="Генератор llms.txt" src="s-llms.webp" /></p>
+<p><strong>Что это.</strong> Файл в корне сайта с кратким описанием компании и главными страницами для нейросетей.</p>
+<p><strong>Зачем нам.</strong> Дёшево, ставится один раз. На Тильде – через MCP (update_project_llms_txt), на Astro – файлом.</p>
+<p><strong>Как делаем.</strong> Генерация из карты сайта и карточки фактов.</p>
+<p><a href="https://ai-semantica.com/ru/docs/llm-txt">Документация</a></p>
+<h3>16. Аудит микроразметки – Берём, Ф1, 2,6 ч</h3>
+<p><img loading="lazy" alt="Аудит разметки" src="s-schema.webp" /></p>
+<p><strong>Что это.</strong> Проверка Schema.org на страницах: Organization, LocalBusiness, FAQPage, Product, что заполнено, чего не хватает.</p>
+<p><strong>Зачем нам.</strong> Разметка – один из сигналов, по которым нейросеть понимает адрес, часы и цены. Сейчас проверяем руками по случаю.</p>
+<p><strong>Как делаем.</strong> Скрипт тянет JSON-LD со страниц и сверяет с нужным набором по типу страницы.</p>
+<p><a href="https://ai-semantica.com/ru/docs/schema-audit">Документация</a></p>
+<h2>Позже – по запросу</h2>
+<h3>Query fan-out – Позже, 2,2 ч</h3>
+<p><img loading="lazy" alt="Query fan-out" src="s-fanout.webp" /></p>
+<p><strong>Что это.</strong> ChatGPT разбивает вопрос на 8–10 поисковых подзапросов и ищет по каждому. Инструмент показывает эти подзапросы. Их тезис: даже первое место по ключу даёт ~25% шанс попасть в ответ.</p>
+<p><strong>Почему позже.</strong> Полезно для плана статей, но сначала проверю, отдаёт ли OpenAI эти подзапросы через API (web_search в Responses API).</p>
+<p><a href="https://ai-semantica.com/ru/docs/query-fan-out">Документация</a></p>
+<h3>Ссылки – Позже, 2 ч</h3>
+<p><img loading="lazy" alt="Ссылки: кто цитирует бренд" src="s-links.webp" /></p>
+<p><strong>Что это.</strong> Внешние сайты, которые нейросети ставят в источники, с проверкой, что на странице правда есть ссылка на нас или конкурента.</p>
+<p><strong>Почему позже.</strong> Источники мы уже считаем в отчётах («откуда нейросети берут ответ»). Проверку ссылок на страницах добавим, когда linkbilding начнёт работать по этому списку.</p>
+<p><a href="https://ai-semantica.com/ru/docs/links">Документация</a></p>
+<h3>AI Commerce – Позже, 2 ч + 5,2 ч</h3>
+<p><img loading="lazy" alt="AI Commerce: аудит фида" src="s-commerce.webp" /></p>
+<p><strong>Что это.</strong> Аудит товарного фида YML без ИИ (нет фото, короткие описания, нет цены), сравнение наших цен с конкурентами в Алисе, разбор карточки на Маркете.</p>
+<p><strong>Почему позже.</strong> Нужен только магазинам: ALEX KROWN, SIKOR, Розалия, цветочные. Аудит фида – 2 ч, цены в Алисе – 5,2 ч, делаем, когда магазин попросит.</p>
+<p><a href="https://ai-semantica.com/ru/docs/ai-commerce">Документация</a></p>
+<h3>Ручные сканы через интерфейс – Позже, 4,3 ч</h3>
+<p><img loading="lazy" alt="Ручные сканы" src="s-manual.webp" /></p>
+<p><strong>Что это.</strong> Тот же вопрос задаётся через сам сайт нейросети, со скриншотом. Видно, чем ответ в интерфейсе отличается от API, и товарные карточки ChatGPT. На бесплатном тарифе 3 в месяц.</p>
+<p><strong>Почему позже.</strong> Нужен браузер на claude-vps и вход в аккаунты нейросетей. Делаем выборочно для проверки, что наш API-скан не врёт.</p>
+<p><a href="https://ai-semantica.com/ru/docs/manual-scans">Документация</a></p>
+<h2>Не берём</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Функция</th>
+<th>Почему нет</th>
+<th>Документация</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Маркировка рекламы</td>
+<td>Нужна только для платных статей в РФ, у нас таких нет</td>
+<td><a href="https://ai-semantica.com/ru/docs/ad-marking">ad-marking</a></td>
+</tr>
+<tr>
+<td>Кабинет агентства, white label</td>
+<td>Мы не продаём доступ к сервису, мы отдаём отчёты</td>
+<td><a href="https://ai-semantica.com/ru/docs/agency">agency</a></td>
+</tr>
+<tr>
+<td>Виджет на сайт</td>
+<td>Не влияет на видимость в нейросетях</td>
+<td>–</td>
+</tr>
+<tr>
+<td>BI (Power BI, Looker, Tableau, Metabase), API, MCP наружу</td>
+<td>Отчёты у нас страницами, внешним системам данные не отдаём</td>
+<td><a href="https://ai-semantica.com/ru/docs/mcp">MCP</a></td>
+</tr>
+<tr>
+<td>Онбординг, тарифы, рефералка</td>
+<td>Это их продажи, нам не нужно</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Google Search Console «ИИ видимость»</td>
+<td>У самих пишет «Интеграция не настроена на сервере». GSC у нас свой по ключу</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><img loading="lazy" alt="Настройки проекта" src="s-settings.webp" />
+<img loading="lazy" alt="API Semantica" src="s-api.webp" />
+<img loading="lazy" alt="Search Console: ИИ видимость – у них не работает" src="s-gsc.webp" /></p>
+<h2>Нужно от тебя</h2>
+<ul>
+<li><strong>Решение по фазам.</strong> Рекомендую сейчас Ф1 + Ф2: дешёвые проверки и ядро, ~33 ч, ~33 тыс. ₽ себестоимости. Ф3 и Ф4 – после первого своего скана.</li>
+<li><strong>Ключи.</strong> Yandex Cloud (для Алисы, YandexGPT по API) и GigaChat. Без них скан идёт по 9 нейросетям из 11. OpenRouter и XMLRiver уже есть.</li>
+<li><strong>Пилотный скан.</strong> Один проект, 200 вопросов × 11 нейросетей, расход 2–6 тыс. ₽ – по твоему «да», с точной ценой до запуска.</li>
+<li><strong>Semantica после 14.12.</strong> Если запускаем Ф2 – не продлевать: срезы по 5 проектам уже сняты и лежат у нас. Если нет – продлевать Go под разовые сканы.</li>
+</ul>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Как устроен скан изнутри: какие нейросети через что, сколько стоит каждая.</li>
+<li>Сравнение ответов API и интерфейса на 10 вопросах – насколько расходятся.</li>
+<li>GEO-аутрич подробно: воронка, письма, где граница с linkbilding.</li>
+<li>Расчёт месячного расхода по каждому проекту отдельно.</li>
+</ul>
+<p>Прошлый разбор сервиса, 07.12 (151 инструмент MCP, API, цены): <a href="../ai-semantica-razbor-1734cf1b/">ai-semantica-razbor</a></p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
