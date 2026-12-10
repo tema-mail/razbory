@@ -1,0 +1,158 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Завод: техдолг на 10.12 – горящего нет, главный долг – клиент не может подключиться к заводу сам</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Завод: техдолг на 10.12 – горящего нет, главный долг – клиент не может подключиться к заводу сам</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Всё, что работает, работает: выкладка Баланса идёт с сервера, кнопка «Выложил» стоит везде, зависимости обновлены. Долг – это то, без чего завод нельзя отдать клиенту без нас, плюс маркетинговые механики, которые ты сам отложил.</p>
+<h2>1. Подключение клиента – главный долг (блокирует продажу завода)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Откуда</th>
+<th>Состояние</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Онбординг клиента сам</strong>: приглашение ссылкой, мастер «Подключение» шагами, доступы ВК и Дзена с кнопкой «Проверить», видео у шагов, пульт видит, где клиент застрял</td>
+<td>план 03.12, твои решения 1А, 2А, 5А</td>
+<td>12 шагов, ~55 ч. Старт стоял на 06.12 – <strong>не начат</strong>, коммитов по нему нет</td>
+</tr>
+<tr>
+<td><strong>Подключение сайта заказчика</strong>: стандарт под свой сервер, Тильду, WordPress, Astro</td>
+<td>решение 03.12</td>
+<td>стандарта нет, сайты подключает студия руками</td>
+</tr>
+<tr>
+<td><strong>Адаптеры CMS</strong>: WordPress по REST, Битрикс, Тильда</td>
+<td>№19, 17.11</td>
+<td>не начато; статьи сейчас уходят только в git-сайты и Тильду Баланса</td>
+</tr>
+<tr>
+<td><strong>Выкладка статей на teyes-yar.ru</strong></td>
+<td>решение 03.12</td>
+<td>заносит Claude руками</td>
+</tr>
+<tr>
+<td><strong>Установка завода у клиента промптом</strong>, как у Васина</td>
+<td>№11 и №33, «Я ХОЧУ»</td>
+<td>подтверждено тобой дважды, не начато</td>
+</tr>
+<tr>
+<td>Письма-приглашения на почту, открытая регистрация с тарифами, несколько входов с ролями</td>
+<td>решение 03.12</td>
+<td>после онбординга</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2. Контент и SEO – механики, которые ты отложил 17.11</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>№</th>
+<th>Что</th>
+<th>Объём</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22</td>
+<td>Запас тем по каждому сайту, цена статьи за 30 дней, совет по темпу, оповещение «темы кончаются через N дней» в бот, кабинет клиента и твой пульт</td>
+<td>не оценено</td>
+</tr>
+<tr>
+<td>25</td>
+<td>«Язык аудитории»: сборщик отзывов, drive2, форумов – станция и скилл</td>
+<td>~66 ч, разбор: <a href="https://tema-mail.github.io/razbory/sborshchik-otzyvov-bd81029b/">сборщик отзывов</a></td>
+</tr>
+<tr>
+<td>27</td>
+<td>Заморозка выдохшегося спроса и пересъём частот раз в квартал</td>
+<td>нужен скилл SEO-агента</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Обложки и схемы этапов от реальных кадров клиента</td>
+<td>не начато</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Поведение из Метрики + записи Лупы в завод</td>
+<td>не начато</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Цена статьи по каждой нейросети через OpenRouter</td>
+<td>расход по задаче уже копится, нет вывода</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. Мелкие хвосты в коде – чинятся за час-два</h2>
+<ul>
+<li><strong>Кабинет клиента падает с ошибкой 500</strong>, если в обосновании материала ключи пришли числом, а не текстом (ревью 17.11, в коде до сих пор).</li>
+<li><strong>Таблица старых ссылок клиента со старыми хэшами</strong> лежит в базе, кодом не используется – убрать миграцией. Ждёт твоего «да» с 15.11.</li>
+<li><strong>Факты в двух видах</strong>: в настройках – списком, у старых сайтов – словарём. Работает, но два формата.</li>
+<li><strong>Дайджест считает снятые задачи ошибками</strong>: после «Выложил» снятая задача «выложить» попадает в «ошибки» (10.12).</li>
+<li><strong>Две кнопки «вышло»</strong>: «Выложил» в календаре и «Вышла» в экране «Площадки». Массовой отметки нет.</li>
+<li><strong>ВК Баланса</strong>: с 06.12 снят с серверной выкладки – ключ сообщества не даёт грузить фото на стену, 2 поста вышли без картинок. Нужен путь с фото (браузер или ключ админа).</li>
+</ul>
+<h2>Снято с долга сегодня</h2>
+<ul>
+<li>Обновление FastAPI и Starlette – уже сделано (коммит dadf34d), запись в состоянии была старой.</li>
+<li>Просрочка Баланса от 03.12 – вход Яндекса восстановлен до 14.01.2028, Карты 07.12 и 10.12 выложены, Дзен 45 отмечен, 27 стоит на 17:00 МСК.</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<ol>
+<li><strong>Что берём первым.</strong> Совет: онбординг (~55 ч, план готов) – без него каждый новый клиент заходит через нас.</li>
+<li><strong>«Да» на удаление старой таблицы ссылок клиента</strong> – данные никто не читает, перед миграцией копия базы.</li>
+<li><strong>ВК Баланса</strong>: делаю выкладку с фото через браузер на сервере, как Яндекс и Дзен, или пока выкладываешь сам.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>План онбординга по 12 шагам с часами.</li>
+<li>Как подключать сайты на Тильде, WordPress и своём сервере – варианты стандарта.</li>
+<li>Мелкие хвосты – починить пакетом сейчас.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
