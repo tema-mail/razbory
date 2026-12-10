@@ -1,0 +1,872 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Модели для каталога Evolution Car: что добавляем</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Модели для каталога Evolution Car: что добавляем</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Новые модели, которые можно добавить в каталог под заказ. Отметьте по каждой: добавляем или нет. Удобнее всего в Excel – в колонке «Добавляем?» есть выбор «да / нет»: <a href="modeli-evolution-car.xlsx">скачать таблицу</a>.</p>
+<ul>
+<li><strong>Спрос</strong> – сколько раз в месяц модель ищут в Минске (Яндекс, декабрь 2026).</li>
+<li><strong>Год</strong> – когда вышло нынешнее поколение модели. В таблице только 2023 год и новее.</li>
+<li><strong>Сегмент</strong> – цена новой машины в стране выпуска, без доставки и растаможки: дешёвый – до 25 тыс. $, средний – 25–50 тыс. $, дорогой – от 50 тыс. $.</li>
+<li><strong>Карточка «готова»</strong> – страница уже сделана и ждёт выкладки.</li>
+</ul>
+<h2>Китай – 57</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Модель</th>
+<th>Год</th>
+<th>Спрос</th>
+<th>Сегмент</th>
+<th>Карточка</th>
+<th>Пометка</th>
+<th>Добавляем?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Aito</strong></td>
+<td>M7</td>
+<td>2023</td>
+<td>22</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>M8</td>
+<td>2025</td>
+<td>24</td>
+<td>Дорогой</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Audi (сборка Китай)</strong></td>
+<td>A6L</td>
+<td>2025</td>
+<td>3</td>
+<td>Дорогой</td>
+<td></td>
+<td>удлинённая версия</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Q5L</td>
+<td>2025</td>
+<td>24</td>
+<td>Дорогой</td>
+<td></td>
+<td>удлинённая версия</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>BMW (сборка Китай)</strong></td>
+<td>5 серии Li</td>
+<td>2023</td>
+<td>2</td>
+<td>Дорогой</td>
+<td></td>
+<td>удлинённая версия</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>BYD</strong></td>
+<td>Great Tang</td>
+<td>2026</td>
+<td>4</td>
+<td>Средний</td>
+<td></td>
+<td>7 мест</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Leopard 3</td>
+<td>2025</td>
+<td>56</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Leopard 5</td>
+<td>2023</td>
+<td>18</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Leopard 8</td>
+<td>2025</td>
+<td>11</td>
+<td>Дорогой</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Qin L</td>
+<td>2024</td>
+<td>45</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Seagull</td>
+<td>2023</td>
+<td>114</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Seal 08</td>
+<td>2026</td>
+<td>9</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Sealion 05</td>
+<td>2024</td>
+<td>14</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Sealion 08</td>
+<td>2026</td>
+<td>12</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Tang L</td>
+<td>2025</td>
+<td>58</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Chery</strong></td>
+<td>Tiggo 9</td>
+<td>2023</td>
+<td>17</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Deepal</strong></td>
+<td>G318</td>
+<td>2024</td>
+<td>164</td>
+<td>Средний</td>
+<td></td>
+<td>нет официального фото</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>S09</td>
+<td>2025</td>
+<td>56</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dongfeng</strong></td>
+<td>007</td>
+<td>2024</td>
+<td>27</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Mage</td>
+<td>2023</td>
+<td>489</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Nammi Box</td>
+<td>2024</td>
+<td>855</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Vigo</td>
+<td>2024</td>
+<td>978</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Exeed</strong></td>
+<td>RX</td>
+<td>2023</td>
+<td>35</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Geely</strong></td>
+<td>Atlas (новый)</td>
+<td>2023</td>
+<td>2 245</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td>на сайте есть он же – Boyue L</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Cityray</td>
+<td>2023</td>
+<td>704</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>EX2</td>
+<td>2024</td>
+<td>2 477</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td>на сайте есть он же – Xingyuan</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>EX5</td>
+<td>2024</td>
+<td>1 929</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td>на сайте есть он же – Galaxy E5</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Galaxy A7</td>
+<td>2025</td>
+<td>13</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Galaxy Cruiser 700</td>
+<td>2026</td>
+<td>62</td>
+<td>Средний</td>
+<td></td>
+<td>внедорожник</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Galaxy E8</td>
+<td>2024</td>
+<td>53</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Galaxy M7</td>
+<td>2026</td>
+<td>104</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Galaxy M8</td>
+<td>2026</td>
+<td>23</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Galaxy M9</td>
+<td>2025</td>
+<td>78</td>
+<td>Средний</td>
+<td></td>
+<td>6 мест</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Galaxy TT</td>
+<td>2026</td>
+<td>11</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Haval</strong></td>
+<td>H9</td>
+<td>2024</td>
+<td>85</td>
+<td>Средний</td>
+<td></td>
+<td>рамный внедорожник</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hongqi</strong></td>
+<td>HS5</td>
+<td>2023</td>
+<td>33</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Jaecoo</strong></td>
+<td>J7</td>
+<td>2023</td>
+<td>52</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Jetour</strong></td>
+<td>T2</td>
+<td>2023</td>
+<td>118</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Leapmotor</strong></td>
+<td>B10</td>
+<td>2025</td>
+<td>34</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>C10</td>
+<td>2023</td>
+<td>81</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>C16</td>
+<td>2024</td>
+<td>141</td>
+<td>Дешёвый</td>
+<td></td>
+<td>6 мест; нет официального фото</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Lynk &amp; Co</strong></td>
+<td>07 GT</td>
+<td>2026</td>
+<td>10</td>
+<td>Дешёвый</td>
+<td></td>
+<td>универсал</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>10</td>
+<td>2025</td>
+<td>4</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Mercedes-Benz (сборка Китай)</strong></td>
+<td>E-Class L</td>
+<td>2024</td>
+<td>3</td>
+<td>Дорогой</td>
+<td></td>
+<td>удлинённая версия</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>NIO</strong></td>
+<td>ES6</td>
+<td>2023</td>
+<td>8</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>ES8</td>
+<td>2025</td>
+<td>6</td>
+<td>Дорогой</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Onvo</strong></td>
+<td>L60</td>
+<td>2024</td>
+<td>5</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>L90</td>
+<td>2025</td>
+<td>4</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tank</strong></td>
+<td>400</td>
+<td>2024</td>
+<td>34</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Voyah</strong></td>
+<td>Courage</td>
+<td>2024</td>
+<td>174</td>
+<td>Средний</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Wey</strong></td>
+<td>07</td>
+<td>2023</td>
+<td>2</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Xiaomi</strong></td>
+<td>N70</td>
+<td>2026</td>
+<td>29</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>N90</td>
+<td>2026</td>
+<td>56</td>
+<td>Средний</td>
+<td></td>
+<td>7 мест</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Xpeng</strong></td>
+<td>G7</td>
+<td>2025</td>
+<td>8</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Mona L03 / L05</td>
+<td>2026</td>
+<td>39</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>P7 (новый)</td>
+<td>2025</td>
+<td>115</td>
+<td>Средний</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Zeekr</strong></td>
+<td>8X</td>
+<td>2026</td>
+<td>189</td>
+<td>Дорогой</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Корея – 5</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Модель</th>
+<th>Год</th>
+<th>Спрос</th>
+<th>Сегмент</th>
+<th>Карточка</th>
+<th>Пометка</th>
+<th>Добавляем?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hyundai</strong></td>
+<td>Kona (новое поколение)</td>
+<td>2023</td>
+<td>117</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Palisade (новое поколение)</td>
+<td>2025</td>
+<td>470</td>
+<td>Средний</td>
+<td></td>
+<td>спрос по всем поколениям; на сайте сейчас 2022 год</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Santa Fe (новое поколение)</td>
+<td>2023</td>
+<td>935</td>
+<td>Средний</td>
+<td></td>
+<td>спрос по всем поколениям; на сайте сейчас прошлое</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kia</strong></td>
+<td>K4</td>
+<td>2024</td>
+<td>4</td>
+<td>Дешёвый</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Seltos (новое поколение)</td>
+<td>2025</td>
+<td>166</td>
+<td>Дешёвый</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Япония – 5</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Модель</th>
+<th>Год</th>
+<th>Спрос</th>
+<th>Сегмент</th>
+<th>Карточка</th>
+<th>Пометка</th>
+<th>Добавляем?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mazda</strong></td>
+<td>CX-5 (новое поколение)</td>
+<td>2025</td>
+<td>254</td>
+<td>Средний</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Subaru</strong></td>
+<td>Forester</td>
+<td>2024</td>
+<td>365</td>
+<td>Средний</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Outback (новое поколение)</td>
+<td>2025</td>
+<td>164</td>
+<td>Средний</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Toyota</strong></td>
+<td>Camry</td>
+<td>2024</td>
+<td>441</td>
+<td>Средний</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Land Cruiser 250</td>
+<td>2023</td>
+<td>463</td>
+<td>Дорогой</td>
+<td>готова</td>
+<td>с запросами «Prado»</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2>США и Европа – 8</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Модель</th>
+<th>Год</th>
+<th>Спрос</th>
+<th>Сегмент</th>
+<th>Карточка</th>
+<th>Пометка</th>
+<th>Добавляем?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Audi</strong></td>
+<td>A6 (новое поколение)</td>
+<td>2025</td>
+<td>1 689</td>
+<td>Дорогой</td>
+<td></td>
+<td>спрос по всем поколениям</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Chevrolet</strong></td>
+<td>Traverse</td>
+<td>2024</td>
+<td>73</td>
+<td>Средний</td>
+<td></td>
+<td>8 мест</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Jeep</strong></td>
+<td>Cherokee (новый)</td>
+<td>2026</td>
+<td>491</td>
+<td>Средний</td>
+<td></td>
+<td>спрос по всем поколениям</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Compass (новый)</td>
+<td>2026</td>
+<td>167</td>
+<td>Средний</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Mercedes-Benz</strong></td>
+<td>E-Class</td>
+<td>2023</td>
+<td>142</td>
+<td>Дорогой</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Porsche</strong></td>
+<td>Macan Electric</td>
+<td>2024</td>
+<td>130</td>
+<td>Дорогой</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Volkswagen</strong></td>
+<td>Atlas (новый)</td>
+<td>2025</td>
+<td>147</td>
+<td>Средний</td>
+<td>готова</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Passat (новый)</td>
+<td>2024</td>
+<td>960</td>
+<td>Средний</td>
+<td></td>
+<td>спрос по всем поколениям</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
