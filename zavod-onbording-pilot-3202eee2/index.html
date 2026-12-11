@@ -1,0 +1,260 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Онбординг завода: план на обсуждение – пилот на трёх клиентах, всё на проверках кодом, старых клиентов не трогаем</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Онбординг завода: план на обсуждение – пилот на трёх клиентах, всё на проверках кодом, старых клиентов не трогаем</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Клиент сам проходит путь от ссылки-приглашения до первого материала в календаре. Каждый шаг становится зелёным по проверке кодом, а не по галочке. Работает только у тех, кому включили: TEYES Sibir, KitAccess, ALEX KROWN. Баланс, EV Sibir и «Звук на Волге» остаются как есть.</p>
+<p>Это план, кода по нему ещё нет. Сначала обсуждаем, потом делаю по этапам, после каждого этапа ты проходишь его сам.</p>
+<h2>1. Путь клиента – девять шагов</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>№</th>
+<th>Шаг</th>
+<th>Что делает клиент</th>
+<th>Что проверяет код</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Приглашение</td>
+<td>открывает ссылку, ставит свой логин и пароль, принимает политику</td>
+<td>ссылка одноразовая, живёт 7 дней</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Кто отвечает</td>
+<td>имя, телефон, запасной контакт</td>
+<td>телефон и почта по формату</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Компания</td>
+<td>подтверждает найденные факты или отвечает на анкету</td>
+<td>уже работает («Знакомство»)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Каналы</td>
+<td>отмечает, где ведём, вставляет ссылки</td>
+<td>ссылка открывается, это сообщество или канал, а не личная страница</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Доступы</td>
+<td>по карточке на канал выдаёт право системе</td>
+<td>пробный вызов только на чтение: «доступ есть» или «не хватает вот этого»</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Сайт</td>
+<td>вставляет адрес</td>
+<td>код сам определяет: Тильда, WordPress или код; есть ли блог, карта сайта, счётчик</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Аналитика</td>
+<td>даёт гостевой доступ к Метрике и Вебмастеру</td>
+<td>запрос по API: цифры читаются или нет</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Нейросеть</td>
+<td>свой ключ или нейросеть студии</td>
+<td>уже работает</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Правила</td>
+<td>согласование, дни выхода, чего не писать</td>
+<td>уже работает («Настройки»)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Запуск</td>
+<td>жмёт «Готово»</td>
+<td>минимум собран – событие тебе, ворота открываешь ты</td>
+</tr>
+</tbody>
+</table></div>
+<p>Нейросеть нужна только в двух необязательных местах: поиск фактов о компании в интернете и созвон с Евой. Без них клиент заполняет анкету руками. Всё остальное – скрипты.</p>
+<h2>2. Человеческий фактор – где люди ломаются и что делает система</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что случается</th>
+<th>Что делает система</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Клиент не открыл приглашение, ссылка протухла</td>
+<td>через 2 дня строка тебе в пульт; кнопка «Выслать заново»</td>
+</tr>
+<tr>
+<td>Начал и бросил</td>
+<td>каждое поле сохраняется сразу; тебе видно «стоит на шаге 4 третий день»</td>
+</tr>
+<tr>
+<td>Не знает ответ: кто админ группы, где взять ключ</td>
+<td>на каждом шаге кнопка <strong>«Не знаю, помогите»</strong> с причиной – шаг уходит студии и остальные не держит</td>
+</tr>
+<tr>
+<td>Дал не то: личная страница вместо группы, ключ без права на стену</td>
+<td>проверка сразу отвечает, чего не хватает и где это нажать</td>
+</tr>
+<tr>
+<td>Боится давать доступ</td>
+<td>на карточке: что система сможет, чего не сможет и как отозвать за минуту</td>
+</tr>
+<tr>
+<td>Пролистал и нажал «далее»</td>
+<td>шаг зелёный только после проверки кодом; где кодом нельзя – отметка «проверил человек» с датой</td>
+</tr>
+<tr>
+<td>Доступ слетел через месяц, как Яндекс 07.12</td>
+<td>код перепроверяет доступы каждый день, предупреждает за 3 дня до срока; канал встаёт на «доступ потерян», остальные идут</td>
+</tr>
+<tr>
+<td>Ответственный у клиента уволился</td>
+<td>новое приглашение на нового человека, старый вход гасится</td>
+</tr>
+<tr>
+<td>Не согласует материалы неделями</td>
+<td>напоминание о ждущих «да»; без «да» ничего не выходит</td>
+</tr>
+<tr>
+<td>Ты забыл подтолкнуть</td>
+<td>в пульте «кто где стоит и сколько дней», утром строка от Евы</td>
+</tr>
+<tr>
+<td>Шаг непонятен</td>
+<td>кнопка «Непонятно» с полем; код меряет время на каждом шаге – видно, где застревают</td>
+</tr>
+</tbody>
+</table></div>
+<p>Главное отличие от плана 03.12: <strong>запуск с минимумом</strong>. Не ждём, пока клиент подключит всё. Достаточно компании, одного канала с доступом и правил – работа начинается, остальные каналы клиент добавляет потом.</p>
+<h2>3. Пилот – что проверяем на каждом</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Клиент</th>
+<th>Что это</th>
+<th>Что проверяем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TEYES Sibir</strong></td>
+<td>уже работает в заводе: сайт на Тильде, ВК, Дзен, Яндекс и Google Карты</td>
+<td>проверки доступов на живых доступах; случай «доступ потерян»</td>
+</tr>
+<tr>
+<td><strong>KitAccess</strong></td>
+<td>магазин kitaccess.by на коде, Беларусь, в заводе не заведён</td>
+<td>путь с нуля; сайт на коде в репозитории</td>
+</tr>
+<tr>
+<td><strong>ALEX KROWN</strong></td>
+<td>стритвир alex-krown.com, сайт на Тильде, в заводе не заведён</td>
+<td>путь с нуля; Тильда; бренд с упором на соцсети</td>
+</tr>
+</tbody>
+</table></div>
+<p>Три клиента дают три типа сайта и оба случая: новый клиент и уже работающий.</p>
+<h2>4. Этапы – после каждого ты проходишь сам</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Этап</th>
+<th>Что появляется</th>
+<th>Часы</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Вход и каркас</td>
+<td>приглашение по ссылке, мастер с шагами и прогрессом, шаг «Кто отвечает», включатель пилота на клиента; шаги 2, 7, 8 – готовые вкладки</td>
+<td>30</td>
+</tr>
+<tr>
+<td>2. Каналы и доступы</td>
+<td>каналы и зашифрованные ключи, проверка ссылок, проверка ВК, кнопка «Не знаю, помогите»</td>
+<td>20</td>
+</tr>
+<tr>
+<td>3. Сайт и аналитика</td>
+<td>определение типа сайта, проверка блога и счётчика, доступ к Метрике и Вебмастеру</td>
+<td>13</td>
+</tr>
+<tr>
+<td>4. Контроль</td>
+<td>«кто где стоит», напоминания тебе, ежедневная перепроверка доступов, запуск с минимумом</td>
+<td>16</td>
+</tr>
+<tr>
+<td><strong>Итого</strong></td>
+<td></td>
+<td><strong>79</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>План 03.12 был на 55 часов; 24 часа сверху – это человеческий фактор и проверка сайта. Существующие таблицы и вкладки не меняю и не удаляю – только новые таблицы и новые окна.</p>
+<p><strong>Что остаётся руками студии и после пилота:</strong> само подключение выкладки на сайт, Дзен и Яндекс Карты (у них нет ключа, вход только через браузер). В мастере у этих шагов честно написано «подключает студия».</p>
+<h2>Нужно от тебя</h2>
+<ol>
+<li><strong>TEYES Sibir:</strong> А – прохожу поверх живого сайта, шаги уже заполнены, проверяем сами проверки (советую); Б – отдельная чистая копия «с нуля», плюс 4 часа.</li>
+<li><strong>Запуск:</strong> А – с минимумом, остальное потом (советую); Б – только когда всё зелёное.</li>
+<li><strong>Кто клиент на пилоте:</strong> А – ты сам за всех трёх; Б – ты за TEYES, а KitAccess и ALEX KROWN проходят их люди.</li>
+<li><strong>Напоминания клиенту:</strong> А – приходят тебе, клиенту пишешь сам (советую, писем в заводе пока нет); Б – сразу письма клиенту, плюс 6 часов.</li>
+<li><strong>Какие каналы ведём у KitAccess и ALEX KROWN</strong> – от этого зависит, какие проверки пишу первыми.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Карточка доступа по каждому каналу: что даёт клиент и как проверяем.</li>
+<li>Этап 1 по шагам с тестами.</li>
+<li>Что из онбординга Васина берём и что нет.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
