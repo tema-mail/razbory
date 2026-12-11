@@ -1,0 +1,978 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>GRAFIT: нейросети называют сервис в каждом четвёртом ответе – это 1-е место среди 15 сервисов, но в Екатеринбурге, Севастополе и по бензиновым китайским маркам GRAFIT почти не знают</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>GRAFIT: нейросети называют сервис в каждом четвёртом ответе – это 1-е место среди 15 сервисов, но в Екатеринбурге, Севастополе и по бензиновым китайским маркам GRAFIT почти не знают</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Нейросети называют GRAFIT в <strong>24,8%</strong> ответов, без вопросов с названием сервиса – в <strong>20,1%</strong>. Это 1-е место из 15 сервисов, которых мы отслеживаем: у elektroman.pro – 9,9%, у russification.ru – 8,3%. Срез в AI Semantica от 11.12.2026: 200 вопросов владельцев китайских автомобилей × 10 нейросетей = 2 000 ответов по Москве и пяти городам сети. DeepSeek в этот срез не ответил ни разу – сбой на стороне сервиса, данных по нему нет.</p>
+<ul>
+<li><strong>Где сильны:</strong> вопросы с названием GRAFIT – 99%, франшиза – 49%, Уфа – 47%, специализированный сервис электромобилей и гибридов – 35%, ремонт китайских автомобилей – 30%, русификация – 28%. Лучше всех знают GRAFIT Алиса (47,5%) и Perplexity (43,5%).</li>
+<li><strong>Где проигрываете:</strong> 68 вопросов из 200 – без GRAFIT совсем. Екатеринбург – 2,5% (9 вопросов из 12 без вас), Севастополь – 11%, Краснодар – 15%. В Москве: бензиновые и гибридные марки (Geely, Haval, Chery, Changan) – 3,3%, ТО и вопросы владельцев – 5%, дооснащение и детейлинг – 5%, батарея и зарядка – 6,7%.</li>
+<li><strong>Почему:</strong> из городов свой сайт есть только у Уфы – и Уфа единственная, где GRAFIT называют почти в половине ответов. В остальных городах нейросеть берёт сервисы из карт и справочников: 2ГИС (471 цитата), Авито (434), Zoon (381), drive2 (330). По бензиновым маркам страниц на сайте нет, по батарее и ТО есть только статьи блога, которые почти не цитируют, – там называют elektroman.pro, zeekrlab.ru и chinnamon.ru.</li>
+<li><strong>Нейросети путают адреса, телефоны и цены GRAFIT.</strong> Краснодар – Ростовское шоссе, 12/3 вместо Солнечной, 4Б (10 утверждений), Москва – Ермакова Роща, 7А вместо Маломосковской, 22 (4), Махачкала – Аральская, 23а вместо проспекта Насрутдинова. Русификацию оценивают от 5 000 до 350 000 ₽. Старый адрес Краснодара до сих пор стоит и на самом сайте. Клиент, которому дали старый адрес, приедет не туда.</li>
+<li><strong>Часть ссылок из ответов ведёт на ошибку.</strong> 30 из 50 страниц сайта, которые цитируют нейросети, открываются только со слэшем в конце адреса. Без слэша – ошибка 404, в том числе у «Контактов» и страниц моделей.</li>
+<li><strong>В списках GRAFIT стоит в среднем 3,6-м</strong> – ниже конкурентов: lubanservice.ru – 2,3, elektroman.pro и bromise.ru – 2,8. Почти не знают GRAFIT GigaChat (6%), ChatGPT (17%), Google AI Mode (18%) и Claude (18,5%).</li>
+</ul>
+<p>По шагам – в разделе «Что делать» и отдельным файлом <a href="plan.md">plan.md</a>.</p>
+<h2>Где GRAFIT называют, а где нет – по нейросетям</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Нейросеть</th>
+<th>Доля ответов с GRAFIT</th>
+<th>Упоминаний / вопросов</th>
+<th>Со ссылкой на сайт</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>YandexGPT (Алиса)</td>
+<td>47.5%</td>
+<td>95 / 200</td>
+<td>95</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>43.5%</td>
+<td>87 / 200</td>
+<td>83</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>28%</td>
+<td>56 / 200</td>
+<td>38</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>24.5%</td>
+<td>49 / 200</td>
+<td>41</td>
+</tr>
+<tr>
+<td>Яндекс Нейро</td>
+<td>23%</td>
+<td>46 / 200</td>
+<td>41</td>
+</tr>
+<tr>
+<td>Google AI-обзор</td>
+<td>22%</td>
+<td>44 / 200</td>
+<td>31</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>18.5%</td>
+<td>37 / 200</td>
+<td>28</td>
+</tr>
+<tr>
+<td>Google AI Mode</td>
+<td>18%</td>
+<td>36 / 200</td>
+<td>27</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>17%</td>
+<td>34 / 200</td>
+<td>32</td>
+</tr>
+<tr>
+<td>GigaChat</td>
+<td>6%</td>
+<td>12 / 200</td>
+<td>0</td>
+</tr>
+<tr>
+<td>DeepSeek</td>
+<td>нет данных – не ответил ни разу (сбой сервиса замеров)</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>По темам</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Тема</th>
+<th>Вопросов</th>
+<th>Доля ответов с GRAFIT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Бренд GRAFIT: отзывы и репутация</td>
+<td>12</td>
+<td>99.2%</td>
+</tr>
+<tr>
+<td>Франшиза сервиса электромобилей</td>
+<td>8</td>
+<td>48.8%</td>
+</tr>
+<tr>
+<td>Уфа: сервис и русификация</td>
+<td>16</td>
+<td>46.9%</td>
+</tr>
+<tr>
+<td>Специализированный сервисный центр по электромобилям и гибридам</td>
+<td>10</td>
+<td>35%</td>
+</tr>
+<tr>
+<td>Ремонт китайских автомобилей</td>
+<td>10</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>Русификация китайских автомобилей</td>
+<td>10</td>
+<td>28%</td>
+</tr>
+<tr>
+<td>Русификация по моделям в Москве</td>
+<td>14</td>
+<td>22.9%</td>
+</tr>
+<tr>
+<td>Махачкала: сервис и русификация</td>
+<td>10</td>
+<td>22%</td>
+</tr>
+<tr>
+<td>Марки в Москве: Li Auto, Zeekr, Voyah, Avatr, Lynk &amp; Co</td>
+<td>20</td>
+<td>19.5%</td>
+</tr>
+<tr>
+<td>Детейлинг китайских автомобилей премиум класса</td>
+<td>10</td>
+<td>18%</td>
+</tr>
+<tr>
+<td>Краснодар: сервис и русификация</td>
+<td>16</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>Севастополь и Крым: сервис и русификация</td>
+<td>10</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>Батарея, зарядка и электроника в Москве</td>
+<td>12</td>
+<td>6.7%</td>
+</tr>
+<tr>
+<td>ТО и вопросы владельцев</td>
+<td>8</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>Выбор сервиса, дооснащение и детейлинг</td>
+<td>10</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>Китайские бензиновые и гибриды в Москве</td>
+<td>12</td>
+<td>3.3%</td>
+</tr>
+<tr>
+<td>Екатеринбург: сервис и русификация</td>
+<td>12</td>
+<td>2.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где GRAFIT нет в поиске Яндекса и Google – по темам</strong> (доля ответов с GRAFIT)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Тема</th>
+<th>Алиса</th>
+<th>Яндекс Нейро</th>
+<th>Google AI Mode</th>
+<th>Google AI-обзор</th>
+<th>ChatGPT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Бренд GRAFIT: отзывы и репутация</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Уфа: сервис и русификация</td>
+<td>62%</td>
+<td>31%</td>
+<td>25%</td>
+<td>62%</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>Марки в Москве: Li Auto, Zeekr, Voyah, Avatr, Lynk &amp; Co</td>
+<td>50%</td>
+<td>25%</td>
+<td>30%</td>
+<td>15%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Русификация по моделям в Москве</td>
+<td>64%</td>
+<td>36%</td>
+<td>14%</td>
+<td>29%</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>Франшиза сервиса электромобилей</td>
+<td>62%</td>
+<td>50%</td>
+<td>38%</td>
+<td>62%</td>
+<td>62%</td>
+</tr>
+<tr>
+<td>Специализированный сервисный центр по электромобилям и гибридам</td>
+<td>60%</td>
+<td>30%</td>
+<td>40%</td>
+<td>20%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Ремонт китайских автомобилей</td>
+<td>90%</td>
+<td>20%</td>
+<td>20%</td>
+<td>20%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Краснодар: сервис и русификация</td>
+<td>62%</td>
+<td>0%</td>
+<td>0%</td>
+<td>12%</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>Детейлинг китайских автомобилей премиум класса</td>
+<td>50%</td>
+<td>60%</td>
+<td>0%</td>
+<td>0%</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>Русификация китайских автомобилей</td>
+<td>80%</td>
+<td>20%</td>
+<td>10%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Махачкала: сервис и русификация</td>
+<td>40%</td>
+<td>0%</td>
+<td>0%</td>
+<td>20%</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>Севастополь и Крым: сервис и русификация</td>
+<td>20%</td>
+<td>0%</td>
+<td>0%</td>
+<td>10%</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>Батарея, зарядка и электроника в Москве</td>
+<td>17%</td>
+<td>0%</td>
+<td>17%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Китайские бензиновые и гибриды в Москве</td>
+<td>8%</td>
+<td>8%</td>
+<td>0%</td>
+<td>8%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Выбор сервиса, дооснащение и детейлинг</td>
+<td>20%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>ТО и вопросы владельцев</td>
+<td>0%</td>
+<td>12%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Екатеринбург: сервис и русификация</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Города сети</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Город</th>
+<th>Доля ответов с GRAFIT</th>
+<th>Вопросов без GRAFIT</th>
+<th>Алиса</th>
+<th>Perplexity</th>
+<th>Google AI-обзор</th>
+<th>ChatGPT</th>
+<th>Яндекс Нейро</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Уфа</td>
+<td>46,9%</td>
+<td>1 из 16</td>
+<td>10 из 16</td>
+<td>12 из 16</td>
+<td>10 из 16</td>
+<td>8 из 16</td>
+<td>5 из 16</td>
+</tr>
+<tr>
+<td>Махачкала</td>
+<td>22%</td>
+<td>3 из 10</td>
+<td>4 из 10</td>
+<td>7 из 10</td>
+<td>2 из 10</td>
+<td>1 из 10</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Краснодар</td>
+<td>15%</td>
+<td>5 из 16</td>
+<td>10 из 16</td>
+<td>6 из 16</td>
+<td>2 из 16</td>
+<td>2 из 16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Севастополь и Крым</td>
+<td>11%</td>
+<td>4 из 10</td>
+<td>2 из 10</td>
+<td>6 из 10</td>
+<td>1 из 10</td>
+<td>1 из 10</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Екатеринбург</td>
+<td>2,5%</td>
+<td>9 из 12</td>
+<td>0</td>
+<td>3 из 12</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>GigaChat не назвал GRAFIT ни в одном городе сети.</p>
+<h2>Кого нейросети называют вместо GRAFIT</h2>
+<p>Домены компаний, на которые нейросети ссылаются в ответах (один ответ – один раз).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Домен</th>
+<th>Ответов</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>grafit-service.ru</strong></td>
+<td>416</td>
+</tr>
+<tr>
+<td>2</td>
+<td>elektroman.pro</td>
+<td>217</td>
+</tr>
+<tr>
+<td>3</td>
+<td>russification.ru</td>
+<td>180</td>
+</tr>
+<tr>
+<td>4</td>
+<td>zeekrlab.ru</td>
+<td>122</td>
+</tr>
+<tr>
+<td>5</td>
+<td>service.e-n-cars.ru</td>
+<td>121</td>
+</tr>
+<tr>
+<td>6</td>
+<td>connectservicecar.ru</td>
+<td>104</td>
+</tr>
+<tr>
+<td>7</td>
+<td>bromise.ru</td>
+<td>91</td>
+</tr>
+<tr>
+<td>8</td>
+<td>chinnamon.ru</td>
+<td>78</td>
+</tr>
+<tr>
+<td>9</td>
+<td>zeekr-avto.ru</td>
+<td>77</td>
+</tr>
+<tr>
+<td>10</td>
+<td>bcc-service.ru</td>
+<td>76</td>
+</tr>
+<tr>
+<td>11</td>
+<td>tokyogarage.ru</td>
+<td>72</td>
+</tr>
+<tr>
+<td>12</td>
+<td>kibercar.com</td>
+<td>72</td>
+</tr>
+<tr>
+<td>13</td>
+<td>qmotors.ru</td>
+<td>70</td>
+</tr>
+<tr>
+<td>14</td>
+<td>originalkitay-auto.ru</td>
+<td>69</td>
+</tr>
+<tr>
+<td>15</td>
+<td>li-motors.ru</td>
+<td>69</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>GRAFIT и отслеживаемые конкуренты – доля ответов</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Конкурент</th>
+<th>Доля</th>
+<th>Упоминаний</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GRAFIT</strong></td>
+<td>24.8%</td>
+<td>496</td>
+</tr>
+<tr>
+<td>elektroman.pro</td>
+<td>9.9%</td>
+<td>218</td>
+</tr>
+<tr>
+<td>russification.ru</td>
+<td>8.3%</td>
+<td>183</td>
+</tr>
+<tr>
+<td>zeekrlab.ru</td>
+<td>5.5%</td>
+<td>122</td>
+</tr>
+<tr>
+<td>connectservicecar.ru</td>
+<td>4.7%</td>
+<td>104</td>
+</tr>
+<tr>
+<td>lubanservice.ru</td>
+<td>4.5%</td>
+<td>99</td>
+</tr>
+<tr>
+<td>bromise.ru</td>
+<td>4.3%</td>
+<td>95</td>
+</tr>
+<tr>
+<td>kibercar.com</td>
+<td>3.8%</td>
+<td>84</td>
+</tr>
+<tr>
+<td>chinnamon.ru</td>
+<td>3.5%</td>
+<td>78</td>
+</tr>
+<tr>
+<td>bcc-service.ru</td>
+<td>3.5%</td>
+<td>76</td>
+</tr>
+<tr>
+<td>originalkitay-auto.ru</td>
+<td>3.1%</td>
+<td>69</td>
+</tr>
+<tr>
+<td>vel-art.ru</td>
+<td>2.7%</td>
+<td>59</td>
+</tr>
+<tr>
+<td>mta-sto.ru</td>
+<td>2%</td>
+<td>43</td>
+</tr>
+<tr>
+<td>online.lubanservice.ru</td>
+<td>2%</td>
+<td>45</td>
+</tr>
+<tr>
+<td>cdcar.ru</td>
+<td>1.9%</td>
+<td>42</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Справочники, карты и подборки, которые нейросети цитируют</strong> (сайт GRAFIT процитирован 416 раз)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Сайт</th>
+<th>Цитат</th>
+<th>Самая цитируемая страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2gis.ru</td>
+<td>471</td>
+<td>Отзывы о Графит Сервис - Уфа - 2ГИС</td>
+</tr>
+<tr>
+<td>avito.ru</td>
+<td>434</td>
+<td>Grafit</td>
+</tr>
+<tr>
+<td>zoon.ru</td>
+<td>381</td>
+<td>https://zoon.ru/ufa/autoservice/avtoservis_po_obsluzhivaniyu_kitajskih_gibridov_i_elektro…</td>
+</tr>
+<tr>
+<td>drive2.ru</td>
+<td>330</td>
+<td>Grafit Service: отзывы, цены, фото - Drive2</td>
+</tr>
+<tr>
+<td>ruszeekr.ru</td>
+<td>286</td>
+<td>Сервис ZEEKR (Зикр) в Москве</td>
+</tr>
+<tr>
+<td>yandex.ru</td>
+<td>271</td>
+<td>Автосервис, автотехцентр Графит сервис, Москва ... - Яндекс</td>
+</tr>
+<tr>
+<td>autospot.ru</td>
+<td>241</td>
+<td>https://autospot.ru/autoservice/to/lixiang/</td>
+</tr>
+<tr>
+<td>auto.ru</td>
+<td>199</td>
+<td>https://auto.ru/logbook/rusifikatsiia-zeekr-v-ufe-polnyy-funktsional-i-garantiia_2ba89b47…</td>
+</tr>
+<tr>
+<td>service.e-n-cars.ru</td>
+<td>159</td>
+<td>https://service.e-n-cars.ru/</td>
+</tr>
+<tr>
+<td>ruslixiang.ru</td>
+<td>141</td>
+<td>https://ruslixiang.ru/</td>
+</tr>
+<tr>
+<td>profi.ru</td>
+<td>116</td>
+<td>Русификация китайских авто в Москве - 63 мастера по ремонту ...</td>
+</tr>
+<tr>
+<td>yell.ru</td>
+<td>107</td>
+<td>Графит Сервис - Автосервис по обслуживанию китайских автомобилей, гибридов и электромобил…</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Какие страницы сайта GRAFIT цитируют</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Страница</th>
+<th>Ответов</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://grafit-service.ru/">Ремонт и обслуживание китайских электромобилей и гибридов в Москве, У…</a></td>
+<td>149</td>
+</tr>
+<tr>
+<td><a href="https://grafit-service.ru/russification">Русификация китайских автомобилей LiXiang, Zeekr, Voyah, Lynk &amp; Co 90…</a></td>
+<td>89</td>
+</tr>
+<tr>
+<td><a href="https://grafit-service.ru/reviews">Клиенты рекомендуют обращаться в Графит Сервис [GRAFIT SERVICE]</a></td>
+<td>55</td>
+</tr>
+<tr>
+<td><a href="https://grafit-service.ru/franchise">Франшиза автосервиса китайских авто GRAFIT</a></td>
+<td>39</td>
+</tr>
+<tr>
+<td>[Сервисное обслуживание LiXiang в Москве</td>
+<td>ТО, диагностика и ремонт Ли…](https://grafit-service.ru/lixiang-service)</td>
+</tr>
+<tr>
+<td><a href="https://ufa.grafit-service.ru/">Сервис по ремонту и обслуживанию китайских автомобилей в Уфе – Сервис…</a></td>
+<td>24</td>
+</tr>
+<tr>
+<td><a href="https://grafit-service.ru/page262023309.html">Ремонт и обслуживание китайских электромобилей и гибридов в Москве, У…</a></td>
+<td>21</td>
+</tr>
+<tr>
+<td>[Детейлинг китайских автомобилей в Москве</td>
+<td>керамика и шумоизоляция в …](https://grafit-service.ru/detailing)</td>
+</tr>
+<tr>
+<td>[Сервисное обслуживание Zeekr в Москве</td>
+<td>ТО, диагностика и ремонт Зикр…](https://grafit-service.ru/zeekr-service)</td>
+</tr>
+<tr>
+<td><a href="https://grafit-service.ru/contacts/">Контакты</a></td>
+<td>16</td>
+</tr>
+<tr>
+<td>[Сервис и обслуживание Avatr - ТО, диагностика и ремонт</td>
+<td>GRAFIT](https://grafit-service.ru/avatr-service)</td>
+</tr>
+<tr>
+<td>[Сервис Lynk &amp; Co в Москве</td>
+<td>ТО, связь, оклейка</td>
+</tr>
+</tbody>
+</table></div>
+<p>Из 50 процитированных страниц 30 открываются только со слэшем в конце адреса: без слэша сайт отдаёт ошибку 404 вместо переадресации (проверено 11.12.2026). Так у «Контактов», у страниц русификации и сервиса по моделям, у статей блога. Статья про ёмкость батареи Lixiang, Zeekr и Voyah не открывается совсем.</p>
+<h2>Вопросы, где GRAFIT не назвала ни одна нейросеть</h2>
+<p>68 из 200 вопросов. Полный список по группам – в <a href="plan.md">plan.md</a>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Группа</th>
+<th>Вопросов без GRAFIT</th>
+<th>Примеры</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Дооснащение и детейлинг, Москва</td>
+<td>11</td>
+<td>защитная плёнка на Li Auto L9, керамика, шумоизоляция Li Auto, доводчики и электропороги</td>
+</tr>
+<tr>
+<td>Бензиновые и гибридные марки, Москва</td>
+<td>10</td>
+<td>сервис Changan после гарантии, ТО Haval Jolion, ремонт Chery Tiggo, АКПП Geely</td>
+</tr>
+<tr>
+<td>Екатеринбург</td>
+<td>9</td>
+<td>сервис Li Auto, ТО Lixiang, диагностика электромобиля, ремонт батареи</td>
+</tr>
+<tr>
+<td>Работы по моделям, Москва</td>
+<td>7</td>
+<td>пневмоподвеска Zeekr 001, колодки Li Auto L7, ТО Lixiang L9 с ценой</td>
+</tr>
+<tr>
+<td>Батарея, зарядка, электроника, Москва</td>
+<td>6</td>
+<td>замена модуля батареи, электромобиль не заряжается, ошибка высоковольтной системы</td>
+</tr>
+<tr>
+<td>ТО и вопросы владельцев</td>
+<td>6</td>
+<td>как часто ТО Li Auto, какие жидкости меняют, подготовка к зиме</td>
+</tr>
+<tr>
+<td>Краснодар</td>
+<td>5</td>
+<td>сервис Li Auto, ТО Lixiang L9, Chery после гарантии</td>
+</tr>
+<tr>
+<td>Севастополь и Крым</td>
+<td>4</td>
+<td>сервис Li Auto в Севастополе, русификация Zeekr в Крыму</td>
+</tr>
+<tr>
+<td>Франшиза и открытие сервиса</td>
+<td>4</td>
+<td>какая франшиза окупается быстрее, как открыть сервис электромобилей</td>
+</tr>
+<tr>
+<td>Махачкала</td>
+<td>3</td>
+<td>сервис Li Auto, Changan</td>
+</tr>
+<tr>
+<td>Русификация по моделям, Москва</td>
+<td>2</td>
+<td>Lixiang L9 с гарантией, Li Auto L6 – цена</td>
+</tr>
+<tr>
+<td>Уфа</td>
+<td>1</td>
+<td>Haval после гарантии</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Каким по счёту называют GRAFIT</h2>
+<p>Средняя позиция в списках ответов: <strong>3,6</strong> (разобрано ответов со списком: 97).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Компания</th>
+<th>Средняя позиция</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>online.lubanservice.ru</td>
+<td>1 (списков: 5)</td>
+</tr>
+<tr>
+<td>lubanservice.ru</td>
+<td>2.3 (списков: 16)</td>
+</tr>
+<tr>
+<td>mta-sto.ru</td>
+<td>2.8 (списков: 4)</td>
+</tr>
+<tr>
+<td>bromise.ru</td>
+<td>2.8 (списков: 12)</td>
+</tr>
+<tr>
+<td>elektroman.pro</td>
+<td>2.8 (списков: 12)</td>
+</tr>
+<tr>
+<td>bcc-service.ru</td>
+<td>3 (списков: 9)</td>
+</tr>
+<tr>
+<td>connectservicecar.ru</td>
+<td>3 (списков: 4)</td>
+</tr>
+<tr>
+<td>russification.ru</td>
+<td>3.1 (списков: 19)</td>
+</tr>
+<tr>
+<td>originalkitay-auto.ru</td>
+<td>3.2 (списков: 10)</td>
+</tr>
+<tr>
+<td>kibercar.com</td>
+<td>3.7 (списков: 10)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Тон упоминаний: из 446 оценённых ответов нейтральных 279, положительных 162, отрицательных 5.</p>
+<h2>Что нейросети говорят о GRAFIT неточно</h2>
+<p>Проверено 200 утверждений из ответов, про GRAFIT под вопросом – 57. Главное:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что говорит нейросеть</th>
+<th>Сколько раз</th>
+<th>Что на сайте</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Краснодар: Ростовское шоссе, 12/3</td>
+<td>10</td>
+<td>Солнечная, 4Б</td>
+</tr>
+<tr>
+<td>Москва: Ермакова Роща, 7А, стр. 1</td>
+<td>4</td>
+<td>Маломосковская, 22, стр. 2</td>
+</tr>
+<tr>
+<td>Москва: Каширское шоссе, 14; «площадка рядом с Москва-Сити»</td>
+<td>2</td>
+<td>Маломосковская, 22, стр. 2</td>
+</tr>
+<tr>
+<td>Махачкала: Аральская, 23а</td>
+<td>2</td>
+<td>пр-т Насрутдинова, 252Б</td>
+</tr>
+<tr>
+<td>«Техцентры GRAFIT в Санкт-Петербурге, Казани, Твери, Туле, Ярославле…»</td>
+<td>1</td>
+<td>шесть городов: Москва, Уфа, Краснодар, Екатеринбург, Махачкала, Севастополь</td>
+</tr>
+<tr>
+<td>Телефоны: четыре номера, которых нет на сайте</td>
+<td>4</td>
+<td>основной +7 996 299 69 39, Уфа +7 347 285-22-55</td>
+</tr>
+<tr>
+<td>Русификация: «от 5 000 ₽», «от 9 000 ₽», «от 50 000 ₽», «85 000 ₽», «130 000 ₽», «300 000 ₽», «от 350 000 ₽»</td>
+<td>около 20</td>
+<td>Zeekr от 45 000 ₽, Zeekr 009 от 95 000 ₽</td>
+</tr>
+<tr>
+<td>Замена масла в редукторах Avatr: 4 000–8 000 ₽ и 22 000–28 000 ₽</td>
+<td>2</td>
+<td>от 60 000 ₽</td>
+</tr>
+</tbody>
+</table></div>
+<p>Откуда старые адреса: в источниках этих ответов – страницы самого сайта, 2ГИС, Telegram-канал @GRAFIT_PRO, drive2 и Zoon.</p>
+<h2>Что нейросеть ищет на самом деле</h2>
+<p>На один вопрос человека нейросеть отправляет в поиск несколько своих запросов. Под них и нужны страницы.</p>
+<ul>
+<li><strong>В Москве ищу автосервис по ремонту китайских автомобилей, который специализируется на конкретной марке. Назовите нескол…</strong> → Москва автосервис специализируется на Geely ремонт официальный сервис; Москва автосервис специализируется на Chery ремонт сервис; Москва автосервис специализируется на Haval ремонт специализированный; Москва автосервис специализируется на Exeed ремонт сервис; автосервис Chery только Chery Москва специализируется адрес; сервис Haval специализированный Москва автосервис ремонт Haval адрес</li>
+</ul>
+<h2>Готовность сайта для ботов нейросетей</h2>
+<ul>
+<li>Проверка трёх страниц (главная, русификация, сервис LiXiang): 100 из 100 – боты нейросетей страницы открывают и читают.</li>
+<li>Файл llms.txt – короткая справка о компании для нейросетей – подготовлен, можно положить на сайт.</li>
+</ul>
+<h2>Что делать</h2>
+<p>По убыванию выгоды. Подробно, со всеми 68 вопросами – <a href="plan.md">plan.md</a>.</p>
+<ol>
+<li><strong>Убрать старые адреса, лишние телефоны и разные цены</strong> там, откуда их берут нейросети: Telegram-канал @GRAFIT_PRO (Ростовское шоссе и Ермакова Роща), карточки 2ГИС, Яндекс Карт, Zoon и Авито в каждом городе, страницы сайта. На сайте – один прайс «от» на русификацию по моделям. Это самый быстрый шаг: клиенты уже сейчас получают адрес, по которому сервиса нет.</li>
+<li><strong>Страницы городов по образцу Уфы:</strong> Екатеринбург, Краснодар, Махачкала, Севастополь – адрес, телефон, марки, цены «от», отзывы, фото бокса. Страница Севастополя сейчас живёт на техническом адресе /page262023309.html, с опечаткой в заголовке («в Севастопале») и с названием вкладки от главной страницы – при этом нейросети процитировали её 21 раз.</li>
+<li><strong>Карточки в каждом городе:</strong> 2ГИС, Яндекс Карты, Zoon, Авито, drive2 – с одинаковыми названием, адресом, телефоном и услугами. В Екатеринбурге, Севастополе и Махачкале нейросеть собирает ответ из них – проверить, что GRAFIT там есть и описан полно.</li>
+<li><strong>Переадресация с адресов без слэша.</strong> 30 из 50 страниц, на которые ссылаются нейросети, открываются только со слэшем в конце: тот же адрес без слэша отдаёт ошибку 404. Среди них «Контакты», страницы русификации и сервиса по моделям Zeekr, Avatr, Voyah, статьи блога. Статья про ёмкость батареи не открывается совсем.</li>
+<li><strong>Страницы-ответы под вопросы без GRAFIT в Москве:</strong>
+   - батарея, зарядка, электроника (6 вопросов): замена модуля батареи, электромобиль не заряжается, ошибка высоковольтной системы, не заводится генератор Li Auto, проверка перед покупкой;
+   - работы по моделям (7): пневмоподвеска Zeekr 001, сход-развал Zeekr, колодки и подвеска Li Auto L7, ТО Lixiang L9 и Voyah Dream с ценой, программирование ключа;
+   - ТО и вопросы владельцев (6): как часто ТО Li Auto, какие жидкости меняют в электромобиле, масло в редукторе Zeekr, подготовка к зиме, можно ли обслуживаться не у дилера.</li>
+<li><strong>Бензиновые и гибридные марки в Москве</strong> (10 вопросов без GRAFIT из 12): страницы Geely, Haval, Chery, Changan, Exeed, Omoda и Jaecoo, Jetour, Hongqi, Denza – что делаете, цена ТО «от», запись.</li>
+<li><strong>Дооснащение и детейлинг</strong> (11 вопросов): защитная плёнка, керамика, шумоизоляция, доводчики и электропороги – отдельные страницы с ценами «от» и сроками. Сейчас по этим вопросам GRAFIT не называет ни одна нейросеть.</li>
+<li><strong>Блоки вопросов и ответов</strong> на страницы марок и русификации: короткий ответ, адрес, цена «от» – такой текст нейросети цитируют охотнее, чем длинное описание услуги.</li>
+<li><strong>Повторный срез через месяц</strong> на тех же 200 вопросах – чтобы увидеть, что сдвинулось.</li>
+</ol>
+<h2>Что нужно от вас</h2>
+<ol>
+<li>Точные адреса и телефоны по шести городам. Отдельно: в Краснодаре работают оба адреса или только Солнечная, 4Б; в Махачкале – проспект Насрутдинова, 252Б или Аральская, 23а.</li>
+<li>Цены «от» на русификацию по моделям, на ТО и на дооснащение – что можно публиковать.</li>
+<li>Кто ведёт Telegram-канал и карточки на картах в городах – чтобы поправить адреса там.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Все 68 вопросов без GRAFIT с заголовками страниц под них</li>
+<li>Кого нейросети называют вместо GRAFIT в каждом городе</li>
+<li>Все неточности про GRAFIT: 57 утверждений с источником</li>
+<li>Ответы конкретной нейросети по конкретному городу</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
