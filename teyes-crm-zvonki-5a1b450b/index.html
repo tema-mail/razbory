@@ -1,0 +1,335 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>CRM TEYES: что готово, что работает без нейросетей и как завести в неё звонки с Т-Мобайл</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>CRM TEYES: что готово, что работает без нейросетей и как завести в неё звонки с Т-Мобайл</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>CRM написана почти целиком и целиком работает на скриптах, без нейросетей, но с 07.12 она выключена и ни одного живого клиента в ней не было. Звонки с Т-Мобайл завести можно, только не так, как хочется: «в момент звонка сам взял номер с айфона и сам скачал запись» у Т-Мобайл не получится – API у них нет, записи живут только в приложении Т-Банка.</strong> Рабочий путь без телефонии есть: менеджер после звонка одной кнопкой отправляет запись в CRM, дальше всё делает система. Полностью автоматический путь тоже есть, но это связь с API (МегаФон на тех же айфонах).</p>
+<p>Проверено 11.12.2026: код и документы проекта, сайт Т-Банка, GitHub.</p>
+<h2>1. Что в CRM сделано, настроено и что нет</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Блок</th>
+<th>Состояние</th>
+<th>Чего не хватает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сервер</td>
+<td><strong>Стоит с 07.12.</strong> Общий сервер в Москве завис из-за памяти, CRM остановили по твоему слову. Данные и копии целы</td>
+<td>Отдельный сервер от 4 ГБ под одну CRM</td>
+</tr>
+<tr>
+<td>Одно окно сообщений (Chatwoot)</td>
+<td>Работало, копии и архив переписки каждую ночь</td>
+<td>Вернуть после переезда</td>
+</tr>
+<tr>
+<td>Max (аккаунтом)</td>
+<td>Подключён 18.11, сообщение клиента пришло, ответ из CRM ушёл</td>
+<td>Проба фото, голосового, ответа с телефона</td>
+</tr>
+<tr>
+<td>WhatsApp (номер EV, через Нидерланды)</td>
+<td>Подключён 18.11, проба в обе стороны прошла</td>
+<td>Фото и голос, сутки без бана</td>
+</tr>
+<tr>
+<td>ВКонтакте (группа EV)</td>
+<td>Подключён, адрес подтверждён</td>
+<td>Тестовое сообщение в группу</td>
+</tr>
+<tr>
+<td>Сайт и Тильда</td>
+<td>Мост готов, чат на сайте готов (проба на отдельной странице)</td>
+<td>Вебхук в Тильде, «да» на чат на сайте</td>
+</tr>
+<tr>
+<td>Telegram</td>
+<td>Мост не нужен, CRM умеет сама</td>
+<td>Бот в BotFather с Business Mode</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>Не подключён</td>
+<td>Кабинет Meta и «да» на проход через Нидерланды</td>
+</tr>
+<tr>
+<td><strong>Звонки</strong></td>
+<td><strong>Только пустой канал «Звонки» для ручной записи.</strong> Автоматики нет</td>
+<td>Решение по пути – раздел 3</td>
+</tr>
+<tr>
+<td>Логика менеджеров</td>
+<td>Выложена и проверена: раздача новых, передача, контролёр, воронка, поля, метки</td>
+<td>Настоящие менеджеры, часы работы, суббота</td>
+</tr>
+<tr>
+<td>Аналитика заявок</td>
+<td>Работает: менеджеры, линии, деньги</td>
+<td>Живые данные</td>
+</tr>
+<tr>
+<td>Свой экран менеджера</td>
+<td>14 шагов из 16, 427 тестов, на адресе разработки</td>
+<td>Живая проба в каналах и переключение боевого адреса</td>
+</tr>
+<tr>
+<td>Путь клиента (запись, приёмка, акт, бонусы, отзыв)</td>
+<td>Собран на стенде на тестовых данных</td>
+<td>В бой не переносили</td>
+</tr>
+<tr>
+<td>МойСклад</td>
+<td>Модуль чтения готов, не выложен</td>
+<td>Тариф и токен</td>
+</tr>
+<tr>
+<td>АвтоДилер</td>
+<td>API нет, оферта запрещает выгрузку скриптами</td>
+<td>Твои ответы по странице от 18.11</td>
+</tr>
+</tbody>
+</table></div>
+<p>Итог одной строкой: код написан почти весь, боя не было ни дня. До боя – сервер, живые менеджеры и проба каналов.</p>
+<h2>2. Что работает без нейросетей, а что без них не сделать</h2>
+<p><strong>Сейчас в CRM нейросетей нет вообще.</strong> Проверил код мостов, экрана и скриптов 11.12 – ни одного обращения к моделям. Всё перечисленное в разделе 1 – обычный бэкенд.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Задача</th>
+<th>Чем делается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сообщения из каналов в одно окно, ответы обратно</td>
+<td>Скрипты</td>
+</tr>
+<tr>
+<td>Раздача менеджерам, передача, таймеры, тревоги</td>
+<td>Скрипты</td>
+</tr>
+<tr>
+<td>Воронка, статусы по правилам, поля, метки</td>
+<td>Скрипты</td>
+</tr>
+<tr>
+<td>Аналитика, архив, копии</td>
+<td>Скрипты</td>
+</tr>
+<tr>
+<td>Карточка звонка: номер, время, длительность, кто звонил</td>
+<td>Скрипты</td>
+</tr>
+<tr>
+<td>Склейка звонка с клиентом по номеру, «когда обратился»</td>
+<td>Скрипты</td>
+</tr>
+<tr>
+<td>Напоминание менеджеру, когда подошёл срок обещания</td>
+<td>Скрипты</td>
+</tr>
+<tr>
+<td><strong>Запись разговора в текст</strong></td>
+<td>Нейросеть (распознавание речи)</td>
+</tr>
+<tr>
+<td><strong>Вытащить из разговора имя, машину, что хотел</strong></td>
+<td>Нейросеть</td>
+</tr>
+<tr>
+<td><strong>Найти обещания менеджера и срок</strong> («перезвоню завтра», «пришлю цену»)</td>
+<td>Нейросеть</td>
+</tr>
+<tr>
+<td><strong>Предложить статус по разговору</strong></td>
+<td>Нейросеть предлагает, правило ставит</td>
+</tr>
+<tr>
+<td>Потом: оценка разговора, бот-консультант</td>
+<td>Нейросеть</td>
+</tr>
+</tbody>
+</table></div>
+<p>Нейросеть нужна ровно в одном месте – понять, что сказано в разговоре. Если её выключить, CRM продолжает работать: менеджер заполняет те же поля руками. Распознавание речи можно взять у самого Т-Мобайл (расшифровка входит в услугу) или поставить своё бесплатное на сервер (GigaAM от Сбера, открытый код).</p>
+<h2>3. Звонки: пять путей и что выбрать</h2>
+<p>Что выяснил про Т-Мобайл (официальная страница услуги, tbank.ru):</p>
+<ul>
+<li>Запись входящих и исходящих идёт сама, без нажатий.</li>
+<li>Записи лежат в приложении Т-Банка: Т-Банк Мобайл → номер → «Звонки» → звонок → «Запись звонка».</li>
+<li>«Умная» версия – 49 ₽ в месяц: скачивание аудио, расшифровка и краткое содержание каждого звонка, хранение 6 месяцев. В базовой аудио не скачать, хранение 2 месяца.</li>
+<li>Запись можно переслать на почту или в мессенджер.</li>
+<li><strong>API, выгрузки и связи с CRM нет.</strong> Виртуальной АТС у «Связи для бизнеса» Т-Банка тоже нет.</li>
+<li>Айфон журнал звонков приложениям не отдаёт – это ограничение Apple.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Путь</th>
+<th>Номер в CRM</th>
+<th>Запись в CRM</th>
+<th>В месяц</th>
+<th>Разработка (оценка)</th>
+<th>Главный риск</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>А. Кнопка «Поделиться»</strong> – менеджер после звонка шлёт запись из приложения Т-Банка в CRM</td>
+<td>После звонка, руками</td>
+<td>Да</td>
+<td>49 ₽ за номер</td>
+<td>16 ч ≈ 16 000 ₽</td>
+<td>Забыл отправить – звонка нет</td>
+</tr>
+<tr>
+<td><strong>Б. Журнал айфона через Mac</strong> – Mac с тем же Apple ID получает список звонков, скрипт читает его раз в минуту</td>
+<td>Сам, через 1–2 минуты</td>
+<td>Нет, только факт звонка</td>
+<td>0 ₽</td>
+<td>10 ч ≈ 10 000 ₽</td>
+<td>Не проверено: нужен включённый Mac и доступ к диску</td>
+</tr>
+<tr>
+<td><strong>В. Робот в кабинете Т-Банка</strong> – читает «Детализацию» на сайте</td>
+<td>Сам, с задержкой</td>
+<td>Не подтверждено</td>
+<td>49 ₽</td>
+<td>24–30 ч</td>
+<td>Вход в банк с сервера: доступ к деньгам, возможна блокировка</td>
+</tr>
+<tr>
+<td><strong>Г. Связь с API</strong> – МегаФон ВАТС на рабочих SIM в тех же айфонах</td>
+<td><strong>Сам, в момент звонка</strong></td>
+<td><strong>Сама</strong></td>
+<td>от ~1 000 ₽ (не с сайта МегаФона, уточнить)</td>
+<td>18 ч ≈ 18 000 ₽</td>
+<td>Рабочий номер должен быть на МегаФоне</td>
+</tr>
+<tr>
+<td><strong>Д. Подменный номер</strong> перед мобильным (Novofon и похожие)</td>
+<td>Сам, в момент входящего</td>
+<td>Только входящие</td>
+<td>Цену не нашёл</td>
+<td>14 ч</td>
+<td>Исходящие с мобильного не видит</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Совет: сейчас А + Б, вопрос про Г решить после двух недель.</strong></p>
+<ul>
+<li>А + Б не требуют телефонии и не трогают Т-Мобайл: Б даёт «звонок был, номер такой-то» без участия менеджера, А приносит запись. Если менеджер запись не отправил – CRM видит звонок без записи и напоминает.</li>
+<li>Разбор записи (текст, имя, машина, обещания, статус) пишется один раз и не зависит от пути. Перейдём на Г – разбор останется.</li>
+<li>В не советую. Готовый неофициальный клиент на GitHub (nikitaxru/tbank-mobile-api) умеет только счета и операции, звонков в нём нет, а риск – доступ к деньгам.</li>
+<li>Г – единственный путь, где всё само и в момент звонка. Это формально телефония, но без оборудования и приложений: SIM в том же айфоне, звонишь обычной звонилкой.</li>
+</ul>
+<p>Общий разбор записи, одинаковый для всех путей (оценка):</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Шаг</th>
+<th>Часы</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Приём записи и привязка к звонку и клиенту</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Запись в текст по репликам</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Имя, машина, запрос, обещания, статус – в поля карточки</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Обещания: срок, напоминание менеджеру, тревога главному</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Звонок в карточке клиента на экране менеджера</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Проверка на 5 настоящих записях</td>
+<td>4</td>
+</tr>
+<tr>
+<td><strong>Всего</strong></td>
+<td><strong>36 ч ≈ 36 000 ₽</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Как будет выглядеть звонок в карточке (пример, данные выдуманы):</p>
+<pre><code>ЗВОНОК  11.12  14:32  входящий  4 мин 10 с      менеджер: Кирилл
+Клиент: Сергей · +7 913 ···-··-41 · Toyota Camry 70, 2019
+Хотел:  магнитола Teyes с камерой, спрашивал цену под ключ
+Обещано менеджером:
+  ☐ прислать цену в WhatsApp – сегодня до 18:00
+  ☐ перезвонить по наличию рамки – завтра
+Статус: «назвали цену» (предложен по разговору)     [▶ запись] [текст]
+</code></pre>
+<p>Сквозная аналитика без телефонии: источник звонка сам не определится, пока на сайте, картах и рекламе один номер. Сейчас в CRM для этого есть поле «Откуда узнал» – его ставит менеджер. Сам источник появляется только с разными номерами по площадкам (путь Д или второй номер на SIM).</p>
+<p>Закон: запись и разбор разговоров с клиентами требуют строки в политике и предупреждения – проверю отдельно до боя.</p>
+<h2>Нужно от тебя</h2>
+<ol>
+<li><strong>Сервер под CRM.</strong> Она выключена, звонки класть некуда. Скажи «да» – принесу 2–3 варианта с ценой.</li>
+<li><strong>10 минут с телефоном.</strong> Включить «Умную запись» (49 ₽), сделать звонок, нажать «Поделиться» и прислать мне файл. И сказать, копируется ли расшифровка текстом.</li>
+<li><strong>Номера.</strong> Какие рабочие, у какого оператора, сколько менеджеров на телефоне, общий у них Apple ID или у каждого свой.</li>
+<li><strong>Буква по пути.</strong> Совет – А + Б.</li>
+<li><strong>Чем разбирать разговор:</strong> ключ (OpenRouter) или подписка.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ol>
+<li>Путь Г: точная цена МегаФон ВАТС и что умеет их API.</li>
+<li>Проба пути Б на твоём Mac – работает ли журнал звонков.</li>
+<li>Сквозная аналитика звонков: разные номера по площадкам, цена.</li>
+<li>Что осталось по CRM до боя, по часам.</li>
+</ol>
+<p>Источники: <a href="https://www.tbank.ru/mobile-operator/features/call-recording/">услуга записи Т-Банк Мобайл</a>, <a href="https://www.tbank.ru/mobile-operator/business/">связь для бизнеса Т-Банка</a>, <a href="https://www.tbank.ru/finance/blog/call-details/">детализация звонков, блог Т-Банка</a>, <a href="https://github.com/nikitaxru/tbank-mobile-api">неофициальный клиент на GitHub</a>, <a href="https://www.bitrix24.ru/apps/app/megafon_2.app1/">МегаФон ВАТС в Битрикс24</a>, <a href="https://startpack.ru/application/virtual-ats-megafon">МегаФон ВАТС, Startpack</a>, <a href="https://apimonster.ru/connector/trigger/novofon/event/NOTIFY-START/">события Novofon</a>, <a href="https://github.com/salute-developers/GigaAM">GigaAM</a>.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
