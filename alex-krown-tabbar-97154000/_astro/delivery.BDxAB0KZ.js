@@ -1,0 +1,1 @@
+var e=3e4,t=e=>`${e.toLocaleString(`ru-RU`)} ₽`,n=t=>t>=e,r=t=>Math.max(0,e-t);`${t(e)}`;var i=`Бесплатная доставка от ${t(e)}`;export{r as i,i as n,n as r,e as t};
