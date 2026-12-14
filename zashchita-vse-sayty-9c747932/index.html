@@ -1,0 +1,96 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Защита сайтов 14.12: дыр нет, проверка перед боем обязательна</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Защита сайтов 14.12: дыр нет, проверка перед боем обязательна</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<blockquote>
+<p>На всех наших сайтах закрыто всё, что зависит от нас: повторный прогон 35 доменов – ни одной находки «НЕТ». Выкладка без проверки защиты теперь невозможна: её останавливает хук. Раз в месяц все сайты проверяются сами, а если что-то покраснеет, Ева сразу напишет. По ходу сломал одно: хостинг Evolution Car BY забанил наш сервер в Нидерландах. Сайт работает, выкладка идёт через московский сервер.</p>
+</blockquote>
+<h2>1. Слабые места закрыты</h2>
+<ul>
+<li><strong>Заголовки защиты добавлены на 12 сайтах.</strong> Это HSTS (браузер больше не ходит по http), запрет подмены типа файла, скрытие адреса при переходе на чужой сайт и запрет встраивать сайт в чужую страницу. Вебвизор Метрики при этом работает: домены Метрики оставлены в разрешённых.</li>
+<li><strong>Ещё у одного домена выпущен свой сертификат, включён переход на https.</strong> Раньше он открывался с чужим сертификатом.</li>
+<li><strong>Без вреда для сайтов.</strong> До и после каждой правки снимал коды ответа всех доменов, они совпали. Перед правкой сервера сохранял копию, новый конфиг сначала проверял, применял только после проверки.</li>
+<li><strong>Повторный прогон 35 доменов – «НЕТ» ноль.</strong> Остались мягкие пункты: полный CSP на скрипты, у трёх стендов адрес, которого нет, отвечает 200 вместо 404. Полный CSP ставится отдельной работой по каждому сайту: если ставить его вслепую, отвалятся Метрика, карты и виджеты.</li>
+<li><strong>Где закрыть нельзя, записано исключение с причиной.</strong> Тильда за защитой хостинга (3 сайта) и GitHub Pages (2) свои заголовки поставить не дают. Один сайт намеренно открывается по http: это обход зеркала Яндекса с 16.11, при переходе на https страницы вылетали. Остановленные на паузе стенды не проверяются. Исключение без причины проверка считает дырой.</li>
+</ul>
+<h2>2. Без проверки защиты в бой ничего не уходит</h2>
+<ul>
+<li><strong>Перед выкладкой – одна команда:</strong> <code>zashchita-boy.py &lt;папка проекта&gt;</code>. Она проверяет историю репозитория на ключи, сборку на <code>.env</code>, дампы базы, архивы и токены, исходники на включённую отладку и SQL склейкой строк, зависимости на опасные уязвимости (<code>npm audit</code>). Зелёный результат ставит отметку на текущий коммит.</li>
+<li><strong>Принудительно – хук.</strong> Скрипт выкладки (release, deploy, upload) и пуш в main у проектов, которые GitHub выкладывает на сервер, без отметки не запускаются. Проверил вживую: пробный пуш без проверки хук остановил. Обойти можно только твоим словом, и каждый обход пишется в журнал.</li>
+<li><strong>После выкладки</strong> проверяем живой сайт снаружи: <code>--posle &lt;домен&gt;</code>.</li>
+<li><strong>Список проверок пополняется всегда.</strong> Сейчас в нём 23 пункта: 12 проверяет код, 11 проходим руками. Руками – то, что снаружи не проверишь: чужой заказ по номеру, подмена цены, поддельная оплата, вход СВЕРХ админа и другие. Список печатается при каждой проверке. Заметили или узнали новое о защите – строка в список тем же ходом, а где можно, ещё и проверка в код. Правило записано в общие правила Claude, в скилл защиты, в порядок боя site-lead и в deploy-check.</li>
+</ul>
+<h2>3. Раз в месяц – сами, с аварией</h2>
+<ul>
+<li><strong>2-го числа в 14:00 по Новосибирску</strong> проверяются все 35 наших доменов и история всех репозиториев на ключи.</li>
+<li><strong>Сайты проверяются с сервера в Нидерландах, не с мака.</strong> VPN на маке подменяет ответы по http: из-за этого один домен ложно показал «http без https».</li>
+<li><strong>Покраснело или проверка не запустилась – авария Еве и тебе.</strong> Месяц спустя чисто – придёт «починено». Отчёты лежат на маке, в журналах.</li>
+</ul>
+<h2>4. Что сломал и как исправил</h2>
+<ul>
+<li><strong>Хостинг Evolution Car BY забанил наш сервер в Нидерландах.</strong> Внешняя проверка запрашивала служебные адреса (<code>.env</code>, <code>.git</code>, <code>/admin</code>), и защита хостинга приняла это за атаку. Сайт работает для всех, недоступен только с этого сервера.</li>
+<li><strong>Выкладка этого сайта идёт через московский сервер,</strong> пока бан не снимут. Авария отправлена, в состоянии проекта записано.</li>
+<li><strong>Чтобы не повторилось,</strong> для этого хостинга проверка идёт в лёгком режиме, без служебных адресов. Правило – в списке проверок, пункт 23.</li>
+</ul>
+<h2>5. Пункт 4, «три сценария e2e», – простыми словами</h2>
+<ul>
+<li><strong>Что это.</strong> Робот открывает сайт в настоящем браузере, как посетитель, и сам проходит три пути. Первый: оставляет заявку, и мы проверяем, что она дошла в бот и в кабинет. Второй: кладёт товар в корзину, меняет количество, и проверяем, что сумма верная. Третий: входит в кабинет своим логином и логином СВЕРХ админа, и проверяем, что кабинет открылся, а чужие данные не видны.</li>
+<li><strong>Когда.</strong> При каждой выкладке, автоматически. Если хоть один путь сломан, выкладка не идёт, и мы узнаём об этом раньше клиента.</li>
+<li><strong>Зачем.</strong> Сейчас поломку формы или корзины замечает клиент или ты, иногда через дни, когда заявки уже потеряны. Такие сценарии сейчас есть примерно у 15 проектов из 150.</li>
+<li><strong>Как ввести.</strong> Стандартом site-lead для каждого сайта с формой, корзиной или кабинетом. Сценарии пишутся один раз на проект, дальше гоняются сами.</li>
+</ul>
+<h2>6. Остальное из твоих ответов</h2>
+<ul>
+<li><strong>Цена акции Газ-мага на сайте:</strong> первой стоит 43 000 ₽, рядом зачёркнутая 46 500 ₽ и «−3 500 ₽», под ценой «Акция до 31 января». Проверено на живой странице.</li>
+<li><strong>Новая шапка – в техдолг.</strong> Старые сайты не переделываем, пункт стоит в техдолге 12 проектов.</li>
+</ul>
+<h2>Что нужно от тебя</h2>
+<ol>
+<li><strong>Вводим ли три сценария e2e стандартом</strong> для каждого сайта с формой, корзиной или кабинетом?</li>
+<li><strong>Сертификат Evolution Car BY действует до 31.01.2027, автопродления нет.</strong> Настроить продление на хостинге?</li>
+<li><strong>Старая копия сайта Evolution Car BY открывается на втором домене.</strong> Закрыть её и перевести домен переходом на основной сайт?</li>
+<li><strong>Полный CSP на скрипты</strong> – делать по каждому сайту отдельной работой?</li>
+</ol></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
