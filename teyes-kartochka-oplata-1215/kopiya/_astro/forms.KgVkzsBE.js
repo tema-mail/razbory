@@ -1,0 +1,1 @@
+import"./attribution.wowMrpOK.js";var e=e=>/^(\+?7|8)?\d{10}$/.test(e.replace(/[\s()-]/g,``));export{e as t};
