@@ -42,8 +42,10 @@ html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!impor
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>TEYES Sibir: страницы и товары в кабинете – по разделам, как на сайте</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Вывод:</strong> оба экрана кабинета переделаны по вашим словам. На «Страницах сайта» Главная стоит отдельно, остальное разложено по разделам: Сервис, Магазин, Блог, Наши работы, Компания, Юридические, Технические. Каждый раздел сворачивается. На «Товарах» все марки лежат внутри «Комплектов Teyes», и видны все каталоги сайта, даже пустые. Пока это собрано и проверено у меня, в кабинете ещё старый вид: выкладываю после вашего «да».</p>
+<p><strong>Вывод:</strong> оба экрана кабинета переделаны по вашим словам. На «Страницах сайта» Главная стоит отдельно, остальное разложено по разделам: Сервис, Магазин, Блог, Наши работы, Компания, Юридические, Технические. Каждый раздел сворачивается. На «Товарах» все марки лежат внутри «Комплектов Teyes», и видны все каталоги сайта, даже пустые. <strong>Выложено 15.12.2026 в 16:23 НСК</strong>, проверено в кабинете за входом. Над Главной теперь стоят два числа: страниц 763 (каталоги входят в них) и товаров 3 425.</p>
 <h2>1. «Страницы сайта»: все 4 188 страниц деревом</h2>
+<p><strong>Над Главной – сколько страниц и сколько товаров:</strong></p>
+<p><img loading="lazy" alt="Страниц 763 вместе с каталогами, товаров 3 425" src="stranitsy-itogi.webp" /></p>
 <ul>
 <li><strong>Главная</strong> стоит отдельной строкой.</li>
 <li><strong>Сервис:</strong> услуги по меню сайта, внутри подуслуги. Например, Установка Teyes, Сигнализации, Тонировка.</li>
@@ -88,11 +90,16 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>На сайте живы и стоят в карте сайта 16 старых разделов Tilda, например «Штатные магнитолы Teyes Сигнализация». В дереве они лежат в Комплектах, в группе «Старые разделы Tilda». Решить: оставить их или закрыть переадресацией.</li>
 <li>5 товаров с маркой в названии (BYD F3, Volvo S80) лежат без марки. Их можно перенести в свои марки прямо в кабинете.</li>
 </ul>
+<h2>5. Выкладка</h2>
+<ul>
+<li>Выкладка прошла успешно. Боевая сборка собрала дерево из 4 234 пунктов.</li>
+<li>Кабинет: без входа отвечает 401, с вашим входом и входом СВЕРХ – 200. Это проверено на главной, на «Товарах» и на файле дерева.</li>
+<li>В кабинете дерево показывает 763 страницы и 3 425 товаров. Каталоги на «Товарах» на месте.</li>
+<li>На публичном сайте файла дерева нет (404), сайт открывается.</li>
+<li>Защита после выкладки: дыр нет. Есть 2 давних замечания по заголовкам сайта: нет CSP и нет запрета встраивать сайт в чужую страницу. Этой выкладкой они не вызваны.</li>
+</ul>
 <h2>Что нужно от вас</h2>
-<ol>
-<li>«Да» на выкладку. После него экраны обновятся в кабинете за 5–7 минут.</li>
-<li>По старым разделам Tilda: оставить или закрыть.</li>
-</ol></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>По старым разделам Tilda: оставить их или закрыть переадресацией.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
