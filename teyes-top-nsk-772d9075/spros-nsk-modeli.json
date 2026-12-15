@@ -1,0 +1,1417 @@
+{
+ "магнитола  byd": {
+  "model": "BYD",
+  "nsk": 3,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола accent": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола accord": {
+  "model": "Honda Accord",
+  "nsk": 184,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола airwave": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола allion": {
+  "model": "Toyota Allion",
+  "nsk": 66,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола almera": {
+  "model": null,
+  "nsk": 10,
+  "istochnik": "латиница"
+ },
+ "магнитола alphard": {
+  "model": "Toyota Alphard",
+  "nsk": 37,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола amaze": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола armada": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола astra": {
+  "model": null,
+  "nsk": 10,
+  "istochnik": "латиница"
+ },
+ "магнитола atenza": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола atlas": {
+  "model": null,
+  "nsk": 20,
+  "istochnik": "латиница"
+ },
+ "магнитола audi a3": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола audi a4": {
+  "model": null,
+  "nsk": 4,
+  "istochnik": "латиница"
+ },
+ "магнитола audi a6": {
+  "model": null,
+  "nsk": 7,
+  "istochnik": "латиница"
+ },
+ "магнитола audi a7": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола audi q2": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола audi q5": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола auris": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола avalon": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола avante": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола avanza": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола avensis": {
+  "model": null,
+  "nsk": 33,
+  "istochnik": "латиница"
+ },
+ "магнитола aveo": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола axela": {
+  "model": null,
+  "nsk": 6,
+  "istochnik": "латиница"
+ },
+ "магнитола azera": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола baic bj40": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола beetle": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола bluebird": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw 1": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw 2": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw 3": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw 5": {
+  "model": null,
+  "nsk": 8,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw 6": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw x3": {
+  "model": null,
+  "nsk": 10,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw x5": {
+  "model": null,
+  "nsk": 7,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw x6": {
+  "model": null,
+  "nsk": 11,
+  "istochnik": "латиница"
+ },
+ "магнитола bmw z4": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола bora": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола c-hr": {
+  "model": "Toyota C-HR",
+  "nsk": 4,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола c-max": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола camry": {
+  "model": "Toyota Camry",
+  "nsk": 338,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола captiva": {
+  "model": null,
+  "nsk": 7,
+  "istochnik": "латиница"
+ },
+ "магнитола captur": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола cavalier": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола ceed": {
+  "model": "Kia Ceed",
+  "nsk": 16,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола cefiro": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола celerio": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола celsior": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола cerato": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола city": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола civic": {
+  "model": null,
+  "nsk": 70,
+  "istochnik": "латиница"
+ },
+ "магнитола coaster": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола commander": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола compass": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола coolray": {
+  "model": "Geely Coolray",
+  "nsk": 11,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола corolla": {
+  "model": "Toyota Corolla",
+  "nsk": 495,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола cr-v": {
+  "model": "Honda CR-V",
+  "nsk": 124,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола creta": {
+  "model": "Hyundai Creta",
+  "nsk": 30,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола crossroad": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола crosstour": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола cruze": {
+  "model": null,
+  "nsk": 14,
+  "istochnik": "латиница"
+ },
+ "магнитола daihatsu yrv": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола demio": {
+  "model": "Mazda Demio",
+  "nsk": 142,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола discovery": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола ducato": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола duster": {
+  "model": "Renault Duster",
+  "nsk": 95,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола ecosport": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола elantra": {
+  "model": null,
+  "nsk": 21,
+  "istochnik": "латиница"
+ },
+ "магнитола element": {
+  "model": null,
+  "nsk": 13,
+  "istochnik": "латиница"
+ },
+ "магнитола emgrand": {
+  "model": null,
+  "nsk": 5,
+  "istochnik": "латиница"
+ },
+ "магнитола encino": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола escape": {
+  "model": null,
+  "nsk": 5,
+  "istochnik": "латиница"
+ },
+ "магнитола etios": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола explorer": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола fabia": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола fiesta": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола fluence": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола focus": {
+  "model": "Ford Focus",
+  "nsk": 158,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола forester": {
+  "model": "Subaru Forester",
+  "nsk": 209,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола forte": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола fortuner": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола freed": {
+  "model": "Honda Freed",
+  "nsk": 369,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола freelander": {
+  "model": null,
+  "nsk": 4,
+  "istochnik": "латиница"
+ },
+ "магнитола fuga": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола fusion": {
+  "model": null,
+  "nsk": 8,
+  "istochnik": "латиница"
+ },
+ "магнитола gaia": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола gazelle": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола getz": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола golf": {
+  "model": "VW Golf",
+  "nsk": 77,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола grand cherokee": {
+  "model": null,
+  "nsk": 8,
+  "istochnik": "латиница"
+ },
+ "магнитола grand starex": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола grand vitara": {
+  "model": null,
+  "nsk": 20,
+  "istochnik": "латиница"
+ },
+ "магнитола grandis": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола granta": {
+  "model": "Lada Granta",
+  "nsk": 238,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола harrier": {
+  "model": "Toyota Harrier",
+  "nsk": 145,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола haval": {
+  "model": null,
+  "nsk": 41,
+  "istochnik": "латиница"
+ },
+ "магнитола haval m6": {
+  "model": null,
+  "nsk": 13,
+  "istochnik": "латиница"
+ },
+ "магнитола hiace": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола highlander": {
+  "model": "Toyota Highlander",
+  "nsk": 99,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола hilux": {
+  "model": "Toyota Hilux",
+  "nsk": 6,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола honda brv": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола honda crv": {
+  "model": "Honda CR-V",
+  "nsk": 124,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола honda fit": {
+  "model": "Honda Fit",
+  "nsk": 425,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола hr-v": {
+  "model": null,
+  "nsk": 31,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai eon": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai h1": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai h350": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai hb20": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai i10": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai i20": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai i30": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai i40": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai ix20": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола hyundai ix35": {
+  "model": null,
+  "nsk": 19,
+  "istochnik": "латиница"
+ },
+ "магнитола impreza": {
+  "model": "Subaru Impreza",
+  "nsk": 113,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола infiniti q70": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола infiniti qx60": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола insight": {
+  "model": null,
+  "nsk": 6,
+  "istochnik": "латиница"
+ },
+ "магнитола insignia": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола inspire": {
+  "model": null,
+  "nsk": 10,
+  "istochnik": "латиница"
+ },
+ "магнитола ipsum": {
+  "model": null,
+  "nsk": 17,
+  "istochnik": "латиница"
+ },
+ "магнитола iskra": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола jade": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола jazz": {
+  "model": null,
+  "nsk": 5,
+  "istochnik": "латиница"
+ },
+ "магнитола jetta": {
+  "model": null,
+  "nsk": 16,
+  "istochnik": "латиница"
+ },
+ "магнитола juke": {
+  "model": "Nissan Juke",
+  "nsk": 106,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола kalina": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола kia k5": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола kia kx1": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола kia kx5": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола kia rio": {
+  "model": "Kia Rio",
+  "nsk": 157,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола kicks": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола kuga": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола kyron": {
+  "model": null,
+  "nsk": 7,
+  "istochnik": "латиница"
+ },
+ "магнитола lacetti": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола lancer": {
+  "model": null,
+  "nsk": 12,
+  "istochnik": "латиница"
+ },
+ "магнитола land cruiser": {
+  "model": "Toyota Land Cruiser",
+  "nsk": 54,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола land cruiser prado": {
+  "model": "Toyota Land Cruiser Prado",
+  "nsk": 214,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола latio": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lavida": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола leaf": {
+  "model": "Nissan Leaf",
+  "nsk": 13,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола legacy": {
+  "model": "Subaru Legacy",
+  "nsk": 154,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола levin": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus ct200": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus es": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus es350": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus gs300": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus gx460": {
+  "model": null,
+  "nsk": 8,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus gx470": {
+  "model": null,
+  "nsk": 16,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus hs250h": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus is": {
+  "model": null,
+  "nsk": 7,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus ls430": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола lexus nx200": {
+  "model": "Lexus NX",
+  "nsk": 1,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола lexus rx200t": {
+  "model": "Lexus RX",
+  "nsk": 36,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола lexus rx270": {
+  "model": "Lexus RX",
+  "nsk": 36,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола lexus rx300": {
+  "model": "Lexus RX",
+  "nsk": 36,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола lexus rx450h": {
+  "model": "Lexus RX",
+  "nsk": 36,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола liberty": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола logan": {
+  "model": null,
+  "nsk": 20,
+  "istochnik": "латиница"
+ },
+ "магнитола march": {
+  "model": null,
+  "nsk": 9,
+  "istochnik": "латиница"
+ },
+ "магнитола matrix": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола mazda 3": {
+  "model": "Mazda 3",
+  "nsk": 206,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола mazda 6": {
+  "model": "Mazda 6",
+  "nsk": 101,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола mazda cx-4": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола mazda cx-5": {
+  "model": "Mazda CX-5",
+  "nsk": 43,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола mazda cx5": {
+  "model": "Mazda CX-5",
+  "nsk": 43,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола mazda cx7": {
+  "model": null,
+  "nsk": 4,
+  "istochnik": "латиница"
+ },
+ "магнитола mercedes b": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола mercedes c": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола mercedes e": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола mercedes ml": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола mercedes s": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола meriva": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола mitsubishi asx": {
+  "model": "Mitsubishi ASX",
+  "nsk": 28,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола mitsubishi rvr": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола mobilio": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола montero": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола multivan": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола mustang": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола n-box": {
+  "model": "Honda N-Box",
+  "nsk": 38,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола n-wgn": {
+  "model": null,
+  "nsk": 27,
+  "istochnik": "латиница"
+ },
+ "магнитола nadia": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола nissan nv200": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола nissan nv350": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола noah": {
+  "model": "Toyota Noah",
+  "nsk": 32,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола note": {
+  "model": "Nissan Note",
+  "nsk": 85,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола octavia": {
+  "model": "Skoda Octavia",
+  "nsk": 58,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола odyssey": {
+  "model": "Honda Odyssey",
+  "nsk": 133,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола optima": {
+  "model": null,
+  "nsk": 6,
+  "istochnik": "латиница"
+ },
+ "магнитола orlando": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола outback": {
+  "model": "Subaru Outback",
+  "nsk": 69,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола outlander": {
+  "model": "Mitsubishi Outlander",
+  "nsk": 358,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола pajero": {
+  "model": "Mitsubishi Pajero",
+  "nsk": 151,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола passat": {
+  "model": null,
+  "nsk": 20,
+  "istochnik": "латиница"
+ },
+ "магнитола passo": {
+  "model": null,
+  "nsk": 33,
+  "istochnik": "латиница"
+ },
+ "магнитола pathfinder": {
+  "model": "Nissan Pathfinder",
+  "nsk": 25,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола patriot": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола patrol": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола peugeot 4008": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола peugeot 5008": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола poer": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола polo": {
+  "model": "VW Polo",
+  "nsk": 140,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола premio": {
+  "model": "Toyota Premio",
+  "nsk": 184,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола previa": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола priora": {
+  "model": null,
+  "nsk": 5,
+  "istochnik": "латиница"
+ },
+ "магнитола prius": {
+  "model": "Toyota Prius",
+  "nsk": 103,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола probox": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола qashqai": {
+  "model": "Nissan Qashqai",
+  "nsk": 231,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола raize": {
+  "model": "Toyota Raize",
+  "nsk": 71,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола range rover": {
+  "model": null,
+  "nsk": 6,
+  "istochnik": "латиница"
+ },
+ "магнитола raum": {
+  "model": null,
+  "nsk": 21,
+  "istochnik": "латиница"
+ },
+ "магнитола regal": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола rexton": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола rohens": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола rush": {
+  "model": null,
+  "nsk": 7,
+  "istochnik": "латиница"
+ },
+ "магнитола santa fe": {
+  "model": "Hyundai Santa Fe",
+  "nsk": 50,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола scirocco": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола sentra": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола serena": {
+  "model": "Nissan Serena",
+  "nsk": 59,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола sharan": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола shogun": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола shuttle": {
+  "model": "Honda Shuttle",
+  "nsk": 30,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола sienna": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола sienta": {
+  "model": "Toyota Sienta",
+  "nsk": 34,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола solaris": {
+  "model": "Hyundai Solaris",
+  "nsk": 131,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола solio": {
+  "model": "Suzuki Solio",
+  "nsk": 35,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола sonata": {
+  "model": null,
+  "nsk": 4,
+  "istochnik": "латиница"
+ },
+ "магнитола sorento": {
+  "model": "Kia Sorento",
+  "nsk": 71,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола spacia": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола sportage": {
+  "model": "Kia Sportage",
+  "nsk": 92,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола sprinter": {
+  "model": null,
+  "nsk": 13,
+  "istochnik": "латиница"
+ },
+ "магнитола staria": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола stepwgn": {
+  "model": "Honda Stepwgn",
+  "nsk": 125,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола stream": {
+  "model": null,
+  "nsk": 36,
+  "istochnik": "латиница"
+ },
+ "магнитола subaru xv": {
+  "model": null,
+  "nsk": 30,
+  "istochnik": "латиница"
+ },
+ "магнитола sunny": {
+  "model": null,
+  "nsk": 21,
+  "istochnik": "латиница"
+ },
+ "магнитола superb": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола suzuki sx4": {
+  "model": null,
+  "nsk": 18,
+  "istochnik": "латиница"
+ },
+ "магнитола swift": {
+  "model": null,
+  "nsk": 12,
+  "istochnik": "латиница"
+ },
+ "магнитола tacoma": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола teana": {
+  "model": "Nissan Teana",
+  "nsk": 80,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола tiggo": {
+  "model": "Chery Tiggo",
+  "nsk": 68,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола tiguan": {
+  "model": "VW Tiguan",
+  "nsk": 125,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола tiida": {
+  "model": null,
+  "nsk": 23,
+  "istochnik": "латиница"
+ },
+ "магнитола touareg": {
+  "model": null,
+  "nsk": 14,
+  "istochnik": "латиница"
+ },
+ "магнитола touran": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола town ace": {
+  "model": null,
+  "nsk": 4,
+  "istochnik": "латиница"
+ },
+ "магнитола toyota 4runner": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола toyota bb": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола toyota gt": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола toyota rav4": {
+  "model": "Toyota RAV4",
+  "nsk": 103,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола tracker": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола tucson": {
+  "model": "Hyundai Tucson",
+  "nsk": 18,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола tundra": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола vanguard": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола velite": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола veloster": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола venue": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола venza": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола veracruz": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола verna": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола verso": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола vesta": {
+  "model": "Lada Vesta",
+  "nsk": 129,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола vezel": {
+  "model": "Honda Vezel",
+  "nsk": 82,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола vios": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола vision": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола vito": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола vitz": {
+  "model": "Toyota Vitz",
+  "nsk": 103,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола volvo": {
+  "model": null,
+  "nsk": 28,
+  "istochnik": "латиница"
+ },
+ "магнитола volvo s40": {
+  "model": null,
+  "nsk": 2,
+  "istochnik": "латиница"
+ },
+ "магнитола volvo s60": {
+  "model": null,
+  "nsk": 1,
+  "istochnik": "латиница"
+ },
+ "магнитола wish": {
+  "model": "Toyota Wish",
+  "nsk": 125,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола wrangler": {
+  "model": null,
+  "nsk": 3,
+  "istochnik": "латиница"
+ },
+ "магнитола x-trail": {
+  "model": "Nissan X-Trail",
+  "nsk": 119,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола xbee": {
+  "model": null,
+  "nsk": 16,
+  "istochnik": "латиница"
+ },
+ "магнитола xray": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола yaris": {
+  "model": null,
+  "nsk": 20,
+  "istochnik": "латиница"
+ },
+ "магнитола yeti": {
+  "model": null,
+  "nsk": 7,
+  "istochnik": "латиница"
+ },
+ "магнитола zafira": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола zotye t600": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ },
+ "магнитола zr-v": {
+  "model": "Honda ZR-V",
+  "nsk": 0,
+  "istochnik": "кириллица+латиница"
+ },
+ "магнитола уаз uaz": {
+  "model": null,
+  "nsk": 0,
+  "istochnik": "латиница"
+ }
+}
