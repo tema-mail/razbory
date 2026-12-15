@@ -1,0 +1,340 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Своя CMS на Astro: одна панель «сайт + магазин + CRM + рост», собранная из наших готовых кабинетов</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Своя CMS на Astro: одна панель «сайт + магазин + CRM + рост», собранная из наших готовых кабинетов</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод.</strong> Делать стоит, и почти всё для неё у нас уже написано по кускам: редактор (Баланс), товары (ALEX KROWN), заявки и метрика (EV), магазин и лояльность (shop-modules), диалоги (CRM TEYES на Chatwoot), завод статей и ИИ-бот. Не хватает одного – общей оболочки, которая сводит это в один кабинет с одним входом, как у airyx. Из чужого берём только то, что дешевле не писать: редактор блоков Puck, текстовый редактор Tiptap, доску на dnd-kit и вход на better-auth. Грубая оценка до проектирования – 360–510 ч (360–510 тыс. ₽ по 1000 ₽/ч) на все 4 этапа; первый этап «CMS как Тильда» – 120–160 ч.</p>
+<p><strong>Прототип интерфейса (кликабельный, 22 экрана, тёмная и светлая тема):</strong> <a href="prototip/">открыть прототип</a> – вход любой паролем.</p>
+<p><img loading="lazy" alt="Сводка – первый экран кабинета" src="sn-svodka.webp" /></p>
+<h2>1. Что умеют те, кого ты скинул, и чего не хватает нам</h2>
+<p>Сравнил кабинет Тильды, админку WordPress, airyx (по твоим 6 кадрам из рилса и их сайту) и наши кабинеты. «Наши» – то, что уже работает хотя бы в одном проекте.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Возможность</th>
+<th>Тильда</th>
+<th>WordPress</th>
+<th>airyx</th>
+<th>Наши кабинеты сейчас</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Правка текста и фото на странице</td>
+<td>да, блоки + Zero</td>
+<td>да, блоки Gutenberg</td>
+<td>да («без программиста»)</td>
+<td>да, точечно – site-editor (Баланс, Анжела)</td>
+</tr>
+<tr>
+<td>Новые страницы из блоков</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>нет – делает студия</td>
+</tr>
+<tr>
+<td>Блог, рубрики, авторы</td>
+<td>потоки</td>
+<td>записи, рубрики, метки</td>
+<td>записи, категории, теги, авторы</td>
+<td>завод статей отдельно, в кабинет не встроен</td>
+</tr>
+<tr>
+<td>Медиатека</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>нет общей, фото – в товарах</td>
+</tr>
+<tr>
+<td>SEO-поля, 301, robots</td>
+<td>да</td>
+<td>плагином</td>
+<td>SEO-посадочные</td>
+<td>да, карточка страницы (EV)</td>
+</tr>
+<tr>
+<td>Версии и откат</td>
+<td>нет (отмена в редакторе)</td>
+<td>ревизии записей</td>
+<td>неизвестно</td>
+<td>история git, кнопки нет</td>
+</tr>
+<tr>
+<td>Товары, варианты, склад</td>
+<td>да</td>
+<td>WooCommerce</td>
+<td>товары, бренды, склад, характеристики, размеры</td>
+<td>да – ALEX KROWN (эталон с 14.12)</td>
+</tr>
+<tr>
+<td>Заказы и оплата</td>
+<td>да</td>
+<td>WooCommerce</td>
+<td>заказы, отчёты</td>
+<td>да – shop-modules, ALEX KROWN</td>
+</tr>
+<tr>
+<td>Промокоды, бонусы</td>
+<td>промокоды</td>
+<td>плагинами</td>
+<td>промокоды, комплекты</td>
+<td>да – модули shop-modules</td>
+</tr>
+<tr>
+<td>Заявки по этапам</td>
+<td>Tilda CRM, воронка</td>
+<td>плагином</td>
+<td>«Все обращения», сделки</td>
+<td>да – доска EV, архив, массовая правка</td>
+</tr>
+<tr>
+<td>CRM: сделки, задачи, «мой день»</td>
+<td>нет</td>
+<td>нет</td>
+<td>мой день, сделки, задачи, компании, деньги, документы</td>
+<td>нет, только заявки</td>
+</tr>
+<tr>
+<td>Диалоги из мессенджеров</td>
+<td>нет</td>
+<td>нет</td>
+<td>диалоги, мессенджеры, звонки</td>
+<td>да отдельно – Chatwoot TEYES</td>
+</tr>
+<tr>
+<td>ИИ-бот</td>
+<td>нет</td>
+<td>плагином</td>
+<td>«ИИ-менеджер»</td>
+<td>в работе – ii-konsultant</td>
+</tr>
+<tr>
+<td>Метрика и каналы в кабинете</td>
+<td>статистика своя</td>
+<td>плагином</td>
+<td>отчёты</td>
+<td>да – EV, живая, без нейросетей</td>
+</tr>
+<tr>
+<td>Позиции и SEO-аналитика</td>
+<td>нет</td>
+<td>плагином</td>
+<td>поисковые запросы</td>
+<td>да – EV (под замком)</td>
+</tr>
+<tr>
+<td>Роли сотрудников</td>
+<td>да</td>
+<td>да, 5 ролей</td>
+<td>неизвестно</td>
+<td>да – shop-modules (2FA, журнал)</td>
+</tr>
+<tr>
+<td>Интеграции</td>
+<td>70+ готовых</td>
+<td>тысячи плагинов</td>
+<td>Битрикс24, импорт</td>
+<td>по одной, руками в каждом проекте</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где мы уже сильнее всех трёх:</strong> живые цифры каждой страницы (заходы, заявки, конверсия), позиции и нейросети, завод статей со сторожем, удаление только через архив, СВЕРХ админ во всех кабинетах. <strong>Где отстаём:</strong> нет общей оболочки и одного входа на все разделы, нет сборки страниц из блоков, нет медиатеки, нет CRM дальше заявок, каждое подключение пишем заново.</p>
+<h3>Что видно у airyx на кадрах</h3>
+<ul>
+<li>Одна боковая панель на всё: <strong>Сводка, Все обращения, Весь контент → Контент (Страницы, Портфолио, Медиа) → Магазин (Заказы, Отчёты, Каталог с 10 пунктами, Покупатели и отзывы) → Маркетинг (Промокоды, Комплекты, SEO-посадочные, Поисковые запросы) → Блог → Справка → CRM (Мой день, Сделки, Задачи, Контакты, Компании, Отчёты, Битрикс24, Файлы, Деньги, Услуги и цены, Шаблоны документов, Диалоги, Мессенджеры, Звонки, Проекты)</strong>.</li>
+<li>Сводка: «С возвращением», быстрые кнопки «Создать: страница…», «Ждут обработки», счётчики контента, последние действия.</li>
+<li>Адреса вида <code>/admin/content-types/kb_staff_article/entries</code> – это конструктор типов записей (как в Strapi или Directus): любую сущность заводят без кода. Вход – экран пополам, тёмный.</li>
+<li>Минусы, которые мы не повторяем: 50+ пунктов меню одним столбом, каждая группа своим цветом (у нас правило – всё зелёное #005653), CRM и сайт смешаны так, что менеджер видит каталог, а контентщик – деньги.</li>
+<li>На сайте airyx CMS не продаётся отдельно: «Разработка сайтов на AIRYX CMS от 15 000 ₽», «тексты, фото, цены и страницы меняются в AIRYX CMS без программиста». То есть их модель – ровно наша: CMS как часть сайта под ключ.</li>
+</ul>
+<h2>2. Что берём готовое с GitHub, а что пишем сами</h2>
+<p>Правило отбора: свободная лицензия, работает на нашем стеке (Astro + Preact, Node, Postgres), не тащит отдельный сервер ради одной функции.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Задача</th>
+<th>Кандидат</th>
+<th>Лицензия</th>
+<th>Решение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сборка страниц из блоков</td>
+<td><strong>Puck</strong> (редактор блоков для React)</td>
+<td>MIT</td>
+<td><strong>Берём.</strong> Проба на Astro 7.3.8 со стилями Газ-мага прошла 06.11; блоки пишем на React, клиент видит только наши блоки</td>
+</tr>
+<tr>
+<td>CMS целиком на Astro</td>
+<td><strong>EmDash</strong> (Cloudflare, «наследник WordPress»)</td>
+<td>MIT</td>
+<td><strong>Смотрим как образец</strong>: схема типов записей, медиатека, меню, редиректы, MCP-доступ для ИИ. Целиком не берём – лучше всего живёт на Cloudflare, у нас российские серверы</td>
+</tr>
+<tr>
+<td>Готовая headless-CMS</td>
+<td>Payload, Strapi, Directus</td>
+<td>MIT / MIT / BSL</td>
+<td><strong>Не берём.</strong> Payload – отдельное приложение на Next.js; Directus платный для компаний с оборотом от 5 млн $; Strapi тяжёлый и свой вид админки</td>
+</tr>
+<tr>
+<td>Git-CMS</td>
+<td>Keystatic, TinaCMS, Decap</td>
+<td>MIT / Apache / MIT</td>
+<td><strong>Не берём.</strong> Клиенту нужен вход по паролю, а не GitHub; заявки и заказы в git не положить</td>
+</tr>
+<tr>
+<td>Текст с форматированием</td>
+<td><strong>Tiptap</strong></td>
+<td>MIT (ядро)</td>
+<td><strong>Берём</strong> для статей и описаний товаров</td>
+</tr>
+<tr>
+<td>Доска сделок, перетаскивание</td>
+<td><strong>dnd-kit</strong></td>
+<td>MIT</td>
+<td><strong>Берём</strong>, у EV доска своя – переносим на него</td>
+</tr>
+<tr>
+<td>Вход, роли, сессии, 2FA</td>
+<td><strong>better-auth</strong></td>
+<td>MIT</td>
+<td><strong>Берём</strong> или оставляем свой из shop-modules (argon2id, 2FA, журнал уже есть) – решить на проектировании</td>
+</tr>
+<tr>
+<td>Диалоги из мессенджеров</td>
+<td><strong>Chatwoot</strong></td>
+<td>MIT (CE)</td>
+<td><strong>Уже стоит</strong> у TEYES. Встраиваем в кабинет вкладкой, сделки и клиенты – наши</td>
+</tr>
+<tr>
+<td>CRM целиком</td>
+<td>Twenty</td>
+<td>AGPL</td>
+<td><strong>Только образец</strong> экрана сделок и «мой день»; AGPL обязывает открывать наш код при выдаче клиентам</td>
+</tr>
+<tr>
+<td>Граф автоматизаций</td>
+<td>xyflow</td>
+<td>MIT</td>
+<td>Позже: «заявка → бот → менеджер» нодами, как просил в shop-modules</td>
+</tr>
+<tr>
+<td>Таблицы</td>
+<td>TanStack Table</td>
+<td>MIT</td>
+<td>Берём для товаров и клиентов: фильтры, массовая правка</td>
+</tr>
+</tbody>
+</table></div>
+<p>Источники: <a href="https://github.com/emdash-cms/emdash">EmDash на GitHub</a>, <a href="https://github.com/measuredco/puck">Puck на GitHub</a>, <a href="https://www.cosmicjs.com/blog/best-headless-cms-for-astro">обзор CMS для Astro 2026</a>, <a href="https://marmelab.com/blog/2026/01/09/open-source-crm-benchmark-2026">обзор открытых CRM 2026</a>, <a href="https://wordpress.org/support/article/administration-screens/">разделы админки WordPress</a>, <a href="https://tilda.cc/ru/lp/crm/">Tilda CRM</a>, <a href="https://airyx.ru/razrabotka-saytov">airyx: разработка сайтов</a>. Лицензии перед установкой сверяем ещё раз по репозиторию.</p>
+<h2>3. Предлагаемый состав и порядок работ</h2>
+<p>Один экземпляр на клиента (как shop-modules и Milovini): свой сервер или контейнер, своя база Postgres, файлы и ночные копии – в российское облако. Сайт – статический Astro, кабинет публикует правки пересборкой за 1–2 минуты. Студия входит во все кабинеты одним входом и переключает сайты сверху.</p>
+<p><img loading="lazy" alt="Редактор страницы: блоки слева, правка прямо на макете, настройки справа" src="sn-redaktor.webp" /></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Этап</th>
+<th>Что внутри</th>
+<th>Откуда берём</th>
+<th>Оценка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. CMS как Тильда</strong></td>
+<td>Оболочка и вход (роли, «Запомнить меня», СВЕРХ), Сводка, Все обращения, Страницы с цифрами, Редактор (точечно + блоки Puck), Блог, Медиа, Формы → Заявки → Telegram-бот, SEO-поля и 301, История с откатом, ночные копии</td>
+<td>site-editor, EV, Elite Rose, shop-modules (вход)</td>
+<td>120–160 ч</td>
+</tr>
+<tr>
+<td><strong>2. Магазин</strong></td>
+<td>Товары и каталоги, заказы, оплата (Т-Банк, Доли, Сплит), доставка (СДЭК, Яндекс), промокоды, бонусы, статусы, сертификаты, фиды</td>
+<td>ALEX KROWN, shop-modules</td>
+<td>60–90 ч</td>
+</tr>
+<tr>
+<td><strong>3. CRM</strong></td>
+<td>Заявки и сделки по этапам с суммами, Мой день и задачи, Клиенты (одна карточка на человека), Диалоги (Chatwoot), звонки, ИИ-бот с передачей человеку</td>
+<td>EV, CRM TEYES, ii-konsultant</td>
+<td>100–140 ч</td>
+</tr>
+<tr>
+<td><strong>4. Рост</strong></td>
+<td>Метрика и каналы, товарный спрос, Поведение (Лупа), SEO и Позиции под замком, завод статей с «да» владельца, Интеграции и свой API с вебхуками</td>
+<td>EV, ALEX KROWN, Завод AI сфера, Лупа</td>
+<td>80–120 ч</td>
+</tr>
+</tbody>
+</table></div>
+<p>Итого 360–510 ч. Оценка грубая: точнее – после проектирования этапа 1 и прогона плана проверяющим агентом.</p>
+<p><img loading="lazy" alt="Заявки и сделки: доска по этапам, сумма этапа считается сама" src="sn-zayavki.webp" /></p>
+<p><strong>Что в прототипе уже показано по нашим правилам:</strong> все разделы базового ЛК (Страницы, Редактор, Заявки, Метрика), «SEO-аналитика» и «Позиции» под замком, «Точки А» нет; удаление заявки только через окно с архивом первым; разделы страниц сворачиваются и помнят это; логотип ведёт на сводку; один зелёный #005653; таб-бар на телефоне; тёмная тема вечером сама + кнопка.</p>
+<p><img loading="lazy" alt="Удаление заявки: окно с архивом первым, как во всех наших ЛК" src="sn-udalenie.webp" /></p>
+<p><img loading="lazy" alt="Диалоги: все мессенджеры в одном окне, бот передаёт человеку" src="sn-dialogi.webp" /></p>
+<h2>4. Решения, которые нужны от тебя</h2>
+<ol>
+<li><strong>Как клиент правит страницы.</strong> А) только содержимое готовых блоков – сетку держим мы (рекомендую); Б) плюс добавляет и переставляет блоки из нашей библиотеки; В) свободная вёрстка как Zero-блок Тильды. В прототипе – А+Б.</li>
+<li><strong>Где живёт CMS.</strong> А) экземпляр на клиента, наш сервер (рекомендую: один упал – остальные живы, данные не смешиваются); Б) один общий сервер на всех; В) на хостинге клиента.</li>
+<li><strong>CRM.</strong> А) своя: сделки, задачи, клиенты наши, диалоги – Chatwoot внутри (рекомендую); Б) только заявки, остальное – в Битрикс24 или amoCRM клиента; В) обе дороги, клиент выбирает.</li>
+<li><strong>Цвет меню.</strong> А) всё зелёное #005653 по правилу 14.12 (сделано так); Б) группы разными цветами, как у airyx.</li>
+<li><strong>Кому продаём.</strong> А) только с нашими сайтами (как airyx); Б) ещё и отдельным тарифом другим студиям – тогда нужен общий центр лицензий, +60–100 ч.</li>
+<li><strong>Пилот.</strong> А) Баланс – уже стоит редактор, есть статьи и метрика (рекомендую); Б) TEYES Sibir – максимальная админка и CRM; В) Milovini – стенд-стандарт магазина.</li>
+<li><strong>Конструктор типов записей, как у airyx</strong> (портфолио, вакансии, отзывы без кода). А) в этапе 1; Б) позже, пока делаем типы руками.</li>
+</ol>
+<h2>Нужно от тебя</h2>
+<ul>
+<li>Буквы по 7 вопросам выше, например «1А 2А 3А 4А 5А 6А 7Б».</li>
+<li>«Да» на проектирование этапа 1 – после него пришлю план по шагам с точными часами.</li>
+</ul>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Подробно любой экран прототипа и откуда в нём каждый кусок кода.</li>
+<li>Сравнение Puck и своего редактора на живой странице Баланса.</li>
+<li>Как переносить уже работающие кабинеты (EV, TEYES, ALEX KROWN) в новую оболочку без простоя.</li>
+<li>Цена для клиента и тарифы обслуживания – через продакта.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
