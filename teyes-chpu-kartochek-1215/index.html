@@ -1,0 +1,510 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>TEYES: человеческие адреса карточек товаров</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>TEYES: человеческие адреса карточек товаров</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Итог:</strong> предлагаю убрать из адресов карточек «tproduct» и номер и называть карточку по-английски: модель Teyes + машина + годы. Старые адреса 301-м уведут на новые все 5 184 карточки сразу, а не только те, у которых есть показы: механизм уже стоит в коде. Риск для поиска маленький, карточки дают 2–9% показов сайта и почти ноль входов. Нужно ваше «да» на схему и решение по 15 дублям.</p>
+<h2>1. Как будет выглядеть адрес</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Адрес</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сейчас</td>
+<td>teyes-sibir.ru/store/catalog/dacia/<strong>tproduct/442569624742-shtatnaya-magnitola-teyes-cc3l-dacia-dus</strong></td>
+</tr>
+<tr>
+<td>Будет</td>
+<td>teyes-sibir.ru/store/catalog/dacia/<strong>teyes-cc3l-dacia-duster-2010-2017</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Номер и «tproduct» – хвост Тильды, они уходят.</li>
+<li>«Штатная магнитола» в адрес не идёт: это уже сказано разделом «catalog» и заголовком страницы. Остаются модель Teyes, машина и годы, это и есть то, что ищут.</li>
+<li>Слова по-английски, транслит только для того, у чего английского нет. Например, «Переходная рамка Suzuki Ignis (2016-2020) (9")» → <code>/store/accessories/adapter-frame-suzuki-ignis-2016-2020-9</code>.</li>
+<li>Адрес задаётся один раз при заведении товара. Если потом поправить название в админке, адрес не поменяется, иначе каждое переименование ломало бы ссылки.</li>
+</ul>
+<h2>2. Карта магазина</h2>
+<pre><code>/store                                 магазин
+├── /store/catalog                     магнитолы по маркам машин (хаб марок)
+│   └── /store/catalog/&lt;марка&gt;          раздел марки: /store/catalog/toyota
+│       └── /store/catalog/&lt;марка&gt;/&lt;товар&gt;   /store/catalog/toyota/teyes-cc3l-toyota-land-cruiser-200-2007-2015
+├── /store/teyes                       магнитолы Teyes без привязки к машине (сейчас /store/catalog_teyes)
+│   └── /store/teyes/&lt;товар&gt;            /store/teyes/cc4-pro
+├── /store/accessories                 рамки, кабели, камеры
+│   └── /store/accessories/&lt;товар&gt;
+├── /store/signaling, /store/closers   как сейчас
+</code></pre>
+<h2>3. Вопрос: менять только карточки или ещё и раздел Teyes</h2>
+<p><strong>А. Только карточки (рекомендую).</strong> Разделы остаются как есть, в том числе <code>/store/catalog_teyes</code>. Минимум переездов: разделы магазина дают показы (<code>/store/catalog</code> – 194 показа в Google и 71 в Яндексе), трогать их незачем.</p>
+<p><strong>Б. Карточки + раздел Teyes.</strong> <code>/store/catalog_teyes</code> → <code>/store/teyes</code>, карточки внутри – <code>/store/teyes/cc4-pro</code>. Адрес чище: без подчёркивания и без двойного «catalog». Цена – ещё один переезд с 301 у раздела, у которого 82 показа в Google и 29 в Яндексе за 2 недели.</p>
+<p>В карте выше нарисован вариант Б. При варианте А карточки Teyes будут <code>/store/catalog_teyes/cc4-pro</code>.</p>
+<h2>4. Сколько поиска приносят карточки сейчас</h2>
+<ul>
+<li><strong>Google, июль–декабрь:</strong> 831 карточка хоть раз показалась в выдаче. Вместе это 3 415 показов и 192 клика, около 9% показов сайта.</li>
+<li><strong>Яндекс, 28.11–11.12:</strong> показались 43 карточки, у них 260 показов и 5 кликов, около 2% показов сайта.</li>
+<li><strong>Метрика, июль–декабрь:</strong> из поиска не было ни одного входа сразу на карточку. Поисковый трафик идёт на главную, страницы <code>/multimedia_teyes/…</code>, работы и услуги.</li>
+<li>Поэтому смена адресов карточек почти ничем не рискует. 301 переносит накопленное на новый адрес, а терять тут почти нечего.</li>
+</ul>
+<h2>5. Редирект – на все карточки, не только на «стабильные»</h2>
+<ul>
+<li>В коде уже есть правило: любой старый адрес с <code>/tproduct/&lt;номер&gt;-</code> ведёт на карточку с этим номером. Оно же сейчас уводит старые адреса Тильды вида <code>/catalog_toyota/tproduct/…</code>. После смены адреса правило сразу поведёт на новый, без цепочки из двух редиректов.</li>
+<li>Ставить 301 выборочно нет смысла: это одно правило на все товары, оно ничего не стоит.</li>
+<li><strong>42 карточки со стабильными показами</strong> проверю отдельно руками: старый адрес отдаёт 301, новый отвечает 200. Потом отправлю их на переобход в Вебмастер и Search Console. «Стабильные» – показы в Google 4 месяца из 6 и чаще или в Яндексе 5 дней из 14 и чаще.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Карточка</th>
+<th>Google: месяцев с показами из 6</th>
+<th>Google: показы / клики</th>
+<th>Яндекс за 2 недели: дней с показами / показы</th>
+<th>Новый адрес</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog_teyes/tproduct/735723214102-teyes-cc4-pro">Teyes CC4 Pro</a></td>
+<td>6</td>
+<td>81 / 10</td>
+<td>12 / 28</td>
+<td>/store/teyes/cc4-pro</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog_teyes/tproduct/209607957732-teyes-cc4">Teyes CC4</a></td>
+<td>5</td>
+<td>75 / 6</td>
+<td>12 / 31</td>
+<td>/store/teyes/cc4</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/chery/tproduct/484005387342-shtatnaya-magnitola-teyes-cc3l-chery-bon">Штатная магнитола Teyes CC3L Chery Bonus E3 A19 2013 - 2017</a></td>
+<td>4</td>
+<td>94 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/chery/teyes-cc3l-chery-bonus-e3-a19-2013-2017</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog_teyes/tproduct/719229089392-teyes-lux-one">Teyes Lux One</a></td>
+<td>5</td>
+<td>64 / 4</td>
+<td>12 / 20</td>
+<td>/store/teyes/lux-one</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog_teyes/tproduct/292601418762-teyes-cc4l">Teyes CC4L</a></td>
+<td>5</td>
+<td>39 / 5</td>
+<td>13 / 43</td>
+<td>/store/teyes/cc4l</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog_teyes/tproduct/516229718052-teyes-cc3-2k">Teyes CC3 2K</a></td>
+<td>5</td>
+<td>16 / 3</td>
+<td>11 / 45</td>
+<td>/store/teyes/cc3-2k</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/toyota/tproduct/926971073162-shtatnaya-magnitola-teyes-lux-one-toyota">Штатная магнитола Teyes LUX ONE Toyota Corolla 12 E210 XP210</a></td>
+<td>5</td>
+<td>49 / 10</td>
+<td>0 / 0</td>
+<td>/store/catalog/toyota/teyes-lux-one-toyota-corolla-12-e210-xp210-2018-2023</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/seat/tproduct/920674260502-shtatnaya-magnitola-teyes-cc3l-seat-leon">Штатная магнитола Teyes CC3L Seat Leon 3 2012 - 2020</a></td>
+<td>5</td>
+<td>37 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/seat/teyes-cc3l-seat-leon-3-2012-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_kia/tproduct/739728843692-shtatnaya-magnitola-teyes-lux-one-kia-ce">Штатная магнитола Teyes LUX ONE Kia Cerato 4 IV 2018 - 2021</a></td>
+<td>4</td>
+<td>37 / 2</td>
+<td>0 / 0</td>
+<td>/store/catalog/kia/teyes-lux-one-kia-cerato-4-iv-2018-2021</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/lexus/tproduct/469120214242-shtatnaya-magnitola-teyes-cc4-pro-lexus">Штатная магнитола Teyes CC4 Pro Lexus GS300 2 S160 1997 - 20</a></td>
+<td>5</td>
+<td>28 / 1</td>
+<td>2 / 4</td>
+<td>/store/catalog/lexus/teyes-cc4-pro-lexus-gs300-2-s160-1997-2004</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_toyota/tproduct/844179735822-shtatnaya-magnitola-teyes-cc3l-toyota-br">Штатная магнитола Teyes CC3L Toyota Brevis G10 2001-2007</a></td>
+<td>6</td>
+<td>30 / 2</td>
+<td>0 / 0</td>
+<td>/store/catalog/toyota/teyes-cc3l-toyota-brevis-g10-2001-2007</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/lexus/tproduct/345131078122-shtatnaya-magnitola-teyes-cc4-pro-lexus">Штатная магнитола Teyes CC4 Pro Lexus RX300 RX330 RX350 RX40</a></td>
+<td>5</td>
+<td>28 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/lexus/teyes-cc4-pro-lexus-rx300-rx330-rx350-rx400h-ii-2-2003-2009-for-toyota-harrier-xu30-ii-2-2003-2013</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/lexus/tproduct/368540554082-shtatnaya-magnitola-teyes-cc4-pro-lexus">Штатная магнитола Teyes CC4 Pro Lexus ES ES200 ES250 ES300h </a></td>
+<td>5</td>
+<td>25 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/lexus/teyes-cc4-pro-lexus-es-es200-es250-es300h-es350-xv60-vi-6-2012-2018</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog_teyes/tproduct/612192963373-teyes-cc4-pro-123">Teyes CC4 Pro 12'3</a></td>
+<td>2</td>
+<td>5 / 0</td>
+<td>12 / 19</td>
+<td>/store/teyes/cc4-pro-12-3</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/honda/tproduct/229169876002-shtatnaya-magnitola-teyes-cc3l-honda-crv">Штатная магнитола Teyes CC3L Honda CRV CR-V 3 RE 2006 - 2012</a></td>
+<td>4</td>
+<td>24 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/honda/teyes-cc3l-honda-crv-cr-v-3-re-2006-2012</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/591767441242-shtatnaya-magnitola-teyes-cc4-pro-nissan">Штатная магнитола Teyes CC4 Pro Nissan Leaf ZE1 2017-2024</a></td>
+<td>6</td>
+<td>22 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/nissan/teyes-cc4-pro-nissan-leaf-ze1-2017-2024</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/honda/tproduct/502432875792-shtatnaya-magnitola-teyes-cc4-pro-honda">Штатная магнитола Teyes CC4 Pro Honda Jazz 3 Fit 3 GP GK 201</a></td>
+<td>6</td>
+<td>19 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/honda/teyes-cc4-pro-honda-jazz-3-fit-3-gp-gk-2013-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/toyota/tproduct/600971699442-shtatnaya-magnitola-teyes-cc4-pro-toyota">Штатная магнитола Teyes CC4 Pro Toyota Allion Premio T240 20</a></td>
+<td>6</td>
+<td>18 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/toyota/teyes-cc4-pro-toyota-allion-premio-t240-2001-2007</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/hyundai/tproduct/212715824052-shtatnaya-magnitola-teyes-cc4-pro-hyunda">Штатная магнитола Teyes CC4 Pro Hyundai Solaris [F1] 2010-20</a></td>
+<td>4</td>
+<td>17 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/hyundai/teyes-cc4-pro-hyundai-solaris-f1-2010-2016</td>
+</tr>
+<tr>
+<td>[Штатная магнитола Teyes CC4 Pro Toyota Harrier XU60 [F1] <a href="https://teyes-sibir.ru/catalog_toyota/tproduct/159325311432-shtatnaya-magnitola-teyes-cc4-pro-toyota">F2</a></td>
+<td>5</td>
+<td>15 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/toyota/teyes-cc4-pro-toyota-harrier-xu60-f1-f2-2013-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_kia/tproduct/638220015802-shtatnaya-magnitola-teyes-cc3l-kia-ray-2">Штатная магнитола Teyes CC3L Kia Ray 2011 - 2017</a></td>
+<td>4</td>
+<td>15 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/kia/teyes-cc3l-kia-ray-2011-2017</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/subaru/tproduct/868760562372-shtatnaya-magnitola-teyes-cc3l-subaru-fo">Штатная магнитола Teyes CC3L Subaru Forester 5 Impreza 5 201</a></td>
+<td>4</td>
+<td>14 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/subaru/teyes-cc3l-subaru-forester-5-impreza-5-2018-2023</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/612523650192-shtatnaya-magnitola-teyes-cc4-pro-nissan">Штатная магнитола Teyes CC4 Pro Nissan Pathfinder 4 R52 [F1]</a></td>
+<td>5</td>
+<td>14 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/nissan/teyes-cc4-pro-nissan-pathfinder-4-r52-f1-2012-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_toyota/tproduct/736734857382-shtatnaya-magnitola-teyes-cc4-pro-toyota">Штатная магнитола Teyes CC4 Pro Toyota Wish 2 II XE20 2009-2</a></td>
+<td>5</td>
+<td>13 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/toyota/teyes-cc4-pro-toyota-wish-2-ii-xe20-2009-2017</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/lada/tproduct/263180736562-shtatnaya-magnitola-teyes-cc3l-a-lada-ve">Штатная магнитола Teyes CC3L A LADA Vesta NG 2023</a></td>
+<td>6</td>
+<td>12 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/lada/teyes-cc3l-a-lada-vesta-ng-2023</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/132234497932-shtatnaya-magnitola-teyes-cc4-pro-nissan">Штатная магнитола Teyes CC4 Pro Nissan Pathfinder R51 2004 -</a></td>
+<td>4</td>
+<td>11 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/nissan/teyes-cc4-pro-nissan-pathfinder-r51-2004-2009</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog_teyes/tproduct/664488103462-teyes-cc3-2k-13">Teyes CC3 2К 13"</a></td>
+<td>4</td>
+<td>11 / 0</td>
+<td>0 / 0</td>
+<td>/store/teyes/cc3-2k-13</td>
+</tr>
+<tr>
+<td>[Штатная магнитола Teyes CC4 Pro Toyota RAV4 4 XA40 5 XA50 <a href="https://teyes-sibir.ru/store/catalog/toyota/tproduct/378567828462-shtatnaya-magnitola-teyes-cc4-pro-toyota">L</a></td>
+<td>4</td>
+<td>11 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/toyota/teyes-cc4-pro-toyota-rav4-4-xa40-5-xa50-left-hand-drive-2012-2018</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/kia/tproduct/511186024402-shtatnaya-magnitola-teyes-cc3l-b-kia-cer">Штатная магнитола Teyes CC3L B Kia Cerato 3 2013 - 2020</a></td>
+<td>4</td>
+<td>10 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/kia/teyes-cc3l-b-kia-cerato-3-2013-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/toyota/tproduct/551669906672-shtatnaya-magnitola-teyes-cc4-pro-toyota">Штатная магнитола Teyes CC4 Pro Toyota Land Cruiser Prado 15</a></td>
+<td>4</td>
+<td>10 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/toyota/teyes-cc4-pro-toyota-land-cruiser-prado-150-2018-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_teyes/tproduct/916525068012-teyes-cc3l">Teyes CC3L</a></td>
+<td>4</td>
+<td>9 / 2</td>
+<td>0 / 0</td>
+<td>/store/teyes/cc3l</td>
+</tr>
+<tr>
+<td>[Штатная магнитола Teyes CC4 Pro Honda Shuttle 2 <a href="https://teyes-sibir.ru/store/catalog/honda/tproduct/763973967622-shtatnaya-magnitola-teyes-cc4-pro-honda">Right hand </a></td>
+<td>4</td>
+<td>9 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/honda/teyes-cc4-pro-honda-shuttle-2-right-hand-drive-2015-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_lexus/tproduct/929583937212-shtatnaya-magnitola-teyes-cc3l-lexus-hs2">Штатная магнитола Teyes CC3L Lexus HS250H F10 2009 - 2012</a></td>
+<td>6</td>
+<td>8 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/lexus/teyes-cc3l-lexus-hs250h-f10-2009-2012</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/lexus/tproduct/575476295902-shtatnaya-magnitola-teyes-cc4-pro-lexus">Штатная магнитола Teyes CC4 Pro Lexus NX200 Z10 NX 200 2014 </a></td>
+<td>5</td>
+<td>8 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/lexus/teyes-cc4-pro-lexus-nx200-z10-nx-200-2014-2020</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/haval/tproduct/341015604982-shtatnaya-magnitola-teyes-cc3l-haval-h3">Штатная магнитола Teyes CC3L Haval H3 H5 2011-2016</a></td>
+<td>4</td>
+<td>8 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/haval/teyes-cc3l-haval-h3-h5-2011-2016</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_suzuki/tproduct/146511908002-shtatnaya-magnitola-teyes-cc3l-suzuki-sp">Штатная магнитола Teyes CC3L Suzuki Spacia 2 II 2017 - 2023</a></td>
+<td>4</td>
+<td>8 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/suzuki/teyes-cc3l-suzuki-spacia-2-ii-2017-2023</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_lincoln/tproduct/116029992062-shtatnaya-magnitola-teyes-cc3-2k-lincoln">Штатная магнитола Teyes CC3 2K Lincoln Navigator 2002 - 2006</a></td>
+<td>4</td>
+<td>7 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/lincoln/teyes-cc3-2k-lincoln-navigator-2002-2006</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/foton/tproduct/689910642782-shtatnaya-magnitola-teyes-cc3l-foton-vie">Штатная магнитола Teyes CC3L Foton View 2009 - 2012</a></td>
+<td>4</td>
+<td>7 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/foton/teyes-cc3l-foton-view-2009-2012</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_hyundai/tproduct/340325780452-shtatnaya-magnitola-teyes-cc4-pro-hyunda">Штатная магнитола Teyes CC4 Pro Hyundai Tucson 3 2015 - 2018</a></td>
+<td>4</td>
+<td>6 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/hyundai/teyes-cc4-pro-hyundai-tucson-3-2015-2018-right-hand-driver</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/store/catalog/hyundai/tproduct/782357776232-shtatnaya-magnitola-teyes-cc4-pro-hyunda">Штатная магнитола Teyes CC4 Pro Hyundai H1 2 Grand Starex TQ</a></td>
+<td>4</td>
+<td>6 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/hyundai/teyes-cc4-pro-hyundai-h1-2-grand-starex-tq-2017-2022</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_nissan/tproduct/418281131442-shtatnaya-magnitola-teyes-cc3l-nissan-mu">Штатная магнитола Teyes CC3L Nissan Murano Z50 2002 - 2015</a></td>
+<td>4</td>
+<td>4 / 0</td>
+<td>0 / 0</td>
+<td>/store/catalog/nissan/teyes-cc3l-nissan-murano-z50-2002-2015</td>
+</tr>
+<tr>
+<td><a href="https://teyes-sibir.ru/catalog_renault/tproduct/620479424582-shtatnaya-magnitola-teyes-cc3-2k-f1-rena">Штатная магнитола Teyes CC3 2K F1 Renault Master 2010 - 2019</a></td>
+<td>4</td>
+<td>4 / 1</td>
+<td>0 / 0</td>
+<td>/store/catalog/renault/teyes-cc3-2k-f1-renault-master-2010-2019</td>
+</tr>
+</tbody>
+</table></div>
+<h2>6. Вопрос: 15 пар дублей</h2>
+<p>У 15 пар товаров одинаковое название в одном разделе, часто ещё и с разной ценой. Для поиска это две одинаковые страницы, к тому же им не дать разные адреса. Что с ними сделать: оставить одну карточку и 301 со второй, или это разные товары, и надо поправить название?</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Название</th>
+<th>Карточка 1</th>
+<th>Карточка 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Штатная магнитола Teyes CC3 2K A Buick Regal 2013 - 2017</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/buick/tproduct/597919521742-shtatnaya-magnitola-teyes-cc3-2k-a-buick">38 900 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/buick/tproduct/823764853382-shtatnaya-magnitola-teyes-cc3-2k-a-buick">17 500 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC3 2K B Buick Regal 2013 - 2017</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/buick/tproduct/250507453772-shtatnaya-magnitola-teyes-cc3-2k-b-buick">36 900 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/buick/tproduct/265967765332-shtatnaya-magnitola-teyes-cc3-2k-b-buick">17 500 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC4 Pro Honda Civic 8 FK FN FD 2005-2012</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/honda/tproduct/994674294342-shtatnaya-magnitola-teyes-cc4-pro-honda">55 970 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/honda/tproduct/933548510152-shtatnaya-magnitola-teyes-cc4-pro-honda">56 370 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC3L Mercedes Benz E-Class S211 W211 CLS Class</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/mercedes/tproduct/422577424582-shtatnaya-magnitola-teyes-cc3l-mercedes">17 500 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/mercedes/tproduct/247342427212-shtatnaya-magnitola-teyes-cc3l-mercedes">17 500 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC3L Nissan Navara 3 D40 2004 - 2010</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/719691998472-shtatnaya-magnitola-teyes-cc3l-nissan-na">17 500 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/426202904752-shtatnaya-magnitola-teyes-cc3l-nissan-na">17 500 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC4 Pro Nissan Note 2 E12 2012 - 2021</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/859382200712-shtatnaya-magnitola-teyes-cc4-pro-nissan">56 170 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/839351576062-shtatnaya-magnitola-teyes-cc4-pro-nissan">56 170 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC4 Pro 12.3" Nissan NV200 M20 (2009-2023) F2</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/617729291463-shtatnaya-magnitola-teyes-cc4-pro-123-ni">101 580 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/nissan/tproduct/868069614493-shtatnaya-magnitola-teyes-cc4-pro-123-ni">76 000 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC3 2K A Opel Insignia 2013 - 2017</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/opel/tproduct/439953734032-shtatnaya-magnitola-teyes-cc3-2k-a-opel">38 900 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/opel/tproduct/864241763012-shtatnaya-magnitola-teyes-cc3-2k-a-opel">17 500 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC3 2K B Opel Insignia 2013 - 2017</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/opel/tproduct/846660537742-shtatnaya-magnitola-teyes-cc3-2k-b-opel">38 900 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/opel/tproduct/843243557082-shtatnaya-magnitola-teyes-cc3-2k-b-opel">17 500 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC3 2K Skoda Octavia 2 A5 2008 - 2013</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/skoda/tproduct/441088997242-shtatnaya-magnitola-teyes-cc3-2k-skoda-o">42 100 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/skoda/tproduct/131728782992-shtatnaya-magnitola-teyes-cc3-2k-skoda-o">42 100 ₽</a></td>
+</tr>
+<tr>
+<td>Штатная магнитола Teyes CC4 Pro Toyota RAV4 5 XA50 2018-2023</td>
+<td><a href="https://teyes-sibir.ru/store/catalog/toyota/tproduct/212301354972-shtatnaya-magnitola-teyes-cc4-pro-toyota">57 130 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/catalog/toyota/tproduct/347660236232-shtatnaya-magnitola-teyes-cc4-pro-toyota">56 960 ₽</a></td>
+</tr>
+<tr>
+<td>Голосовой помощник Hanna AI - офлайн версия неограниченного пользовани</td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/813020379941-golosovoy-pomoshchnik-hanna-ai-oflayn-versiya-neogranichenno">3 000 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/830213070521-golosovoy-pomoshchnik-hanna-ai-oflayn-versiya-neogranichenno">6 000 ₽</a></td>
+</tr>
+<tr>
+<td>Система охраны Teyes Online - 6 месяцев сервиса</td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/812518500545-sistema-okhrany-teyes-online-6-mesyatsev-servisa">3 000 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/871394235406-sistema-okhrany-teyes-online-6-mesyatsev-servisa">6 000 ₽</a></td>
+</tr>
+<tr>
+<td>Переходная рамка BMW 5-Series E61 E60 (CCC) (2003-2007) (12 3")</td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/812857375469-perekhodnaya-ramka-bmw-5-series-e61-e60-ccc-2003-2007-12-3">16 100 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/874766046778-perekhodnaya-ramka-bmw-5-series-e61-e60-ccc-2003-2007-12-3">9 300 ₽</a></td>
+</tr>
+<tr>
+<td>Переходная рамка Toyota Corolla 9 E120 E130 (2003-2007) (7")</td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/838617455612-perekhodnaya-ramka-toyota-corolla-9-e120-e130-2003-2007-7">3 800 ₽</a></td>
+<td><a href="https://teyes-sibir.ru/store/accessories/tproduct/810284895795-perekhodnaya-ramka-toyota-corolla-9-e120-e130-2003-2007-7">3 000 ₽</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>7. Как сделаю</h2>
+<ol>
+<li>Адреса всех карточек – отдельным файлом «номер → адрес», сгенерирую один раз. Сами товары в products.json не трогаю: их ведёт админка.</li>
+<li>Страница товара, каталог, ссылки, карта сайта sitemap.xml и canonical берут адрес оттуда. Новая карточка из админки получает адрес сразу.</li>
+<li>301 по номеру уже есть – проверю живьём 42 стабильные карточки и выборку остальных.</li>
+<li>Переобход в Вебмастере и Search Console. Через 2 недели сверю показы карточек с этими цифрами.</li>
+</ol>
+<p>Срок – около 3 часов работы, двумя шагами с проверкой каждого.</p>
+<h2>Что нужно от вас</h2>
+<ol>
+<li>«Да» на схему адреса: модель Teyes + машина + годы, по-английски.</li>
+<li>Вариант А или Б для раздела Teyes.</li>
+<li>По дублям: склеивать или переименовывать. Можно ответить «склеивай, оставляй дешёвую» или «дорогую».</li>
+</ol></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
