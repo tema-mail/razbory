@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ALEX KROWN: баллы и вход в ЛК – готово к бою, ждёт двух подтверждений и «публикуем на бой»</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ALEX KROWN: баллы и вход в ЛК – на боевом alex-krown.com с 16.12, 10:02 МСК</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
 main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
 h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
@@ -41,8 +41,65 @@ html[data-theme=dark] img{filter:brightness(.92)}
 html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
-document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>ALEX KROWN: баллы и вход в ЛК – готово к бою, ждёт двух подтверждений и «публикуем на бой»</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Вывод:</strong> ключ RuSender одобрен ещё 15.12, поэтому включаем всё разом. Баллы, «Войти», /bonus-program и раздел правил в оферте проверены на стенде вместе с заказом, где списаны баллы. На бой это уходит одной правкой флага сборки – после вашего «публикуем на бой».</p>
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>ALEX KROWN: баллы и вход в ЛК – на боевом alex-krown.com с 16.12, 10:02 МСК</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод:</strong> бонусная программа и «Войти» работают на бою. Витрина, товар, /bonus-program, раздел 13 оферты, вход СВЕРХ и защита проверены на 390 и 1440 px. Не проверен только тестовый заказ со списанием баллов на бою: доступ к вашему аккаунту в боевой базе автоматическая проверка не пропустила.</p>
+<h2>Итог боя (16.12)</h2>
+<p>Ваши решения: процент оставляем 3 % (Silver), всё юридическое – в техдолг на 20.12, «публикуем на бой».</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Проверка на alex-krown.com</th>
+<th>1440</th>
+<th>390</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«Войти» в шапке, видна</td>
+<td>да</td>
+<td>да (корона)</td>
+</tr>
+<tr>
+<td>Баллы на карточках каталога</td>
+<td>213 из 213</td>
+<td>213 из 213</td>
+</tr>
+<tr>
+<td>Товар: «+240 баллов» и «Баллы за покупку»</td>
+<td>да</td>
+<td>да</td>
+</tr>
+<tr>
+<td>/bonus-program – страница, есть в карте сайта</td>
+<td>да</td>
+<td>да</td>
+</tr>
+<tr>
+<td>Оферта: раздел 13, 13 пунктов</td>
+<td>да</td>
+<td>да</td>
+</tr>
+<tr>
+<td>Горизонтальная прокрутка / ошибки JS</td>
+<td>нет / 0</td>
+<td>нет / 0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Сборка 749eacb выложена сервером в 10:02 МСК, 295 страниц. Прошлая сборка 9ebe96a – для отката (<code>ak-deploy.sh rollback</code>).</li>
+<li>Вход СВЕРХ: админка сайта – открывает (неверный пароль – нет), админка магазина – 200.</li>
+<li>Защита после выкладки: дыр 0, одно замечание – стили разрешают встроенные скрипты (так было и раньше).</li>
+<li>Порты базы снаружи закрыты: на сервере базы слушают только внутри Docker.</li>
+<li>Правила баллов на сервере не менялись с 15.12 (3 / 5 / 7 %, 500 за регистрацию).</li>
+<li>deploy-check: GO с предупреждением – уязвимости только в инструментах сборки (1 высокая, 9 средних), на бой они не попадают.</li>
+<li><strong>Не сделано:</strong> тестовый заказ со списанием баллов на бою. На стенде тот же путь прошёл 16.12: баллы списались, после отмены вернулись. На бою 15.12 четыре заказа с баллами прошли на вашем аккаунте.</li>
+<li>Юридическое на 20.12: раздел 13 (13.5 и 13.9), правила возврата вещи, документ правил, согласие ПДн. Записано в техдолг и в задачи Штаба.</li>
+</ul>
+<p><img loading="lazy" alt="Главная боя, 1440" src="boy-glavnaya-1440.webp" /></p>
+<p><img loading="lazy" alt="Товар на бою, 390" src="boy-tovar-390.webp" /></p>
+<hr />
+<p>Дальше – как было до боя (подготовка и проверка на стенде).</p>
 <h2>1. Ключ RuSender одобрен – выбирать А или Б не нужно</h2>
 <ul>
 <li>Статус ключа 26872 сейчас – <code>enabled</code> (проверено запросом к RuSender 16.12 в 07:35 МСК).</li>
@@ -184,7 +241,7 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li>Откат – одной командой на сервере (<code>ak-deploy.sh rollback</code>) или обратным коммитом флага.</li>
 </ol>
 <p>Важно: после слияния кабинет станет частью боевой сборки насовсем. Любая правка в админке тоже будет собирать бой уже с открытым кабинетом. Скрыть снова – вернуть одну строку в настройках сборки.</p>
-<h2>Нужно от тебя</h2>
+<h2>Нужно от тебя (до боя – закрыто 16.12)</h2>
 <ol>
 <li><strong>Процент:</strong> базовый остаётся 3 % (Silver), как сейчас, или ставим 5 %?</li>
 <li><strong>Текст раздела 13:</strong> подтвердить или поправить – особенно новый 13.9 (дополнительные баллы и списание ошибочных) и уточнённый 13.5.</li>
