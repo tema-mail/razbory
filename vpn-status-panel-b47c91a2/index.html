@@ -258,7 +258,30 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <li><code>omni-monitor.service</code> завершился с <code>status=alert</code>: Sirius активен, контейнеры healthy, перезапусков нет, использовано 88 из 100 вопросов; уведомление монитор сам не отправлял. Это отдельный мониторинг Sirius, не VPN.</li>
 <li><code>php-fpm74.service</code> находится в failed с 26.11; свежих записей в журнале нет. Caddy и основные сервисы при этом активны.</li>
 </ul>
-<p>Эти два сервиса не изменялись: они не входят в цепочку VPN. Проверка не является полным функциональным аудитом всех бизнес-приложений и их форм.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Эти два сервиса не изменялись: они не входят в цепочку VPN. Проверка не является полным функциональным аудитом всех бизнес-приложений и их форм.</p>
+<h2>Проверка VPN и Net.Coffee 16.12.2026</h2>
+<p><strong>Вывод:</strong> VPN сейчас работает, Net.Coffee открывается, виджет возвращает <code>good</code>. Был зафиксирован один временный таймаут <code>/claude/</code>, но постоянного отказа нет.</p>
+<p>Факты:</p>
+<ul>
+<li>Mac выходит через <code>132.243.114.150</code>, Amsterdam, NL.</li>
+<li>Xray на VPS активен, оба порта слушают, ошибок за 24 часа нет.</li>
+<li>Google <code>204</code>, Claude <code>401</code>, Telegram <code>302</code>.</li>
+<li>Главная <code>ip.net.coffee</code> сразу вернула HTTP <code>200</code>.</li>
+<li>Первый запрос <code>/claude/</code> через Mac истёк по таймауту 20 секунд, хотя VPS вернул <code>200</code> за <code>0,07 с</code>.</li>
+<li>Следующие три запроса <code>/claude/</code> через Mac вернули <code>200</code> за <code>0,50–0,54 с</code>; ещё два запроса с реальным Cloudflare DNS через VPN также вернули <code>200</code>.</li>
+<li>Во встроенном браузере страница полностью загрузилась: Claude NL, Trust Score <code>68</code>, <code>claude.ai</code> нормально, DNS/WebRTC-утечек не обнаружено.</li>
+<li>Три повторные полные проверки виджета и финальный <code>/api/status</code> – <code>good</code>, правильный NL IP, Claude <code>401</code>.</li>
+</ul>
+<p>Причину единичного первого таймаута по одному событию не объявляю: он исчез без перезапуска и дальше не воспроизвёлся. Настройки VPN, VPS и виджета не менялись.</p>
+<h3>Почему строка Cloudflare может показывать RU</h3>
+<p>Net.Coffee использует для отдельной Cloudflare-проверки адрес <code>1.1.1.1</code>. INCY на Mac специально маршрутизирует <code>1.1.1.1</code> напрямую через <code>en0</code>, чтобы избежать DNS-петли внутри TUN. Поэтому <code>https://1.1.1.1/cdn-cgi/trace</code> показывает прямой RU IP.</p>
+<p>При этом:</p>
+<ul>
+<li><code>https://cloudflare.com/cdn-cgi/trace</code> через VPN показывает <code>132.243.114.150</code>, NL;</li>
+<li>общий IP и Claude – NL;</li>
+<li>Net.Coffee не обнаружил DNS-утечку.</li>
+</ul>
+<p>Это отдельный технический bypass DNS-адреса, а не доказательство общего выхода Claude или браузера мимо VPN. Маршрут не изменялся, поскольку его отключение может вернуть DNS-петлю.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
