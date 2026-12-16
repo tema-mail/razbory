@@ -309,7 +309,7 @@ $('#sealRcp').onclick=()=>{const s=$('#sealRcp');if(s.classList.contains('broken
   setTimeout(()=>$('#stg2').classList.add('opened'),400);
   if(S.url){$('#envSub').textContent='Голосовое · '+S.from+', '+S.date;$('#vp').classList.add('on');vAudio=new Audio(S.url);
     vAudio.ontimeupdate=()=>{const d=isFinite(vAudio.duration)?vAudio.duration:S.dur;$('#vpTr').style.width=(vAudio.currentTime/d*100)+'%';$('#vpT').textContent=fmt(vAudio.currentTime)};
-    vAudio.onended=()=>{$('#vpBtn').textContent='▶';$('#vpTr').style.width='100%'};setTimeout(()=>vAudio.play().catch(()=>{$('#vpBtn').textContent='▶'}),700)}
+    vAudio.onended=()=>{$('#vpBtn').textContent='▶';$('#vpTr').style.width='100%'};vAudio.play().then(()=>$('#vpBtn').textContent='❚❚').catch(()=>{$('#vpBtn').textContent='▶';toast('Нажмите ▶, чтобы послушать')})}
   else $('#envSub').textContent='Записка · '+S.from+', '+S.date;
   setTimeout(()=>$('#toCert').classList.remove('hide'),1500)};
 $('#vpBtn').onclick=()=>{if(!vAudio)return;if(vAudio.paused){vAudio.play();$('#vpBtn').textContent='❚❚'}else{vAudio.pause();$('#vpBtn').textContent='▶'}};
