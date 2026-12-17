@@ -50,13 +50,14 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <p>Скрипт сам видит, что VPN ещё подключён, и тогда просто говорит «выключай кнопкой в INCY». А после выключения он за пару секунд возвращает DNS на всех службах, чистит маршрут туннеля, сбрасывает журнал INCY и проверяет интернет curl'ом.</p>
 <p>Чего не делать: не убивать процессы <code>incy</code> вручную при включённом туннеле.</p>
 <h2>Что показала утренняя проверка (17.12)</h2>
-<p>Твоя ситуация воспроизведена и дочинена до конца:</p>
+<p>Диагноз подтверждён на практике:</p>
 <ul>
 <li>DNS туннеля <code>198.18.0.1</code> INCY прописал сразу пяти службам: Wi-Fi, Thunderbolt Bridge, iPhone USB, VmVApp, claude-vps;</li>
-<li>твоя команда <code>sudo /usr/local/bin/incy-helper dns-restore</code> вернула не всё: на VPN-службах (VmVApp, claude-vps) восстановление у INCY падает, отсюда «ERROR: DNS restore incomplete»;</li>
-<li>хуже того: после неудачного restore INCY перезаписал свой резервный журнал только упавшими службами – при следующих выключениях он Wi-Fi сам уже не починит. Поэтому «сделал всё по инструкции, а интернета всё равно нет».</li>
+<li>INCY сам показывает красную плашку «Tunnel cleanup incomplete: dns-restore ERROR» – приложение признаёт, что при выключении не может вернуть DNS: на VPN-службах (VmVApp, claude-vps) восстановление падает;</li>
+<li>ручная починка Артёма (<code>networksetup -setdnsservers Wi-Fi Empty</code> + сброс кэша) вернула интернет – значит, дело было ровно в этом;</li>
+<li>после неудачного restore INCY перезаписал свой резервный журнал только упавшими службами – при следующих выключениях он Wi-Fi сам уже не починит.</li>
 </ul>
-<p>Скрипт <code>vpn-net-fix</code> чинит все пять служб, а сброс журнала заставляет INCY при следующем подключении записать резерв заново – после этого его собственное отключение тоже начнёт срабатывать.</p>
+<p>Скрипт <code>vpn-net-fix</code> чинит все пять служб, а сброс журнала заставляет INCY при следующем подключении записать резерв заново – после этого его собственное отключение тоже начнёт срабатывать, а плашка станет безобидной косметикой.</p>
 <h2>Как это устроено</h2>
 <p>Хелпер INCY (<code>/usr/local/bin/incy-helper</code>, прочитан целиком) при подключении прописывает DNS туннеля в настройки каждой сетевой службы через <code>networksetup -setdnsservers</code>, а прежние значения сохраняет в <code>/var/db/incy-dns-backup</code>. При чистом отключении он их восстанавливает командой <code>dns-restore</code> – но на службах типа VPN восстановление падает, а после первой неудачи журнал перезаписывается. Мёртвый резолвер остаётся в системе, и без туннеля не резолвится ни одно имя – хотя сам маршрут в интернет есть (проверка по IP проходит, по имени – таймаут).</p>
 <p>Киллсвитчи тут ни при чём: оба выключены (в INCY и в виджете Кими), pf-правил нет, прокси выключен.</p>
@@ -69,14 +70,14 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 </ul>
 <h2>Нужно от тебя</h2>
 <ul>
-<li>Выключить VPN кнопкой в INCY и запустить <code>sudo ~/bin/vpn-net-fix</code>;</li>
-<li>сказать, что написал скрипт в конце (ожидаю «Интернет работает»);</li>
-<li>потом включить VPN кнопкой и убедиться, что и включение работает.</li>
+<li>Запустить один раз <code>sudo ~/bin/vpn-net-fix</code> при выключенном VPN – дочистит остальные четыре службы и сбросит журнал INCY;</li>
+<li>проверить полный цикл: включил кнопкой в INCY → выключил кнопкой → интернет на месте;</li>
+<li>если после выключения интернет снова пропадёт – <code>sudo ~/bin/vpn-net-fix</code> и сказать мне.</li>
 </ul>
 <h2>Что раскрыть</h2>
 <ul>
-<li>Если после скрипта интернета нет: выключи и включи Wi-Fi и запусти скрипт ещё раз – если и это не помогло, пришли вывод скрипта, буду смотреть маршрут;</li>
-<li>если INCY после сброса журнала начнёт чинить DNS сам – скрипт останется как страховка, вреда от лишнего запуска нет.</li>
+<li>Красная плашка в INCY про cleanup после сброса журнала – если останется, это косметика (Wi-Fi уже чинится), можно игнорировать или потом разберём её отдельно;</li>
+<li>если INCY начнёт чинить DNS сам – скрипт останется страховкой, вреда от лишнего запуска нет.</li>
 </ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
