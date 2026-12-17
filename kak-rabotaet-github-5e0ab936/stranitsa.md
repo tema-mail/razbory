@@ -30,11 +30,11 @@
 <text x="180" y="396" font-size="12.5">проверяет и подменяет файлы</text>
 <text x="180" y="470" font-size="15" font-weight="700">Домен – сайт для людей</text>
 <text x="180" y="492" font-size="12.5">посетители, поисковики, Метрика</text>
-<text x="435" y="256" font-size="13" font-weight="700">Показная копия</text><text x="435" y="276" font-size="12">GitHub Pages, без поиска</text>
+<text x="435" y="256" font-size="13" font-weight="700">Показная копия</text><text x="435" y="274" font-size="12">GitHub Pages,</text><text x="435" y="289" font-size="12">без поиска</text>
 <text x="435" y="356" font-size="13" font-weight="700" fill="#d64545">Правка прямо</text><text x="435" y="373" font-size="13" font-weight="700" fill="#d64545">на сервере</text><text x="435" y="393" font-size="12" fill="#d64545">✕ слетит при сборке</text>
 </g>
 <g fill="currentColor" font-size="11.5" opacity=".7"><text x="300" y="82">коммит</text><text x="190" y="215">пуш в main</text><text x="190" y="319">готовые файлы</text></g>
-<text x="260" y="545" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">Правим только на складе. Витрина обновляется сама.</text>
+<text x="180" y="540" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">Правим только на складе.</text><text x="180" y="560" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">Витрина обновляется сама.</text>
 </svg>
 
 ## 1. На домене лежит не сайт, а его «распечатка»
