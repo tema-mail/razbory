@@ -42,6 +42,22 @@ html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!impor
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Интернет без VPN пропадает не от киллсвитча – INCY при краше оставляет свой DNS в системе, возвращает его его же команда dns-restore</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<h2>Как включать и выключать VPN, чтобы интернет не пропадал</h2>
+<p>Главное правило: включать и выключать туннель кнопкой в самом INCY, не убивать процессы <code>incy</code> и <code>incy-worker</code> вручную и не выходить из приложения ⌘Q, пока туннель подключён.</p>
+<p>Включить:</p>
+<ol>
+<li>Открой INCY, выбери сервер <code>NL-Claude-VPS-2087</code>, нажми кнопку подключения;</li>
+<li>проверка: <code>curl -4 -fsS --max-time 15 https://ipinfo.io/json</code> – должен прийти IP <code>132.243.114.150</code>, Амстердам.</li>
+</ol>
+<p>Выключить:</p>
+<ol>
+<li>Кнопка отключения в окне INCY, подожди пару секунд – при чистом отключении хелпер сам возвращает Wi-Fi обычный DNS и маршруты;</li>
+<li>проверка: тот же curl – должен прийти твой обычный, не Амстердам, IP.</li>
+</ol>
+<p>Если после выключения интернет пропал – сначала кнопка «Сбросить Kill Switch» в INCY, потом:</p>
+<pre><code class="language-bash">sudo /usr/local/bin/incy-helper dns-restore
+</code></pre>
+<p>Не помогло – <code>sudo networksetup -setdnsservers Wi-Fi Empty</code>, сбросить кэш (<code>sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder</code>) и переподключить Wi-Fi. Кнопку «Сбросить Kill Switch» в обычной работе не трогать – она только для случая, когда интернет уже пропал после краша.</p>
 <h2>Как это устроено</h2>
 <p>Киллсвитч тут ни при чём. Хелпер INCY (<code>/usr/local/bin/incy-helper</code>, прочитан целиком) при подключении прописывает DNS туннеля <code>198.18.0.1</code> прямо в настройки Wi-Fi через <code>networksetup -setdnsservers</code>, а прежнее значение сохраняет в <code>/var/db/incy-dns-backup</code>.</p>
 <p>При чистом выключении INCY восстанавливает DNS командой <code>dns-restore</code>. При краше или жёстком убийстве процесса restore не срабатывает – в системе остаётся мёртвый резолвер <code>198.18.0.1</code>, и без VPN не открывается вообще ничего, хотя маршрут в интернет есть.</p>
