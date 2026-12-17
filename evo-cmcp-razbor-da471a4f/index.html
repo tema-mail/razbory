@@ -1,0 +1,121 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Evolution cMCP от Cloud.ru: инструмент нормальный, но ключ по инструкции слишком сильный</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Evolution cMCP от Cloud.ru: инструмент нормальный, но ключ по инструкции слишком сильный</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод.</strong> Это официальная программа Cloud.ru, которая даёт мне 175 команд управления их облаком прямо из чата. На мою работу она почти не влияет и в целом безопасна. Главный риск – ключ, который выдаёт стандартная инструкция: роль «Администратор проекта». С ней можно создавать платные серверы и удалять всё в проекте, а защита держится только на твоём подтверждении каждого действия. Для резервных копий этот инструмент не нужен. Если ставить, то урезанно: только чтение или только хранилище.</p>
+<p>Прочитано 17.12.2026: инструкция agent-setup.md, auth.md, mcp.md, SECURITY.md, установщик install.sh, сведения о репозитории. Ничего не ставил.</p>
+<h2>1. Что это и как работает</h2>
+<ul>
+<li><strong>Кто сделал.</strong> Организация cloud-ru на GitHub, сайт cloud.ru, рядом лежит их официальный Terraform-провайдер. Лицензия Apache-2.0. Репозиторий молодой: создан 16.11.2026, 5 звёзд, все 21 коммит от одного автора, последний выпуск 1.9.2 вышел 28.11.</li>
+<li><strong>Что внутри.</strong> Программа <code>evo</code> работает и как команда в терминале, и как MCP-сервер, который Claude Code запускает на маке при старте. В ней 175 инструментов в 25 группах: серверы, сети, Kubernetes, Postgres, Redis, Kafka, хранилище S3, DNS, сертификаты, секреты, бэкапы, биллинг, права доступа.</li>
+<li><strong>Как ставится.</strong>
+  1. Скрипт кладёт программу в <code>~/.local/bin</code>: без прав администратора, со сверкой контрольной суммы.
+  2. <code>evo login</code> открывает браузер. Ты входишь в Cloud.ru, выбираешь проект и жмёшь «Выдать доступ». evo создаёт сервисный аккаунт <code>evo-agent</code> с ролью «Администратор проекта» и ключом на 7, 30 или 90 дней.
+  3. Сервер evo прописывается в настройки Claude Code, изменения показываются заранее.
+  4. По желанию ставится плагин со скиллом <code>evo-guide</code>.</li>
+<li><strong>Куда ходит.</strong> Только в <code>*.cloud.ru</code> и раз в сутки на GitHub проверить новую версию. Телеметрии, по их же правилам безопасности, нет.</li>
+</ul>
+<h2>2. Как повлияет на мою работу</h2>
+<ul>
+<li><strong>Почти никак.</strong> Инструменты подгружаются только по запросу и не съедают контекст. При старте сессии запускается лёгкий процесс.</li>
+<li><strong>Что даст.</strong> Смогу сам создать хранилище, посмотреть баланс и проверить копии в Cloud.ru без кабинета.</li>
+<li><strong>Вход – только твоими руками.</strong> Инструкция прямо запрещает агенту открывать страницу входа и нажимать кнопку, и я этого делать не буду. Откроется твой обычный браузер на маке. Вариант без браузера: ты создаёшь ключ в кабинете и сам вводишь его командой <code>evo configure</code> в терминале.</li>
+<li><strong>Наш ключ хранилища</strong> <code>backup-claude</code> из <code>~/.config/cloudru</code> никак не затрагивается.</li>
+</ul>
+<h2>3. Безопасность: где риски</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Риск</th>
+<th>Серьёзность</th>
+<th>Как закрыть</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ключ «Администратор проекта»: всё в проекте, включая удаление и выпуск новых ключей</td>
+<td>высокая</td>
+<td>только чтение (<code>--read-only</code>) или только группы <code>s3,billing</code>; ключ на 7–30 дней</td>
+</tr>
+<tr>
+<td>«Подтверждение» на сервере формальное: флаг <code>confirmed=true</code> ставит сам агент. Авторы пишут, что настоящая защита – твоё подтверждение каждого вызова в Claude Code</td>
+<td>высокая, если включён авто-режим</td>
+<td>изменяющие инструменты evo – всегда со спросом в настройках Claude Code</td>
+</tr>
+<tr>
+<td>Установка через <code>curl \| sh</code> с основной ветки; подписи cosign на маке нет, целостность держится на GitHub</td>
+<td>средняя</td>
+<td>ставить закреплённую версию 1.9.2</td>
+</tr>
+<tr>
+<td>Ключ лежит файлом <code>credentials.yaml</code> на маке, не в связке ключей</td>
+<td>как у остальных наших ключей в <code>~/.config</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td>Платные ресурсы</td>
+<td>сейчас нет: баланс 0 ₽</td>
+<td>станет важно после пополнения</td>
+</tr>
+</tbody>
+</table></div>
+<p>Сама инструкция написана аккуратно: запрещает агенту трогать секрет, открывать ссылку входа и менять настройки без согласия.</p>
+<h2>4. Нужен ли он нам</h2>
+<ul>
+<li><strong>Для резервных копий – нет.</strong> restic ходит в хранилище напрямую по ключу S3, а бакет создаётся одной командой.</li>
+<li><strong>Нужен, если хочешь управлять Cloud.ru из чата:</strong> серверы, базы, биллинг.</li>
+<li><strong>Если ставим:</strong> только чтение или группы <code>s3,billing</code>, ключ на 30 дней, вход делаешь ты, подтверждение каждого изменения включено.</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<p>Выбрать одно:
+- <strong>А.</strong> Не ставить: для копий хватит имеющегося ключа.
+- <strong>Б.</strong> Поставить урезанно: только чтение или только хранилище и биллинг. Рекомендую, если хочешь видеть Cloud.ru из чата.
+- <strong>В.</strong> Поставить полностью по инструкции.</p>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Список всех 25 групп инструментов.</li>
+<li>Как отозвать доступ, если что-то пойдёт не так.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
