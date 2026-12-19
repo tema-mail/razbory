@@ -1,0 +1,340 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Калькулятор растаможки для evolutioncar.by: делаем одну сильную страницу</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Калькулятор растаможки для evolutioncar.by: делаем одну сильную страницу</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод:</strong> делаем одну коммерческую страницу <code>/customs-calculator/</code> с калькулятором «под ключ». Спрос по Беларуси – около 7 тыс. запросов в месяц, а по «растаможка авто в беларуси» Яндекс уже показывает в топе только калькуляторы. Наша статья с этим запросом проигрывает. Работа – около 23 часов: себестоимость ~23 тыс. ₽, продажа от ~69 тыс. ₽. Отдельные страницы под модели вроде «растаможка Zeekr 9X» не делаем: такого спроса нет (1 запрос в месяц). Вместо этого калькулятор встраиваем с готовыми цифрами в карточки моделей и статьи. В усиление – 6 статей, у каждой свой запрос, с калькулятором они не пересекаются.</p>
+<p>Спрос снят 19.12.2026: Wordstat, вся Беларусь, в месяц (XMLRiver, ~20 ₽). Выдача – Яндекс, Минск.</p>
+<h2>1. Спрос: калькулятор – одна из самых больших тем вокруг пригона</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th>В месяц, Беларусь</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>растаможка авто (вся тема)</td>
+<td>6 289</td>
+</tr>
+<tr>
+<td>калькулятор растаможки</td>
+<td>3 964</td>
+</tr>
+<tr>
+<td>– калькулятор растаможки авто</td>
+<td>2 084</td>
+</tr>
+<tr>
+<td>– калькулятор растаможки беларусь</td>
+<td>1 877</td>
+</tr>
+<tr>
+<td>– калькулятор растаможки 2026</td>
+<td>633</td>
+</tr>
+<tr>
+<td>таможенный калькулятор</td>
+<td>3 160</td>
+</tr>
+<tr>
+<td>– таможенный калькулятор авто</td>
+<td>875</td>
+</tr>
+<tr>
+<td>– таможенный калькулятор беларусь</td>
+<td>775</td>
+</tr>
+<tr>
+<td>растаможка авто в беларуси</td>
+<td>3 296</td>
+</tr>
+<tr>
+<td>сколько стоит растаможка авто</td>
+<td>393</td>
+</tr>
+<tr>
+<td>стоимость растаможки авто</td>
+<td>350</td>
+</tr>
+<tr>
+<td>калькулятор растаможки из Европы / из США</td>
+<td>197 / 111</td>
+</tr>
+<tr>
+<td>калькулятор растаможки из Китая / из Кореи</td>
+<td>38 / 10</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Два ядра – «калькулятор растаможки» и «таможенный калькулятор» – вместе дают <strong>около 7 тыс. в месяц</strong>. Всё это забирает одна страница.</li>
+<li><strong>По «растаможка авто в беларуси» (3 296) в топе-10 почти одни калькуляторы:</strong> autocom, av.by, evocars, autogood, сайт ГТК. Яндекс решил, что людям нужен расчёт, а не статья. Наша статья <code>/blog/rastamozhka-avto-belarus/</code> целится в этот запрос и в топ не попала. Этот запрос тоже отдаём калькулятору.</li>
+<li>Направления – маленькие хвосты, отдельные адреса им не нужны. Европа и США станут готовыми вариантами внутри калькулятора.</li>
+</ul>
+<h2>2. Готовые решения: что есть у топа и чем мы его обойдём</h2>
+<p>В топе по «калькулятор растаможки» стоят av.by, сайт ГТК и 7 сайтов пригонщиков: autogood, autocom, westmotors, aviauto, evocars, autogroup, voltmotors. Три открыл и разобрал (av.by и ГТК нашего робота не пустили):</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>autocom.by</th>
+<th>autogood.by</th>
+<th>evocars.by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Поля</td>
+<td>возраст тремя группами, объём, цена EUR/USD, льгота, гибрид, электро</td>
+<td>возраст, цена в €, ДВС/электро/EREV, физ/юр, указ 140</td>
+<td>то же + пояснения по льготникам</td>
+</tr>
+<tr>
+<td>Результат</td>
+<td>пошлина, сбор, утильсбор, СВХ, итог в BYN</td>
+<td>таможенные платежи, ЭПТС</td>
+<td>платежи + СВХ, декларант, ЭПТС</td>
+</tr>
+<tr>
+<td>Цена под ключ с доставкой</td>
+<td>нет</td>
+<td>нет</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Заявка</td>
+<td>форма под калькулятором</td>
+<td>всплывающее окно, мессенджеры</td>
+<td>только кнопки в шапке</td>
+</tr>
+<tr>
+<td>Текст</td>
+<td>~1,5 тыс. знаков</td>
+<td>~3 тыс.</td>
+<td>~7–8 тыс., таблицы, FAQ</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Стандарт топа:</strong> возраст тремя группами, объём, цена в евро, тип двигателя, физлицо или юрлицо, льгота по указу 140, итог в BYN по курсу НБРБ.</p>
+<p><strong>Чего нет ни у кого – тем и берём:</strong>
+1. <strong>Цена под ключ одной суммой:</strong> машина + доставка по направлению + таможня + утильсбор + сбор + оформление + наши услуги. Человек ищет «сколько всего», а топ даёт только таможню.
+2. <strong>Цена в валюте площадки:</strong> юани для Китая, воны для Кореи, доллары для США. Сейчас человек сам пересчитывает цену в евро.
+3. <strong>Возраст по дате выпуска:</strong> вводят месяц и год, группу калькулятор ставит сам. Там больше всего ошибок: возраст считается от даты производства, а не от первой регистрации.
+4. <strong>Все типы двигателя:</strong> бензин, дизель, обычный гибрид, PHEV, EREV (Lixiang, Zeekr 9X), электро. Плюс честная строка про исчерпанную квоту на электромобили.
+5. <strong>«Отправить расчёт менеджеру»</strong> – в заявку уходит весь расчёт: Telegram-бот, CRM, источник заявки и скрытая UTM. После этого заявка тёплая.</p>
+<h2>3. Как реализуем</h2>
+<ul>
+<li><strong>Адрес:</strong> <code>/customs-calculator/</code> – ЧПУ по-английски, как в нашем стандарте. В шапке и подвале – «Калькулятор растаможки», рядом с «Доставка и растаможка».</li>
+<li><strong>Расчёт</strong> – отдельный модуль на TypeScript. Ставки лежат в одном файле: ЕТП по решению Совета ЕЭК № 107, утильсбор, таможенный сбор по указу № 443, льгота по указу № 140. У каждой ставки – дата сверки с ГТК. Перед выкладкой сверяем 25 примеров с официальным калькулятором ГТК, цифра в цифру.</li>
+<li><strong>Окно калькулятора</strong> – остров Preact, как наши конфигураторы. Сначала телефон: крупные поля и итог, прилипший снизу. Курс НБРБ берём каждый день.</li>
+<li><strong>Под ключ</strong> – доставку по направлениям (Китай, Корея, США, Европа, Япония) и стоимость наших услуг берём у заказчика. Пока их нет, считаем только таможню, а строку «под ключ» прячем.</li>
+<li><strong>Текст под калькулятором</strong> – ответ в первом абзаце (для поиска и ИИ-ответов), таблицы ставок, 3 примера расчёта, FAQ, разметка WebApplication + FAQPage. Ставки и примеры не дублируем со статьёй: там подробный разбор, здесь коротко и ссылка.</li>
+<li><strong>Старая статья о растаможке</strong> меняет цель: «как считается растаможка: ставки и таблица». Слово «калькулятор» из неё уходит, ставим ссылку на калькулятор. Иначе две наши страницы будут драться за один запрос.</li>
+<li><strong>Проверки до боя:</strong> тех-проверка, формы, защита, СВЕРХ-админ на кабинете, IndexNow.</li>
+</ul>
+<h2>4. Сколько это стоит</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Работа</th>
+<th>Часы</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Модуль расчёта + 25 примеров, сверенных с ГТК</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Окно калькулятора: телефон, валюты, курс НБРБ</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Цена под ключ + заявка с расчётом в бота и CRM</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Текст страницы, таблицы, FAQ, разметка, перелинковка</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Встройка в карточки и статьи (+ дописать объём двигателя примерно у 60 карточек ДВС)</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Проверки, выкладка, IndexNow</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>Калькулятор, всего</strong></td>
+<td><strong>23 ч – себестоимость ~23 тыс. ₽, продажа от ~69 тыс. ₽</strong></td>
+</tr>
+<tr>
+<td>6 статей (по ~1,5 ч) + новая цель старой статьи</td>
+<td>9,5 ч – ~9,5 тыс. ₽ / от ~28 тыс. ₽</td>
+</tr>
+<tr>
+<td><strong>Всё вместе</strong></td>
+<td><strong>~32 ч – ~32 тыс. ₽ / от ~97 тыс. ₽</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Срок: калькулятор – 3 рабочих дня с проверками, статьи – параллельно, 2 в день. Если хотим трафик в январе, выкладывать надо до конца декабря: Яндекс индексирует новую страницу от нескольких дней до двух недель.</p>
+<p>Сколько это принесёт – оценка, не замер. Сейчас на кластере ~7 тыс. показов в месяц. В топ-5 это примерно 300–500 заходов в месяц на страницу, где сразу есть заявка с расчётом.</p>
+<h2>5. Статьи в усиление: 6 тем без каннибализации</h2>
+<p>Правило: калькулятор забирает всё со словами «калькулятор», «рассчитать», «сколько стоит растаможка», «растаможка авто в беларуси». У каждой статьи свой запрос, которого нет ни у калькулятора, ни у 78 статей на сайте. Каждая статья ведёт в калькулятор с готовыми значениями.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>№</th>
+<th>Статья</th>
+<th>Главный запрос и хвосты</th>
+<th>В месяц</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Льготная растаможка авто в Беларуси: кому положена по указу № 140</td>
+<td>льготная растаможка авто 532, инвалидам 160, указ 140 – 140, многодетным 105</td>
+<td>~800</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Растаможка авто из Европы в Беларусь: сколько выходит на примерах Германии, Польши, Литвы</td>
+<td>растаможка авто из европы 438, из польши 54, из германии 35, из литвы 20</td>
+<td>~550</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Таможенный брокер для авто в Беларуси: что делает, сколько стоит, можно ли без него</td>
+<td>таможенный брокер 328, услуги брокера 135, для автомобиля 40</td>
+<td>~330</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Растаможка авто из США в Беларусь: машина с аукциона, считаем по шагам</td>
+<td>растаможка авто из сша 217</td>
+<td>~220</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Проходной возраст: какую машину выгоднее растаможить – до 3, 3–5 или старше 5 лет</td>
+<td>проходные авто 126, до 3 лет 46, старше 5 лет 26</td>
+<td>~200</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Растаможка в 2027 году: что меняется с 1 января</td>
+<td>растаможка авто 2027 – 60, в январе вырастет</td>
+<td>60 → рост</td>
+</tr>
+</tbody>
+</table></div>
+<p>Как не дать им драться:
+- <strong>№ 2 и наша «Пригон из Европы»:</strong> у той запрос «пригон авто из европы» – как устроен пригон. У новой – цифры таможни на примерах. Ссылаются друг на друга.
+- <strong>№ 4 и «Copart и IAAI»:</strong> та про аукционы, новая – про деньги на таможне.
+- <strong>№ 1 и старая статья:</strong> в старой про указ 140 один абзац со ссылкой на № 1.
+- <strong>№ 6:</strong> пишем только по официальным актам. Если с 1 января ничего не меняется, так и пишем: «что не меняется». Выдумывать нельзя.
+- Не берём: «растаможка мотоцикла» (192) – не наш бизнес; «растаможка гибрида» (67) – рядом с нашей статьёй о последовательном гибриде и с калькулятором; «растаможка авто из России» – уже в плане <code>/russia/</code>.</p>
+<h2>6. Страницы под модели (Zeekr 9X и другие): зашиваем, а не плодим</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th>В месяц, Беларусь</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>zeekr 9x (всё вместе)</td>
+<td>356</td>
+</tr>
+<tr>
+<td>zeekr 9x цена</td>
+<td>32</td>
+</tr>
+<tr>
+<td>zeekr 9x минск</td>
+<td>10</td>
+</tr>
+<tr>
+<td>растаможка zeekr</td>
+<td>1</td>
+</tr>
+<tr>
+<td>растаможка bmw / toyota / tesla</td>
+<td>13 / 9 / 2</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Спроса на «растаможка + модель» нет.</strong> Модель ищут по названию, цене и «купить».</li>
+<li><strong>У Zeekr 9X уже три страницы:</strong> карточка <code>/catalog/zeekr/9x/</code>, конфигуратор и статья «версии и цена». Четвёртая будет драться с ними, и Яндекс сочтёт её дорвеем. 200 таких страниц – это 200 пустых копий.</li>
+<li><strong>Что делаем вместо:</strong> в каждую карточку и статью о модели ставим блок «Zeekr 9X под ключ в Минск» – тот же калькулятор, но тип двигателя, объём, возраст и цена уже подставлены. Человек сразу видит итог и жмёт «отправить расчёт». Адрес новый не появляется, а карточка модели, которая и так собирает спрос, начинает продавать лучше.</li>
+<li>Данные для этого есть почти везде: тип двигателя – у всех 218 карточек, объём – у 87. Электромобилям объём не нужен. У ДВС без объёма допишем его (~60 карточек, учтено в смете).</li>
+</ul>
+<h2>7. Риски</h2>
+<ul>
+<li><strong>Ставки и курс.</strong> Неверная цифра – это и потеря доверия, и претензия. Поэтому сверяем с ГТК 25 примеров, на странице дата сверки и строка «точную сумму назначает таможня при оформлении».</li>
+<li><strong>Цена под ключ без тарифов заказчика невозможна.</strong> Без них запускаем «только таможня» – это уровень топа, без нашего преимущества.</li>
+<li><strong>Конкуренция высокая:</strong> в топе 9 сайтов с калькуляторами, у av.by и ГТК сильные домены. Обходим полнотой (под ключ, валюты, типы двигателя) и перелинковкой с 218 карточек и 6 статей.</li>
+<li><strong>Проект сейчас правят ещё чаты</strong> (проверка <code>kto-v-proekte</code>: активен чат «АвтоEV»). Код и ветки я не трогал. Делать калькулятор лучше в одном чате, чтобы не столкнуться в репо.</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<ol>
+<li>«Да» на страницу <code>/customs-calculator/</code> – и я начинаю с модуля расчёта.</li>
+<li>От заказчика: стоимость доставки по направлениям (Китай, Корея, США, Европа, Япония) и стоимость услуг Evolution. Без этого не будет «под ключ», а это главное отличие от топа.</li>
+<li>«Да» на новую цель старой статьи о растаможке: уходит слово «калькулятор», становится «ставки и таблица».</li>
+<li>Какие статьи из шести берём. Советую все: вместе ~2 100 запросов в месяц.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Полные хвосты Wordstat по каждому запросу: <code>~/Sites/avtostati/rabota/evcar-by/kalkulyator-2026-12-19/</code> (ws-by.json, ws-by2.json, выдача serp-*.xml).</li>
+<li>Макет калькулятора на телефоне, А/Б/В, до вёрстки.</li>
+<li>Список 25 проверочных примеров для сверки с ГТК.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
