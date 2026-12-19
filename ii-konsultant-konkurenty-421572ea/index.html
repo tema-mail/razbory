@@ -1,0 +1,778 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ИИ-консультант для интернет-магазина: кто делает, за сколько и как</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>ИИ-консультант для интернет-магазина: кто делает, за сколько и как</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Снято 19.12.2026 · 45 игроков: Россия, Беларусь, запад для ориентира · цены прочитаны на сайтах игроков, у каждой есть статус и ссылка</p>
+<p><strong>Вывод.</strong> На рынке два ценовых мира. Подписки по каталогу стоят от 3 до 40 тыс. ₽ в месяц, запуск почти бесплатный. Агентства под ключ берут 60–600 тыс. ₽ за запуск и 15–50 тыс. ₽ в месяц. Пакет Б (150 000 ₽ + 20 000 ₽ в месяц) стоит в нижней половине агентского коридора. Защищать его надо экзаменом до запуска и работой с одеждой: размер, комплект, сумма. Скидкой его не защитить: подписки всё равно дешевле в 1,6–5 раз за год.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Сегмент</th>
+<th>Запуск</th>
+<th>Месяц</th>
+<th>Оплата за использование</th>
+<th>Сколько игроков</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Конструкторы ботов с ИИ (BotHelp, Salebot, Leadteh, Puzzlebot, Chativa)</td>
+<td>0 ₽, настраиваете сами</td>
+<td>990–3 999 ₽ на младших тарифах</td>
+<td>токены или пакеты ответов</td>
+<td>9</td>
+</tr>
+<tr>
+<td>ИИ-операторы чатов (Jivo, Carrot quest)</td>
+<td>0 ₽</td>
+<td>11 041–12 990 ₽ у Jivo; около 21–23 тыс. ₽ у Carrot quest (модуль + тариф)</td>
+<td>1 000–2 000 диалогов в месяц</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Подписки под магазин с каталогом (Siteko, Intly, Virtu, IT Digital, ИИ24, chatbot-setup, anyAgent)</td>
+<td>0–10 000 ₽</td>
+<td>1 790–39 900 ₽, чаще 6–20 тыс. ₽</td>
+<td>3,90 ₽ за ответ, 6–12 ₽ за диалог, 25 ₽ за заявку</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Агентства и студии под ключ</td>
+<td>60 000–600 000 ₽, по каталогу – 99–300 тыс. ₽</td>
+<td>15 000–50 000 ₽ сопровождение; нейросеть оплачивается отдельно</td>
+<td>по тарифу нейросети</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Фриланс (FL.ru)</td>
+<td>2 990–143 000 ₽, медиана 15 600 ₽</td>
+<td>обычно нет</td>
+<td>нейросеть и сервер оплачивает заказчик</td>
+<td>4 площадки</td>
+</tr>
+<tr>
+<td>Запад (Intercom, Gorgias, Tidio, Zipchat, Rep AI)</td>
+<td>0</td>
+<td>33–960 $ (≈2 750–80 000 ₽)</td>
+<td>0,90–1,00 $ (≈75–83 ₽) за решённый вопрос</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Пакет Б – в нижней половине агентского коридора, но выше всех подписок</h2>
+<p>Год работы по ценам с сайтов. Нейросеть, где её оплачивают отдельно, не считаю.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Кто</th>
+<th>Запуск</th>
+<th>Месяц</th>
+<th>Первый год</th>
+<th>Что за эти деньги</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Siteko, тариф «Магазин»</td>
+<td>0</td>
+<td>6 190 ₽</td>
+<td>74 280 ₽</td>
+<td>каталог из YML каждый час, 2 000 ответов, только сайт</td>
+</tr>
+<tr>
+<td>Jivo, ИИ-агент (оплата за год)</td>
+<td>0</td>
+<td>11 041 ₽</td>
+<td>132 492 ₽</td>
+<td>2 000 диалогов, все каналы Jivo, каталога нет</td>
+</tr>
+<tr>
+<td>Virtu Systems (оплата за полгода)</td>
+<td>0</td>
+<td>15 000 ₽</td>
+<td>180 000 ₽</td>
+<td>до 15 000 товаров, обращения без лимита</td>
+</tr>
+<tr>
+<td>anyAgent / chatbot-setup</td>
+<td>0 / 10 000 ₽</td>
+<td>20 000 ₽</td>
+<td>240 000–250 000 ₽</td>
+<td>каталог парсингом сайта, только сайт</td>
+</tr>
+<tr>
+<td>IT Digital, 1 500 диалогов</td>
+<td>0</td>
+<td>19 900 ₽</td>
+<td>238 800 ₽</td>
+<td>цена только из выгрузки, серверы в РФ</td>
+</tr>
+<tr>
+<td>BIG TIME, базовый</td>
+<td>от 120 000 ₽</td>
+<td>от 15 000 ₽</td>
+<td>от 300 000 ₽</td>
+<td>каталог и подбор, каналы – в версии от 300 000 ₽</td>
+</tr>
+<tr>
+<td>WRP, по каталогу</td>
+<td>от 150 000 ₽</td>
+<td>не указан</td>
+<td>от 150 000 ₽ + доработки по 4 000 ₽/ч</td>
+<td>каталог Битрикса, протокол проверки, 4–6 недель</td>
+</tr>
+<tr>
+<td><strong>Пакет Б</strong></td>
+<td><strong>150 000 ₽</strong></td>
+<td><strong>20 000 ₽</strong></td>
+<td><strong>390 000 ₽</strong></td>
+<td>каталог, размер по сетке бренда, комплект с суммой, экзамен, неделя под присмотром</td>
+</tr>
+<tr>
+<td>La Chatte</td>
+<td>от 250 000 ₽</td>
+<td>от 50 000 ₽ после 3 месяцев гарантии</td>
+<td>от 700 000 ₽</td>
+<td>ИИ-продавец, гарантия 3 месяца, разбор 100 диалогов</td>
+</tr>
+<tr>
+<td>Intercom Fin, 500 решённых в месяц</td>
+<td>0</td>
+<td>≈41 300 ₽ + места</td>
+<td>≈496 000 ₽</td>
+<td>0,99 $ за решённый вопрос, в России не работает</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>По запуску мы на уровне WRP и чуть выше BIG TIME.</strong> Ниже La Chatte и Lubava (внедрение от 290 000 ₽). Бюджеты похожих проектов на workspace.ru – 350 000 и 507 000 ₽.</li>
+<li><strong>По месяцу мы как anyAgent и chatbot-setup.</strong> Сопровождение у агентств – от 15 000 до 50 000 ₽.</li>
+<li><strong>Риск – подписки.</strong> Siteko делает тот же каталог из YML за 6 190 ₽ в месяц, без запуска. Покупатель, который сравнивает только цену, выберет его. Отличие надо показывать примером разговора и экзаменом, а не списком функций.</li>
+</ul>
+<h2>Как делают: каталог есть у многих, экзамена с порогами нет ни на одной открытой странице</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Siteko</th>
+<th>Intly</th>
+<th>IT Digital</th>
+<th>chatbot-setup</th>
+<th>WRP</th>
+<th>La Chatte</th>
+<th>ДАРЭ</th>
+<th>Rep AI (запад)</th>
+<th>Пакет Б</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Живой каталог</td>
+<td>YML, каждый час</td>
+<td>YML, МойСклад</td>
+<td>выгрузка</td>
+<td>парсинг сайта</td>
+<td>Битрикс</td>
+<td>каталог, остатки</td>
+<td>склад, 1С</td>
+<td>Shopify</td>
+<td>каталог магазина напрямую</td>
+</tr>
+<tr>
+<td>Обещание «цена только из данных»</td>
+<td>«не выдумывает»</td>
+<td>–</td>
+<td>да, суммы вырезает</td>
+<td>–</td>
+<td>–</td>
+<td>не меняет цены</td>
+<td>цены в коде</td>
+<td>–</td>
+<td>каждую цифру сверяет программа</td>
+</tr>
+<tr>
+<td>Размер по сетке бренда</td>
+<td>нет</td>
+<td>по сетке из базы знаний</td>
+<td>нет</td>
+<td>уточняет размер</td>
+<td>нет</td>
+<td>нет</td>
+<td>да, рост и обхваты</td>
+<td>ответы о размере</td>
+<td>да, по таблицам бренда</td>
+</tr>
+<tr>
+<td>Комплект и сумма</td>
+<td>нет</td>
+<td>собирает заказ</td>
+<td>нет</td>
+<td>аксессуары</td>
+<td>нет</td>
+<td>ссылки на товары</td>
+<td>корзина и оплата в чате</td>
+<td>корзина, допродажа</td>
+<td>комплект с суммой и остатком до бесплатной доставки</td>
+</tr>
+<tr>
+<td>Передача человеку</td>
+<td>заявка, перехват</td>
+<td>в CRM, режим CoPilot</td>
+<td>лид в CRM</td>
+<td>с контекстом</td>
+<td>с историей в CRM</td>
+<td>менеджеру</td>
+<td>горячий лид</td>
+<td>бесплатно для переданных</td>
+<td>в Telegram с заметкой</td>
+</tr>
+<tr>
+<td>Каналы</td>
+<td>только сайт</td>
+<td>сайт, Telegram, VK, MAX, WhatsApp, почта</td>
+<td>сайт</td>
+<td>сайт</td>
+<td>сайт, Telegram, MAX, VK</td>
+<td>сайт, Telegram, MAX, Jivo</td>
+<td>Telegram, VK</td>
+<td>сайт, почта, соцсети</td>
+<td>сайт; канал +15 000 ₽</td>
+</tr>
+<tr>
+<td>Проверка до запуска</td>
+<td>песочница</td>
+<td>700 ₽ на тест, CoPilot</td>
+<td>тест несколько дней</td>
+<td>5 дней бесплатно</td>
+<td>протокол на реальных вопросах</td>
+<td>замер на 100 диалогах после запуска</td>
+<td>нет данных</td>
+<td>14 дней тест</td>
+<td>экзамен на 80 вопросах с порогами</td>
+</tr>
+<tr>
+<td>Гарантия</td>
+<td>нет</td>
+<td>нет</td>
+<td>нет</td>
+<td>отмена в любой момент</td>
+<td>исправления по ТЗ</td>
+<td>3 месяца исправлений</td>
+<td>нет данных</td>
+<td>нет</td>
+<td>не выходит к покупателям, пока не сдаст</td>
+</tr>
+<tr>
+<td>Цифры кейсов в одежде</td>
+<td>нет</td>
+<td>нет, прямо пишут</td>
+<td>нет</td>
+<td>«возвраты −30%» без кейса</td>
+<td>нет</td>
+<td>нет</td>
+<td>нет</td>
+<td>Cabana Life: ×5,4 конверсии в разговорах (данные продавца)</td>
+<td>пока нет</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>«Ни одной выдуманной цены» уже обещают другие.</strong> IT Digital вырезает суммы не из выгрузки, у ДАРЭ и Nurokod цены идут через код, Siteko «не выдумывает скидки». Это гигиена, не отличие.</li>
+<li><strong>Размер по сетке бренда тоже заявлен.</strong> Он есть у ДАРЭ, Lubava и в оценке AiBotManager, у Intly – через базу знаний. У нас это показано примером разговора на продающей странице, с ценой и составом из каталога: показ сильнее обещания.</li>
+<li><strong>Публичных порогов приёмки мы не нашли ни на одной из открытых страниц.</strong> WRP пишет протокол, La Chatte меряет после запуска, Rekkom проверяет на провокациях. Чисел вроде «цена не из каталога – 0, размер – не ниже 90%» и правила «не сдал – не выходит к покупателям» там нет.</li>
+</ul>
+<h2>Что взять у конкурентов</h2>
+<ol>
+<li><strong>Демо на каталоге клиента до договора.</strong> Так делают Virtu (14 дней), Siteko (песочница), Intly (700 ₽ на тест) и ИИ24 (демо на данных магазина). Нам – 10 настоящих вопросов на каталоге ALEX KROWN до подписи. Это закрывает главное возражение «а вдруг ответит криво».</li>
+<li><strong>Режим «менеджер проверяет перед отправкой»</strong> на первую неделю, как CoPilot у Intly. Ложится на наш «под присмотром».</li>
+<li><strong>Список вопросов без ответа с черновиками</strong> (Siteko, IT Digital). У нас это «раз в неделю дописываем ответы» – показать клиенту списком в отчёте.</li>
+<li><strong>Цифры в кабинете или отчёте</strong>: доля решённых без человека и точность (Jivo), цели в Метрике «открыл чат» и «принял заявку» (Envybox).</li>
+<li><strong>Повтор отправки заявки при сбое CRM</strong> – через 1, 2, 5 и 15 минут, как у Envybox. Ни одна заявка не теряется.</li>
+<li><strong>Гарантия деньгами.</strong> У Zipchat – 30 дней возврата денег, у La Chatte – 3 месяца бесплатных исправлений, у Manifest – «80% или деньги назад» (по агрегатору). Нам естественно: последние 30% оплаты – только после сданного экзамена.</li>
+<li><strong>Плата за результат как добавка.</strong> Intercom берёт 0,99 $ за решённый вопрос и не берёт за переданные человеку. LeaderChat берёт 25 ₽ за заявку с контактом. Можно оставить часть месяца переменной: например, за каждый разговор со ссылкой в корзину.</li>
+</ol>
+<h2>Где мы слабее</h2>
+<ul>
+<li><strong>Нет своих цифр.</strong> Кейсов в российской одежде с проверяемыми цифрами нет ни у кого из просмотренных. Первый замер ALEX KROWN станет преимуществом, если его упаковать.</li>
+<li><strong>Срок.</strong> У подписок – от 15 минут до 3 дней, у нас 3 недели. Объяснение: экзамен и база размеров, а не настройка виджета.</li>
+<li><strong>Каналы за доплату.</strong> У Intly, Salebot и Envybox Telegram, VK и MAX входят в тариф. У нас +15 000 ₽ за канал.</li>
+<li><strong>Нет кабинета со статистикой в реальном времени.</strong> У Jivo и Siteko он есть, у нас – отчёт за месяц.</li>
+</ul>
+<h2>Варианты цены (решение за тобой)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Вариант</th>
+<th>Запуск</th>
+<th>Месяц</th>
+<th>Первый год</th>
+<th>Довод за</th>
+<th>Риск</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>А. Агентство с экзаменом</td>
+<td>150 000 ₽</td>
+<td>20 000 ₽</td>
+<td>390 000 ₽</td>
+<td>В коридоре агентств по каталогу (120–300 тыс. ₽), ниже La Chatte и Lubava. Экзамен и одежда оправдывают уровень</td>
+<td>Подписки в 1,6–5 раз дешевле за год, нужен сильный показ</td>
+</tr>
+<tr>
+<td>Б. Цена первого кейса</td>
+<td>120 000 ₽</td>
+<td>15 000 ₽</td>
+<td>300 000 ₽</td>
+<td>Вровень с BIG TIME, месяц на нижней планке агентств. Обмен – право на кейс с цифрами</td>
+<td>Планку потом поднимать на следующих клиентах</td>
+</tr>
+<tr>
+<td>В. Подписка с малым запуском</td>
+<td>40 000 ₽</td>
+<td>27 000 ₽, договор на 12 месяцев</td>
+<td>364 000 ₽</td>
+<td>Знакомо тем, кто сравнивает с Virtu (30 000 ₽ помесячно) и anyAgent (20 000 ₽)</td>
+<td>Клиент уйдёт через 3 месяца, если нет минимального срока</td>
+</tr>
+</tbody>
+</table></div>
+<p>Во всех вариантах нейросеть – по факту, 5–20 ₽ за разговор. Это в коридоре Intly (6–12 ₽ за диалог) и Suvvy (≈6–25 ₽).</p>
+<h2>Все 45 игроков</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>№</th>
+<th>Игрок</th>
+<th>Сегмент</th>
+<th>Запуск</th>
+<th>Месяц или за использование</th>
+<th>Статус цены</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://www.jivo.ru/ai-agent">Jivo, ИИ-агент</a></td>
+<td>чат</td>
+<td>0</td>
+<td>12 990 ₽ (11 041 ₽ за год), 2 000 диалогов</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://www.carrotquest.io/price/">Carrot quest</a></td>
+<td>чат</td>
+<td>по запросу</td>
+<td>AI-бот 12 000 ₽ + тариф от 8 792 ₽, 1 000 вопросов</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://chat2desk.com/ru/pricing">Chat2Desk</a></td>
+<td>чат</td>
+<td>0</td>
+<td>ИИ по токенам 0,4/0,8 ₽ за 1 000</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://envybox.io/products/ii-agent/">Envybox</a></td>
+<td>чат</td>
+<td>по запросу</td>
+<td>по запросу</td>
+<td>цены нет</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://talk-me.ru/tariffs">Talk-Me</a></td>
+<td>чат</td>
+<td>0</td>
+<td>PRO 6 380 ₽ в год; цена ИИ не указана</td>
+<td>цены ИИ нет</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://bothelp.io/ru/pricing">BotHelp</a></td>
+<td>конструктор</td>
+<td>0</td>
+<td>от 1 599 ₽, 150 000 токенов</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://leadteh.ru/ai-agent">Leadteh</a></td>
+<td>конструктор</td>
+<td>0</td>
+<td>от 1 390 ₽ + токены</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://salebot.pro/ai_assistant">Salebot</a></td>
+<td>конструктор</td>
+<td>0</td>
+<td>2 999–3 999 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://puzzle.bot/price">Puzzlebot</a></td>
+<td>конструктор</td>
+<td>0</td>
+<td>1 340–3 590 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://toolfox.ru/services/s/aimylogic">Aimylogic</a></td>
+<td>конструктор</td>
+<td>0</td>
+<td>от 1 089 ₽</td>
+<td>агрегатор</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://umnico.com/ru/help/pricing/">Umnico</a></td>
+<td>чат</td>
+<td>0</td>
+<td>цена ИИ не найдена</td>
+<td>не сверено</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://docs.suvvy.ai/">Suvvy</a></td>
+<td>за ответ</td>
+<td>0</td>
+<td>0,07–0,30 $ за диалог</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://chativa.ru/templates/ai-agent-dlya-magazina-odezhdy">Chativa</a></td>
+<td>конструктор</td>
+<td>0</td>
+<td>990 / 2 990 ₽, каталог до 50 товаров</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="https://lubava.ai/zakazat-chat-bota/dlya-magazina-odezhdy/">Lubava.ai</a></td>
+<td>конструктор + внедрение</td>
+<td>от 290 000 ₽</td>
+<td>0 ₽ + опции</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="https://rekkom.agency/produkty/ai-konsultant-dlya-internet-magazina/">Rekkom</a></td>
+<td>под магазин</td>
+<td>0</td>
+<td>2 490 ₽ сам / 9 900 ₽ под ключ</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="https://www.siteko.net/development/ai-bot">Siteko</a></td>
+<td>под магазин</td>
+<td>0</td>
+<td>3 490–8 190 ₽ или 3,90 ₽ за ответ</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="https://intly.ru/solutions/ecommerce">Intly</a></td>
+<td>под магазин</td>
+<td>0</td>
+<td>1 790–9 590 ₽, 6–12 ₽ за диалог</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>18</td>
+<td><a href="https://www.virtusystems.ru/ai-consultant">Virtu Systems</a></td>
+<td>под магазин</td>
+<td>не указан</td>
+<td>30 000 ₽ / 15 000 ₽ за полгода</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>19</td>
+<td><a href="https://itdigital.pro/ai-konsultant">IT Digital</a></td>
+<td>под магазин</td>
+<td>пока бесплатно</td>
+<td>9 900–39 900 ₽ за 500–5 000 диалогов</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>20</td>
+<td><a href="https://ii24.site/ai-dlya-ecommerce/">ИИ24</a></td>
+<td>под магазин</td>
+<td>не указан</td>
+<td>от 9 990 ₽, с каталогом 19 990 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>21</td>
+<td><a href="https://chatbot-setup.ru/uslugi/chatbot-dlya-internet-magazina.html">chatbot-setup</a></td>
+<td>под магазин</td>
+<td>10 000 ₽</td>
+<td>от 20 000 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>22</td>
+<td><a href="https://anyplatform.ru/any-prices">anyPlatform, anyAgent</a></td>
+<td>под магазин</td>
+<td>не указан</td>
+<td>от 20 000 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>23</td>
+<td><a href="https://www.moysklad.ru/integratsii/apps/leaderchat-leaderchat/">LeaderChat</a></td>
+<td>под магазин</td>
+<td>0</td>
+<td>25 ₽ за заявку сверх 20</td>
+<td>площадка</td>
+</tr>
+<tr>
+<td>24</td>
+<td><a href="https://wrp.ru/uslugi/ii-na-sayte/">WRP</a></td>
+<td>агентство</td>
+<td>60 000–300 000 ₽</td>
+<td>доработки 4 000 ₽/ч</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>25</td>
+<td><a href="https://la-chatte.com/services/ai-prodavec-dlya-internet-magazina/">La Chatte</a></td>
+<td>агентство</td>
+<td>250 000–600 000 ₽</td>
+<td>от 50 000 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>26</td>
+<td><a href="https://mybigtime.ru/services/sales/ai/ii-konsultanty-dlya-internet-magazinov/">BIG TIME</a></td>
+<td>агентство</td>
+<td>120 000–300 000 ₽</td>
+<td>от 15 000 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>27</td>
+<td><a href="https://nurokod.dev/lp/integratsiya-openai-v-internet-magazin/">Nurokod</a></td>
+<td>агентство</td>
+<td>от 99 000 ₽</td>
+<td>токены 1 500–8 000 ₽</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>28</td>
+<td><a href="https://sharifyanov.ru/uslugi/ai-konsultant-dlya-internet-magazina/">Шарифянов Д.</a></td>
+<td>частник</td>
+<td>от 65 000 ₽</td>
+<td>не указан</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>29</td>
+<td><a href="https://dareai.ru/blog/ii-bot-dlya-magazina-odezhdy">ДАРЭ</a></td>
+<td>агентство</td>
+<td>по смете</td>
+<td>нет данных</td>
+<td>цены нет</td>
+</tr>
+<tr>
+<td>30</td>
+<td><a href="https://workspace.ru/cases/vnedrenie-ii-prodavca-i-umnogo-poiska-v-internet-magazin/">БЛАГОАЙТИ, кейс</a></td>
+<td>агентство</td>
+<td>350 000 ₽</td>
+<td>нет данных</td>
+<td>площадка кейсов</td>
+</tr>
+<tr>
+<td>31</td>
+<td><a href="https://workspace.ru/cases/telegram-bot-s-ii-prodavcom-dlya-magazina-elektroniki/">Gambit Lab, кейс</a></td>
+<td>агентство</td>
+<td>507 000 ₽</td>
+<td>нет данных</td>
+<td>площадка кейсов</td>
+</tr>
+<tr>
+<td>32</td>
+<td><a href="https://aibotmanager.ru/ii-dlya-magazina-odezhdy/">AiBotManager</a></td>
+<td>оценка рынка</td>
+<td>40 000–80 000 ₽</td>
+<td>15 000–30 000 ₽</td>
+<td>статья-оценка</td>
+</tr>
+<tr>
+<td>33</td>
+<td><a href="https://www.fl.ru/uslugi-freelancera/rag-bazy-znaniy/">FL.ru</a></td>
+<td>фриланс</td>
+<td>2 990–143 000 ₽</td>
+<td>нет</td>
+<td>площадка</td>
+</tr>
+<tr>
+<td>34</td>
+<td><a href="https://kwork.ru/categories/script-programming/ii-boty">Kwork</a></td>
+<td>фриланс</td>
+<td>«от 500 ₽»</td>
+<td>нет</td>
+<td>не сверено</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Habr Freelance</td>
+<td>фриланс</td>
+<td>–</td>
+<td>–</td>
+<td>сервис закрыт</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Авито-услуги</td>
+<td>фриланс</td>
+<td>–</td>
+<td>–</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>37</td>
+<td><a href="https://www.intercom.com/pricing">Intercom Fin</a></td>
+<td>запад</td>
+<td>0</td>
+<td>0,99 $ за результат + места от 19 $</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>38</td>
+<td><a href="https://www.tidio.com/pricing/">Tidio Lyro</a></td>
+<td>запад</td>
+<td>0</td>
+<td>33 $ за 50 разговоров, от 63 $</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>39</td>
+<td><a href="https://www.gorgias.com/pricing">Gorgias</a></td>
+<td>запад</td>
+<td>0</td>
+<td>0,90–1,00 $ за обращение</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>40</td>
+<td><a href="https://zipchat.ai/pricing">Zipchat</a></td>
+<td>запад</td>
+<td>0</td>
+<td>64–960 $ за 750–14 000 ответов</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>41</td>
+<td><a href="https://www.hellorep.ai/pricing">Rep AI</a></td>
+<td>запад</td>
+<td>0</td>
+<td>39 $ до 3 000 сессий</td>
+<td>сайт игрока</td>
+</tr>
+<tr>
+<td>42</td>
+<td><a href="https://www.eesel.ai/blog/manifest-ai-pricing">Manifest AI</a></td>
+<td>запад</td>
+<td>0</td>
+<td>0,05 $ за ответ, минимум 500 $</td>
+<td>агрегатор</td>
+</tr>
+<tr>
+<td>43</td>
+<td><a href="https://apps.shopify.com/goodsize">Goodsize</a></td>
+<td>запад, размер</td>
+<td>0</td>
+<td>49–199 $ за 1 000–15 000 рекомендаций</td>
+<td>площадка</td>
+</tr>
+<tr>
+<td>44</td>
+<td><a href="https://apps.shopify.com/truefit">True Fit</a></td>
+<td>запад, размер</td>
+<td>0</td>
+<td>бесплатно в Shopify</td>
+<td>площадка</td>
+</tr>
+<tr>
+<td>45</td>
+<td><a href="https://workspace.ru/cases/ii-kadry-saas-platforma-ai-botov-dlya-malogo-biznesa-belarusi/">ИИ-Кадры</a></td>
+<td>Беларусь</td>
+<td>нет данных</td>
+<td>79–249 BYN (≈2 170–6 840 ₽)</td>
+<td>площадка кейсов</td>
+</tr>
+</tbody>
+</table></div>
+<p>Цены с цифрами прочитаны на сайте игрока у 28 из 45 и на площадке (FL.ru, МойСклад, Shopify) ещё у 4. Курс ЦБ на 19.12.2026: 1 $ = 83,45 ₽, 1 BYN = 27,48 ₽. Полная таблица с колонками «как делает» лежит в репозитории проекта: docs/konkurenty/konkurenty.csv.</p>
+<h2>Не проверено</h2>
+<ul>
+<li><strong>Kwork</strong>: карточки грузятся скриптом, без браузера видно только «от 500 ₽». <strong>Авито-услуги</strong> не открывали: Авито режет автоматический доступ, обходить нельзя. <strong>Habr Freelance</strong> закрыт.</li>
+<li><strong>Envybox, ДАРЭ, Umnico, Talk-Me</strong>: цены ИИ на сайтах нет или она за калькулятором.</li>
+<li><strong>Aimylogic и Manifest AI</strong>: цены только с агрегаторов.</li>
+<li><strong>Цифры кейсов</strong> (La Chatte, BIG TIME, БЛАГОАЙТИ, Gambit Lab, Rep AI) взяты со слов исполнителей, проверить их нельзя.</li>
+<li><strong>Как отвечают на деле</strong>: демо-чаты конкурентов не открывали и вопросов им не задавали. Сравнение сделано по описаниям на их сайтах.</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<ul>
+<li>Выбрать вариант цены: А, Б или В, или свой.</li>
+<li>Решить, добавляем ли до показа клиенту демо на 10 вопросах его каталога и гарантию «последние 30% – после экзамена».</li>
+</ul>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Тайный покупатель: задать трём ближайшим (Siteko, Intly, IT Digital) по 10 одинаковых вопросов в их демо и сравнить ответы с нашими.</li>
+<li>Как упаковать экзамен для клиента: одна картинка с порогами и результатами.</li>
+<li>Расчёт варианта с переменной частью: фикс + оплата за разговор со ссылкой в корзину.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
