@@ -1,0 +1,130 @@
+# Evolution Car
+
+> Автосалон в Минске: автомобили из Китая, Южной Кореи, США и Европы — в наличии и под заказ. 218 моделей 51 марок, из них 3 в наличии. Берём на себя подбор, покупку, доставку, таможенное оформление и документы для постановки на учёт.
+
+Компания: ООО «Тренд Экспресс Авто», УНП 193710155. Шоурум: г. Минск, проспект Машерова, 15/4. Телефон: +375 (29) 135-88-88. Часы работы: Ежедневно, 09:00 – 18:00.
+Цены указаны ориентировочно «под ключ» в долларах и белорусских рублях и не являются публичной офертой:
+итоговая стоимость зависит от курса, комплектации, состояния автомобиля и платежей на дату сделки.
+
+## Основные страницы
+
+- [Главная](https://evolutioncar.by/): о компании и условиях покупки
+- [Каталог автомобилей](https://evolutioncar.by/catalog/): все 218 моделей с ценами и характеристиками
+- [Доставка и растаможка](https://evolutioncar.by/dostavka-i-rastamozhka/): сроки, маршруты, из чего складывается цена
+- [Сервис и гарантия](https://evolutioncar.by/servis/): обслуживание после покупки, диагностика, электроника, запчасти, условия гарантии
+- [Пригнанные автомобили](https://evolutioncar.by/portfolio/): примеры выполненных поставок
+- [Отзывы](https://evolutioncar.by/rew/): отзывы покупателей
+- [Контакты](https://evolutioncar.by/contact/): адрес шоурума, телефон, часы работы
+- [О компании](https://evolutioncar.by/about/): кто мы и как работаем
+
+## Откуда возим
+
+- [Автомобили из Китая в Беларусь – в наличии и под заказ](https://evolutioncar.by/china/): Подберём новый автомобиль или автомобиль из Китая и сопроводим покупку до получения машины
+- [Автомобили из Южной Кореи в Беларусь под заказ](https://evolutioncar.by/korea/): Подберём новый автомобиль или автомобиль с пробегом и сопроводим покупку до получения машины
+- [Автомобили из Европы в Беларусь под заказ](https://evolutioncar.by/europa/): Подберём новый автомобиль или автомобиль с пробегом и сопроводим покупку до получения машины
+- [Автомобили из США в Беларусь под заказ](https://evolutioncar.by/usa/): Подберём автомобиль с аукционов и площадок США и сопроводим покупку до получения машины
+- [Авто из Японии в Беларусь под заказ](https://evolutioncar.by/japan/): Подберём автомобиль на аукционах и площадках Японии и сопроводим покупку до получения машины
+
+## Подборки каталога
+
+- [В наличии](https://evolutioncar.by/catalog/v-nalichii/): 3 автомобилей
+- [Под заказ](https://evolutioncar.by/catalog/pod-zakaz/): 33 автомобилей
+- [С пробегом](https://evolutioncar.by/catalog/s-probegom/): 26 автомобилей
+- [Электромобили](https://evolutioncar.by/catalog/elektromobili/): 77 автомобилей
+- [Гибриды](https://evolutioncar.by/catalog/gibridy/): 40 автомобилей
+- [Из Китая](https://evolutioncar.by/catalog/iz-kitaya/): 125 автомобилей
+- [Из Кореи](https://evolutioncar.by/catalog/iz-korei/): 36 автомобилей
+- [Из Европы](https://evolutioncar.by/catalog/iz-evropy/): 14 автомобилей
+- [Из США](https://evolutioncar.by/catalog/iz-ssha/): 55 автомобилей
+
+## Марки
+
+- [Geely](https://evolutioncar.by/catalog/geely/): 19 моделей
+- [BYD](https://evolutioncar.by/catalog/byd/): 14 моделей
+- [Kia](https://evolutioncar.by/catalog/kia/): 12 моделей
+- [BMW](https://evolutioncar.by/catalog/bmw/): 11 моделей
+- [Zeekr](https://evolutioncar.by/catalog/zeekr/): 11 моделей
+- [Hyundai](https://evolutioncar.by/catalog/hyundai/): 9 моделей
+- [Audi](https://evolutioncar.by/catalog/audi/): 8 моделей
+- [Lixiang](https://evolutioncar.by/catalog/lixiang/): 8 моделей
+- [Volkswagen](https://evolutioncar.by/catalog/volkswagen/): 8 моделей
+- [Toyota](https://evolutioncar.by/catalog/toyota/): 7 моделей
+- [Avatr](https://evolutioncar.by/catalog/avatr/): 6 моделей
+- [Changan](https://evolutioncar.by/catalog/changan/): 6 моделей
+- [Ford](https://evolutioncar.by/catalog/ford/): 6 моделей
+- [Mercedes-Benz](https://evolutioncar.by/catalog/mercedes-benz/): 6 моделей
+- [Genesis](https://evolutioncar.by/catalog/genesis/): 5 моделей
+- [Nissan](https://evolutioncar.by/catalog/nissan/): 5 моделей
+- [Chevrolet](https://evolutioncar.by/catalog/chevrolet/): 4 моделей
+- [Denza](https://evolutioncar.by/catalog/denza/): 4 моделей
+- [Dongfeng](https://evolutioncar.by/catalog/dongfeng/): 4 моделей
+- [Honda](https://evolutioncar.by/catalog/honda/): 4 моделей
+- [Tesla](https://evolutioncar.by/catalog/tesla/): 4 моделей
+- [Voyah](https://evolutioncar.by/catalog/voyah/): 4 моделей
+- [Deepal](https://evolutioncar.by/catalog/deepal/): 3 моделей
+- [Hongqi](https://evolutioncar.by/catalog/hongqi/): 3 моделей
+- [Jeep](https://evolutioncar.by/catalog/jeep/): 3 моделей
+- [Lynk & Co](https://evolutioncar.by/catalog/lynk-co/): 3 моделей
+- [Lynk&CO](https://evolutioncar.by/catalog/lynk-co/): 3 моделей
+- [Volvo](https://evolutioncar.by/catalog/volvo/): 3 моделей
+- [Xiaomi](https://evolutioncar.by/catalog/xiaomi/): 3 моделей
+- [FAW](https://evolutioncar.by/catalog/faw/): 2 моделей
+- [GAC](https://evolutioncar.by/catalog/gac/): 2 моделей
+- [GMC](https://evolutioncar.by/catalog/gmc/): 2 моделей
+- [Haval](https://evolutioncar.by/catalog/haval/): 2 моделей
+- [Jetour](https://evolutioncar.by/catalog/jetour/): 2 моделей
+- [Leapmotor](https://evolutioncar.by/catalog/leapmotor/): 2 моделей
+- [Peugeot](https://evolutioncar.by/catalog/peugeot/): 2 моделей
+- [Porsche](https://evolutioncar.by/catalog/porsche/): 2 моделей
+- [Smart](https://evolutioncar.by/catalog/smart/): 2 моделей
+- [Subaru](https://evolutioncar.by/catalog/subaru/): 2 моделей
+- [Aito](https://evolutioncar.by/catalog/aito/): 1 моделей
+- [Alfa Romeo](https://evolutioncar.by/catalog/alfa-romeo/): 1 моделей
+- [Dodge](https://evolutioncar.by/catalog/dodge/): 1 моделей
+- [KGM](https://evolutioncar.by/catalog/kgm/): 1 моделей
+- [Lexus](https://evolutioncar.by/catalog/lexus/): 1 моделей
+- [Lotus](https://evolutioncar.by/catalog/lotus/): 1 моделей
+- [Mazda](https://evolutioncar.by/catalog/mazda/): 1 моделей
+- [MINI](https://evolutioncar.by/catalog/mini/): 1 моделей
+- [Polestar](https://evolutioncar.by/catalog/polestar/): 1 моделей
+- [Renault](https://evolutioncar.by/catalog/renault/): 1 моделей
+- [Xpeng](https://evolutioncar.by/catalog/xpeng/): 1 моделей
+- [Yangwang](https://evolutioncar.by/catalog/yangwang/): 1 моделей
+
+## Конфигураторы комплектаций
+
+- [Lixiang Новый L6](https://evolutioncar.by/catalog/lixiang/l6/konfigurator/): 3 цвета, 4 варианта дисков, 3 салона
+- [Lixiang Новый L8](https://evolutioncar.by/catalog/lixiang/l8/konfigurator/): 10 цветов, 5 вариантов дисков, 4 салона
+- [Lixiang Новый L9](https://evolutioncar.by/catalog/lixiang/l9/konfigurator/): 11 цветов, 4 варианта дисков, 4 салона
+- [Lixiang i8](https://evolutioncar.by/catalog/lixiang/i8/konfigurator/): 4 цвета, 2 варианта дисков, 2 салона
+- [Lixiang Новый i9](https://evolutioncar.by/catalog/lixiang/i9/konfigurator/): 8 цветов, 3 варианта дисков, 2 салона
+- [Lixiang Новый MEGA](https://evolutioncar.by/catalog/lixiang/mega/konfigurator/): 5 цветов, 3 варианта дисков, 2 салона
+- [Avatr 12](https://evolutioncar.by/catalog/avatr/12/konfigurator/): 5 цветов, 2 варианта дисков, 4 салона
+- [Voyah Dreamer 9](https://evolutioncar.by/catalog/voyah/dreamer/konfigurator/): 5 цветов, 2 варианта дисков, 2 салона
+- [Xiaomi SU7](https://evolutioncar.by/catalog/xiaomi/su7/konfigurator/): 7 цветов, 4 варианта дисков, 4 салона
+- [Xiaomi SU7 Ultra](https://evolutioncar.by/catalog/xiaomi/su7-ultra/konfigurator/): 5 цветов, 4 варианта дисков, карбон-пакет, 3 салона
+- [Xiaomi N70](https://evolutioncar.by/catalog/xiaomi/n70/konfigurator/): 6 цветов, 4 варианта дисков, 3 салона
+- [Xiaomi N90](https://evolutioncar.by/catalog/xiaomi/n90/konfigurator/): 6 цветов, 4 варианта дисков, 3 салона
+- [Xiaomi YU7](https://evolutioncar.by/catalog/xiaomi/yu7/konfigurator/): 6 цветов, 2 варианта дисков, 3 салона
+- [Zeekr 7X](https://evolutioncar.by/catalog/zeekr/7x/konfigurator/): 4 цвета, 2 версии
+- [Zeekr 9X](https://evolutioncar.by/catalog/zeekr/9x/konfigurator/): 3 версии: батарея, ассистенты и салон
+
+## Города обслуживания
+
+- [Автомобили в Минске](https://evolutioncar.by/minsk/): Минская область
+- [Автомобили в Гомеле](https://evolutioncar.by/gomel/): Гомельская область
+- [Автомобили в Витебске](https://evolutioncar.by/vitebsk/): Витебская область
+- [Автомобили в Бресте](https://evolutioncar.by/brest/): Брестская область
+- [Автомобили в Гродно](https://evolutioncar.by/grodno/): Гродненская область
+- [Автомобили в Могилёве](https://evolutioncar.by/mogilev/): Могилёвская область
+
+## Документы
+
+- [Политика конфиденциальности](https://evolutioncar.by/policy/)
+- [Согласие на обработку персональных данных](https://evolutioncar.by/agreement/)
+- [Пользовательское соглашение](https://evolutioncar.by/terms/)
+- [Юридические данные](https://evolutioncar.by/legal_data/)
+
+## Полные сведения
+
+- [Все модели с ценами и характеристиками](https://evolutioncar.by/llms-full.txt)
