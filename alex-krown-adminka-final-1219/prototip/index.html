@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>ALEX KROWN – единая админка, финальный прототип</title>
+<style>
+:root{--g:#005653;--gh:#003f3d;--ga:#8fe3d6;--gl:#e6f2f1;--bg:#f3f5f4;--tx:#1d2321;--mu:#6b7774;--bd:#dfe5e3;--wh:#fff;--red:#b3261e;--amb:#a15c00;--ok:#1e7a46}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--tx);background:#d9dedc}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+/* ── панель прототипа ── */
+.pp{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 16px;background:#141817;color:#e8eeec;font-size:13px}
+.pp b{font-weight:600}
+.pp .grp{display:flex;align-items:center;gap:6px}
+.pp .seg{display:inline-flex;background:#262c2a;border-radius:9px;padding:3px}
+.pp .seg button{border:0;background:none;color:#cfd8d5;padding:6px 11px;border-radius:7px;font-size:13px}
+.pp .seg button.on{background:var(--ga);color:#0c2a28;font-weight:600}
+.pp .note{color:#9fb0ab;margin-left:auto}
+.pp .vdesc{color:#9fb0ab;width:100%;font-size:12.5px}
+/* ── рамка ── */
+.stage{padding:18px 16px 40px;display:flex;justify-content:center}
+.browser{width:100%;max-width:1360px;background:var(--wh);border-radius:12px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.18)}
+.stage.phone .browser{max-width:390px;border-radius:34px;border:10px solid #111;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.url{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#eef1f0;border-bottom:1px solid var(--bd);font-size:12.5px;color:#46524f}
+.url .dots{display:flex;gap:5px}.url .dots i{width:10px;height:10px;border-radius:50%;background:#cfd6d3}
+.url .addr{flex:1;background:#fff;border:1px solid var(--bd);border-radius:7px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.url .addr .lk{color:var(--g);font-weight:600}
+.stage.phone .url .dots{display:none}
+.screen{position:relative;background:var(--bg);min-height:760px}
+.stage.phone .screen{height:760px;overflow:hidden;display:flex;flex-direction:column}
+.stage.phone .scroll{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:700px){
+  .stage{padding:0}
+  .stage.phone .browser{border:0;border-radius:0;box-shadow:none;max-width:none}
+  .stage.phone .screen{height:calc(100dvh - var(--pph,96px) - 45px);min-height:0}
+  .pp{padding:8px 12px;gap:8px}
+  .pp>b,.pp .vdesc{display:none}
+  .pp .note{display:none}
+}
+/* ── общие элементы админки ── */
+.hd{background:var(--g);color:#fff}
+.logo{font-weight:700;letter-spacing:.06em;font-size:14px;white-space:nowrap;text-decoration:none}
+.logo small{font-weight:500;letter-spacing:0;opacity:.75;margin-left:6px;font-size:12px}
+.lock{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-left:5px;opacity:.9}
+.user{display:flex;align-items:center;gap:10px;font-size:13px;white-space:nowrap}
+.user .who{opacity:.85}
+.user .ava{width:30px;height:30px;border-radius:50%;background:var(--ga);color:#0c2a28;display:grid;place-items:center;font-weight:700;font-size:12px}
+.btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border:1px solid var(--bd);border-radius:9px;background:#fff;color:var(--tx);font-size:13px;font-weight:500;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:#b8c3bf}
+.btn.pri{background:var(--g);border-color:var(--g);color:#fff}.btn.pri:hover{background:var(--gh)}
+.btn.ghost-w{background:transparent;border-color:rgba(255,255,255,.35);color:#fff}
+.main{padding:22px 24px 40px;max-width:1240px;margin:0 auto}
+.stage.phone .main{padding:16px 14px 90px}
+.crumbs{font-size:12.5px;color:var(--mu);margin-bottom:6px}
+.crumbs a{text-decoration:none;color:var(--g)}
+h1{font-size:22px;margin:0 0 4px;letter-spacing:-.01em}
+.stage.phone h1{font-size:19px}
+.lead{color:var(--mu);margin:0 0 16px}
+.ex{display:inline-block;font-size:11px;font-weight:600;color:var(--amb);background:#fff4e2;border-radius:6px;padding:2px 7px;margin-left:8px;vertical-align:3px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.stage.phone .kpis{grid-template-columns:1fr 1fr;gap:8px}
+.kpi{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:12px 14px}
+.kpi span{display:block;color:var(--mu);font-size:12px}
+.kpi b{display:block;font-size:22px;margin-top:2px}
+.kpi em{font-style:normal;font-size:12px;color:var(--ok)}
+.kpi em.dn{color:var(--red)}
+.card{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:14px}
+.card h2{font-size:15px;margin:0 0 10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stage.phone .grid2,.stage.phone .grid3{grid-template-columns:1fr;gap:0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;align-items:center}
+.search{flex:1;min-width:180px;height:36px;border:1px solid var(--bd);border-radius:9px;padding:0 12px;background:#fff;color:var(--mu);display:flex;align-items:center}
+.chip{text-decoration:none;color:var(--tx);height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--bd);background:#fff;display:inline-flex;align-items:center;font-size:13px;white-space:nowrap}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.vb .main .crumbs{display:none}
+table.t{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+.t th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);font-weight:600;text-align:left;padding:10px 12px;border-bottom:1px solid var(--bd);background:#fafbfb}
+.t td{padding:11px 12px;border-bottom:1px solid #eef1f0;vertical-align:middle}
+.t tr:last-child td{border-bottom:0}
+.t tr.go{cursor:pointer}.t tr.go:hover td{background:var(--gl)}
+.num{text-align:right;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:10px;background:#eef1f0;color:#3f4b48;white-space:nowrap}
+.tag.g{background:var(--gl);color:var(--g)}
+.tag.a{background:#fff4e2;color:var(--amb)}
+.tag.r{background:#fde8e6;color:var(--red)}
+.tag.ok{background:#e3f4ea;color:var(--ok)}
+.tag.gold{background:#f7efd9;color:#7a5b10}
+.tag.black{background:#1d2321;color:#fff}
+/* таблица → карточки на телефоне */
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:12px 14px;display:block;text-decoration:none}
+.row.go{cursor:pointer}.row.go:active{background:var(--gl)}
+.row .r1{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.row .r2{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--mu);font-size:12.5px;margin-top:4px}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.stage.phone .prods{grid-template-columns:1fr 1fr;gap:8px}
+.prod{background:#fff;border:1px solid var(--bd);border-radius:12px;overflow:hidden;cursor:pointer;text-decoration:none}
+.prod img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#e9eceb}
+.prod div{padding:8px 10px}
+.prod b{display:block;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prod span{font-size:12.5px;color:var(--mu)}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:8px 12px;font-size:13.5px}
+.kv dt{color:var(--mu)}.kv dd{margin:0}
+.stage.phone .kv{grid-template-columns:110px 1fr}
+.bars{display:flex;align-items:flex-end;gap:6px;height:150px;padding-top:6px}
+.bars i{flex:1;background:var(--g);border-radius:4px 4px 0 0;opacity:.85;position:relative}
+.bars i.lo{opacity:.45}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--mu);margin-top:6px}
+.meter{height:8px;border-radius:5px;background:#e7ecea;overflow:hidden}.meter i{display:block;height:100%;background:var(--g)}
+.kan{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:start}
+.stage.phone .kan{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -14px;padding:0 14px 6px}
+.stage.phone .kan>div{min-width:78%;scroll-snap-align:start}
+.col{background:#e9eeec;border-radius:12px;padding:10px}
+.col h3{font-size:12.5px;margin:2px 4px 8px;color:#46524f;display:flex;justify-content:space-between}
+.oc{background:#fff;border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer;border:1px solid transparent}
+.oc:hover{border-color:var(--g)}
+.oc b{display:block;font-size:13px}.oc span{display:flex;justify-content:space-between;font-size:12px;color:var(--mu);margin-top:3px}
+.rec{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #eef1f0}.rec:last-child{border-bottom:0}
+.rec .tag{align-self:flex-start}
+.muted{color:var(--mu)}
+.note-box{background:var(--gl);border:1px solid #c7e1de;color:#174b48;border-radius:10px;padding:10px 12px;font-size:13px;margin-bottom:14px}
+.empty-pad{height:12px}
+/* ── вариант А: две строки вкладок ── */
+.va .bar1{display:flex;align-items:center;gap:22px;height:56px;padding:0 22px}
+.va .secs{display:flex;gap:4px;height:100%}
+.va .secs a{display:flex;align-items:center;padding:0 14px;text-decoration:none;color:rgba(255,255,255,.78);font-weight:500;border-bottom:3px solid transparent}
+.va .secs a.on{color:#fff;border-bottom-color:var(--ga)}
+.va .secs a:hover{color:#fff}
+.va .bar1 .user{margin-left:auto}
+.subnav{display:flex;gap:2px;background:#fff;border-bottom:1px solid var(--bd);padding:0 22px;overflow-x:auto}
+.subnav a{padding:12px 14px;text-decoration:none;color:#46524f;white-space:nowrap;border-bottom:2px solid transparent;font-weight:500}
+.subnav a.on{color:var(--g);border-bottom-color:var(--g)}
+/* телефон, вариант А */
+.pa-top{display:flex;align-items:center;gap:10px;height:52px;padding:0 14px}
+.pa-top .ttl{font-weight:600;font-size:15px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 14px;background:#fff;border-bottom:1px solid var(--bd);scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.tabbar{display:flex;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--bd);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;color:#5d6966;text-decoration:none;padding:4px 0;position:relative}
+.tabbar a svg{width:23px;height:23px}
+.tabbar a.on{color:var(--g);font-weight:600}
+.tabbar a .bdg{position:absolute;top:0;right:calc(50% - 20px);background:var(--g);color:#fff;font-size:10px;border-radius:8px;padding:0 5px;line-height:15px}
+.sheet-bg{position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:20}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;padding:8px 16px 22px;z-index:21}
+.sheet .grab{width:40px;height:4px;border-radius:2px;background:#cfd6d3;margin:4px auto 12px}
+.sheet a,.drawer a.it{display:flex;align-items:center;justify-content:space-between;padding:13px 4px;border-bottom:1px solid #eef1f0;text-decoration:none}
+/* ── вариант Б: боковое меню ── */
+.vb{display:grid;grid-template-columns:248px 1fr;min-height:760px}
+.side{background:var(--g);color:#fff;padding:16px 12px;display:flex;flex-direction:column;gap:2px}
+.side .logo{padding:4px 10px 16px;display:block}
+.side h4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:14px 10px 6px;font-weight:600;display:flex;align-items:center;justify-content:space-between}
+.side a.it{display:flex;justify-content:space-between;padding:8px 10px;border-radius:8px;text-decoration:none;color:rgba(255,255,255,.85);font-size:13.5px}
+.side a.it:hover{background:rgba(255,255,255,.08)}
+.side a.it.on{background:rgba(143,227,214,.18);color:#fff;font-weight:600;box-shadow:inset 3px 0 0 var(--ga)}
+.side a.it .c{font-size:11px;background:rgba(255,255,255,.18);border-radius:8px;padding:0 6px;line-height:17px}
+.side .foot{margin-top:auto;padding:12px 10px 0;border-top:1px solid rgba(255,255,255,.15)}
+.vb-top{display:flex;align-items:center;gap:12px;height:52px;padding:0 24px;background:#fff;border-bottom:1px solid var(--bd)}
+.vb-top .crumbs{margin:0}
+.vb-top .user{margin-left:auto;color:var(--tx)}
+.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:20}
+.drawer{position:absolute;top:0;bottom:0;left:0;width:84%;background:#fff;z-index:21;overflow:auto;padding:0 0 20px}
+.drawer .dh{background:var(--g);color:#fff;padding:16px;display:flex;align-items:center;justify-content:space-between}
+.drawer h4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:16px 16px 4px;display:flex;justify-content:space-between}
+.drawer a.it{padding:12px 16px;margin:0}
+.drawer a.it.on{color:var(--g);font-weight:600;background:var(--gl)}
+.burger{width:36px;height:36px;border:0;background:rgba(255,255,255,.12);border-radius:9px;color:#fff;display:grid;place-items:center}
+/* ── Б: иконки, сворачивание, переключатель на А ── */
+.vb{transition:grid-template-columns .18s}
+.vb.mini{grid-template-columns:68px 1fr}
+.stage:not(.phone) .vb{height:calc(100vh - var(--pph,57px) - 76px);min-height:560px}
+.stage:not(.phone) .vb>div{overflow:auto}
+.vb .side{min-height:0}
+.side .sl{flex:1;min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent;margin:0 -4px;padding:0 4px;display:flex;flex-direction:column;gap:2px}
+.vb.mini .side .sl{scrollbar-width:none}
+.side a.it{padding:6px 10px}
+.vb .side h4{margin:11px 10px 4px}
+.vb .side .logo{padding:4px 10px 10px}
+.side a.it{align-items:center;gap:10px}
+.side a.it .ic{width:20px;height:20px;flex:none;display:grid;place-items:center;opacity:.9}
+.side a.it .ic svg{width:19px;height:19px}
+.side a.it .tx{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side .sbtn{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;color:rgba(255,255,255,.8);padding:8px 10px;border-radius:8px;font-size:13px;text-align:left}
+.side .sbtn:hover{background:rgba(255,255,255,.08);color:#fff}
+.side .sbtn svg{width:19px;height:19px;flex:none}
+.side .foot{display:flex;flex-direction:column;gap:6px}
+.side .foot .user{padding:6px 10px}
+.navsw{display:flex;align-items:center;gap:8px;padding:4px 10px 2px;font-size:12px;color:rgba(255,255,255,.65)}
+.navsw .seg2{display:inline-flex;background:rgba(0,0,0,.2);border-radius:8px;padding:2px;margin-left:auto}
+.navsw .seg2 button{border:0;background:none;color:rgba(255,255,255,.8);padding:4px 10px;border-radius:6px;font-size:12px}
+.navsw .seg2 button.on{background:var(--ga);color:#0c2a28;font-weight:600}
+.vb.mini .side{padding:16px 8px}
+.vb.mini .side .logo{padding:4px 0 16px;text-align:center}
+.vb.mini .side .logo small,.vb.mini .side .logo .full{display:none}
+.side .logo .short{display:none}
+.vb.mini .side .logo .short{display:inline}
+.vb.mini .side h4{height:1px;margin:10px 8px;padding:0;background:rgba(255,255,255,.18);overflow:hidden;color:transparent}
+.vb.mini .side a.it{justify-content:center;padding:8px 0;position:relative}
+.vb.mini .side a.it .tx,.vb.mini .side a.it .c{display:none}
+.vb.mini .side a.it.has::after{content:"";position:absolute;top:6px;right:12px;width:8px;height:8px;border-radius:50%;background:var(--ga)}
+.vb.mini .side .sbtn{justify-content:center;padding:9px 0}
+.vb.mini .side .sbtn span,.vb.mini .navsw,.vb.mini .side .foot .user .who{display:none}
+.vb.mini .side .foot .user{justify-content:center;padding:6px 0}
+.va .tob{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:transparent;color:#fff;font-size:12.5px;white-space:nowrap}
+.va .tob svg{width:16px;height:16px}
+.va .tob:hover{background:rgba(255,255,255,.1)}
+.keep{font-size:12px;color:var(--mu);margin:-6px 0 12px;display:flex;align-items:center;gap:8px}
+.keep::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--ga)}
+/* ── вариант В: главная с плитками ── */
+.vc .bar1{display:flex;align-items:center;gap:16px;height:56px;padding:0 22px}
+.vc .bar1 .user{margin-left:auto}
+.vc .back{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-weight:500;opacity:.9}
+.vc .sect{display:flex;gap:6px;background:#fff;border-bottom:1px solid var(--bd);padding:10px 22px;overflow-x:auto;align-items:center}
+.vc .sect .lbl{font-weight:700;margin-right:10px;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stage.phone .tiles{grid-template-columns:1fr;gap:12px}
+.tile{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:18px;text-decoration:none;display:block}
+.tile .tt{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;margin-bottom:4px}
+.tile .tt i{width:38px;height:38px;border-radius:10px;background:var(--gl);color:var(--g);display:grid;place-items:center}
+.tile .tt i svg{width:20px;height:20px}
+.tile p{margin:0 0 10px;color:var(--mu);font-size:13px}
+.tile ul{list-style:none;margin:0;padding:0}
+.tile li a{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid #eef1f0;text-decoration:none}
+.tile li a:hover{color:var(--g)}
+.tile .lk{white-space:nowrap;font-size:12px;color:var(--amb);background:#fff4e2;border-radius:6px;padding:2px 7px;margin-left:auto;font-weight:600}
+/* вход в магазин */
+.gate{max-width:420px;margin:30px auto;background:#fff;border:1px solid var(--bd);border-radius:16px;padding:26px}
+.gate .ic{width:52px;height:52px;border-radius:14px;background:var(--gl);color:var(--g);display:grid;place-items:center;margin-bottom:12px}
+.gate h1{font-size:20px}
+.fld{display:block;margin:12px 0 0}
+.fld span{display:block;font-size:12.5px;color:var(--mu);margin-bottom:4px}
+.fld div{height:42px;border:1px solid var(--bd);border-radius:10px;padding:0 12px;display:flex;align-items:center;color:#9aa5a2}
+.gate .btn.pri{width:100%;justify-content:center;height:44px;margin-top:16px;font-size:14px}
+.gate ul{margin:14px 0 0;padding-left:18px;color:var(--mu);font-size:12.5px}
+.shopbar{display:flex;align-items:center;gap:8px;background:#fff4e2;color:#6b4200;font-size:12.5px;padding:7px 22px;border-bottom:1px solid #f0dcb8}
+.shopbar a{margin-left:auto;color:#6b4200;font-weight:600;white-space:nowrap}
+.stage.phone .shopbar{padding:7px 14px}
+</style>
+</head>
+<body>
+<div class="pp" id="pp">
+  <b>Единая админка ALEX KROWN – финальный прототип</b>
+  <div class="grp" id="devGrp">Вид <span class="seg" id="dev"><button data-v="desk">Компьютер</button><button data-v="phone">Телефон</button></span></div>
+  <span class="note">Данные – пример. Кнопки ничего не сохраняют, переходы, сворачивание и переключатель меню работают.</span>
+  </div>
+<div class="stage" id="stage">
+  <div class="browser">
+    <div class="url"><span class="dots"><i></i><i></i><i></i></span><span class="addr" id="addr"></span></div>
+    <div class="screen" id="screen"></div>
+  </div>
+</div>
+<script>
+(() => {
+const IC = {
+  site: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg>',
+  stats: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  shop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>',
+  more: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>',
+  menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+  leads: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5z"/></svg>',
+  sales: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 7 4-14 3 7h4"/></svg>',
+  orders: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>',
+  lock: '<svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+  pages: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>',
+  products: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l-5 4 2 4 3-1v11h8V10l3 1 2-4-5-4c-1 2-2.5 3-4 3S9 5 8 3z"/></svg>',
+  metrika: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  seo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>',
+  ai: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7z"/></svg>',
+  behavior: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  recs: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>',
+  clients: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.2 2.5 3.5 5.2"/></svg>',
+  promo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v8a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2z"/><path d="M9.5 14.5l5-5"/><circle cx="9.5" cy="9.5" r=".8"/><circle cx="14.5" cy="14.5" r=".8"/></svg>',
+  loyalty: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>',
+  collapse: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15.5 10l-2 2 2 2"/></svg>',
+  expand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M13.5 10l2 2-2 2"/></svg>',
+  top: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>',
+  sidev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>',
+  back: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>',
+};
+const SECTIONS = [
+  { id: 'site', title: 'Сайт', short: 'Сайт', desc: 'Базовый набор – есть в каждой админке', items: [['pages', 'Страницы сайта'], ['products', 'Товары'], ['leads', 'Заявки', 3], ['sales', 'Продажи']] },
+  { id: 'stats', title: 'Статистика', short: 'Статистика', desc: 'Посещаемость, поиск, нейросети, рекомендации', items: [['metrika', 'Метрика'], ['seo', 'SEO-позиции'], ['ai', 'ИИ видимость'], ['behavior', 'Поведение'], ['recs', 'Рекомендации', 4]] },
+  { id: 'shop', title: 'Управление магазином', short: 'Магазин', lock: true, desc: 'Отдельный вход: заказы, клиенты, баллы', items: [['orders', 'Заказы', 2], ['clients', 'Клиенты'], ['promo', 'Промокоды'], ['loyalty', 'Система лояльности']] },
+];
+const PRODUCTS = [{"id":"894573673672","t":"Футболка мужская","p":3790,"sz":["S","M","L","XL"]},{"id":"336419747572","t":"Майка IAYI","p":5500,"sz":["S","M","L","XL"]},{"id":"119088566132","t":"Шорты мужские","p":7500,"sz":["S","M","L","XL"]},{"id":"466090107072","t":"Мужская куртка","p":22000,"sz":["S","M","L","XL"]},{"id":"471021355902","t":"Куртка “Black smoke”","p":25000,"sz":["S","M","L","XL","XXL"]},{"id":"529522506282","t":"Куртка бомбер “Black Rock”","p":22000,"sz":["S","M","L","XL","XXL"]},{"id":"232564284652","t":"Брюки «White Summer»","p":6800,"sz":["S","M","L","XL"]},{"id":"995139719952","t":"Брюки «Black Summer»","p":6700,"sz":["S","M","L","XL"]},{"id":"387012211642","t":"Джогеры «House»","p":9500,"sz":["S","M","L","XL","XXL"]},{"id":"726062543492","t":"Худи «Warlock»","p":24000,"sz":["S","M","L","XL","XXL"]},{"id":"526047893702","t":"Джоггеры «TORNADO»","p":9300,"sz":["S","M","L","XL"]},{"id":"680779928102","t":"Футболка «TORNADO»","p":4500,"sz":["S","M","L","XL"]},{"id":"913791459862","t":"Куртка «Black City»","p":25000,"sz":["S","M","L","XL"]},{"id":"443477137552","t":"Джемпер кожа","p":12000,"sz":["S","M","L","XL"]},{"id":"181726261672","t":"Шорты Black Edition","p":5900,"sz":["S","M","L","XL","XXL"]},{"id":"605972252762","t":"Шорты White Edition","p":5900,"sz":["S","M","L","XL","XXL"]}];
+const prod = (id) => PRODUCTS.find((p) => p.id === id) || PRODUCTS[0];
+const rub = (n) => n.toLocaleString('ru-RU') + ' ₽';
+// пример данных – выдуманные покупатели
+const CLIENTS = [
+  { id: '41', name: 'Екатерина Миронова', email: 'e***@mail.ru', phone: '+7 *** ***-18-40', st: 'Gold', pct: 5, spent: 68400, next: 'Black', left: 31600, pts: 1240, orders: 6, last: '14.12.2026', reg: true },
+  { id: '38', name: 'Дмитрий Волков', email: 'd***@yandex.ru', phone: '+7 *** ***-22-07', st: 'Silver', pct: 3, spent: 31500, next: 'Gold', left: 18500, pts: 870, orders: 3, last: '12.12.2026', reg: true },
+  { id: '35', name: 'Алина Кузнецова', email: 'a***@gmail.com', phone: '+7 *** ***-90-11', st: 'Black', pct: 7, spent: 172000, next: null, left: 0, pts: 4310, orders: 11, last: '10.12.2026', reg: true },
+  { id: '33', name: 'Игорь Савельев', email: 'i***@mail.ru', phone: '+7 *** ***-63-25', st: 'Silver', pct: 3, spent: 9300, next: 'Gold', left: 40700, pts: 965, orders: 1, last: '08.12.2026', reg: true },
+  { id: '30', name: 'Марина Орлова', email: 'm***@yandex.ru', phone: '+7 *** ***-47-58', st: 'Silver', pct: 3, spent: 0, next: 'Gold', left: 50000, pts: 500, orders: 0, last: '–', reg: true },
+  { id: '27', name: 'Гость', email: '–', phone: '+7 *** ***-31-02', st: '–', pct: 0, spent: 0, next: null, left: 0, pts: 0, orders: 1, last: '07.12.2026', reg: false },
+  { id: '26', name: 'Гость', email: '–', phone: '+7 *** ***-75-90', st: '–', pct: 0, spent: 0, next: null, left: 0, pts: 0, orders: 1, last: '05.12.2026', reg: false },
+];
+const client = (id) => CLIENTS.find((c) => c.id === id) || CLIENTS[0];
+const ORDERS = [
+  { id: '1052', no: 'AK-1052', who: '41', items: [['726062543492', 'L']], sum: 24000, st: 'Ждёт оплаты', col: 0, promo: '', at: '15.12, 09:41' },
+  { id: '1051', no: 'AK-1051', who: '38', items: [['387012211642', 'M'], ['680779928102', 'M']], sum: 14000, st: 'Ждёт оплаты', col: 0, promo: 'WELCOME10', at: '15.12, 08:12' },
+  { id: '1049', no: 'AK-1049', who: '35', items: [['913791459862', 'XL']], sum: 25000, st: 'Оплачен', col: 1, promo: '', at: '14.12, 19:05' },
+  { id: '1047', no: 'AK-1047', who: '27', items: [['181726261672', 'L']], sum: 5900, st: 'Оплачен', col: 1, promo: '', at: '14.12, 16:30' },
+  { id: '1044', no: 'AK-1044', who: '41', items: [['471021355902', 'M']], sum: 25000, st: 'Отправлен', col: 2, promo: 'VIP15', at: '13.12, 11:47' },
+  { id: '1040', no: 'AK-1040', who: '33', items: [['526047893702', 'L']], sum: 9300, st: 'Доставлен', col: 3, promo: '', at: '08.12, 14:20' },
+  { id: '1038', no: 'AK-1038', who: '35', items: [['443477137552', 'M'], ['336419747572', 'M']], sum: 17500, st: 'Доставлен', col: 3, promo: '', at: '06.12, 10:02' },
+];
+const order = (id) => ORDERS.find((o) => o.id === id) || ORDERS[0];
+const LEADS = [
+  { id: '214', name: 'Екатерина', phone: '+7 913 ***-**-40', what: 'Худи «Warlock», L', sum: 24000, stage: 'Новая', src: 'Яндекс, поиск', at: '15.12, 09:41' },
+  { id: '213', name: 'Дмитрий', phone: '+7 923 ***-**-07', what: 'Джогеры «House», M + 1', sum: 14000, stage: 'Новая', src: 'Instagram', at: '15.12, 08:12' },
+  { id: '212', name: 'Ольга', phone: '+7 905 ***-**-66', what: 'Вопрос о размере', sum: 0, stage: 'Новая', src: 'Прямой заход', at: '14.12, 21:30' },
+  { id: '211', name: 'Алина', phone: '+7 903 ***-**-11', what: 'Куртка «Black City», XL', sum: 25000, stage: 'Оплачен', src: 'Яндекс, реклама', at: '14.12, 19:05' },
+  { id: '209', name: 'Сергей', phone: '+7 952 ***-**-82', what: 'Шорты Black Edition, L', sum: 5900, stage: 'В работе', src: 'Telegram', at: '14.12, 16:30' },
+  { id: '207', name: 'Игорь', phone: '+7 913 ***-**-25', what: 'Джоггеры «TORNADO», L', sum: 9300, stage: 'Закрыта', src: 'Яндекс, поиск', at: '08.12, 14:20' },
+];
+const lead = (id) => LEADS.find((l) => l.id === id) || LEADS[0];
+const PROMOS = [
+  { id: '1', code: 'WELCOME10', what: '−10 % на товары', used: 18, limit: '∞', till: '31.12.2026', on: true },
+  { id: '2', code: 'AK500', what: '−500 ₽ от 5 000 ₽', used: 6, limit: '100', till: '15.01.2027', on: true },
+  { id: '3', code: 'FREESHIP', what: 'Доставка за счёт магазина', used: 11, limit: '∞', till: '–', on: true },
+  { id: '4', code: 'VIP15', what: '−15 %, кроме товаров со скидкой', used: 3, limit: '50', till: '28.02.2027', on: false },
+];
+const promo = (id) => PROMOS.find((p) => p.id === id) || PROMOS[0];
+const PAGES = [
+  ['Главная', '/', 1840, 14], ['Каталог', '/catalog/', 1210, 6], ['Мужское', '/catalog/man/', 980, 9], ['Женское', '/catalog/woman/', 640, 4],
+  ['Обувь', '/catalog/shoes/', 310, 1], ['Парфюм', '/catalog/perfume/', 280, 2], ['О бренде', '/about/', 220, 0], ['Доставка и оплата', '/delivery/', 190, 0], ['Контакты', '/contacts/', 160, 1],
+];
+
+const LS = { get: (k, d) => { try { return localStorage.getItem(k) ?? d; } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+const S = { v: LS.get('ak-nav', 'b'), col: LS.get('ak-nav-col', '0') === '1', dev: 'desk', route: 'site/pages', shopOk: false, sheet: false, drawer: false };
+const isPhone = () => S.dev === 'phone';
+const parse = () => { const [sec, page, id] = S.route.split('/'); return { sec, page, id }; };
+const secOf = (id) => SECTIONS.find((s) => s.id === id);
+const go = (r) => { S.route = r; S.sheet = false; S.drawer = false; render(); const sc = document.querySelector('.scroll'); if (sc) sc.scrollTop = 0; if (!isPhone()) { window.scrollTo({ top: 0 }); const r = document.querySelector('.vb>div'); if (r) r.scrollTop = 0; } };
+const lnk = (r, html, cls = '') => `<a href="#${r}" data-go="${r}" class="${cls}">${html}</a>`;
+const cnt = (n) => (n ? `<span class="c">${n}</span>` : '');
+
+// ── адрес: одна админка, разделы в пути ──
+function urlOf() {
+  const { sec, page, id } = parse();
+  if (S.route === 'home') return 'alex-krown.com/admin/';
+  if (sec === 'shop' && !S.shopOk) return 'alex-krown.com/admin/shop/<span class="lk">vhod</span>';
+  const p = { site: 'site', stats: 'stats', shop: 'shop' }[sec];
+  return `alex-krown.com/admin/${p}/<span class="lk">${page}${id ? '/' + id : ''}</span>`;
+}
+
+// ── экраны ──
+const head = (crumbs, title, lead) => `<div class="crumbs">${crumbs}</div><h1>${title}<span class="ex">пример</span></h1>${lead ? `<p class="lead">${lead}</p>` : ''}`;
+const crumb = (sec, page, extra) => { const s = secOf(sec); const it = s.items.find((x) => x[0] === page); return `${S.v === 'c' ? lnk('home', 'Админка') + ' › ' : ''}${s.title}${it ? ' › ' + (extra ? lnk(sec + '/' + page, it[1]) : it[1]) : ''}${extra ? ' › ' + extra : ''}`; };
+function table(cols, rows, onRow) {
+  if (isPhone()) {
+    return `<div class="rows">${rows.map((r, i) => `<div class="row ${onRow ? 'go' : ''}" ${onRow ? `data-go="${onRow(i)}"` : ''}><div class="r1"><span>${r[0]}</span><span>${r[r.length - 1]}</span></div><div class="r2">${r.slice(1, -1).map((c) => `<span>${c}</span>`).join('')}</div></div>`).join('')}</div>`;
+  }
+  return `<table class="t"><thead><tr>${cols.map((c) => `<th class="${c.endsWith('*') ? 'num' : ''}">${c.replace('*', '')}</th>`).join('')}</tr></thead><tbody>${rows.map((r, i) => `<tr class="${onRow ? 'go' : ''}" ${onRow ? `data-go="${onRow(i)}"` : ''}>${r.map((c, j) => `<td class="${cols[j].endsWith('*') ? 'num' : ''}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+}
+const stTag = (s) => ({ 'Новая': 'g', 'В работе': 'a', 'Оплачен': 'ok', 'Закрыта': '', 'Ждёт оплаты': 'a', 'Отправлен': 'g', 'Доставлен': 'ok', 'Gold': 'gold', 'Black': 'black', 'Silver': '' })[s] ?? '';
+const tag = (s) => `<span class="tag ${stTag(s)}">${s}</span>`;
+const kpis = (a) => `<div class="kpis">${a.map(([k, v, d]) => `<div class="kpi"><span>${k}</span><b>${v}</b>${d ? `<em class="${d.startsWith('−') ? 'dn' : ''}">${d}</em>` : ''}</div>`).join('')}</div>`;
+
+const SCREENS = {
+  'site/pages': () => head(crumb('site', 'pages'), 'Страницы сайта', 'Что на сайте и сколько каждая страница приносит.') + kpis([['Страниц', '303'], ['Заходы за неделю', '5 830', '+12 %'], ['Заявки за неделю', '37', '+5'], ['Конверсия', '0,63 %']]) +
+    `<p class="keep">Ниже – раздел «Страницы сайта» как сейчас в нашей админке, не меняем</p><div class="tools"><span class="search">Найти страницу…</span><span class="chip on">Все</span><span class="chip">Разделы</span><span class="chip">Товары</span><span class="chip">Информация</span></div>` +
+    table(['Страница', 'Адрес', 'Заходы*', 'Заявки*'], PAGES.map(([t, u, v, l]) => [`<b>${t}</b>`, `<span class="muted">${u}</span>`, v.toLocaleString('ru-RU'), String(l)])),
+  'site/products': () => head(crumb('site', 'products'), 'Товары', '213 товаров на сайте, 4 скрыты. Нажмите на товар.') +
+    `<div class="tools"><span class="search">Название или артикул…</span><span class="chip on">Все</span><span class="chip">Мужское</span><span class="chip">Женское</span><span class="chip">Скрытые</span><a class="btn pri" href="#" data-noop>+ Товар</a></div>` +
+    `<div class="prods">${PRODUCTS.map((p) => `<a class="prod" data-go="site/products/${p.id}" href="#"><img src="img/${p.id}.webp" alt="" loading="lazy"><div><b>${p.t}</b><span>${rub(p.p)} · ${p.sz.join(' ')}</span></div></a>`).join('')}</div>`,
+  'site/products/:id': (id) => { const p = prod(id); return head(crumb('site', 'products', p.t), p.t) +
+    `<div class="grid2"><div class="card"><img src="img/${p.id}.webp" alt="" style="width:100%;max-width:320px;border-radius:10px;display:block"></div><div class="card"><h2>Карточка</h2><dl class="kv"><dt>Цена</dt><dd>${rub(p.p)}</dd><dt>Размеры</dt><dd>${p.sz.map((s) => `<span class="chip" style="height:26px;margin:0 4px 4px 0">${s}</span>`).join('')}</dd><dt>Раздел</dt><dd>Мужское</dd><dt>На сайте</dt><dd>${tag('Оплачен').replace('Оплачен', 'показан')}</dd><dt>Заходы, неделя</dt><dd>142</dd><dt>В заявках</dt><dd>3 раза</dd></dl><p style="margin-top:14px"><a class="btn pri" href="#" data-noop>Сохранить</a> <a class="btn" href="#" data-noop>Скрыть с сайта</a></p></div></div>`; },
+  'site/leads': () => head(crumb('site', 'leads'), 'Заявки', 'Всё, что оставили на сайте: заказы, вопросы, звонки.') + kpis([['Новые', '3'], ['В работе', '1'], ['За неделю', '37', '+5'], ['Отвечаем в среднем', '14 мин']]) +
+    `<div class="tools"><span class="search">Имя, телефон, №…</span><span class="chip on">Все</span><span class="chip">Новые</span><span class="chip">В работе</span><span class="chip">Закрытые</span><a class="btn" href="#" data-noop>CSV</a></div>` +
+    table(['№', 'Когда', 'Имя', 'Что', 'Источник', 'Сумма*', 'Этап'], LEADS.map((l) => [`<b>${l.id}</b>`, l.at, l.name, l.what, `<span class="muted">${l.src}</span>`, l.sum ? rub(l.sum) : '–', tag(l.stage)]), (i) => 'site/leads/' + LEADS[i].id),
+  'site/leads/:id': (id) => { const l = lead(id); return head(crumb('site', 'leads', '№ ' + l.id), `Заявка № ${l.id} ${tag(l.stage)}`) +
+    `<div class="grid2"><div class="card"><h2>Покупатель</h2><dl class="kv"><dt>Имя</dt><dd>${l.name}</dd><dt>Телефон</dt><dd><b>${l.phone}</b></dd><dt>Источник</dt><dd>${l.src}</dd><dt>Когда</dt><dd>${l.at}</dd></dl></div><div class="card"><h2>Что хочет</h2><p style="margin:0 0 10px">${l.what}</p><p class="muted" style="margin:0">Сумма: ${l.sum ? rub(l.sum) : '–'}</p><p style="margin-top:14px"><a class="btn pri" href="#" data-noop>Взять в работу</a> <a class="btn" href="#" data-noop>Позвонить</a></p></div></div>` +
+    `<div class="card"><h2>История</h2><p class="muted" style="margin:0">${l.at} – заявка с сайта · ${l.src}</p></div>`; },
+  'site/sales': () => head(crumb('site', 'sales'), 'Продажи', 'Оплаченные заказы: отправка, доставка, выручка.') + kpis([['Выручка, декабрь', '381 400 ₽', '+18 %'], ['Оплачено заказов', '19'], ['Средний чек', '20 070 ₽'], ['Ждут отправки', '2']]) +
+    table(['№', 'Когда', 'Покупатель', 'Товары', 'Сумма*', 'Статус'], ORDERS.filter((o) => o.col > 0).map((o) => [`<b>${o.no}</b>`, o.at, client(o.who).name, o.items.map(([p, s]) => prod(p).t + ', ' + s).join('; '), rub(o.sum), tag(o.st)]), (i) => 'site/sales/' + ORDERS.filter((o) => o.col > 0)[i].id),
+  'site/sales/:id': (id) => { const o = order(id); const c = client(o.who); return head(crumb('site', 'sales', o.no), `Заказ ${o.no} ${tag(o.st)}`) +
+    `<div class="grid2"><div class="card"><h2>Покупатель</h2><dl class="kv"><dt>Имя</dt><dd>${c.name}</dd><dt>Телефон</dt><dd>${c.phone}</dd><dt>Аккаунт</dt><dd>${c.reg ? lnk('shop/clients/' + c.id, 'Карточка клиента →', 'btn') : '<span class="muted">нет аккаунта – гость</span>'}</dd></dl></div><div class="card"><h2>Статус</h2><p style="margin:0 0 10px">Этапы идут сами – через 3 дня после оплаты «Отправлен», ещё через 3 «Доставлен»; можно поставить руками. Баллы – через 14 дней после «Доставлен».</p><a class="btn" href="#" data-noop>Отправлен</a> <a class="btn pri" href="#" data-noop>Доставлен</a></div></div>` + orderLines(o); },
+  'stats/metrika': () => head(crumb('stats', 'metrika'), 'Метрика', 'Посещаемость сайта, только люди, без роботов.') +
+    `<div class="tools"><span class="chip on">Неделя</span><span class="chip">Месяц</span><span class="chip">Квартал</span><span class="chip">Год</span><span class="chip">Сравнение</span></div>` +
+    kpis([['Визиты', '5 830', '+12 %'], ['Посетители', '4 210', '+9 %'], ['Заявки', '37', '+5'], ['Отказы', '21 %', '−3 п.']]) +
+    `<div class="card"><h2>Визиты по дням</h2><div class="bars">${[62, 70, 58, 81, 77, 93, 88, 64, 72, 69, 84, 95, 90, 100].map((h, i) => `<i class="${i < 7 ? 'lo' : ''}" style="height:${h}%"></i>`).join('')}</div><div class="axis"><span>2.12</span><span>8.12</span><span>15.12</span></div></div>` +
+    `<div class="card"><h2>Откуда приходят</h2>` + table(['Канал', 'Визиты*', 'Заявки*', 'Доля'], [['Поиск Яндекса', '2 140', '16', bar(37)], ['Прямые заходы', '1 310', '9', bar(22)], ['Instagram', '980', '6', bar(17)], ['Реклама Яндекса', '760', '4', bar(13)], ['Поиск Google', '420', '1', bar(7)], ['Telegram', '220', '1', bar(4)]]) + `</div>`,
+  'stats/seo': () => head(crumb('stats', 'seo'), 'SEO-позиции', 'Где сайт в выдаче по запросам покупателей.') + kpis([['Запросов', '140'], ['В топ-10 Яндекса', '38', '+6'], ['В топ-10 Google', '21', '+2'], ['Видимость', '24 %', '+3 п.']]) +
+    table(['Запрос', 'Частота*', 'Яндекс*', 'Google*', 'Страница'], [['alex krown', '2 400', '1', '1', '/'], ['мантия с капюшоном мужская', '1 900', '7 ↑3', '14', '/catalog/man/robes/'], ['кожаные джоггеры мужские', '1 300', '9 ↑5', '18', '/catalog/man/joggers/'], ['дизайнерская одежда новосибирск', '880', '4', '6', '/catalog/'], ['одежда total black', '720', '12 ↓2', '25', '/catalog/man/'], ['плащ с капюшоном мужской', '590', '15', '–', '/catalog/man/jackets/'], ['одежда в стиле опиум', '480', '21 ↑8', '–', '/catalog/']]),
+  'stats/ai': () => head(crumb('stats', 'ai'), 'ИИ видимость', 'Советуют ли бренд нейросети, когда у них спрашивают про одежду.') + kpis([['Вопросов проверено', '170'], ['Бренд упомянут', '23 %', '+4 п.'], ['Ссылка на сайт', '11 %'], ['Конкурентов чаще', '3']]) +
+    table(['Нейросеть', 'Вопросов*', 'Упоминаний*', 'Доля'], [['Алиса', '170', '52', bar(31)], ['GigaChat', '170', '41', bar(24)], ['ChatGPT', '170', '33', bar(19)], ['DeepSeek', '170', '27', bar(16)], ['Perplexity', '170', '19', bar(11)]]),
+  'stats/behavior': () => head(crumb('stats', 'behavior'), 'Поведение', 'Как люди ведут себя на страницах: дочитывают ли, где уходят.') + kpis([['С телефона', '78 %'], ['Время на сайте', '2:41'], ['Глубина', '4,2 стр.'], ['Дошли до корзины', '6,1 %']]) +
+    table(['Страница', 'Время*', 'Отказы*', 'Долистали до конца'], [['Главная', '1:12', '24 %', bar(41)], ['Мужское', '2:05', '18 %', bar(36)], ['Худи «Warlock»', '1:48', '15 %', bar(62)], ['Куртка «Black City»', '1:37', '19 %', bar(58)], ['Доставка и оплата', '0:52', '31 %', bar(73)]]),
+  'stats/recs': () => head(crumb('stats', 'recs'), 'Рекомендации', 'Что поправить на сайте – по важности.') +
+    `<div class="card">${[['r', 'Срочно', 'На телефоне кнопка «В корзину» уходит за край на 3 карточках', 'теряем заказы с телефона'], ['a', 'Важно', 'У 12 товаров нет описания состава ткани', 'поиск и нейросети не находят эти вещи'], ['a', 'Важно', 'Раздел «Плащи» не в индексе Яндекса', '590 запросов в месяц мимо'], ['', 'Можно', 'Добавить отзывы на страницу курток', 'выше доверие к дорогим вещам']].map(([c, t, h, p]) => `<div class="rec"><span class="tag ${c}">${t}</span><div><b>${h}</b><div class="muted">${p}</div></div></div>`).join('')}</div>`,
+  'shop/orders': () => head(crumb('shop', 'orders'), 'Заказы', 'Деньги, оплата, возвраты и доставка – по каждому заказу.') +
+    `<div class="kan">${['Ждут оплаты', 'Оплачены', 'Отправлены', 'Доставлены'].map((t, k) => { const list = ORDERS.filter((o) => o.col === k); return `<div class="col"><h3><span>${t}</span><span>${list.length}</span></h3>${list.map((o) => `<div class="oc" data-go="shop/orders/${o.id}"><b>${o.no}</b><div>${client(o.who).name}</div><span><span>${o.at}</span><b>${rub(o.sum)}</b></span></div>`).join('')}</div>`; }).join('')}</div>`,
+  'shop/orders/:id': (id) => { const o = order(id); const c = client(o.who); return head(crumb('shop', 'orders', o.no), `Заказ ${o.no} ${tag(o.st)}`) +
+    `<div class="grid2"><div class="card"><h2>Покупатель</h2><p style="margin:0 0 10px"><b>${c.name}</b> · ${c.phone}</p>${c.reg ? lnk('shop/clients/' + c.id, 'Карточка клиента →', 'btn') : '<span class="muted">Гость – без аккаунта</span>'}</div><div class="card"><h2>Действия</h2>${o.col === 0 ? '<a class="btn pri" href="#" data-noop>Деньги получены</a> ' : ''}<a class="btn" href="#" data-noop>Отменить заказ</a><p class="muted" style="margin:10px 0 0;font-size:12.5px">Кешбэк покупателю: ${Math.round(o.sum * (c.pct || 3) / 100)} баллов – через 14 дней после «Доставлен»</p></div></div>` + orderLines(o) +
+    `<div class="card"><h2>История</h2><p class="muted" style="margin:0">${o.at} – заказ оформлен на сайте${o.col > 0 ? ' · оплачен картой' : ''}${o.col > 1 ? ' · отправлен' : ''}${o.col > 2 ? ' · доставлен' : ''}</p></div>`; },
+  'shop/clients': () => head(crumb('shop', 'clients'), 'Клиенты', 'Зарегистрированные покупатели: статус, баллы, покупки.') + kpis([['Клиентов', '128'], ['Новых за неделю', '9', '+3'], ['Gold и Black', '17'], ['Баллов на счетах', '96 400']]) +
+    `<div class="tools"><span class="search">Имя, фамилия, почта, телефон, №…</span><span class="chip on">Зарегистрированные</span><span class="chip">Гости</span><span class="chip">Заблокированные</span><a class="btn" href="#" data-noop>CSV</a></div>` +
+    table(['№', 'Имя', 'Статус', 'Баллы*', 'Заказов*', 'Покупки*', 'Последний'], CLIENTS.filter((c) => c.reg).map((c) => [`<b>${c.id}</b>`, c.name, tag(c.st), c.pts.toLocaleString('ru-RU'), String(c.orders), rub(c.spent), c.last]), (i) => 'shop/clients/' + CLIENTS.filter((c) => c.reg)[i].id),
+  'shop/clients/:id': (id) => { const c = client(id); const os = ORDERS.filter((o) => o.who === c.id); return head(crumb('shop', 'clients', c.name), `${c.name} <span class="muted" style="font-weight:400;font-size:15px">№ ${c.id}</span>`) +
+    `<div class="card"><h2>Статус</h2>${kpis([['Статус', c.st], ['Баллы с заказа', c.pct + ' %'], ['Сумма покупок', rub(c.spent)], ['Баллов доступно', c.pts.toLocaleString('ru-RU')]])}<p class="muted" style="margin:0">${c.next ? `До статуса «${c.next}» – ${rub(c.left)}` : 'Высший статус'}</p>${c.next ? `<div class="meter" style="margin-top:8px"><i style="width:${Math.round(c.spent / (c.spent + c.left) * 100)}%"></i></div>` : ''}</div>` +
+    `<div class="grid2"><div class="card"><h2>Профиль</h2><dl class="kv"><dt>Почта</dt><dd>${c.email}</dd><dt>Телефон</dt><dd>${c.phone}</dd><dt>Адрес</dt><dd>Курьер · Новосибирск</dd><dt>Рассылки</dt><dd>согласие есть</dd></dl><p style="margin-top:12px"><a class="btn" href="#" data-noop>Показать контакты</a> <a class="btn" href="#" data-noop>Изменить</a></p></div>` +
+    `<div class="card"><h2>Баллы</h2><dl class="kv"><dt>+500</dt><dd>Приветственный бонус</dd><dt>+${(Math.round(c.spent * c.pct / 100) || 0).toLocaleString('ru-RU')}</dt><dd>Кешбэк за заказы</dd><dt>−300</dt><dd>Оплата баллами</dd></dl><p style="margin-top:12px"><a class="btn pri" href="#" data-noop>Начислить</a> <a class="btn" href="#" data-noop>Списать</a></p></div></div>` +
+    `<div class="card"><h2>Заказы</h2>${os.length ? table(['№', 'Когда', 'Сумма*', 'Статус'], os.map((o) => [`<b>${o.no}</b>`, o.at, rub(o.sum), tag(o.st)]), (i) => 'shop/orders/' + os[i].id) : '<p class="muted" style="margin:0">Заказов пока нет</p>'}</div>` +
+    `<div class="card"><h2>Заметка</h2><p class="muted" style="margin:0">Любит оверсайз, просила звонить после 18:00</p></div>`; },
+  'shop/promo': () => head(crumb('shop', 'promo'), 'Промокоды', 'Один код в заказе, один раз на покупателя, вместе с баллами – нельзя.') +
+    `<div class="tools"><span class="search">Код…</span><span class="chip on">Действуют</span><span class="chip">Выключены</span><a class="btn pri" href="#" data-noop>+ Промокод</a></div>` +
+    table(['Код', 'Что даёт', 'Использован*', 'Лимит*', 'До', 'Статус'], PROMOS.map((p) => [`<b>${p.code}</b>`, p.what, String(p.used), p.limit, p.till, p.on ? tag('Оплачен').replace('Оплачен', 'действует') : '<span class="tag">выключен</span>']), (i) => 'shop/promo/' + PROMOS[i].id),
+  'shop/promo/:id': (id) => { const p = promo(id); return head(crumb('shop', 'promo', p.code), p.code) +
+    `<div class="card"><dl class="kv"><dt>Что даёт</dt><dd>${p.what}</dd><dt>Использован</dt><dd>${p.used} раз</dd><dt>Всего раз</dt><dd>${p.limit}</dd><dt>Действует до</dt><dd>${p.till}</dd><dt>Правила</dt><dd>один раз на покупателя · без оплаты баллами · на товары со скидкой – действует</dd></dl><p style="margin-top:14px"><a class="btn pri" href="#" data-noop>Сохранить</a> <a class="btn" href="#" data-noop>Выключить</a></p></div>`; },
+  'shop/loyalty': () => head(crumb('shop', 'loyalty'), 'Система лояльности', 'Статусы, проценты и пороги. Меняются здесь – начисление на сервере меняется за минуту.') +
+    `<div class="card"><h2>Статусы</h2>` + table(['Название', 'Порог покупок*', 'Баллы с заказа*', 'Клиентов*'], [['<b>Silver</b>', '0 ₽', '3 %', '111'], ['<b>Gold</b>', '50 000 ₽', '5 %', '14'], ['<b>Black</b>', '100 000 ₽', '7 %', '3']]) + `<p style="margin-top:12px"><a class="btn" href="#" data-noop>+ Добавить статус</a></p></div>` +
+    `<div class="grid3"><div class="card"><h2>За регистрацию</h2><b style="font-size:22px">500</b> баллов</div><div class="card"><h2>Оплата баллами</h2>до <b style="font-size:22px">50 %</b> заказа</div><div class="card"><h2>Баллы за заказ</h2>через <b style="font-size:22px">14</b> дней после «Доставлен»</div></div>` +
+    `<p><a class="btn pri" href="#" data-noop>Сохранить правила</a></p>`,
+};
+function bar(p) { return `<div style="display:flex;align-items:center;gap:8px;min-width:90px"><div class="meter" style="flex:1"><i style="width:${p * 2.5}%"></i></div><span class="muted" style="font-size:12px">${p} %</span></div>`; }
+function orderLines(o) {
+  const disc = o.promo ? Math.round(o.sum * 0.1) : 0;
+  return `<div class="card"><h2>Состав</h2>` + table(['Товар', 'Размер', 'Сумма*'], o.items.map(([p, s]) => [prod(p).t, s, rub(prod(p).p)]).concat(o.promo ? [[`Промокод <b>${o.promo}</b>`, '', '−' + rub(disc)]] : []).concat([['<b>К оплате</b>', '', `<b>${rub(o.sum - disc)}</b>`]])) + `</div>`;
+}
+function gate() {
+  return `<div class="gate"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+  <h1>Управление магазином</h1><p class="lead" style="margin-bottom:4px">Отдельный вход: заказы, деньги, клиенты и баллы.</p>
+  <label class="fld"><span>Логин</span><div>manager</div></label><label class="fld"><span>Пароль</span><div>••••••••</div></label>
+  <a class="btn pri" href="#" data-unlock>Войти</a>
+  <ul><li>Пароль от общей админки сюда не подходит.</li><li>СВЕРХ админ входит всегда.</li><li>В прототипе – вход без пароля.</li></ul></div>`;
+}
+function content() {
+  const { sec, page, id } = parse();
+  if (S.route === 'home') return homeTiles();
+  if (sec === 'shop' && !S.shopOk) return gate();
+  const f = SCREENS[sec + '/' + page + (id ? '/:id' : '')];
+  return (sec === 'shop' ? '' : '') + (f ? f(id) : '');
+}
+const shopBar = () => (parse().sec === 'shop' && S.shopOk ? `<div class="shopbar">${IC.lock.replace('class="lock"', 'class="lock" style="margin:0"')} Управление магазином – отдельный вход<a href="#" data-lockout>Выйти</a></div>` : '');
+function homeTiles() {
+  return `<div class="crumbs">Админка</div><h1>Добрый день, Артём</h1><p class="lead">3 новые заявки, 2 заказа ждут оплаты.</p><div class="tiles">${SECTIONS.map((s) => `<div class="tile"><div class="tt"><i>${IC[s.id]}</i>${s.title}${s.lock ? '<span class="lk">отдельный вход</span>' : ''}</div><p>${s.desc}</p><ul>${s.items.map(([p, t, n]) => `<li>${lnk(s.id + '/' + p, `<span>${t}</span><span class="muted">${n ? n + ' ›' : '›'}</span>`)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+}
+const userBox = (dark) => `<div class="user"><span class="who">Артём · СВЕРХ админ</span><span class="ava">АГ</span>${dark ? '<a class="btn" href="#" data-noop>Выйти</a>' : '<a class="btn ghost-w" href="#" data-noop>Выйти</a>'}</div>`;
+
+// ── вариант А ──
+function navA() {
+  const { sec, page } = parse(); const s = secOf(sec);
+  if (!isPhone()) {
+    return `<div class="va"><div class="hd bar1"><a class="logo" href="#" data-go="site/pages">ALEX KROWN<small>админка</small></a><nav class="secs">${SECTIONS.map((x) => lnk(x.id + '/' + x.items[0][0], x.title + (x.lock ? IC.lock : ''), x.id === sec ? 'on' : '')).join('')}</nav><button class="tob" data-nav="b" style="margin-left:auto" title="Вернуть боковое меню">${IC.sidev}Меню сбоку</button>${userBox().replace('class="user"', 'class="user" style="margin-left:0"')}</div>
+    <nav class="subnav">${s.items.map(([p, t, n]) => lnk(sec + '/' + p, t + (n ? ` <span class="tag g" style="margin-left:4px">${n}</span>` : ''), p === page ? 'on' : '')).join('')}</nav>${shopBar()}<div class="main">${content()}</div></div>`;
+  }
+  return `<div class="hd pa-top"><span class="ttl">${s.title}</span><span class="ava" style="width:30px;height:30px;border-radius:50%;background:var(--ga);color:#0c2a28;display:grid;place-items:center;font-weight:700;font-size:12px">АГ</span></div>
+  <div class="chips">${s.items.map(([p, t, n]) => lnk(sec + '/' + p, t + (n ? ' · ' + n : ''), 'chip' + (p === page ? ' on' : ''))).join('')}</div>${shopBar()}
+  <div class="scroll"><div class="main">${content()}</div></div>
+  <nav class="tabbar">${SECTIONS.map((x) => lnk(x.id + '/' + x.items[0][0], IC[x.id] + `<span>${x.short}${x.lock ? ' 🔒' : ''}</span>` + (x.id === 'site' ? '<span class="bdg">3</span>' : x.id === 'shop' ? '<span class="bdg">2</span>' : ''), x.id === sec ? 'on' : '')).join('')}<a href="#" data-sheet>${IC.more}<span>Ещё</span></a></nav>
+  ${S.sheet ? `<div class="sheet-bg" data-close></div><div class="sheet"><div class="grab"></div><b>Артём · СВЕРХ админ</b><a href="#" data-noop>Открыть сайт <span>›</span></a><a href="#" data-noop>Сменить пароль <span>›</span></a>${S.shopOk ? '<a href="#" data-lockout>Выйти из магазина <span>›</span></a>' : ''}<a href="#" data-noop>Выйти из админки <span>›</span></a></div>` : ''}`;
+}
+// ── вариант Б ──
+function sideList(cls) {
+  const { sec, page } = parse();
+  if (cls === 'side') return SECTIONS.map((x) => `<h4><span>${x.title}</span>${x.lock ? IC.lock : ''}</h4>${x.items.map(([p, t, n]) => `<a href="#${x.id}/${p}" data-go="${x.id}/${p}" ${S.col ? `title="${t}${n ? ' · ' + n : ''}"` : ''} class="it${x.id === sec && p === page ? ' on' : ''}${n ? ' has' : ''}"><i class="ic">${IC[p] || ''}</i><span class="tx">${t}</span>${cnt(n)}</a>`).join('')}`).join('');
+  return SECTIONS.map((x) => `<h4><span>${x.title}</span>${x.lock ? IC.lock : ''}</h4>${x.items.map(([p, t, n]) => lnk(x.id + '/' + p, `<span>${t}</span>${n ? `<span class="tag g">${n}</span>` : ''}`, 'it' + (x.id === sec && p === page ? ' on' : ''))).join('')}`).join('');
+}
+function navB() {
+  const { sec, page } = parse(); const s = secOf(sec); const it = s.items.find((x) => x[0] === page);
+  if (!isPhone()) {
+    return `<div class="vb${S.col ? ' mini' : ''}"><aside class="side"><a class="logo" href="#" data-go="site/pages"><span class="full">ALEX KROWN</span><span class="short">AK</span><small>админка</small></a><nav class="sl">${sideList('side')}</nav><div class="foot">
+      <button class="sbtn" data-col ${S.col ? 'title="Развернуть меню"' : ''}>${S.col ? IC.expand : IC.collapse}<span>Свернуть меню</span></button>
+      <div class="user"><span class="ava">АГ</span><span class="who">Артём · СВЕРХ</span></div>
+      ${S.col ? `<button class="sbtn" data-nav="a" title="Меню сверху">${IC.top}</button>` : `<div class="navsw">Меню<span class="seg2"><button class="on" data-nav="b">Сбоку</button><button data-nav="a">Сверху</button></span></div>`}
+    </div></aside>
+    <div><div class="vb-top"><div class="crumbs">${s.title} › <b style="color:var(--tx)">${it ? it[1] : ''}</b></div>${userBox(true)}</div>${shopBar()}<div class="main">${content()}</div></div></div>`;
+  }
+  const quick = [['site/leads', 'leads', 'Заявки', 3], ['site/sales', 'sales', 'Продажи'], ['shop/orders', 'orders', 'Заказы', 2]];
+  return `<div class="hd pa-top"><button class="burger" data-drawer>${IC.menu.replace('<svg', '<svg width="20" height="20"')}</button><span class="ttl">${it ? it[1] : s.title}</span><span class="ava" style="width:30px;height:30px;border-radius:50%;background:var(--ga);color:#0c2a28;display:grid;place-items:center;font-weight:700;font-size:12px">АГ</span></div>${shopBar()}
+  <div class="scroll"><div class="main">${content()}</div></div>
+  <nav class="tabbar">${quick.map(([r, ic, t, n]) => lnk(r, IC[ic] + `<span>${t}</span>` + (n ? `<span class="bdg">${n}</span>` : ''), S.route.startsWith(r) ? 'on' : '')).join('')}<a href="#" data-drawer>${IC.menu}<span>Меню</span></a></nav>
+  ${S.drawer ? `<div class="drawer-bg" data-close></div><div class="drawer"><div class="dh"><b class="logo">ALEX KROWN<small>админка</small></b><button class="burger" data-close>✕</button></div>${sideList('drawer')}<h4>Артём · СВЕРХ админ</h4><a class="it" href="#" data-noop>Выйти <span>›</span></a></div>` : ''}`;
+}
+function render() {
+  document.getElementById('stage').className = 'stage' + (isPhone() ? ' phone' : '');
+  document.getElementById('addr').innerHTML = urlOf();
+  for (const b of document.querySelectorAll('#dev button')) b.classList.toggle('on', b.dataset.v === S.dev);
+  document.getElementById('screen').innerHTML = !isPhone() && S.v === 'a' ? navA() : navB();
+  document.documentElement.style.setProperty('--pph', document.getElementById('pp').offsetHeight + 'px');
+}
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('[data-go],[data-noop],[data-unlock],[data-lockout],[data-sheet],[data-drawer],[data-close],[data-nav],[data-col],#dev button');
+  if (!t) return;
+  e.preventDefault();
+  if (t.closest('#dev')) { S.dev = t.dataset.v; return render(); }
+  if (t.dataset.nav !== undefined) { S.v = t.dataset.nav; LS.set('ak-nav', S.v); return render(); }
+  if (t.dataset.col !== undefined) { S.col = !S.col; LS.set('ak-nav-col', S.col ? '1' : '0'); return render(); }
+  if (t.dataset.go !== undefined) return go(t.dataset.go);
+  if (t.dataset.unlock !== undefined) { S.shopOk = true; return render(); }
+  if (t.dataset.lockout !== undefined) { S.shopOk = false; S.sheet = false; return render(); }
+  if (t.dataset.sheet !== undefined) { S.sheet = true; return render(); }
+  if (t.dataset.drawer !== undefined) { S.drawer = true; return render(); }
+  if (t.dataset.close !== undefined) { S.sheet = false; S.drawer = false; return render(); }
+  if (t.dataset.noop !== undefined) { t.animate([{ transform: 'scale(.96)' }, { transform: 'scale(1)' }], 160); }
+});
+if (window.innerWidth < 700) { S.dev = 'phone'; document.getElementById('devGrp').style.display = 'none'; }
+const q = new URLSearchParams(location.search);
+if (q.get('v') === 'a' || q.get('v') === 'b') S.v = q.get('v');
+if (q.get('col')) S.col = q.get('col') === '1';
+if (q.get('dev')) S.dev = q.get('dev');
+if (q.get('r') && SCREENS[q.get('r').replace(/\/\d+$/, '/:id')]) { S.route = q.get('r'); if (S.route.startsWith('shop/')) S.shopOk = true; }
+render();
+window.addEventListener('resize', () => document.documentElement.style.setProperty('--pph', document.getElementById('pp').offsetHeight + 'px'));
+})();
+</script>
+</body>
+</html>
