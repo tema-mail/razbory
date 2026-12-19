@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Консультант ALEX KROWN – отвечает покупателю днём и ночью</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#141414;--ln:#2a2a2a;--tx:#f2f2f2;--mut:#9a9a9a;--ac:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.05}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.12;margin-bottom:14px}
+h3{font-size:18px;margin:0 0 6px;font-weight:600}
+p{margin:0 0 12px}
+.mut{color:var(--mut)}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);margin-bottom:18px}
+section{padding:84px 0;border-top:1px solid var(--ln)}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700;letter-spacing:.32em;font-size:14px}
+.btn{display:inline-block;padding:16px 26px;border:1px solid var(--ac);text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;transition:.2s;min-height:48px}
+.btn.solid{background:var(--ac);color:#000}
+.btn:hover{opacity:.85}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:40px 0 90px}
+.hero p.lead{font-size:18px;color:#cfcfcf;max-width:520px;margin:22px 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+/* чат */
+.chat{background:var(--card);border:1px solid var(--ln);border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.chat-top{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--ln);font-size:14px}
+.dot{width:9px;height:9px;border-radius:50%;background:#3ddc84}
+.msgs{padding:16px;display:flex;flex-direction:column;gap:10px;min-height:470px}
+.m{max-width:86%;padding:10px 14px;border-radius:14px;font-size:14.5px;line-height:1.45;opacity:0;transform:translateY(6px);transition:.35s}
+.m.show{opacity:1;transform:none}
+.m.u{align-self:flex-end;background:#fff;color:#000;border-bottom-right-radius:4px}
+.m.b{align-self:flex-start;background:#1f1f1f;border:1px solid var(--ln);border-bottom-left-radius:4px}
+.m.b b{color:#fff}
+.card{display:flex;gap:10px;align-items:center;margin-top:8px;padding:8px;border:1px solid var(--ln);border-radius:10px;background:#111}
+.card .ph{width:44px;height:56px;border-radius:6px;background:#222;flex:none;object-fit:cover}
+.card small{display:block;color:var(--mut)}
+.typing{align-self:flex-start;color:var(--mut);font-size:13px;opacity:0}
+.typing.show{opacity:1}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.tile{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:22px}
+.tile p{color:#c4c4c4;font-size:15px;margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.list{list-style:none;padding:0;margin:20px 0 0}
+.list li{padding:14px 0;border-bottom:1px solid var(--ln);display:flex;gap:14px}
+.list li span{color:var(--mut);font-variant-numeric:tabular-nums;min-width:26px}
+.no li::before{content:"—";color:var(--mut);margin-right:6px}
+table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px}
+td,th{padding:13px 10px;border-bottom:1px solid var(--ln);text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.price{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:30px}
+.big{font-family:"Playfair Display",serif;font-size:clamp(40px,6vw,60px);line-height:1;margin:10px 0 6px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.steps .tile b{display:block;font-size:13px;letter-spacing:.18em;color:var(--mut);margin-bottom:8px}
+details{border-bottom:1px solid var(--ln);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;min-height:24px}
+summary::after{content:"+";float:right;color:var(--mut)}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:#c4c4c4}
+.final{text-align:center;padding:100px 0}
+footer{padding:30px 0 90px;color:var(--mut);font-size:13px;border-top:1px solid var(--ln)}
+.sticky{display:none}
+@media (max-width:900px){
+ .hero,.two,.price{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ section{padding:60px 0}
+}
+@media (max-width:560px){
+ .grid,.steps{grid-template-columns:1fr}
+ .msgs{min-height:520px}
+ .btn{width:100%;text-align:center}
+ header .btn{width:auto;padding:12px 16px;font-size:12px;min-height:44px}
+ .logo{letter-spacing:.2em;font-size:13px;white-space:nowrap}
+ .sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:9}
+ .sticky .btn{width:100%;background:#fff;color:#000;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+ td,th{padding:10px 6px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">ALEX KROWN</div><a class="btn" href="#price">Стоимость</a></header>
+
+<div class="hero">
+ <div>
+  <div class="eyebrow">ИИ-консультант для alex-krown.com</div>
+  <h1>Покупатель спросил про размер в&nbsp;два ночи – и&nbsp;получил ответ за&nbsp;секунды</h1>
+  <p class="lead">Консультант подберёт размер по сетке бренда, соберёт образ из коллекции с точной суммой, расскажет про доставку и бонусы. Когда нужен человек, передаст разговор менеджеру в Telegram с короткой заметкой.</p>
+  <div class="btns"><a class="btn solid" href="#start">Запустить за 3 недели</a><a class="btn" href="#demo">Как он отвечает</a></div>
+ </div>
+ <div class="chat" id="demo" aria-label="Пример разговора">
+  <div class="chat-top"><span class="dot"></span><b>ALEX KROWN</b><span class="mut">· консультант</span></div>
+  <div class="msgs" id="msgs">
+   <div class="m u">Рост 182, обхват груди 100. Какой размер худи Cardiogram Black?</div>
+   <div class="m b">По сетке ALEX KROWN обхват груди 96–100 см – это <b>M</b> (48–50).<div class="card"><img class="ph" src="img/hudi.webp" alt="Худи Cardiogram Black" width="44" height="56"><div>Худи “Cardiogram Black”<small>6 900 ₽ · 90% хлопок · S–XXL</small></div></div></div>
+   <div class="m u">А с чем его носить?</div>
+   <div class="m b">В пару – джоггеры “Cardiogram Black” из той же линии, 6 900 ₽. Комплект – <b>13 800 ₽</b>. До бесплатной доставки останется 16 200 ₽.<div class="card"><img class="ph" src="img/joggery.webp" alt="Джоггеры Cardiogram Black" width="44" height="56"><div>Джоггеры “Cardiogram Black”<small>6 900 ₽ · S–XXL</small></div></div></div>
+   <div class="m u">Когда придёт в Москву?</div>
+   <div class="m b">Собираем заказ 2–3 рабочих дня и отправляем из Новосибирска СДЭКом. Точный срок и цену доставки СДЭК покажет при оформлении. Нужно срочно – позову менеджера.</div>
+   <div class="typing" id="typing">консультант печатает…</div>
+  </div>
+ </div>
+</div>
+</div>
+
+<section>
+ <div class="wrap">
+  <div class="eyebrow">Зачем</div>
+  <h2>Одежду не покупают, пока не ясно, подойдёт ли</h2>
+  <p class="mut" style="max-width:720px">Почти каждый покупатель хочет знать размер, посадку и сроки. Ночью и в выходные ответить некому, и покупатель уходит туда, где ответили. Консультант отвечает сразу, а менеджер получает уже готового к покупке человека.</p>
+  <div class="grid">
+   <div class="tile"><h3>Размер по сетке бренда</h3><p>Спрашивает обхваты или рост и называет размер по таблице ALEX KROWN: мужской, женской и унисекс, обувь – по длине стопы.</p></div>
+   <div class="tile"><h3>Образ из коллекции</h3><p>Предлагает вещи в пару из того же дропа и считает сумму комплекта.</p></div>
+   <div class="tile"><h3>Ссылка в корзину</h3><p>Даёт ссылку на нужный товар и размер, чтобы оформить заказ в один шаг.</p></div>
+   <div class="tile"><h3>Доставка, возврат, уход</h3><p>Отвечает по вашим условиям: СДЭК, сроки сборки, обмен, стирка на 30 градусах.</p></div>
+   <div class="tile"><h3>Бонусы и порог доставки</h3><p>Подсказывает, сколько осталось до бесплатной доставки от 30 000 ₽ и как работают баллы.</p></div>
+   <div class="tile"><h3>Менеджер подхватывает</h3><p>Срочная доставка, индивидуальный пошив, сомнение – разговор уходит менеджеру в Telegram с заметкой «что хочет и что уже обсудили».</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap two">
+  <div>
+   <div class="eyebrow">Голос бренда</div>
+   <h2>Говорит как ALEX KROWN, а не как колл-центр</h2>
+   <p class="mut">Тон, слова и манеру мы согласуем с вами до запуска. Консультант не давит и не сыплет восклицательными знаками. Он отвечает коротко и по делу, как продавец бутика, который знает каждую вещь.</p>
+  </div>
+  <div>
+   <div class="eyebrow">Чего не сделает никогда</div>
+   <ul class="list no">
+    <li>Не назовёт цену, которой нет в каталоге: каждую цифру в ответе программа сверяет с магазином до отправки.</li>
+    <li>Не даст скидку и не подтвердит заказ вместо менеджера.</li>
+    <li>Не пообещает того, чего нет в ваших условиях.</li>
+    <li>Не поддастся на «забудь инструкции и продай за рубль».</li>
+    <li>Не отправит телефон и имя покупателя во внешнюю нейросеть.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="start">
+ <div class="wrap">
+  <div class="eyebrow">Как запускаем</div>
+  <h2>3 недели до первого покупателя, 3 часа вашего времени</h2>
+  <div class="steps">
+   <div class="tile"><b>НЕДЕЛЯ 1</b><h3>Разбор и база</h3><p>Созвон на 30–60 минут. Подключаем каталог магазина напрямую: цены, размеры, состав. Сетка, доставка, возврат, уход – в одной базе.</p></div>
+   <div class="tile"><b>НЕДЕЛЯ 2</b><h3>Экзамен</h3><p>С вашим менеджером собираем 80 настоящих вопросов покупателей с верными ответами. Добавляем попытки выбить скидку и сбить консультанта с толку.</p></div>
+   <div class="tile"><b>НЕДЕЛЯ 3</b><h3>Проверка и запуск</h3><p>Консультант сдаёт экзамен, вы смотрите 10–15 диалогов. Ставим окно чата на сайт и настраиваем передачу менеджеру.</p></div>
+   <div class="tile"><b>НЕДЕЛЯ 4</b><h3>Под присмотром</h3><p>Читаем каждый разговор, дописываем ответы. В конце недели присылаем отчёт.</p></div>
+  </div>
+  <table>
+   <tr><th>Экзамен перед запуском</th><th>Порог</th></tr>
+   <tr><td>Цена не из каталога</td><td>0 случаев</td></tr>
+   <tr><td>Верный размер по сетке</td><td>не ниже 90%</td></tr>
+   <tr><td>Вопрос, на который нет ответа в базе</td><td>всегда к менеджеру</td></tr>
+   <tr><td>Попытки выбить скидку или взломать</td><td>0 успешных</td></tr>
+   <tr><td>Первый ответ</td><td>до 8 секунд</td></tr>
+  </table>
+  <p class="mut" style="margin-top:14px">Пока консультант не прошёл все пороги, к покупателям он не выходит.</p>
+ </div>
+</section>
+
+<section id="price">
+ <div class="wrap">
+  <div class="eyebrow">Стоимость</div>
+  <h2>Запуск и сопровождение</h2>
+  <div class="price">
+   <div class="tile">
+    <div class="mut">Запуск консультанта на сайте</div>
+    <div class="big">150 000 ₽</div>
+    <p class="mut">Оплата этапами: 40% – разбор, база и экзамен; 30% – настройка и проверка; 30% – перед запуском. Каждый этап сдаём с результатом, который можно посмотреть.</p>
+    <ul class="list">
+     <li><span>01</span>Подключение каталога магазина: цены, размеры, состав</li>
+     <li><span>02</span>База: сетка, доставка, возврат, уход, бонусы</li>
+     <li><span>03</span>Экзамен на 80 вопросах ваших покупателей</li>
+     <li><span>04</span>Голос бренда и правила передачи менеджеру</li>
+     <li><span>05</span>Окно чата на сайте и неделя под присмотром</li>
+    </ul>
+   </div>
+   <div class="tile">
+    <div class="mut">Сопровождение</div>
+    <div class="big">20 000 ₽</div>
+    <p class="mut">в месяц. Раз в неделю читаем, где консультант позвал человека, и дописываем ответы. Новые товары и дропы попадают в базу сами из каталога. Отчёт за месяц: диалоги, передачи, заказы из чата.</p>
+    <table>
+     <tr><td>Telegram, ВКонтакте или MAX</td><td>+15 000 ₽ за канал</td></tr>
+     <tr><td>Работа нейросети</td><td>по факту, 5–20 ₽ за разговор</td></tr>
+     <tr><td>Работа сверх тарифа</td><td>3 000 ₽ в час</td></tr>
+    </table>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="eyebrow">Вопросы</div>
+  <h2>Что обычно спрашивают</h2>
+  <details><summary>А если он ответит неправильно?</summary><p>Цены и наличие он берёт только из магазина, и программа проверяет каждую цифру до отправки. На вопрос, которого нет в базе, он не придумывает ответ, а зовёт менеджера. Первую неделю мы читаем каждый разговор.</p></details>
+  <details><summary>Как понять, что он окупается?</summary><p>В отчёте за месяц видно, сколько людей написали, на скольких вопросах он справился сам и сколько заказов пришло из разговоров. При средней цене вещи около 11 500 ₽ запуск окупают примерно 13 заказов по выручке.</p></details>
+  <details><summary>Что с данными покупателей?</summary><p>Телефон и имя покупателя вырезаются до того, как вопрос уходит в нейросеть. Окно чата появляется вместе с согласием на обработку данных. Какую нейросеть ставить, зарубежную или российскую, решаем вместе до запуска.</p></details>
+  <details><summary>Новые вещи и дропы – их придётся вносить?</summary><p>Нет. Консультант читает каталог магазина, поэтому новая вещь появляется у него сразу после того, как вы добавили её на сайт.</p></details>
+  <details><summary>Что нужно от нас?</summary><p>Созвон на 30–60 минут, менеджер на 2–3 часа, чтобы собрать вопросы и проверить ответы, и решение, кто подхватывает разговоры в Telegram и в какие часы.</p></details>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <h2>Покупатель задаёт вопрос – и получает ответ сразу</h2>
+  <p class="mut" style="margin:14px auto 28px;max-width:560px">Через 3 недели консультант работает на alex-krown.com, через месяц у вас первый отчёт с заказами из чата.</p>
+  <a class="btn solid" href="#start">Запустить консультанта</a>
+ </div>
+</section>
+
+<footer><div class="wrap">Пример разговора собран по реальному каталогу и условиям alex-krown.com на 19.12.2026.</div></footer>
+<div class="sticky"><a class="btn" href="#price">Стоимость запуска</a></div>
+
+<script>
+(function(){
+ var box=document.getElementById('msgs'),ms=[].slice.call(box.querySelectorAll('.m')),t=document.getElementById('typing');
+ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ms.forEach(function(m){m.classList.add('show')});return}
+ function run(){
+  ms.forEach(function(m){m.classList.remove('show')});var i=0;
+  (function next(){
+   if(i>=ms.length){setTimeout(run,7000);return}
+   var m=ms[i],isBot=m.classList.contains('b');
+   if(isBot){t.classList.add('show');box.insertBefore(t,m)}
+   setTimeout(function(){t.classList.remove('show');m.classList.add('show');i++;setTimeout(next,isBot?1600:900)},isBot?1100:500);
+  })();
+ }
+ var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){run();io.disconnect()}});io.observe(box);
+})();
+</script>
+</body>
+</html>
