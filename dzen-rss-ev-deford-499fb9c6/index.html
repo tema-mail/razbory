@@ -1,0 +1,104 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Дзен: обе ленты в бою, в каждой по 10 статей с обложками – осталось нажать «Проверить»</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Дзен: обе ленты в бою, в каждой по 10 статей с обложками – осталось нажать «Проверить»</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>20.12.2026. EV Sibir – evolutioncarservice.ru/rss_dzen, личный блог – deford.ru/rss_dzen_artem_galimov. Дзен заберёт статьи черновиками: выпускаешь ты.</p>
+<h2>Ленты работают и закрыты от поиска</h2>
+<ul>
+<li>Обе отвечают 200, тип application/rss+xml, XML без ошибок, в каждой 10 статей. У EV лента открывается и по http, у deford http уводит на https.</li>
+<li>Лента, страницы статей и обложки закрыты от индексации: заголовок X-Robots-Tag noindex, у страниц ещё meta noindex. В карту сайта не входят. robots.txt не трогали: запрет закрыл бы ленту и от робота Дзена.</li>
+<li>Статьи уходят с пометкой «черновик» (native-draft), обложка – JPEG 1200×675.</li>
+<li>Проверено после выкладки: защита сайта чистая на обоих доменах. Вход СВЕРХ админа в ЛК EV – 303 в кабинет. Замок кабинета deford проверяют тесты при каждой выкладке, прошли.</li>
+</ul>
+<h2>EV Sibir: 10 статей по верхнему спросу на гибриды и электромобили</h2>
+<p>У каждой статьи своя сцена из жизни владельца, своя польза без нас, в конце переход на страницу модели с меткой utm. Все факты – только со страниц сайта. Проверки: красный список, длинные тире, живая ссылка.</p>
+<ul>
+<li><a href="https://evolutioncarservice.ru/dzen/changan-qiyuan-q05/">Почему за ТО Changan Qiyuan Q05 не называют цену по телефону?</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/changan-uni-k-idd/">На чём сейчас едет ваш Changan UNI-K iDD – на батарее или на бензине?</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/geely-atlas-pro/">Atlas Pro или новый Atlas: почему мастер первым делом спросит, какой у вас</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/geely-ex5/">В Geely EX5 нет моторного масла: что тогда делают на ТО</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/geely-monjaro/">Купили Monjaro, а экраны на китайском: что с этим делать</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/lixiang-l9/">Покупаете LiXiang L9 с рук: что проверить, пока деньги ещё у вас</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/tank-400/">Гибридный Tank 400 на ТО у мастера по рамникам: что останется непроверенным</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/voyah-free/">Зачем менять масло в Voyah Free, если вы почти не ездите на бензине?</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/zeekr-8x/">Zeekr 8X новее любой инструкции в интернете: как перевести его на русский</a></li>
+<li><a href="https://evolutioncarservice.ru/dzen/zeekr-9x/">Перевели Zeekr 9X на русский, а второй ряд остался китайским: почему так</a></li>
+</ul>
+<p><img loading="lazy" alt="Обложки EV Sibir" src="oblozhki-ev.webp" /></p>
+<h2>Личный блог: 10 статей от твоего лица</h2>
+<p>Пишешь ты, «я». В каждой – одна фраза «кто я»: маркетолог, студия Дефорд, свои бизнесы TEYES Sibir и EV Sibir в Новосибирске. Цифры – только из фактов бренда: срез нейросетей от 10.12, 15 лет в маркетинге, 500+ сайтов. Цен, гарантий, клиентов и конкурентов нет. Тексты не повторяют статьи блога: ни одного совпадающего предложения. Ссылка в конце ведёт на главную deford.ru с меткой: раздела /blog/ пока нет.</p>
+<ul>
+<li><a href="https://deford.ru/dzen/prodvizhenie-v-neyrosetyah/">Нейросеть советует клиентам не вас: что я понял, проверив два своих бизнеса</a></li>
+<li><a href="https://deford.ru/dzen/geo-prodvizhenie/">Подрядчик предлагает GEO-продвижение: это что-то новое или SEO под другим именем?</a></li>
+<li><a href="https://deford.ru/dzen/kak-vybrat-podryadchika-geo/">Вам звонят с продвижением в нейросетях: какие вопросы я бы задал до договора</a></li>
+<li><a href="https://deford.ru/dzen/znaet-li-neyroset-vash-biznes/">Знает ли нейросеть ваш бизнес – как владельцу проверить это самому за 15 минут</a></li>
+<li><a href="https://deford.ru/dzen/yandex-neyro-i-alisa/">Почему Алиса советует клиенту не вас и что для этого поправить в самом Яндексе</a></li>
+<li><a href="https://deford.ru/dzen/sayt-dlya-lyudey-i-neyrosetey/">Сайт красивый, а заявок нет: почему его не понимают ни клиенты, ни нейросети</a></li>
+<li><a href="https://deford.ru/dzen/marketing-na-svoih-biznesah/">Маркетолог хоть раз платил за рекламу сам? Почему я проверяю всё на своих бизнесах</a></li>
+<li><a href="https://deford.ru/dzen/kakoy-sayt-nuzhen-biznesu/">Визитка, лендинг или магазин: какой сайт нужен вашему бизнесу и почему решает не бюджет</a></li>
+<li><a href="https://deford.ru/dzen/chto-ubrat-s-sayta/">Люди заходят на сайт и уходят без заявки: что я бы убрал с него в первую очередь</a></li>
+<li><a href="https://deford.ru/dzen/metrika-za-15-minut/">С сайта перестали приходить заявки: что посмотреть в Метрике за 15 минут</a></li>
+</ul>
+<p><img loading="lazy" alt="Обложки личного блога" src="oblozhki-deford.webp" /></p>
+<p>Обложки нарисованы бесплатно через Codex: я посмотрел каждую. Логотипов, номеров и читаемых экранов нет. Три обложки перерисовал: на одной была эмблема чужой марки, на другой старый джип, на третьей Москва за окном.</p>
+<h2>Нужно от тебя</h2>
+<ol>
+<li>В студии Дзена нажать «Проверить» на обоих сайтах. Файлы подтверждения висят с утра, ленты полные.</li>
+<li>Выпустить черновики, когда Дзен их заберёт.</li>
+<li>Решить расхождения на сайте EV. В статьи спорные цифры не попали, но статьи ведут на эти страницы:
+   - Русификация Monjaro: от 25 000 ₽ на одной странице, от 50 000 ₽ на другой. У Atlas – от 25 000 против от 42 000 ₽.
+   - Voyah Free: масло в редукторах – 20 000 км или 30 000 км, свечи – 13 500 или 10 000 ₽.
+   - Zeekr 8X и 9X: на страницах русификации это гибриды. В FAQ страницы ТО написано «полностью электрический, двигателя нет». SIM для 9X стоит от 30 000 или от 25 000 ₽, мастер-аккаунт – от 25 000 или от 65 000 ₽.
+   - Li L9: на странице ТО есть «калибровка пневмоподвески от 25 000 ₽», а 21.10 ты решил её не делать.
+   - Tank: одна страница пишет, что гарантия не снимается, блог – что у параллельного импорта заводской гарантии обычно нет.</li>
+<li>Geely EX5 и Galaxy E5 – одна и та же машина? Если да, допишу цену русификации в статью.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Любую статью целиком – ссылки выше.</li>
+<li>Как устроена лента: код и проверки.</li>
+<li>Техдолг, записанный в проектах: обновить astro и vite в EV и deford.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
