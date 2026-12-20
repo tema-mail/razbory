@@ -1,0 +1,275 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Учёт СТО + CRM лидов + сквозная аналитика: 3 сервиса и 1 новый, связанные телефоном и номером лида</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Учёт СТО + CRM лидов + сквозная аналитика: 3 сервиса и 1 новый, связанные телефоном и номером лида</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Сливать всё в одну программу не нужно. Учёт СТО и CRM лидов остаются отдельными, их связывают события «записан → приехал → оплатил». Сквозная аналитика – новый отдельный сервис: она только читает обе системы и Метрику, считает рубль рекламы до рубля в кассе и отдаёт оплаты обратно в Директ.</p>
+<p><em>План до работы, 20.12.2026. Сверено с кодом: Учёт СТО (коммит cae91a9), CRM лидов (docs/sostoyanie.md, стоит с 07.12), Звонки (тест на телефоне 13.12). Часы – оценка, не факт.</em></p>
+<h2>Как всё связано</h2>
+<p><img loading="lazy" alt="Сервисы и связи" src="1-servisy.webp" /></p>
+<p>Зелёное уже есть, синее – новое, пунктир – чужие сервисы. Подписи на стрелках – что именно передаётся.</p>
+<h2>Что отдельный сервис, а что соединено</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Отдельно?</th>
+<th>Почему</th>
+<th>С кем связано</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сайт TEYES + модуль «источник заявки»</td>
+<td>да, есть</td>
+<td>живёт своей жизнью, уже пишет канал и метки</td>
+<td>отдаёт заявку в CRM</td>
+</tr>
+<tr>
+<td>CRM лидов (Chatwoot + свой экран)</td>
+<td>да, есть</td>
+<td>тяжёлая (≈690 МБ), уже роняла общий сервер – к бою на свой сервер; хозяин переписки</td>
+<td>Сайт, Звонки, Учёт, Аналитика</td>
+</tr>
+<tr>
+<td>Звонки (Android + приёмник)</td>
+<td>да, есть</td>
+<td>принимает файлы записей, своя нагрузка</td>
+<td>номер и запись – в CRM</td>
+</tr>
+<tr>
+<td>Учёт СТО</td>
+<td>да, есть</td>
+<td>хозяин машин и денег; лёгкий (160 МБ); упадёт CRM – касса и сетка работают</td>
+<td>CRM (события), Аналитика (деньги)</td>
+</tr>
+<tr>
+<td><strong>Сквозная аналитика</strong></td>
+<td><strong>да, новый</strong></td>
+<td>только читает, ничего не меняет; нужна и там, где Учёта нет (EV, Evolution BY) – один сервис на все проекты</td>
+<td>читает CRM, Учёт, Метрику, рекламу; пишет в Метрику и бота</td>
+</tr>
+<tr>
+<td>Напоминания и согласование клиенту</td>
+<td>нет – внутри Учёта</td>
+<td>повод (ТО, отложенная работа) знает Учёт</td>
+<td>отправка – через каналы CRM, чтобы переписка была одна</td>
+</tr>
+<tr>
+<td>Склад</td>
+<td>нет – внутри Учёта</td>
+<td>уже есть остатки и списание по ЗН</td>
+<td>МойСклад – только если решишь (вопрос ниже)</td>
+</tr>
+<tr>
+<td>Сводка Артёму</td>
+<td>нет – внутри Аналитики</td>
+<td>цифры там</td>
+<td>Telegram-бот</td>
+</tr>
+<tr>
+<td>«Шина событий»</td>
+<td>не нужна</td>
+<td>прямые вебхуки + ночная сверка проще и дешевле</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Кто чем владеет и чем сшиваем</h2>
+<p><img loading="lazy" alt="Хозяева данных и ключи" src="3-klyuchi.webp" /></p>
+<ul>
+<li><strong>Деньги – только из Учёта.</strong> Ручное поле «Оплата, ₽» в CRM уходит: сумма приходит сама, когда заказ-наряд проведён.</li>
+<li><strong>Канал – только из CRM</strong> (первое касание с сайта или площадки). Учёт его хранит в записи, но не меняет.</li>
+<li><strong>Ключи:</strong> телефон в одном виде 7XXXXXXXXXX, номер лида (lead_id) идёт в запись и заказ-наряд, номер ЗН с суммой – в аналитику.</li>
+<li><strong>Надёжность:</strong> каждое событие отправитель повторяет, пока не получит «принято»; ночью аналитика сверяет всё целиком и ловит потерянное.</li>
+</ul>
+<h2>Путь одного лида: от клика до денег и обратно</h2>
+<p><img loading="lazy" alt="Путь лида" src="2-put-lida.webp" /></p>
+<p>Оранжевые ветки – что бывает не по плану: отказ, не приехал, старый клиент, звонок без метки. Старого клиента (телефон уже есть в Учёте) рекламе не приписываем – это «повторный визит», иначе реклама будет выглядеть лучше, чем есть.</p>
+<h2>Что считает сквозная аналитика</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Цифра</th>
+<th>Как считается</th>
+<th>Откуда</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Стоимость лида</td>
+<td>расход канала ÷ лиды канала</td>
+<td>реклама + CRM</td>
+</tr>
+<tr>
+<td>Стоимость записи и приезда</td>
+<td>расход ÷ записи, расход ÷ приехали</td>
+<td>реклама + Учёт</td>
+</tr>
+<tr>
+<td>Стоимость клиента</td>
+<td>расход ÷ новые оплатившие</td>
+<td>реклама + Учёт</td>
+</tr>
+<tr>
+<td>Выручка и маржа канала</td>
+<td>сумма оплаченных ЗН − запчасти − зарплата мастеров</td>
+<td>Учёт</td>
+</tr>
+<tr>
+<td>ROMI</td>
+<td>(маржа − расход) ÷ расход</td>
+<td>всё вместе</td>
+</tr>
+<tr>
+<td>Прогноз денег</td>
+<td>лиды в работе × доля дошедших до оплаты × средний чек канала</td>
+<td>CRM + Учёт</td>
+</tr>
+<tr>
+<td>Менеджеры</td>
+<td>время первого ответа, лид → запись, отказы с причинами</td>
+<td>CRM (уже считает)</td>
+</tr>
+<tr>
+<td>Приёмщики и мастера</td>
+<td>приехал → оплатил, средний чек, загрузка постов</td>
+<td>Учёт</td>
+</tr>
+<tr>
+<td>Повторные</td>
+<td>доля выручки повторных, через сколько возвращаются</td>
+<td>Учёт</td>
+</tr>
+</tbody>
+</table></div>
+<p>Срезы: канал, кампания, страница входа, марка машины, услуга, менеджер, неделя и месяц. Обратно в Метрику уходят «приехал» и «оплатил» – Директ начинает учиться на деньгах, а не на заявках.</p>
+<h2>Чем доработать сам Учёт СТО</h2>
+<p><strong>Этап 0 – пересесть с АвтоДилера (≈56–72 ч)</strong>
+- правки по прогону мастера-приёмщика (8–16 ч);
+- загрузка клиентов из выгрузки Excel с проверкой дублей по телефону (8 ч);
+- чек при оплате через онлайн-кассу 54-ФЗ (16–24 ч, зависит от кассы);
+- экран мастера на телефоне: мои работы, старт и стоп, фото к акту осмотра (20 ч);
+- ежедневная копия базы и проверка восстановления (4 ч).</p>
+<p><strong>Этап 4 – деньги с того же клиента ещё раз (≈56 ч)</strong>
+- рекомендованные и отложенные работы из ЗН → список «позвонить» (10 ч);
+- напоминания: о записи накануне, о ТО по сроку (12 ч);
+- согласование сметы по ссылке – клиент жмёт «согласен» (16 ч);
+- статус машины и фото по ссылке (12 ч);
+- просьба отзыва на Яндекс Картах после оплаты (6 ч).</p>
+<h2>Порядок работ</h2>
+<p><img loading="lazy" alt="Этапы" src="4-etapy.webp" /></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Этап</th>
+<th>Что</th>
+<th>Часы (оценка)</th>
+<th>По 1 000 ₽/ч</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Учёт в бой</td>
+<td>56–72</td>
+<td>56–72 тыс. ₽</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Связка: ClientID и yclid в заявке, lead_id и события Учёт ⇄ CRM, звонок → карточка, канал «повторный»</td>
+<td>≈42</td>
+<td>≈42 тыс. ₽</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Аналитика v1: сервис, забор из CRM и Учёта, Метрика (код EV), панель, сводка в бот</td>
+<td>≈54</td>
+<td>≈54 тыс. ₽</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Расходы: Директ и VK по API, остальное вводом или файлом; офлайн-конверсии; ROMI и прогноз</td>
+<td>≈42</td>
+<td>≈42 тыс. ₽</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Повторные продажи</td>
+<td>≈56</td>
+<td>≈56 тыс. ₽</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Всего</strong></td>
+<td><strong>≈250–270</strong></td>
+<td><strong>≈250–270 тыс. ₽</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Этапы 1–3 без своего сервера под CRM не запустить: связка требует живой CRM, а на общем сервере она уже роняла всё 07.12.</p>
+<h2>Где упрёмся</h2>
+<ul>
+<li><strong>Звонки без меток.</strong> Звонок с Карт, 2ГИС или Авито получит канал, только если у площадок разные номера. Иначе канал «звонок». Динамический коллтрекинг – платный.</li>
+<li><strong>Офлайн-конверсии</strong> работают только для заявок с сайта: у мессенджеров и звонков нет ClientID и yclid.</li>
+<li><strong>Яндекс Бизнес, Авито, 2ГИС</strong> расходы по API не отдают или отдают ограниченно – вводим руками раз в неделю или загружаем файлом.</li>
+<li>Всё остаётся на серверах в РФ (152-ФЗ) – как сейчас.</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<ol>
+<li><strong>Сервер под CRM лидов</strong> – без него этапы 1–3 стоят.</li>
+<li><strong>Склад:</strong> свой в Учёте (уже есть) или МойСклад?</li>
+<li><strong>Касса:</strong> какая онлайн-касса сейчас у TEYES?</li>
+<li><strong>Звонки по площадкам:</strong> разные номера на Карты, 2ГИС, Авито (дёшево) или платный коллтрекинг?</li>
+<li><strong>Реклама:</strong> какие кабинеты крутятся (Директ, VK, Яндекс Бизнес, Авито) – доступ на чтение.</li>
+<li><strong>Аналитика</strong> только для TEYES или сразу как общий сервис для EV и Evolution BY?</li>
+<li>С какого этапа начинаем – советую 0 и 1.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Поля событий между Учётом и CRM (что именно уходит в каждом).</li>
+<li>Панель аналитики макетом: какие экраны и графики.</li>
+<li>Сравнение «свой сервис» и готовые (Roistat, Calltouch) по деньгам.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>

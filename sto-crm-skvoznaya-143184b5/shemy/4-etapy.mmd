@@ -1,0 +1,17 @@
+flowchart LR
+  classDef est fill:#e6f4ea,stroke:#1f9d55,color:#123;
+  classDef nov fill:#e3edff,stroke:#3d6fd8,stroke-width:3px,color:#123;
+  classDef nado fill:#fff4e5,stroke:#d98a00,color:#333;
+  S["CRM на свой сервер<br/>(решение Артёма)"]:::nado
+  E0["0. Учёт в бой<br/>приёмщик, клиенты из Excel,<br/>касса"]:::nov
+  E1["1. Связка<br/>lead_id и канал:<br/>сайт → CRM → Учёт"]:::nov
+  CL["Звонки →<br/>карточка по номеру"]:::est
+  E2["2. Аналитика v1<br/>CRM + Учёт + Метрика"]:::nov
+  E3["3. Расходы рекламы<br/>+ офлайн-конверсии"]:::nov
+  E4["4. Повторные продажи<br/>напоминания, рекомендации,<br/>согласование по ссылке"]:::nov
+  E0 --> E1
+  S --> E1
+  CL --> E1
+  E1 --> E2 --> E3
+  E0 --> E4
+  E1 --> E4

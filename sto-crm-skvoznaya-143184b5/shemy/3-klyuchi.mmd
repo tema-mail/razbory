@@ -1,0 +1,14 @@
+flowchart TB
+  classDef est fill:#e6f4ea,stroke:#1f9d55,color:#123;
+  classDef nov fill:#e3edff,stroke:#3d6fd8,stroke-width:3px,color:#123;
+  classDef kl fill:#fff4e5,stroke:#d98a00,color:#333;
+  CRM["CRM ЛИДОВ – хозяин:<br/>разговоры · лид · стадии ·<br/>канал первого касания ·<br/>менеджер · причина отказа"]:::est
+  UCH["УЧЁТ СТО – хозяин:<br/>клиент и машины · запись ·<br/>заказ-наряд · оплаты ·<br/>склад · мастера"]:::est
+  AN["АНАЛИТИКА – хозяин:<br/>расходы по каналам ·<br/>сводные цифры<br/>(остальное только читает)"]:::nov
+  T(["телефон 7XXXXXXXXXX"]):::kl
+  L(["lead_id"]):::kl
+  Z(["zn_id + сумма"]):::kl
+  CRM --- T --- UCH
+  CRM --- L --- UCH
+  UCH --- Z --- AN
+  CRM -- "лиды по API" --> AN

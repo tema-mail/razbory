@@ -1,0 +1,27 @@
+flowchart TB
+  classDef est fill:#e6f4ea,stroke:#1f9d55,color:#123;
+  classDef nov fill:#e3edff,stroke:#3d6fd8,stroke-width:3px,color:#123;
+  classDef vn fill:#fff,stroke:#999,stroke-dasharray:5 4,color:#333;
+  R["Реклама<br/>Директ · VK · Я.Бизнес · Авито"]:::vn
+  K["Карты · 2ГИС · поиск"]:::vn
+  SITE["САЙТ TEYES<br/>модуль «источник заявки»"]:::est
+  MS["Мессенджеры<br/>WhatsApp · Telegram · Max · ВК"]:::vn
+  CALL["ЗВОНКИ<br/>Android-приложение + приёмник"]:::est
+  CRM["CRM ЛИДОВ<br/>Chatwoot + свой экран<br/>разговоры, стадии, менеджеры"]:::est
+  UCH["УЧЁТ СТО<br/>запись, заказ-наряды,<br/>оплаты, склад, зарплата"]:::est
+  AN["СКВОЗНАЯ АНАЛИТИКА<br/>новый сервис<br/>расходы → лиды → деньги"]:::nov
+  MET["Яндекс Метрика<br/>и Директ"]:::vn
+  BOT["Telegram-бот<br/>сводка Артёму"]:::est
+  R --> SITE
+  K --> SITE
+  R --> MS
+  SITE -- "заявка + канал, метки, ClientID" --> CRM
+  MS --> CRM
+  CALL -- "номер в момент звонка, запись" --> CRM
+  CRM -- "записан → запись в сетке (lead_id)" --> UCH
+  UCH -- "приехал, оплатил, сумма" --> CRM
+  CRM -- "лиды, стадии, отказы" --> AN
+  UCH -- "ЗН, деньги, маржа, повторные" --> AN
+  MET -- "визиты, расходы" --> AN
+  AN -- "офлайн-конверсия «оплатил»" --> MET
+  AN -- "сводка дня и недели" --> BOT
