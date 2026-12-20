@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 860" width="780" height="860" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5bd3"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect width="780" height="860" fill="#ffffff"/>
+
+  <!-- Зона: сайт -->
+  <rect x="20" y="16" width="460" height="196" rx="12" fill="#eef3ff" stroke="#c9d6f5"/>
+  <text x="36" y="38" font-size="12" font-weight="700" fill="#2f5bd3" letter-spacing=".5">САЙТ alex-krown.com – браузер покупателя</text>
+
+  <rect x="40" y="50" width="420" height="50" rx="8" fill="#fff" stroke="#4a5568"/>
+  <text x="56" y="72" font-size="14" font-weight="700" fill="#1a202c">1. Покупатель пишет в чат</text>
+  <text x="56" y="90" font-size="12" fill="#4a5568">«нужно худи, рост 182, обхват груди 98, что к нему?»</text>
+
+  <rect x="40" y="120" width="420" height="72" rx="8" fill="#fff" stroke="#2f5bd3" stroke-width="2"/>
+  <text x="56" y="143" font-size="14" font-weight="700" fill="#1a202c">2. Виджет чата на сайте</text>
+  <text x="56" y="162" font-size="12" fill="#4a5568">кнопка-пузырь, история разговора, карточки товаров</text>
+  <text x="56" y="179" font-size="12" fill="#4a5568">часть кода магазина (Preact) – как корзина и избранное</text>
+
+  <!-- Карточка -->
+  <rect x="510" y="110" width="250" height="92" rx="8" fill="#fff" stroke="#2f5bd3" stroke-dasharray="5 4"/>
+  <text x="524" y="132" font-size="14" font-weight="700" fill="#1a202c">Карточка в ответе</text>
+  <text x="524" y="151" font-size="12" fill="#4a5568">фото · цена · размеры</text>
+  <text x="524" y="168" font-size="12" fill="#4a5568">«В корзину» – в ту же корзину,</text>
+  <text x="524" y="185" font-size="12" fill="#4a5568">что на сайте, без ухода из чата</text>
+  <line x1="460" y1="156" x2="510" y2="156" stroke="#2f5bd3" stroke-width="1.5"/>
+
+  <!-- Зона: сервер -->
+  <rect x="20" y="232" width="460" height="610" rx="12" fill="#f4f5f7" stroke="#d5d8de"/>
+  <text x="36" y="254" font-size="12" font-weight="700" fill="#4a5568" letter-spacing=".5">СЕРВЕР МАГАЗИНА (Москва)</text>
+
+  <rect x="40" y="266" width="420" height="62" rx="8" fill="#fff" stroke="#4a5568"/>
+  <text x="56" y="289" font-size="14" font-weight="700" fill="#1a202c">3. Шлюз</text>
+  <text x="56" y="308" font-size="12" fill="#4a5568">лимиты на посетителя и день · телефон и имя вырезаются</text>
+  <text x="56" y="321" font-size="12" fill="#4a5568">до нейросети · весь разговор пишется в журнал</text>
+
+  <rect x="40" y="348" width="420" height="62" rx="8" fill="#fff" stroke="#2f5bd3" stroke-width="2"/>
+  <text x="56" y="371" font-size="14" font-weight="700" fill="#1a202c">4. Мозг: ведёт разговор</text>
+  <text x="56" y="390" font-size="12" fill="#4a5568">нейросеть понимает вопрос и решает, какой инструмент</text>
+  <text x="56" y="403" font-size="12" fill="#4a5568">позвать; сама цены и размеры не придумывает</text>
+
+  <rect x="40" y="430" width="420" height="172" rx="8" fill="#effaf3" stroke="#2f855a" stroke-width="2"/>
+  <text x="56" y="453" font-size="14" font-weight="700" fill="#1a202c">5. Инструменты – это код, не нейросеть</text>
+  <text x="64" y="478" font-size="13" fill="#22543d">▸ Найти товар – по названию, цвету, «как спрашивают»</text>
+  <text x="64" y="502" font-size="13" fill="#22543d">▸ Размер по сетке бренда – считает по обхватам и росту</text>
+  <text x="64" y="526" font-size="13" fill="#22543d">▸ Комплект – сумма и сколько до бесплатной доставки</text>
+  <text x="64" y="550" font-size="13" fill="#22543d">▸ Условия – доставка, оплата, обмен и возврат</text>
+  <text x="64" y="574" font-size="13" fill="#22543d">▸ Позвать менеджера – с заметкой, что нужно человеку</text>
+  <text x="64" y="594" font-size="11" fill="#4a5568">цена, наличие размера и сумма приходят только отсюда</text>
+
+  <rect x="40" y="622" width="420" height="62" rx="8" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+  <text x="56" y="645" font-size="14" font-weight="700" fill="#1a202c">6. Проверка ответа кодом</text>
+  <text x="56" y="664" font-size="12" fill="#4a5568">каждая цена, товар и размер совпадают с базой, нет обещаний</text>
+  <text x="56" y="677" font-size="12" fill="#4a5568">скидок; не прошёл – переписать или отдать менеджеру</text>
+
+  <rect x="40" y="712" width="200" height="100" rx="8" fill="#fff" stroke="#4a5568"/>
+  <text x="54" y="734" font-size="14" font-weight="700" fill="#1a202c">9. Отчёт в админке</text>
+  <text x="54" y="753" font-size="12" fill="#4a5568">разговоры · доля без</text>
+  <text x="54" y="769" font-size="12" fill="#4a5568">человека · заказы из чата</text>
+  <text x="54" y="785" font-size="12" fill="#4a5568">· вопросы без ответа</text>
+  <text x="54" y="801" font-size="12" fill="#4a5568">с черновиками ответов</text>
+
+  <rect x="260" y="712" width="200" height="100" rx="8" fill="#fff" stroke="#4a5568"/>
+  <text x="274" y="734" font-size="14" font-weight="700" fill="#1a202c">10. Экзамен</text>
+  <text x="274" y="753" font-size="12" fill="#4a5568">перед каждым выпуском:</text>
+  <text x="274" y="769" font-size="12" fill="#4a5568">вопросы с правильными</text>
+  <text x="274" y="785" font-size="12" fill="#4a5568">ответами; не сдал –</text>
+  <text x="274" y="801" font-size="12" fill="#4a5568">к покупателям не выходит</text>
+
+  <!-- Справа: снаружи и база -->
+  <text x="512" y="254" font-size="12" font-weight="700" fill="#4a5568" letter-spacing=".5">РЯДОМ И СНАРУЖИ</text>
+
+  <rect x="510" y="334" width="250" height="90" rx="8" fill="#fff" stroke="#6b46c1" stroke-dasharray="5 4"/>
+  <text x="524" y="356" font-size="14" font-weight="700" fill="#1a202c">Нейросеть</text>
+  <text x="524" y="375" font-size="12" fill="#4a5568">Claude – через наш сервер</text>
+  <text x="524" y="391" font-size="12" fill="#4a5568">в Нидерландах, или YandexGPT</text>
+  <text x="524" y="407" font-size="12" fill="#4a5568">переключатель; выбор – экзамен</text>
+  <line x1="460" y1="379" x2="508" y2="379" stroke="#6b46c1" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+
+  <rect x="510" y="440" width="250" height="112" rx="8" fill="#fff" stroke="#2f855a"/>
+  <text x="524" y="462" font-size="14" font-weight="700" fill="#1a202c">База магазина</text>
+  <text x="524" y="481" font-size="12" fill="#4a5568">213 товаров: цены, размеры, фото</text>
+  <text x="524" y="497" font-size="12" fill="#4a5568">5 сеток размеров – из картинок</text>
+  <text x="524" y="513" font-size="12" fill="#4a5568">в цифры, сверено руками</text>
+  <text x="524" y="529" font-size="12" fill="#4a5568">9 страниц условий</text>
+  <text x="524" y="545" font-size="12" fill="#4a5568">фразы покупателей и жаргон</text>
+  <line x1="508" y1="496" x2="462" y2="496" stroke="#2f855a" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="510" y="566" width="250" height="50" rx="8" fill="#fff" stroke="#4a5568"/>
+  <text x="524" y="587" font-size="13" font-weight="700" fill="#1a202c">Админка магазина</text>
+  <text x="524" y="605" font-size="12" fill="#4a5568">поменял товар – база обновилась</text>
+  <line x1="635" y1="566" x2="635" y2="554" stroke="#4a5568" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="510" y="640" width="250" height="118" rx="8" fill="#fff8f0" stroke="#c0392b"/>
+  <text x="524" y="662" font-size="14" font-weight="700" fill="#1a202c">7. Менеджер в Telegram</text>
+  <text x="524" y="681" font-size="12" fill="#4a5568">получает разговор и заметку,</text>
+  <text x="524" y="697" font-size="12" fill="#4a5568">отвечает в Telegram – ответ</text>
+  <text x="524" y="713" font-size="12" fill="#4a5568">приходит покупателю в чат;</text>
+  <text x="524" y="729" font-size="12" fill="#4a5568">не ответил за N минут – бот</text>
+  <text x="524" y="745" font-size="12" fill="#4a5568">берёт телефон для звонка</text>
+  <path d="M460,653 L485,653 L485,690 L508,690" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="472" y="626" font-size="10" fill="#c0392b">сомнение,</text>
+  <text x="472" y="637" font-size="10" fill="#c0392b">нет в базе</text>
+
+  <!-- Основной поток -->
+  <line x1="250" y1="100" x2="250" y2="118" stroke="#2f5bd3" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="250" y1="192" x2="250" y2="264" stroke="#2f5bd3" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="250" y1="328" x2="250" y2="346" stroke="#2f5bd3" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="225" y1="410" x2="225" y2="428" stroke="#2f5bd3" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="275" y1="428" x2="275" y2="410" stroke="#2f855a" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="250" y1="602" x2="250" y2="620" stroke="#2f5bd3" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- Возврат ответа -->
+  <path d="M40,653 L30,653 L30,165 L38,165" fill="none" stroke="#2f5bd3" stroke-width="2" marker-end="url(#a)"/>
+  <text x="26" y="420" font-size="11" font-weight="700" fill="#2f5bd3" transform="rotate(-90 26 420)" text-anchor="middle">8. ответ + карточки товаров → в чат</text>
+</svg>
