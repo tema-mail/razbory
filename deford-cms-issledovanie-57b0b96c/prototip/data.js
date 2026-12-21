@@ -25,7 +25,6 @@ window.D = {
       { id: "promo", t: "Промокоды и бонусы", i: "tag" }
     ]},
     { g: "CRM", items: [
-      { id: "denj", t: "Мой день", i: "sun" },
       { id: "zayavki", t: "Заявки и сделки", i: "kanban" },
       { id: "dialogi", t: "Диалоги", i: "chat", cnt: 4 },
       { id: "kontakty", t: "Клиенты", i: "users" },
@@ -33,8 +32,8 @@ window.D = {
     ]},
     { g: "Рост", items: [
       { id: "metrika", t: "Метрика и каналы", i: "chart" },
-      { id: "seo", t: "SEO-аналитика", i: "search", lock: true },
-      { id: "pozicii", t: "Позиции", i: "target", lock: true }
+      { id: "seo", t: "SEO-аналитика", i: "search" },
+      { id: "pozicii", t: "Позиции", i: "target" }
     ]},
     { g: "Система", items: [
       { id: "integracii", t: "Интеграции и API", i: "plug" },

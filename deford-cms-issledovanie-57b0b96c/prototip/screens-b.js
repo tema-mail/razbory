@@ -46,12 +46,47 @@ function leadCard(l) {
   $("#ldel").onclick = () => App.askDelete("заявку", () => { App.drawer(false); App.toast("Заявка в архиве – вернуть можно из вкладки «Архив»"); }, () => { App.drawer(false); App.toast("Заявка удалена"); });
 }
 
-S.denj = () => `
-<div class="ph"><div><h1>Мой день</h1><p>Задачи и звонки на сегодня, по времени.</p></div><div class="act"><button class="btn p">${ic("plus", "s")}Задача</button></div></div>
-<div class="grid g-main"><section class="panel"><div class="hd"><h2>Сегодня · 5</h2></div><ul class="att">
-${[["10:00", "Перезвонить Артуру – персональные ×10", "phone", "err", "просрочено 2 ч"], ["12:30", "Отправить договор Кириллу (корпоратив, 15 чел.)", "file", "acc", ""], ["15:00", "Ольга С.: подтвердить детский бассейн на субботу", "chat", "acc", ""], ["17:00", "Наталья В.: оформить заморозку", "check", "info", ""], ["18:00", "Ответить на 2 отзыва на Яндекс Картах", "spark", "info", ""]].map(([t, x, i, c, n]) => `
-<li><span class="ic ${c}">${ic(i, "s")}</span><div><b>${x}</b><span class="small ${n ? "dn" : "muted"}">${t}${n ? " · " + n : ""}</span></div><button class="btn sm go" onclick="this.closest('li').style.opacity=.45;App.toast('Готово')">Готово</button></li>`).join("")}</ul></section>
-<section class="panel"><div class="hd"><h2>Мои цифры за неделю</h2></div><div class="bd"><div class="health"><div>Заявок взято: <b>&nbsp;19</b></div><div>Продаж: <b>&nbsp;7</b></div><div>Средний ответ: <b>&nbsp;6 мин</b></div><div>Просрочено: <b class="dn">&nbsp;1</b></div></div></div></section></div>`;
+/* SEO-аналитика и Позиции – открыты по слову Артёма 21.12 (эталон EV: seo_map.py, positions.py) */
+S.seo = () => `
+<div class="ph"><div><h1>SEO-аналитика</h1><p>Что ищут, по каким фразам вас находят и какие страницы за это отвечают. Яндекс Вебмастер и Search Console по API.</p></div>
+  <div class="act"><div class="seg"><button>Неделя</button><button class="on">28 дней</button><button>Квартал</button></div><button class="btn" onclick="App.toast('Обновляю Вебмастер и Search Console…')">${ic("history", "s")}Обновить</button></div></div>
+<div class="kpis" style="margin-bottom:16px">
+  <div class="kpi"><div class="l">Показы в поиске</div><div class="v">214 600</div><div class="d up">+8%</div></div>
+  <div class="kpi"><div class="l">Клики из поиска</div><div class="v">9 870</div><div class="d up">+6%</div></div>
+  <div class="kpi"><div class="l">Небрендовый спрос</div><div class="v">23%</div><div class="d up">+4 п.</div></div>
+  <div class="kpi"><div class="l">Страниц в индексе</div><div class="v">39 из 41</div><div class="d muted">2 – на переобходе</div></div>
+</div>
+<div class="tabs"><button class="on">Фразы</button><button>Страницы</button><button>Брендовый и небрендовый</button><button>Индекс</button></div>
+<section class="panel"><table class="tbl"><thead><tr><th>Фраза</th><th class="hide-m">Страница</th><th class="num">Показы</th><th class="num">Клики</th><th class="num hide-m">CTR</th><th class="num">Позиция</th><th>Источник</th></tr></thead><tbody>
+${[["фитнес клуб краснодар", "/krasnodar/", 18400, 610, 6.2, "measured"], ["фитнес с бассейном краснодар", "/imperial/", 9200, 720, 3.1, "measured"], ["абонемент в фитнес краснодар цена", "/imperial/cards/", 6100, 190, 8.4, "measured"], ["детский бассейн краснодар", "/kids/", 4800, 95, 11.7, "measured"], ["тренажерный зал абрикосово", "/abricosovo/", 2300, 260, 2.4, "measured"], ["групповые программы фитнес", "/imperial/group/", 1900, 21, 14.2, "measured"], ["персональный тренер краснодар", "/personal/", 3100, 0, 0, "unavailable"], ["сауна при фитнес клубе", "–", 0, 0, 0, "not_collected"]].map(([q, u, sh, cl, pos, st]) => `<tr><td><b>${q}</b></td><td class="hide-m small muted">${u}</td><td class="num">${sh ? sh.toLocaleString("ru-RU") : "–"}</td><td class="num">${st === "measured" ? cl.toLocaleString("ru-RU") : "–"}</td><td class="num hide-m">${st === "measured" && sh ? ((cl / sh) * 100).toFixed(1).replace(".", ",") + "%" : "–"}</td><td class="num">${pos ? pos.toFixed(1).replace(".", ",") : "–"}</td><td>${st === "measured" ? `<span class="badge ok">замерено</span>` : st === "unavailable" ? `<span class="badge warn">нет доступа: Search Console</span>` : `<span class="badge">не собрано</span>`}</td></tr>`).join("")}
+</tbody></table></section>
+<p class="small muted" style="margin-top:10px">Нет данных – так и пишем: «нет доступа» с причиной или «не собрано», не ноль.</p>`;
+
+S.pozicii = () => {
+  const d = ["01 сен", "01 окт", "01 ноя", "01 дек", "15 дек"];
+  const rows = [["фитнес клуб краснодар", [14, 11, 9, 7, 6]], ["фитнес с бассейном краснодар", [6, 5, 4, 3, 3]], ["абонемент в фитнес краснодар", [22, 18, 12, 9, 8]], ["детский бассейн краснодар", [0, 28, 19, 13, 12]], ["тренажерный зал абрикосово", [3, 3, 2, 2, 2]], ["групповые программы фитнес", [9, 8, 10, 13, 14]], ["персональный тренер краснодар", [0, 0, 0, 27, 21]]];
+  const cell = (n, prev) => { if (!n) return `<td class="num muted">>30</td>`; const c = n <= 3 ? "ok" : n <= 10 ? "acc" : "warn"; const ar = prev && n < prev ? ` <span class="up small">▲${prev - n}</span>` : prev && n > prev ? ` <span class="dn small">▼${n - prev}</span>` : ""; return `<td class="num"><span class="badge ${c}">${n}</span>${ar}</td>`; };
+  return `
+<div class="ph"><div><h1>Позиции</h1><p>Яндекс и Google по Краснодару, до топ-30. Бесплатный съём – раз в месяц сам, срочный – по кнопке.</p></div>
+  <div class="act"><button class="btn p" id="snyat">${ic("target", "s")}Снять сейчас</button></div></div>
+<div class="kpis" style="margin-bottom:16px">
+  <div class="kpi"><div class="l">Видимость в Яндексе</div><div class="v">41%</div><div class="d up">+9 п. за 3 мес</div></div>
+  <div class="kpi"><div class="l">В топ-3</div><div class="v">3 из 7</div></div>
+  <div class="kpi"><div class="l">В топ-10</div><div class="v">5 из 7</div><div class="d up">+2</div></div>
+  <div class="kpi"><div class="l">Просели</div><div class="v">1</div><div class="d dn">«групповые программы»</div></div>
+</div>
+<div class="tabs"><button class="on">Яндекс</button><button>Google</button><button>Нейросети</button><button>Алиса</button></div>
+<section class="panel" style="overflow-x:auto"><table class="tbl"><thead><tr><th>Запрос</th>${d.map((x) => `<th class="num">${x}</th>`).join("")}</tr></thead><tbody>
+${rows.map(([q, v]) => `<tr><td><b>${q}</b></td>${v.map((n, k) => cell(n, v[k - 1])).join("")}</tr>`).join("")}
+</tbody></table></section>
+<p class="small muted" style="margin-top:10px">«Нейросети» (Алиса, ChatGPT, Perplexity) снимаем раз в месяц и только с разрешения: это платно.</p>`;
+};
+S.pozicii.mount = (v) => {
+  $("#snyat", v).onclick = () => App.dialog(`<div class="bd"><h2>Снять позиции сейчас?</h2><p class="muted">Это платный съём через XMLRiver: 7 запросов × 2 поисковика ≈ 3 ₽. Бесплатный съём и так пройдёт 1 января.</p></div>
+    <div class="ft"><button class="btn p" value="ok">Снять за ≈ 3 ₽</button><button class="btn g" value="x">Отмена</button></div>`, (dlg) => {
+    dlg.onclose = () => { if (dlg.returnValue === "ok") App.toast("Съём идёт: 0 из 14… обычно 1–2 минуты"); dlg.onclose = null; };
+  });
+};
 
 S.dialogi = () => `
 <div class="inbox" id="ib">
