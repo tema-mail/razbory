@@ -1,0 +1,1 @@
+import{n as e,t}from"./page.DqKxdHdH.js";e(`customers`,()=>(location.replace(t(location.search,location.hash,location.origin)),null));
