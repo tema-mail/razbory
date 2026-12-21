@@ -12,6 +12,33 @@
 
 </div>
 
+## 21.12 – реальные машины на всех 15 моделях и 5 хабах
+
+**На каждой странице модели теперь стоит своя машина, как на одобренном Avatr 07: кадр производителя на тёмном фоне с оранжевой полосой. Выложено на стенд. Проверь глазами, когда будет минута.**
+
+- **Нарисовал ChatGPT на claude-vps, бесплатно:** 16 кадров за 27 минут, все с первого раза. Исходник – официальный кадр каждой марки: avatr.com, lixiang.com, voyah-global.com, zeekrlife.com и zeekr.eu, для 8X и Lynk & Co 900 – рендеры из наших конфигураторов.
+- **Каждый кадр проверил глазами:** машина та же, что у производителя, целиком в кадре. Номера пустые, людей, иероглифов и надписей нет.
+- **Раскладка как на Avatr 07:** на компьютере машина справа от текста, колёса над плашками. На телефоне она между кнопкой и плашками. Проверено на 8 ширинах экрана, от 360 до 1920, на всех 21 странице.
+- **Попутно поправил:** длинные заголовки (Lynk & Co 900, LiXiang L9, ZEEKR 007) заходили на машину. Теперь текст переносится до неё.
+- **Хабы марок:** Avatr – кадр 07, LiXiang – L9, ZEEKR – 001, Voyah – Free, Lynk & Co – 900.
+- **Сайт целиком:** 65 страниц на телефоне и компьютере – 130 из 130 проверок чистые. Все 17 кадров легли в фотобанк: «Маркетинг / Фото генерации / GRAFIT / Машины моделей».
+
+Компьютер, 1440 px:
+
+![Avatr 11, 12, LiXiang L6–L9, Voyah Dream, Free, ZEEKR 001](modeli-1.webp)
+
+![ZEEKR 007, 009, 7x, 8x, 9x, X, хабы Lynk & Co, LiXiang, Voyah](modeli-2.webp)
+
+![Хабы ZEEKR и Avatr, Avatr 07](modeli-3.webp)
+
+Телефон, 390 px:
+
+![Все 21 страница на телефоне](modeli-telefon.webp)
+
+Открыть живьём: [Avatr 11](https://grafit.deford.ru/service/avatr/11) · [Avatr 12](https://grafit.deford.ru/service/avatr/12) · [L6](https://grafit.deford.ru/service/lixiang/l6) · [L7](https://grafit.deford.ru/service/lixiang/l7) · [L8](https://grafit.deford.ru/service/lixiang/l8) · [L9](https://grafit.deford.ru/service/lixiang/l9) · [Voyah Dream](https://grafit.deford.ru/service/voyah/dream) · [Voyah Free](https://grafit.deford.ru/service/voyah/free) · [ZEEKR 001](https://grafit.deford.ru/service/zeekr/001) · [007](https://grafit.deford.ru/service/zeekr/007) · [009](https://grafit.deford.ru/service/zeekr/009) · [7x](https://grafit.deford.ru/service/zeekr/7x) · [8x](https://grafit.deford.ru/service/zeekr/8x) · [9x](https://grafit.deford.ru/service/zeekr/9x) · [X](https://grafit.deford.ru/service/zeekr/x) · хабы [Lynk & Co](https://grafit.deford.ru/lynk-co-service), [ZEEKR](https://grafit.deford.ru/zeekr-service), [Voyah](https://grafit.deford.ru/voyah-service), [LiXiang](https://grafit.deford.ru/lixiang-service), [Avatr](https://grafit.deford.ru/avatr-service)
+
+Время: около 25 минут моей работы, плюс 27 минут ChatGPT рисовал на сервере сам.
+
 ## 21.12 – пустые страницы починены, проба реальной машины на Avatr 07
 
 **Пустота после первого экрана на /privacy и лидаре починена и выложена. Сделал одну пробную картинку Avatr 07 из баннера производителя – ждёт твоего «да» или «нет».**
