@@ -45,33 +45,123 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <p><strong>Вывод: Яндекс ожил, а Google просел там, где деньги. Визиты из Яндекса выросли в 4,6 раза (32 → 148), сайт в поиске Яндекса – 304 страницы вместо 23, впервые пришли обращения (22 против 1). Но в Google с 15–19.11 почти пропали 5 страниц русификации моделей (Tayron, Roomy, Yaris Cross, ZEEKR 9X, Monjaro – 104 клика в месяц), клики Google держатся только за счёт блога, и обращений с Google стало меньше на 31 % (57 против 83). Первое по выгоде – вернуть эти страницы и починить учёт: админка показывает 37 заявок с Google, настоящих – 10.</strong></p>
 <p>evolutioncarservice.ru · техцентр электромобилей и гибридов, Новосибирск · отчёт 22.12.2026. Период – 22.11–21.12 против 23.10–21.11 (Метрика), Search Console – 20.11–19.12 против 21.10–19.11 (отстаёт на 3 дня), Вебмастер – 22.11–17.12 против 23.10–17.11 (за 18–21.12 Яндекс ещё не выложил клики). Источники: админка сайта (Метрика и Search Console, снято 21.12), Метрика, Search Console и Вебмастер по API (22.12), сторож страниц (22.12), XMLRiver (живая выдача 22.12), Bing (22.12). XMLRiver: ≈ 32 ₽ – 22 ₽ съём позиций и <code>site:</code>, ≈ 10 ₽ сгорело в первом съёме, оборванном по времени.</p>
 <div class="box">
-
-**Табло месяца: рост органики**
-
-| Показатель | 23.10–21.11 | 22.11–21.12 | Δ |
-|---|---:|---:|---:|
-| Визиты из поиска, всего | 631 | 733 | +16 % |
-| – из Яндекса | 32 | 148 | ×4,6 |
-| – из Google* | 598 | 583 | −2,5 % |
-| Обращения с поиска (форма + звонок + мессенджер) | 84 | 79 | −6 % |
-| – с Яндекса | 1 | 22 | +21 |
-| – с Google* | 83 | 57 | −31 % |
-| Формы с поиска: Яндекс / Google* | 0 / 19 | 5 / 10 | +5 / −47 % |
-| Клики по телефону: Яндекс / Google | 1 / 46 | 10 / 32 | +9 / −30 % |
-| Мессенджеры: Яндекс / Google | 0 / 18 | 7 / 15 | +7 / −17 % |
-| Заявки в базе сайта, все каналы | 32 | 32 | 0 |
-| Google: клики / показы | 1 053 / 25 585 | 1 107 / 34 792 | +5 % / +36 % |
-| Google: CTR / средняя позиция | 4,1 % / 7,6 | 3,2 % / 7,0 | −0,9 п.п. / лучше |
-| Яндекс: клики / показы (26 дней) | 8 / 241 | 139 / 2 874 | ×17 / ×12 |
-| Яндекс: средняя позиция показа | 7,7 | 8,6 | хуже |
-| Страниц в поиске Яндекса (Вебмастер) | 23 (22.11) | 304 (21.12) | +281 |
-| Живой `site:` в Яндексе | 1 из 340 (16.11) | 279 (22.12) | +278 |
-| Доля небрендовых: Google клики / Яндекс визиты** | 98 % / 92 % | 97 % / 93 % | на месте |
-
-Метрика: последний значимый источник, счётчик 98718529, снято 22.12. *Без 27 визитов, которые начались сразу со страницы «Спасибо» (/thanks/) и записаны Метрикой как Google – это не люди из поиска, см. раздел 4. **Google показывает запросы только для 71 из 1 107 кликов; Яндекс – по 115 визитам с известной фразой. Брендовых – единицы («evolution car service»), поиск приводит почти только новых людей.
-
+<p><strong>Табло месяца: рост органики</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Показатель</th>
+<th style="text-align: right;">23.10–21.11</th>
+<th style="text-align: right;">22.11–21.12</th>
+<th style="text-align: right;">Δ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Визиты из поиска, всего</td>
+<td style="text-align: right;">631</td>
+<td style="text-align: right;">733</td>
+<td style="text-align: right;">+16 %</td>
+</tr>
+<tr>
+<td>– из Яндекса</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">×4,6</td>
+</tr>
+<tr>
+<td>– из Google*</td>
+<td style="text-align: right;">598</td>
+<td style="text-align: right;">583</td>
+<td style="text-align: right;">−2,5 %</td>
+</tr>
+<tr>
+<td>Обращения с поиска (форма + звонок + мессенджер)</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">−6 %</td>
+</tr>
+<tr>
+<td>– с Яндекса</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">+21</td>
+</tr>
+<tr>
+<td>– с Google*</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">−31 %</td>
+</tr>
+<tr>
+<td>Формы с поиска: Яндекс / Google*</td>
+<td style="text-align: right;">0 / 19</td>
+<td style="text-align: right;">5 / 10</td>
+<td style="text-align: right;">+5 / −47 %</td>
+</tr>
+<tr>
+<td>Клики по телефону: Яндекс / Google</td>
+<td style="text-align: right;">1 / 46</td>
+<td style="text-align: right;">10 / 32</td>
+<td style="text-align: right;">+9 / −30 %</td>
+</tr>
+<tr>
+<td>Мессенджеры: Яндекс / Google</td>
+<td style="text-align: right;">0 / 18</td>
+<td style="text-align: right;">7 / 15</td>
+<td style="text-align: right;">+7 / −17 %</td>
+</tr>
+<tr>
+<td>Заявки в базе сайта, все каналы</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Google: клики / показы</td>
+<td style="text-align: right;">1 053 / 25 585</td>
+<td style="text-align: right;">1 107 / 34 792</td>
+<td style="text-align: right;">+5 % / +36 %</td>
+</tr>
+<tr>
+<td>Google: CTR / средняя позиция</td>
+<td style="text-align: right;">4,1 % / 7,6</td>
+<td style="text-align: right;">3,2 % / 7,0</td>
+<td style="text-align: right;">−0,9 п.п. / лучше</td>
+</tr>
+<tr>
+<td>Яндекс: клики / показы (26 дней)</td>
+<td style="text-align: right;">8 / 241</td>
+<td style="text-align: right;">139 / 2 874</td>
+<td style="text-align: right;">×17 / ×12</td>
+</tr>
+<tr>
+<td>Яндекс: средняя позиция показа</td>
+<td style="text-align: right;">7,7</td>
+<td style="text-align: right;">8,6</td>
+<td style="text-align: right;">хуже</td>
+</tr>
+<tr>
+<td>Страниц в поиске Яндекса (Вебмастер)</td>
+<td style="text-align: right;">23 (22.11)</td>
+<td style="text-align: right;">304 (21.12)</td>
+<td style="text-align: right;">+281</td>
+</tr>
+<tr>
+<td>Живой <code>site:</code> в Яндексе</td>
+<td style="text-align: right;">1 из 340 (16.11)</td>
+<td style="text-align: right;">279 (22.12)</td>
+<td style="text-align: right;">+278</td>
+</tr>
+<tr>
+<td>Доля небрендовых: Google клики / Яндекс визиты**</td>
+<td style="text-align: right;">98 % / 92 %</td>
+<td style="text-align: right;">97 % / 93 %</td>
+<td style="text-align: right;">на месте</td>
+</tr>
+</tbody>
+</table></div>
+<p>Метрика: последний значимый источник, счётчик 98718529, снято 22.12. *Без 27 визитов, которые начались сразу со страницы «Спасибо» (/thanks/) и записаны Метрикой как Google – это не люди из поиска, см. раздел 4. **Google показывает запросы только для 71 из 1 107 кликов; Яндекс – по 115 визитам с известной фразой. Брендовых – единицы («evolution car service»), поиск приводит почти только новых людей.</p>
 </div>
-
 <ul>
 <li><strong>Год к году не сравниваю:</strong> год назад сайт был на Тильде, за 22.11–21.12.2025 – 45 визитов, из поиска 2.</li>
 <li><strong>Google по дням ровный:</strong> 25–54 клика в день весь период, провала одним днём нет. Показы растут (897 в день 20.11 → 1 100–1 500 в декабре) за счёт блога, клики не растут – CTR падает.</li>

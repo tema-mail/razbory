@@ -45,33 +45,134 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <p><strong>Вывод: поиск у KitAccess за месяц вырос вдвое, и переезд с Тильды 27.11 его не уронил. Из поиска пришло 206 визитов против 110 (+87 %), впервые 3 заказа корзиной, все из Google. Рост начался 18.11, ещё на Тильде: в тот день почти встала реклама Google Ads, а за день до того мы сняли скрипт, который тормозил сайт. Наша доля в росте не доказана. Доказано другое: после переезда поиск держится и подрастает. До переезда было 7,4 визита в день, после 8,6, за последние 10 дней 9,1. Главная дыра – Google: он даёт 86 % поиска и все заказы, а Search Console у нас закрыт. Второе – у главной остался заголовок с Тильды «Каталог автозапчастей», хотя в Яндексе она стоит на 3–9-м месте по «запчасти из Китая». Первые шаги бесплатные: доступ к Search Console у клиента, наш заголовок главной, карта сайта в Вебмастере.</strong></p>
 <p>kitaccess.by – магазин запчастей, аксессуаров и дисков для китайских авто (LiXiang, Zeekr, Voyah, BYD) в Минске. С 27.11.2026 сайт на нашем коде (Astro, сервер firstvds-msk), до того – Тильда клиента · отчёт 22.12.2026. Период: 22.11–21.12 против 23.10–21.11. Источники: Метрика 113752442 по API (доступ теперь есть, право «редактирование»), Яндекс Вебмастер по API, база заявок кабинета <code>kitaccess.by/admin</code> – сняты 22.12; живая выдача XMLRiver 22.12 (Яндекс – Минск, lr=157; Google – Беларусь; компьютер; топ-10); сводка Bing утреннего прогона 22.12; главная, robots.txt и sitemap.xml – 22.12. Архив – <code>~/Documents/seo-otchet/kitaccess/2026-12-22/</code>. Отчёт по проекту первый: архива прошлого месяца нет, прошлый период снят сейчас.</p>
 <div class="box">
-
-**Табло месяца – рост органики**
-
-| Показатель | 23.10–21.11 (Тильда) | 22.11–21.12 (переезд 27.11) | Δ |
-|---|---:|---:|---:|
-| Визиты из поиска всего (Метрика) | 110 | 206 | +87 % |
-| – Google | 91 | 178 | +96 % |
-| – Яндекс | 16 | 26 | +63 % |
-| – Bing | 3 | 2 | – |
-| Визиты из поиска в день (дни со счётчиком) | 3,7 (30 дней) | 8,2 (25 дней) | +122 % |
-| Доля поиска во всех визитах | 4,8 % | 23,1 % | +18,3 п. |
-| Заказы корзиной с поиска (цель «покупка») | 0 | 3, все Google | +3 |
-| Визиты из поиска с формой / кликом по телефону / мессенджером | 2 / 2 / 0 | 5 / 5 / 4 | +3 / +3 / +4 |
-| Показы / клики Яндекса (Вебмастер) | не собрано: сайта в Вебмастере не было | 170 / 15 за 07–20.12 | первый замер |
-| Показы / клики Google (Search Console) | не собрано | не собрано | доступа нет |
-| Показы / клики Bing | – | 60 / 12 (с 12.12) | первый замер |
-| Доля небрендовых кликов Яндекса (без «kitaccess», «китаксесс», адреса сайта) | – | 80 % (12 из 15), 07–20.12 | первый замер |
-| Доля небрендовых кликов Google | не собрано | не собрано | нет запросов |
-| Страниц в поиске Яндекса (Вебмастер) | – | 1 024 (14.12) → 1 044 (21.12) | +20 |
-| Живой индекс `site:kitaccess.by`: Яндекс / Google | – | ≈374 / ≈100 (22.12) | первый замер |
-| Bing: в индексе | – | 431 из 487 известных | первый замер |
-| В топ-10 по 14 запросам ниши без бренда: Яндекс / Google | – | 5 / 4 (22.12) | первый замер |
-| Реклама Google Ads, для сравнения | 1 899 визитов | 281 визит | −85 % |
-| Все визиты сайта | 2 278 | 891 | −61 % |
-
+<p><strong>Табло месяца – рост органики</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Показатель</th>
+<th style="text-align: right;">23.10–21.11 (Тильда)</th>
+<th style="text-align: right;">22.11–21.12 (переезд 27.11)</th>
+<th style="text-align: right;">Δ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Визиты из поиска всего (Метрика)</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">206</td>
+<td style="text-align: right;">+87 %</td>
+</tr>
+<tr>
+<td>– Google</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">+96 %</td>
+</tr>
+<tr>
+<td>– Яндекс</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">+63 %</td>
+</tr>
+<tr>
+<td>– Bing</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">–</td>
+</tr>
+<tr>
+<td>Визиты из поиска в день (дни со счётчиком)</td>
+<td style="text-align: right;">3,7 (30 дней)</td>
+<td style="text-align: right;">8,2 (25 дней)</td>
+<td style="text-align: right;">+122 %</td>
+</tr>
+<tr>
+<td>Доля поиска во всех визитах</td>
+<td style="text-align: right;">4,8 %</td>
+<td style="text-align: right;">23,1 %</td>
+<td style="text-align: right;">+18,3 п.</td>
+</tr>
+<tr>
+<td>Заказы корзиной с поиска (цель «покупка»)</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3, все Google</td>
+<td style="text-align: right;">+3</td>
+</tr>
+<tr>
+<td>Визиты из поиска с формой / кликом по телефону / мессенджером</td>
+<td style="text-align: right;">2 / 2 / 0</td>
+<td style="text-align: right;">5 / 5 / 4</td>
+<td style="text-align: right;">+3 / +3 / +4</td>
+</tr>
+<tr>
+<td>Показы / клики Яндекса (Вебмастер)</td>
+<td style="text-align: right;">не собрано: сайта в Вебмастере не было</td>
+<td style="text-align: right;">170 / 15 за 07–20.12</td>
+<td style="text-align: right;">первый замер</td>
+</tr>
+<tr>
+<td>Показы / клики Google (Search Console)</td>
+<td style="text-align: right;">не собрано</td>
+<td style="text-align: right;">не собрано</td>
+<td style="text-align: right;">доступа нет</td>
+</tr>
+<tr>
+<td>Показы / клики Bing</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">60 / 12 (с 12.12)</td>
+<td style="text-align: right;">первый замер</td>
+</tr>
+<tr>
+<td>Доля небрендовых кликов Яндекса (без «kitaccess», «китаксесс», адреса сайта)</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">80 % (12 из 15), 07–20.12</td>
+<td style="text-align: right;">первый замер</td>
+</tr>
+<tr>
+<td>Доля небрендовых кликов Google</td>
+<td style="text-align: right;">не собрано</td>
+<td style="text-align: right;">не собрано</td>
+<td style="text-align: right;">нет запросов</td>
+</tr>
+<tr>
+<td>Страниц в поиске Яндекса (Вебмастер)</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">1 024 (14.12) → 1 044 (21.12)</td>
+<td style="text-align: right;">+20</td>
+</tr>
+<tr>
+<td>Живой индекс <code>site:kitaccess.by</code>: Яндекс / Google</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">≈374 / ≈100 (22.12)</td>
+<td style="text-align: right;">первый замер</td>
+</tr>
+<tr>
+<td>Bing: в индексе</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">431 из 487 известных</td>
+<td style="text-align: right;">первый замер</td>
+</tr>
+<tr>
+<td>В топ-10 по 14 запросам ниши без бренда: Яндекс / Google</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">5 / 4 (22.12)</td>
+<td style="text-align: right;">первый замер</td>
+</tr>
+<tr>
+<td>Реклама Google Ads, для сравнения</td>
+<td style="text-align: right;">1 899 визитов</td>
+<td style="text-align: right;">281 визит</td>
+<td style="text-align: right;">−85 %</td>
+</tr>
+<tr>
+<td>Все визиты сайта</td>
+<td style="text-align: right;">2 278</td>
+<td style="text-align: right;">891</td>
+<td style="text-align: right;">−61 %</td>
+</tr>
+</tbody>
+</table></div>
 </div>
-
 <ul>
 <li><strong>Метрика не считала 6 дней:</strong> 28.11–02.12 после переезда счётчика на сайте не было, он вернулся вместе с GTM 03.12. 27.11 – неполный день. Поэтому сравнение «в день» честнее суммы.</li>
 <li>Все визиты упали на 61 % из-за рекламы, не из-за поиска: Google Ads дал 1 899 визитов в прошлом периоде и 281 в этом. С 18.11 реклама почти стоит, всплески – 04.12 (181) и 07–11.12.</li>
