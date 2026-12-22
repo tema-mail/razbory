@@ -1,0 +1,430 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Клубы по нейросетям: что у всех общего и где твоё место</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Клубы по нейросетям: что у всех общего и где твоё место</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод.</strong> Все шесть проектов собраны по одной схеме: лицо автора с цифрами, одна тема, библиотека уроков, эфиры, чат и подписка 2 000–3 900 ₽ в месяц. Ни один не ведёт человека <strong>по шагам через весь маркетинг своего бизнеса</strong>: карты, сайт, поиск, контент, реклама, заявки. Это свободное место, и оно твоё. Модель «вход за 3-месячную программу + дешёвая подписка» рабочая, если сделать два условия. Первое: вход 14 900 ₽ должен давать больше, чем библиотека за 2 000 ₽ у Экосистемы, то есть проверку заданий и разборы на бизнесе ученика. Второе: подписку 1 490 ₽ продавать <strong>только выпускникам</strong>, иначе за 14 900 никто не зайдёт. Подписка – не главные деньги: она держит людей рядом. Деньги – потоки и переход в услуги Дефорда. Так устроены все сильные клубы: за каждым стоит студия или агентство автора.</p>
+<div class="box"><b>Нужно от тебя</b> – буквы на 3 вопроса в конце (совет – «1А, 2А, 3А»). Ничего не публиковал, клубам не писал.</div>
+
+<h2>1. Кто что продаёт: шесть проектов на одной таблице</h2>
+<p>Сняты главные страницы сайтов 22.12.2026. Цифры участников и результатов – как заявляют сами клубы.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Проект</th>
+<th>Кто ведёт</th>
+<th>Тема одной строкой</th>
+<th>Цена</th>
+<th>Что внутри</th>
+<th>За кем стоит бизнес</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Нейрокит</strong> neurokitclub.ru</td>
+<td>Радик Ишкиняев, дизайнер и маркетолог, 12 тыс. в Instagram</td>
+<td>собирать на нейросетях сайты, ботов, агентов «без паники»</td>
+<td><strong>2 490 ₽/мес</strong>, цена закрепляется, пока продлеваешь</td>
+<td>уроки по шагам с готовой вещью в конце, эфиры, скиллы и промты, чат, интервью, личные ответы</td>
+<td>студия «Спичка» (сайты + Директ), сервис one2click, Creaband</td>
+</tr>
+<tr>
+<td><strong>Нейроцех</strong> neurozeh.ru</td>
+<td>Паша Молянов, агентство «Сделаем»</td>
+<td>база знаний по ИИ + чат 400 практиков</td>
+<td><strong>10 990 ₽ за 3 мес</strong> (≈3 660 ₽/мес), год 37 600 ₽ (≈3 130 ₽/мес)</td>
+<td>5–6 вебинаров в месяц от приглашённых практиков, гайд к каждому, 8 мини-курсов, 100+ записей, свой агрегатор нейросетей</td>
+<td>агентство «Сделаем»; продажи окнами («открыты до 25 декабря»)</td>
+</tr>
+<tr>
+<td><strong>Нейросеткин</strong> neirosetkin.ru</td>
+<td>Руслан Хасаншин, 300 тыс. подписчиков, ролики для звёзд</td>
+<td>вирусное ИИ-видео, «быть на волне»</td>
+<td><strong>3 900 ₽/мес</strong></td>
+<td>2 эфира в месяц (темы голосованием), 15 базовых уроков, «идеи на миллион», чат с куратором</td>
+<td>продакшн для звёзд и брендов</td>
+</tr>
+<tr>
+<td><strong>Экосистема</strong> ekosistema.pro</td>
+<td>Кирилл Жаворонков, бывший CMO Skillbox и Сбера</td>
+<td>один адрес для сообщества маркетологов и предпринимателей</td>
+<td><strong>2 000 ₽/мес</strong></td>
+<td>база 17 направлений и ~300 тем по уровням (Сайт, GEO, SEO, Карты, Личный бренд…), вебинар каждый четверг, 13+ экспертов, инструменты (семантика, ядро Директа), биржа заявок и исполнителей</td>
+<td>биржа исполнителей и аудиты</td>
+</tr>
+<tr>
+<td><strong>AI Club Bonnie&amp;Slide</strong></td>
+<td>школа Bonnie&amp;Slide</td>
+<td>курсы по нейросетям для маркетинга, контента, презентаций</td>
+<td>цена по заявке, рассрочка до 12 мес</td>
+<td>потоки раз в 2 недели, домашние задания с проверкой, диплом, лицензия и налоговый вычет, оплата от юрлица</td>
+<td>школа, продажи через менеджеров</td>
+</tr>
+<tr>
+<td><strong>Нейроджимми</strong> neurojimmy.ru</td>
+<td>федеральная сеть, Казань</td>
+<td>ИИ для детей 7–18 лет, офлайн</td>
+<td><strong>8 925 ₽/мес</strong> (от 5 950), курс 3 месяца / 12 занятий</td>
+<td>траектория курсов, проект-портфолио в финале, еженедельный отчёт родителям; есть программа для взрослых</td>
+<td>сеть клубов (франшиза)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bonnie&amp;Slide и Нейроджимми</strong> – не клубы по подписке, а школы с курсами. Полезны как образец «программы с результатом»: 3 месяца, задания, финальный проект, отчёт о ходе.</p>
+<p><strong>Экосистема – самый близкий тебе по содержанию.</strong> У них уже есть ветки «Сайт», «GEO», «Карточка на Яндекс Картах и в 2ГИС за вечер», «Личный бренд». С ней тебя будут сравнивать первой, и по цене тоже.</p>
+<h2>2. Общий шаблон: что повторяют все</h2>
+<p>Это то, что ты почувствовал: «один посыл, чёткая аудитория, одна тема, которая расширяется».</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Элемент</th>
+<th>Как у них</th>
+<th>Пример</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Одна эмоция в посыле</strong></td>
+<td>страх отстать → «ты на волне, а не догоняешь»</td>
+<td>Нейрокит: «кит не мечется, плывёт своим курсом»; Нейросеткин: «на волне, а не догоняешь»; отзыв Нейроцеха: «перестала чувствовать себя динозавром»</td>
+</tr>
+<tr>
+<td><strong>Лицо с доказательством</strong></td>
+<td>клуб продаёт доступ к голове автора</td>
+<td>«400+ проектов на Тильде, 30+ с нейросетью за осень», «100 млн просмотров», «бывший CMO Сбера»</td>
+</tr>
+<tr>
+<td><strong>Одна тема, вширь по сегментам</strong></td>
+<td>тема одна, а результат расписан под каждый тип участника</td>
+<td>Нейрокит: предприниматель, фрилансер, дизайнер, маркетолог, вайбкодер, у каждого по 8 результатов</td>
+</tr>
+<tr>
+<td><strong>Одинаковый набор внутри</strong></td>
+<td>уроки + эфиры 2–6 в месяц + чат + промты и скиллы + ответы</td>
+<td>у всех четырёх клубов</td>
+</tr>
+<tr>
+<td><strong>Чат – главная ценность</strong></td>
+<td>так пишут сами участники</td>
+<td>Нейроцех: «главная ценность клуба не в гайдах, а в чате»</td>
+</tr>
+<tr>
+<td><strong>Держалки, чтобы не уходили</strong></td>
+<td>доступ, пока платишь, и свои хитрости</td>
+<td>цена закреплена навсегда (Нейрокит), записи эфиров живут месяц (Нейросеткин), инструменты и агрегатор (Экосистема, Нейроцех)</td>
+</tr>
+<tr>
+<td><strong>За клубом – бизнес автора</strong></td>
+<td>клуб – витрина и воронка в студию</td>
+<td>Спичка, «Сделаем», продакшн, биржа исполнителей</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Подтверждение твоей цены подписки.</strong> Участница Нейроцеха пишет прямо: «для меня клуб – это движуха за косарь, край – пару косарей». Рынок мыслит так же, как ты: 1 000–2 000 ₽ – цена, которую платят и не замечают.</p>
+<h2>3. Где твоё место: дыра, которую не закрыл никто</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Нейрокит</th>
+<th>Нейроцех</th>
+<th>Нейросеткин</th>
+<th>Экосистема</th>
+<th><strong>Ты</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Учит инструменту (сайт, бот, видео)</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>частично</td>
+<td>да</td>
+</tr>
+<tr>
+<td>Ведёт по маршруту «от нуля до заявок»</td>
+<td>нет</td>
+<td>нет</td>
+<td>нет</td>
+<td>нет, библиотека</td>
+<td><strong>да, 12 недель</strong></td>
+</tr>
+<tr>
+<td>Всё делается на бизнесе ученика</td>
+<td>частично</td>
+<td>нет</td>
+<td>нет</td>
+<td>нет</td>
+<td><strong>да, задание каждую неделю</strong></td>
+</tr>
+<tr>
+<td>Показ на своём реальном бизнесе</td>
+<td>студия</td>
+<td>агентство</td>
+<td>блог</td>
+<td>эксперты</td>
+<td><strong>два автосервиса вживую</strong></td>
+</tr>
+<tr>
+<td>Готовые рабочие скиллы и агенты</td>
+<td>15 скиллов</td>
+<td>гайды</td>
+<td>шаблоны</td>
+<td>инструменты</td>
+<td><strong>сотни скиллов и агенты: Ева, Фёдор, Секретарь</strong></td>
+</tr>
+<tr>
+<td>Яндекс Карты, сайт, SEO и GEO, реклама в одном</td>
+<td>нет</td>
+<td>нет</td>
+<td>нет</td>
+<td>темами по отдельности</td>
+<td><strong>да, по порядку</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Твой посыл одной строкой (вариант):</strong> «Маркетинг своего бизнеса руками нейросетей – по программе, а не по рилсам. 12 недель: от карточки на картах до потока заявок». Враг тот же, что выбрали 21.12: «ИИ – кнопка, которая думает за тебя». Голова решает, ИИ делает руками.</p>
+<p><strong>Для кого – два сегмента, у каждого свой результат:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Сегмент</th>
+<th>Что хочет</th>
+<th>Что получит за 3 месяца</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Штатный маркетолог, СММщик</strong></td>
+<td>делать работу целого отдела одному, расти в глазах руководителя</td>
+<td>карты, сайт, контент и рекламу ведёт сам с ИИ; набор своих скиллов; часто платит компания – нужен счёт юрлицу, как у Нейроцеха</td>
+</tr>
+<tr>
+<td><strong>Предприниматель, который делает сам</strong></td>
+<td>заявки без подрядчиков, которые сливают бюджет</td>
+<td>оформленные карты, работающий сайт с заявками в Telegram, контент-план и реклама, понимание, кого и за что нанимать</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Не берём:</strong> «кнопочных» владельцев, которые не готовы тратить ни времени, ни денег на рекламу. Цена входа 14 900 ₽ отсечёт их сама.</p>
+<h2>4. Модель цены: твоя схема и две поправки</h2>
+<p>Твоя схема: разовый вход 10–20 тыс. за программу на 3 месяца, потом 1 000–1 500 ₽ в месяц за базу. Схема верная, две поправки ниже.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ступень</th>
+<th>Цена (совет)</th>
+<th>Что входит</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Программа «Сам»</strong></td>
+<td><strong>14 900 ₽</strong></td>
+<td>12 недель уроков, задание на своём бизнесе каждую неделю, эфир-разбор раз в неделю, чат, скиллы и промты, первые 3 месяца базы включены</td>
+</tr>
+<tr>
+<td><strong>Программа «С разбором»</strong></td>
+<td><strong>29 900 ₽</strong></td>
+<td>всё из «Сам» + проверка всех 12 заданий куратором + 3 личных разбора (карточка, сайт, реклама)</td>
+</tr>
+<tr>
+<td><strong>База после программы</strong></td>
+<td><strong>1 490 ₽/мес</strong> или <strong>11 900 ₽/год</strong></td>
+<td>2 эфира в месяц, новые уроки и скиллы месяца, чат, записи; цена закреплена, пока продлевается</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Поправка 1. Вход дороже библиотеки – только с проверкой.</strong> Экосистема даёт ~300 тем за 2 000 ₽ в месяц. Если за 14 900 ₽ будут просто видео, человек посчитает, что это 7 месяцев Экосистемы, и не купит. Что продаёт вход: маршрут по порядку, задание на своём бизнесе каждую неделю и эфир, где разбирают работы участников. Тариф за 29 900 ₽ нужен ещё и для сравнения: рядом с ним 14 900 ₽ выглядит разумной ценой.</p>
+<p><strong>Поправка 2. Подписку отдельно не продавать.</strong> Если базу за 1 490 ₽ можно купить без программы, за 14 900 ₽ не зайдёт никто. База – только для выпускников, как абонемент, который выдают после вводного курса. Годовой вариант 11 900 ₽ делает «заплатил и забыл» буквально, как в зале.</p>
+<p><strong>Прикидка денег</strong> (час команды 1 000 ₽, комиссии и налог ≈10 %; точный расчёт – через product-lead по твоему «да»):</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Статья</th>
+<th>Часы</th>
+<th>Сумма</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Запись программы: 12 уроков × ~7 ч (подготовка, запись, монтаж)</td>
+<td>~84 ч</td>
+<td>~84 000 ₽</td>
+</tr>
+<tr>
+<td>Платформа, страница продаж, бот оплаты</td>
+<td>~20 ч</td>
+<td>~20 000 ₽</td>
+</tr>
+<tr>
+<td>Ведение потока: 12 эфиров × 2 ч + чат</td>
+<td>~40 ч</td>
+<td>~40 000 ₽</td>
+</tr>
+<tr>
+<td><strong>Первый поток всего</strong></td>
+<td>~144 ч</td>
+<td><strong>~144 000 ₽</strong> → окупается с <strong>11 человек</strong> на «Сам»</td>
+</tr>
+<tr>
+<td>База: 2 эфира + обновления + чат в месяц</td>
+<td>~18 ч/мес</td>
+<td>~18 000 ₽/мес → окупается с <strong>14 подписчиков</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Пример потока на 30 человек: 20 × 14 900 + 10 × 29 900 ≈ <strong>597 000 ₽</strong>. Если после 3 месяцев остаётся половина, база даёт 15 × 1 490 ≈ <strong>22 000 ₽ в месяц</strong>. Вывод: подписка держит людей рядом, а деньги приносят новые потоки и переход в услуги Дефорда (база запуска от 35 000 ₽, SEO-сайт от 120 000 ₽, ведение). Это та же модель, что у Нейрокита со «Спичкой» и у Нейроцеха с «Сделаем».</p>
+<p><strong>Продавать потоками</strong>, окно раз в 1–2 месяца, как Нейроцех: у окна есть дата, у человека причина купить сейчас. Первый поток – по полной цене, но с личным разбором в подарок: тебе нужны кейсы.</p>
+<h2>5. Программа на 12 недель (черновик)</h2>
+<p>Каждая неделя: урок → задание на своём бизнесе → эфир-разбор. В конце – «до и после» своего бизнеса, как финальный проект у Нейроджимми.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Неделя</th>
+<th>Тема</th>
+<th>Что у ученика на выходе</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Месяц 1. Фундамент</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1</td>
+<td>Нейросети в работе: какие подписки нужны, как ставить задачу, свой ассистент, безопасность данных</td>
+<td>настроенный ассистент под свой бизнес</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ниша, покупатель, оффер: спрос по Вордстату, конкуренты, сегменты – руками ИИ</td>
+<td>карточка «кто покупает и почему» + оффер</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Яндекс Карты, 2ГИС, Google: карточка по чек-листу 45 пунктов, фото, сторис, отзывы</td>
+<td>оформленная карточка</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Упаковка: позиционирование, тексты, картинки из своих фото</td>
+<td>тексты и визуал для всех площадок</td>
+</tr>
+<tr>
+<td><strong>Месяц 2. Сайт и поиск</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Карта сайта под спрос: лендинг или многостраничник</td>
+<td>структура сайта с адресами страниц</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Сборка сайта с ИИ, формы, заявки в Telegram</td>
+<td>сайт, который принимает заявки</td>
+</tr>
+<tr>
+<td>7</td>
+<td>SEO и GEO: чтобы находили Яндекс и нейросети (Алиса, ChatGPT)</td>
+<td>страницы под спрос и ответы ИИ</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Метрика и цели: откуда приходят заявки</td>
+<td>счётчик с целями и понятный отчёт</td>
+</tr>
+<tr>
+<td><strong>Месяц 3. Поток клиентов</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Контент с ИИ: статьи, посты, рилсы (Дзен, ВК, Telegram)</td>
+<td>контент-план на месяц и первые публикации</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Реклама: Директ и VK Реклама, ядро, объявления, креативы</td>
+<td>запущенная тестовая кампания</td>
+</tr>
+<tr>
+<td>11</td>
+<td>От заявки к продаже: скрипты, CRM, автоответы, бот</td>
+<td>ответ на заявку за минуты, а не часы</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Система: агенты на рутину, отчёты, план на год. Защита «до и после»</td>
+<td>работающая система + план</td>
+</tr>
+</tbody>
+</table></div>
+<p>Основа уже есть в твоих скиллах: geo-karty, site-map, site-seo, aeo-kapsuly, auditoriya, hormozi, glavred. Их рабочие версии и будут «скиллами клуба» – тем, что у Нейрокита главный козырь.</p>
+<h2>6. Вопросы: буквы</h2>
+<p><strong>1. Цена входа</strong>
+- <strong>А (совет)</strong> – 14 900 ₽ «Сам» и 29 900 ₽ «С разбором».
+- <strong>Б</strong> – 9 900 ₽ и 19 900 ₽: больше входящих, меньше денег с каждого, слабее фильтр.
+- <strong>В</strong> – один тариф 19 900 ₽ без выбора.</p>
+<p><strong>2. База после программы</strong>
+- <strong>А (совет)</strong> – 1 490 ₽/мес или 11 900 ₽/год, только выпускникам, цена закреплена.
+- <strong>Б</strong> – 990 ₽/мес: проще держать, но окупается только с 20+ подписчиков.
+- <strong>В</strong> – 1 990 ₽/мес и продаём всем, без программы.</p>
+<p><strong>3. Как продаём</strong>
+- <strong>А (совет)</strong> – потоками, окно раз в 1–2 месяца, перед окном – лист ожидания из блога.
+- <strong>Б</strong> – всегда открыто, вход в любой день, программа идёт записью.</p>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Название клуба и страница продаж (маркетолог + Хормози: оффер, гарантия, бонусы).</li>
+<li>Точный расчёт через product-lead: себестоимость, окупаемость, сколько человек нужно в потоке.</li>
+<li>Программу по урокам: что снимать, какие скиллы отдавать, какие задания.</li>
+<li>Платформа: свой сайт + Telegram-бот и оплата, или GetCourse.</li>
+<li>Сравнение с Экосистемой глубже: зайти внутрь на месяц за 2 000 ₽ и посмотреть, что реально лежит в базе.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
