@@ -42,7 +42,7 @@ html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!impor
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Автобалл: у рейтингов появилось своё содержание</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Вывод: во всех 890 рейтингах теперь есть блок «По данным города» и городские вопросы-ответы. Совпадение текста одного рейтинга в разных городах снизилось с 62 до 38 % (автосервисы, Пермь – Краснодар). Код собран и проверен, коммит 85f2d15. На avtoball.ru ещё не выложено: автопроверка прав не пустила команду выкладки, нужно твоё подтверждение.</strong></p>
+<p><strong>Вывод: во всех 890 рейтингах теперь есть блок «По данным города» и городские вопросы-ответы. Совпадение текста одного рейтинга в разных городах снизилось с 62 до 38 % (автосервисы, Пермь – Краснодар). Выложено на avtoball.ru 22.12 (после твоего подтверждения) и проверено на живом сайте.</strong></p>
 <p>Прошлый шаг (сжатие индекса карточек): https://tema-mail.github.io/razbory/avtoball-indeks-szhat-cbee35de/</p>
 <h2>1. Что добавил в каждый рейтинг</h2>
 <p>Новый раздел «03 · По данным города» – только из данных съёма и Вордстата, без нейросети и без чисел руками; пустые пункты не показываются:</p>
@@ -162,14 +162,17 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 </tr>
 <tr>
 <td>Выкладка на avtoball.ru</td>
-<td><strong>не сделана</strong> – ждёт твоего подтверждения</td>
+<td>выложено 22.12; на живых /perm/avtoservisy/, /kazan/shinomontazh/, /nizhniy-novgorod/avtosalony/ блок, Вордстат и городские вопросы на месте</td>
+</tr>
+<tr>
+<td>Защита после выкладки, вход СВЕРХ в /admin/</td>
+<td>ОК 8, НЕТ 0; СВЕРХ открывает, чужая пара – нет</td>
 </tr>
 </tbody>
 </table></div>
 <p>По дороге поймал и исправил ошибку: слово «топ» находилось внутри «автоподбор», и обычный запрос «автоподбор» считался рейтинговым.</p>
 <h2>Нужно от тебя</h2>
 <ul>
-<li><strong>Подтвердить выкладку</strong> – одна команда <code>deploy/vylozhit.sh</code>, Claude Code спросит.</li>
 <li><strong>5 минут в Search Console</strong> – «Меры, принятые вручную» (с прошлого шага).</li>
 </ul>
 <h2>Что раскрыть</h2>
