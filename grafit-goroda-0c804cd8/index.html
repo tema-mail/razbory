@@ -1,0 +1,495 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>GRAFIT: что сделать, чтобы поддомены продвигались в своих городах, и спрос по городам</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>GRAFIT: что сделать, чтобы поддомены продвигались в своих городах, и спрос по городам</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Поддомен будет расти в своём городе, только если поисковик видит в нём отдельный сайт этого города. Для этого нужны четыре вещи: свой адрес, телефон и карточка в Яндекс Картах; регион в Вебмастере; набор страниц под спрос города; тексты с местными фактами. Копия Москвы с заменой города Яндекс склеит или сочтёт дорвеем. Спрос на сервис в регионах в 8–20 раз ниже московского, поэтому в городе нужно 8–15 страниц, а не все 63.</strong></p>
+<div class="box">
+<p><strong>Коротко</strong>
+- <strong>Работает уже сейчас:</strong> поддомен Уфы на Тильде – 1-е место в Уфе по «ремонт китайских автомобилей» и «сервис zeekr» (выдача Яндекса 22.12). У него свой адрес и телефон, город в заголовках и canonical на себя.
+- <strong>В Екатеринбурге и Кемерово GRAFIT нет в топ-10</strong> ни по одному из шести запросов. В Кемерово конкуренты держат свои поддомены: kemerovo.zeekr-remont.ru, kemerovo.voyah-remont.ru.
+- <strong>Спрос регионов – не на наши пять марок.</strong> В премиуме впереди Tank и Exeed, а средний сегмент (Geely, Haval, Chery) даёт в 5–10 раз больше, чем весь премиум. На LiXiang, ZEEKR, Voyah, Avatr и Lynk &amp; Co в регионах спрос малый. Решить с заказчиком: какие марки он берёт в ремонт.
+- <strong>Главный сайт обещает города, которых в плане нет.</strong> «Краснодар» встречается в 53 файлах, заголовки – «в Москве, Уфе и Краснодаре». Главный сайт должен быть только про Москву.
+- <strong>Таблица со всеми цифрами:</strong> <a href="spros-goroda-2026-12-22.xlsx">spros-goroda-2026-12-22.xlsx</a> – по листу на город и сегмент, плюс лист «Как считали».</p>
+</div>
+<h2>1. Город должен быть виден поисковику</h2>
+<p><strong>Прежде чем писать тексты, город нужно подтвердить фактами, которые поисковик проверяет: адресом, картами, регионом и разметкой. Без адреса в городе поддомен остаётся страницей «под город», то есть дорвеем.</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Как сделать на каждом поддомене</th>
+<th>Почему</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Адрес, телефон, часы</td>
+<td>Адрес партнёра в городе, местный номер, свои часы работы. Одинаково на сайте, в картах и справочниках</td>
+<td>Без адреса Яндекс не привяжет сайт к региону, а Москву с подменённым городом сочтёт дорвеем</td>
+</tr>
+<tr>
+<td>Яндекс Бизнес</td>
+<td>Карточка филиала со ссылкой на поддомен, а не на главный сайт</td>
+<td>По общим запросам в регионах первые места держат 2ГИС, Яндекс Карты, Авито и Zoon – выдача 22.12</td>
+</tr>
+<tr>
+<td>Вебмастер</td>
+<td>Каждый поддомен – отдельный сайт, регион – свой город</td>
+<td>Регион, заданный вручную, плюс адрес в картах – главный сигнал для местной выдачи</td>
+</tr>
+<tr>
+<td>Разметка</td>
+<td>AutoRepair с адресом и координатами города, телефоном и часами; FAQ города</td>
+<td>Сейчас в разметке главного сайта – «Москва» и «в Москве и Краснодаре»</td>
+</tr>
+<tr>
+<td>canonical, robots, sitemap</td>
+<td>Canonical на себя, свои robots и sitemap, свой счётчик Метрики</td>
+<td>У Уфы уже так (Метрика 108482394) – делаем так же для остальных</td>
+</tr>
+<tr>
+<td>Ссылки</td>
+<td>С главного – блок «Наши сервисы в городах» со ссылками на поддомены; с поддомена – ссылка на главный и общий блог</td>
+<td>Перелинковка без списков городов в подвале каждой страницы</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2. Страницы – под спрос города, а не копия Москвы</h2>
+<p><strong>В Москве на отдельную страницу набирается 23 модели премиума, в Екатеринбурге – 4, в Уфе – 3, в Кемерово – 1, в Махачкале – ни одной. Значит, в регионе делаем страницы марок, а модели – страницами только там, где есть спрос. Остальные модели идут разделом на странице марки.</strong></p>
+<p>Порог seo-lead: сервисный спрос модели в городе от 20 в месяц – своя страница, 5–19 – раздел на странице марки, меньше 5 – не выделять.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Город</th>
+<th>Своя страница модели (от 20)</th>
+<th>Раздел на странице марки (5–19)</th>
+<th>Общие запросы: ремонт китайских авто / русификация</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Москва</strong></td>
+<td>23: Tank 300 (645), Voyah Free (357), Exeed TXL (342), Exeed VX (256), Tank 500 (250), Hongqi H5 (250), Voyah Dream (208), Exeed LX (194), ZEEKR 9X (160), Exeed RX (130), LiXiang L7 (129), ZEEKR 001 (112), ZEEKR 8X (108), LiXiang L9 (101), Lynk &amp; Co 900 (80), Hongqi H9 (77), Hongqi HS5 (71), ZEEKR X (67), Lynk &amp; Co 07 (66), ZEEKR 009 (39), Exlantix ET (37), Tank 400 (32), LiXiang L6 (23)</td>
+<td>Voyah Passion, AITO M5, M7, Lynk &amp; Co 09, 08, Hongqi E-HS9, Xiaomi YU7, SU7</td>
+<td>343 / 204</td>
+</tr>
+<tr>
+<td><strong>Екатеринбург</strong></td>
+<td>4: Tank 300 (92), Voyah Free (45), Exeed TXL (42), Tank 500 (26)</td>
+<td>Exeed LX, VX, RX, ZEEKR 001, 9X, 8X, AITO M7, LiXiang L7, L9, Lynk &amp; Co 900</td>
+<td>40 / 38</td>
+</tr>
+<tr>
+<td><strong>Уфа</strong></td>
+<td>3: Tank 300 (46), Tank 500 (27), Exeed TXL (22)</td>
+<td>Exeed VX, LX, RX, Lynk &amp; Co 900, Voyah Free, Tank 400, LiXiang L9, ZEEKR 8X</td>
+<td>21 / 13</td>
+</tr>
+<tr>
+<td><strong>Кемерово</strong></td>
+<td>1: Tank 300 (24)</td>
+<td>Tank 500, 400, Exeed TXL, RX, VX, Voyah Free, Hongqi HS5, LiXiang L7</td>
+<td>18 / 6</td>
+</tr>
+<tr>
+<td><strong>Махачкала</strong></td>
+<td>нет</td>
+<td>ZEEKR 9X, 8X, LiXiang L6, L9, Voyah Free, Xiaomi YU7</td>
+<td>3 / 40</td>
+</tr>
+</tbody>
+</table></div>
+<p>В скобках – сервисный спрос в месяц: «ремонт модели» латиницей и кириллицей плюс самая частая строка ТО или обслуживания. Источник – Wordstat через XMLRiver, 30 дней, снято 22.12.2026.</p>
+<p><strong>Что из этого следует для каждого города:</strong></p>
+<ul>
+<li><strong>Екатеринбург</strong> – самый большой регион после Москвы. Страницы марок, 4 модели страницами, русификация (38 в месяц – как в Уфе и Кемерово вместе). GRAFIT здесь пока нет в выдаче вообще – начинаем с карточки в картах.</li>
+<li><strong>Уфа</strong> – поддомен уже первый. Переносим с Тильды на наш код с теми же адресами и 301 со всех старых. Позиции не теряем: адреса, заголовки и счётчик остаются. Попутно убираем ошибку на странице: «Выездная бригада по Москве и Московской области».</li>
+<li><strong>Кемерово</strong> – самый малый спрос: 18 на «ремонт китайских автомобилей», Tank 300 – 24. Хватит главной, страниц марок и Tank 300. Конкуренты здесь сильные и с поддоменами – без карточки в картах и отзывов не пробиться.</li>
+<li><strong>Махачкала</strong> – модели по порогу не проходят, но <strong>русификация – 40 в месяц, больше, чем в Екатеринбурге</strong>. Интерес к LiXiang и ZEEKR высокий для города: 2 781 и 4 379 запросов в месяц. Здесь главная страница поддомена – русификация и обслуживание LiXiang и ZEEKR. Главный сайт уже 5-й по LiXiang и 3-й по Voyah в Махачкале – поддомен заберёт это себе.</li>
+</ul>
+<h2>3. Наши пять марок и чужие две: решение с заказчиком</h2>
+<p><strong>В Екатеринбурге, Уфе и Кемерово сервисный спрос на Tank и Exeed в 2–4 раза выше, чем на наши пять марок вместе. Если заказчик берёт эти машины в ремонт, это самый быстрый спрос для поддоменов. Если не берёт, поддомены растут на русификации и общих запросах. Махачкала – исключение: там впереди наши ZEEKR и LiXiang.</strong></p>
+<p>Сервисный спрос марки за месяц (сумма по её моделям):</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Москва</th>
+<th>Екатеринбург</th>
+<th>Уфа</th>
+<th>Кемерово</th>
+<th>Махачкала</th>
+<th>На сайте</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tank</td>
+<td>930</td>
+<td>121</td>
+<td>81</td>
+<td>47</td>
+<td>8</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Exeed</td>
+<td>922</td>
+<td>94</td>
+<td>52</td>
+<td>32</td>
+<td>2</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Voyah</td>
+<td>584</td>
+<td>48</td>
+<td>9</td>
+<td>9</td>
+<td>11</td>
+<td>да</td>
+</tr>
+<tr>
+<td>ZEEKR</td>
+<td>488</td>
+<td>40</td>
+<td>11</td>
+<td>4</td>
+<td>24</td>
+<td>да</td>
+</tr>
+<tr>
+<td>Hongqi</td>
+<td>407</td>
+<td>9</td>
+<td>1</td>
+<td>5</td>
+<td>3</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>LiXiang</td>
+<td>253</td>
+<td>14</td>
+<td>11</td>
+<td>6</td>
+<td>23</td>
+<td>да</td>
+</tr>
+<tr>
+<td>Lynk &amp; Co</td>
+<td>161</td>
+<td>8</td>
+<td>11</td>
+<td>1</td>
+<td>3</td>
+<td>да</td>
+</tr>
+<tr>
+<td>AITO</td>
+<td>25</td>
+<td>9</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Exlantix</td>
+<td>37</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Avatr</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>да</td>
+</tr>
+<tr>
+<td>Xiaomi</td>
+<td>13</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>7</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Denza</td>
+<td>3</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>нет</td>
+</tr>
+</tbody>
+</table></div>
+<p>Xiaomi и Tank считаем только по моделям. Запрос «ремонт xiaomi» – это телефоны (3 284 в Москве), «tank» ловит World of Tanks и принтеры HP Smart Tank.</p>
+<h2>3а. Средний сегмент: здесь основной спрос регионов</h2>
+<p><strong>Сервисный спрос на средний сегмент в регионах в 5–10 раз выше, чем на премиум: в Екатеринбурге – 2 871 запрос в месяц против 348, в Уфе – 1 702 против 176. Если заказчик берёт эти машины в ремонт, на поддомене Екатеринбурга по порогу проходит 28 моделей, а не 4.</strong></p>
+<p>Сервисный спрос за месяц, сумма по моделям марки:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Москва</th>
+<th>Екатеринбург</th>
+<th>Уфа</th>
+<th>Кемерово</th>
+<th>Махачкала</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Премиум, все марки</strong></td>
+<td>3 829</td>
+<td>348</td>
+<td>176</td>
+<td>106</td>
+<td>81</td>
+</tr>
+<tr>
+<td><strong>Средний сегмент, все марки</strong></td>
+<td>18 690</td>
+<td>2 871</td>
+<td>1 702</td>
+<td>657</td>
+<td>371</td>
+</tr>
+<tr>
+<td>Geely</td>
+<td>5 853</td>
+<td>915</td>
+<td>415</td>
+<td>186</td>
+<td>127</td>
+</tr>
+<tr>
+<td>Haval</td>
+<td>4 743</td>
+<td>662</td>
+<td>536</td>
+<td>215</td>
+<td>31</td>
+</tr>
+<tr>
+<td>Chery</td>
+<td>4 098</td>
+<td>793</td>
+<td>424</td>
+<td>159</td>
+<td>66</td>
+</tr>
+<tr>
+<td>Changan</td>
+<td>1 034</td>
+<td>165</td>
+<td>97</td>
+<td>37</td>
+<td>77</td>
+</tr>
+<tr>
+<td>Belgee</td>
+<td>805</td>
+<td>64</td>
+<td>43</td>
+<td>9</td>
+<td>20</td>
+</tr>
+<tr>
+<td>GAC</td>
+<td>484</td>
+<td>32</td>
+<td>33</td>
+<td>3</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Omoda</td>
+<td>450</td>
+<td>105</td>
+<td>53</td>
+<td>9</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Jetour</td>
+<td>404</td>
+<td>49</td>
+<td>35</td>
+<td>24</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Jaecoo</td>
+<td>387</td>
+<td>32</td>
+<td>17</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Tenet</td>
+<td>283</td>
+<td>31</td>
+<td>27</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Kaiyi</td>
+<td>80</td>
+<td>16</td>
+<td>22</td>
+<td>7</td>
+<td>2</td>
+</tr>
+<tr>
+<td>BYD</td>
+<td>58</td>
+<td>6</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Deepal</td>
+<td>11</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<p>Моделей среднего сегмента, которые проходят порог (страница от 20 / раздел 5–19):</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Город</th>
+<th>Страниц</th>
+<th>Разделов</th>
+<th>Первые по спросу</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Москва</td>
+<td>59</td>
+<td>10</td>
+<td>Haval F7 (1 971), Geely Atlas (1 870), Monjaro (1 193), Coolray (1 091), Chery Tiggo 7 Pro (1 064)</td>
+</tr>
+<tr>
+<td>Екатеринбург</td>
+<td>28</td>
+<td>27</td>
+<td>Geely Emgrand (220), Haval F7 (217), Geely Atlas (206), Tiggo 7 Pro (196), Coolray (178)</td>
+</tr>
+<tr>
+<td>Уфа</td>
+<td>21</td>
+<td>25</td>
+<td>Haval F7 (159), Geely Emgrand (137), Haval Jolion (132), Tiggo 7 Pro (122), Haval M6 (112)</td>
+</tr>
+<tr>
+<td>Кемерово</td>
+<td>11</td>
+<td>18</td>
+<td>Haval F7 (61), Haval M6 (51), Tiggo 4 (42), Coolray (41), Monjaro (38)</td>
+</tr>
+<tr>
+<td>Махачкала</td>
+<td>4</td>
+<td>21</td>
+<td>Geely Coolray (35), Atlas (29), Changan UNI-V (27), Monjaro (24)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Почти все эти машины бензиновые,</strong> и у Geely, Haval и Chery есть официальные дилеры в каждом из пяти городов. Значит, здесь мы конкурируем с дилером: продаём цену, сроки и работу после гарантии.</li>
+<li><strong>Tenet – только по моделям.</strong> Запрос «tenet» ловит фильм «Довод» (937 «сервисных» запросов в Москве против 283 по моделям).</li>
+<li>Все модели по каждому городу – в таблице, листы «… сред».</li>
+</ul>
+<h2>4. Тексты и доказательства – свои в каждом городе</h2>
+<p><strong>Шаблон один, но содержание на поддомене – из данных города. Проверку кодом проходит только страница, у которой собственный текст совпадает с московским меньше чем наполовину.</strong></p>
+<ul>
+<li><strong>Из данных города, не из шаблона:</strong> адрес и как проехать, мастер и фото бокса, свои цены (если отличаются), отзывы с карт этого города, часы работы.</li>
+<li><strong>Местный FAQ:</strong> зимний запуск и прогрев батареи в Екатеринбурге и Кемерово (до −35), жара, горные дороги и подвеска в Махачкале, нет официального дилера – куда ехать с гарантийным случаем.</li>
+<li><strong>Порядок марок – по спросу города:</strong> в Махачкале первыми идут ZEEKR и LiXiang, в Екатеринбурге – Voyah и ZEEKR.</li>
+<li><strong>Блог – только на главном сайте.</strong> На поддоменах статьи не дублируем, ставим ссылки на них.</li>
+<li><strong>Проверка до выкладки:</strong> скрипт сравнивает собственный текст каждой страницы поддомена с московской (без шапки и подвала). 50 % и выше – страница не выкладывается.</li>
+</ul>
+<h2>5. Главный сайт – только Москва</h2>
+<p><strong>Сейчас главный сайт обещает Уфу и Краснодар. Это мешает и Москве, и поддоменам: два сайта бьются за одни запросы. Правка – одним шагом до боя.</strong></p>
+<ul>
+<li>Убрать «Уфе и Краснодаре» из заголовков (seo.json, страница русификации) и «в Москве и Краснодаре» из разметки адреса.</li>
+<li>Партнёров в других городах (сейчас в коде Севастополь, Махачкала, Уфа, Краснодар, Екатеринбург) – блоком «Сервисы GRAFIT в городах» со ссылками на поддомены. Списки городов из текстов страниц убрать.</li>
+<li>В разметке главного сайта – только московский адрес.</li>
+</ul>
+<h2>Что нужно от тебя</h2>
+<ol>
+<li><strong>Кемерово:</strong> есть ли там партнёр – адрес и телефон. Без адреса поддомен не запускаем: это был бы дорвей.</li>
+<li><strong>Краснодар и Севастополь:</strong> в КП они были, в новом списке их нет. Закрыты или остаются?</li>
+<li><strong>Какие марки заказчик берёт в ремонт:</strong> Tank и Exeed из премиума, и берёт ли он средний сегмент (Geely, Haval, Chery). На средний сегмент приходится от 82 до 91 % спроса регионов. От ответа зависит, сколько страниц будет на каждом поддомене.</li>
+<li><strong>От партнёров в каждом городе:</strong> адрес, телефон, часы, 5–10 фото бокса и мастеров, цены, если отличаются от московских, доступ к карточке в Яндекс Бизнесе.</li>
+</ol>
+<div class="box">
+<p><strong>Откуда цифры</strong>
+- Спрос – Яндекс Wordstat через XMLRiver, частота за 30 дней, регион – сам город. Снято 22.12.2026. Часть запросов по маркам взята из кэша КП от 10.12.2026.
+- Выдача – Яндекс через XMLRiver, 6 запросов в каждом из 5 городов, 22.12.2026.
+- Код сайта – репозиторий grafit-site, 22.12.2026.
+- Расход XMLRiver – около 84 ₽: 3 301 новый запрос Wordstat (премиум 35 ₽, средний сегмент 47 ₽) и 32 запроса выдачи. Лимит задачи – 150 ₽.</p>
+</div>
+<p>Время: около 1 ч 20 мин моей работы. Ещё около 40 минут сбор шёл сам.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
