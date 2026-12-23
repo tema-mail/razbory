@@ -46,12 +46,15 @@
 
 <div class="svw"><svg viewBox="0 0 760 470" class="sv" role="img" aria-label="Цикл отчётности"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="sv-ah"/></marker></defs><path d="M449,82 L513,98" class="sv-l" marker-end="url(#ar)"/><path d="M610,156 L637,194" class="sv-l" marker-end="url(#ar)"/><path d="M637,276 L610,314" class="sv-l" marker-end="url(#ar)"/><path d="M513,372 L449,388" class="sv-l" marker-end="url(#ar)"/><path d="M311,388 L247,372" class="sv-l" marker-end="url(#ar)"/><path d="M150,314 L123,276" class="sv-l" marker-end="url(#ar)"/><path d="M123,194 L150,156" class="sv-l" marker-end="url(#ar)"/><path d="M247,98 L311,82" class="sv-l" marker-end="url(#ar)"/><rect x="296" y="36" width="168" height="58" rx="10" class="sv-n"/><text x="380" y="61" class="sv-t" text-anchor="middle">1. Цели</text><text x="380" y="80" class="sv-s" text-anchor="middle">год → квартал → месяц</text><rect x="498" y="86" width="168" height="58" rx="10" class="sv-n"/><text x="582" y="111" class="sv-t" text-anchor="middle">2. План недели</text><text x="582" y="130" class="sv-s" text-anchor="middle">что выходит на неделе</text><rect x="581" y="206" width="168" height="58" rx="10" class="sv-n"/><text x="665" y="231" class="sv-t" text-anchor="middle">3. Работа</text><text x="665" y="250" class="sv-s" text-anchor="middle">страницы, статьи, карты</text><rect x="498" y="326" width="168" height="58" rx="10" class="sv-n"/><text x="582" y="351" class="sv-t" text-anchor="middle">4. Данные</text><text x="582" y="370" class="sv-s" text-anchor="middle">Метрика, Вебмастер, GSC</text><rect x="296" y="376" width="168" height="58" rx="10" class="sv-nh"/><text x="380" y="401" class="sv-t" text-anchor="middle">5. Отчёт</text><text x="380" y="420" class="sv-s" text-anchor="middle">собирает агент</text><rect x="94" y="326" width="168" height="58" rx="10" class="sv-nh"/><text x="178" y="351" class="sv-t" text-anchor="middle">6. Проверка</text><text x="178" y="370" class="sv-s" text-anchor="middle">Артём смотрит черновик</text><rect x="11" y="206" width="168" height="58" rx="10" class="sv-nh"/><text x="95" y="231" class="sv-t" text-anchor="middle">7. Клиент</text><text x="95" y="250" class="sv-s" text-anchor="middle">кнопка «Отправить»</text><rect x="94" y="86" width="168" height="58" rx="10" class="sv-n"/><text x="178" y="111" class="sv-t" text-anchor="middle">8. Поправка</text><text x="178" y="130" class="sv-s" text-anchor="middle">план следующей недели</text><text x="380" y="225" class="sv-big" text-anchor="middle">Один оборот</text><text x="380" y="251" class="sv-s" text-anchor="middle">= одна неделя</text><text x="380" y="271" class="sv-s" text-anchor="middle">4 оборота = месяц, 13 = квартал</text></svg></div>
 
-Оранжевым выделено то, что видит клиент: отчёт, твоя проверка и отправка. Всё остальное – наша внутренняя кухня, клиенту её не показываем.
+Жирной рамкой выделено то, что касается клиента: отчёт, твоя проверка и отправка. Всё остальное – наша внутренняя кухня, клиенту её не показываем.
 
 <div class="g3">
-<div class="cd"><div class="hd">Неделя</div><p>Что сделали, что не вышло, план на неделю.</p><p class="mu">Отвечает на вопрос клиента «вы вообще работаете?»</p></div>
-<div class="cd"><div class="hd">Месяц</div><p>Что это дало в заявках и людях из поиска, сколько плана выполнили, что предлагаем дальше.</p><p class="mu">Отвечает на «за что я плачу?»</p></div>
-<div class="cd"><div class="hd">Квартал</div><p>Итог против цели квартала и цели на следующий.</p><p class="mu">Отвечает на «мы идём туда, куда договаривались?»</p></div>
+<div class="cd">
+<div class="hd">Неделя</div><p>Что сделали, что не вышло, план на неделю.</p><p class="mu">Отвечает на вопрос клиента «вы вообще работаете?»</p></div>
+<div class="cd">
+<div class="hd">Месяц</div><p>Что это дало в заявках и людях из поиска, сколько плана выполнили, что предлагаем дальше.</p><p class="mu">Отвечает на «за что я плачу?»</p></div>
+<div class="cd">
+<div class="hd">Квартал</div><p>Итог против цели квартала и цели на следующий.</p><p class="mu">Отвечает на «мы идём туда, куда договаривались?»</p></div>
 </div>
 
 ## 2. Зачем вообще отчёт – три задачи
@@ -69,7 +72,13 @@
 ## 3. Ритм: что и когда происходит
 
 <div class="cal">
-<div class="h">Пн</div><div class="h">Вт</div><div class="h">Ср</div><div class="h">Чт</div><div class="h">Пт</div><div class="h">Сб</div><div class="h">Вс</div>
+<div class="h">Пн</div>
+<div class="h">Вт</div>
+<div class="h">Ср</div>
+<div class="h">Чт</div>
+<div class="h">Пт</div>
+<div class="h">Сб</div>
+<div class="h">Вс</div>
 <div class="on"><b>10:00</b> клиенту уходит отчёт прошлой недели<br><b>Планёрка:</b> план недели</div>
 <div>Работа по плану</div>
 <div>Работа по плану</div>
@@ -115,12 +124,18 @@
 ## 5. Шесть отчётов: три клиенту, три нам
 
 <div class="g2">
-<div class="cd"><span class="tg">клиенту</span><div class="hd">Неделя</div><p>Что вышло со ссылками, люди и заявки неделя к неделе, что не получилось, план недели. 1 экран, голос на минуту.</p></div>
-<div class="cd"><span class="tg">клиенту</span><div class="hd">Месяц</div><p>Главные цифры, что дали наши страницы, процент плана, предложения на следующий месяц. Короткие факты, красиво, в стиле сайта клиента.</p></div>
-<div class="cd"><span class="tg">клиенту</span><div class="hd">Квартал</div><p>Итог против цели квартала, цели следующего квартала. Раз в 3 месяца.</p></div>
-<div class="cd"><span class="tg">нам</span><div class="hd">Месяц полный</div><p>Честная картина: таблица «хорошо / плохо», разрез по разделам, причины провалов, приложения с данными.</p></div>
-<div class="cd"><span class="tg">нам</span><div class="hd">Неделя компании</div><p>План и факт по людям и агентам, ретро «плюсы / дельта-плюсы».</p></div>
-<div class="cd"><span class="tg">нам</span><div class="hd">Твой отчёт</div><p>Твои задачи недели: сделал / нет / 90&nbsp;%, что снять с тебя.</p></div>
+<div class="cd"><span class="tg">клиенту</span>
+<div class="hd">Неделя</div><p>Что вышло со ссылками, люди и заявки неделя к неделе, что не получилось, план недели. 1 экран, голос на минуту.</p></div>
+<div class="cd"><span class="tg">клиенту</span>
+<div class="hd">Месяц</div><p>Главные цифры, что дали наши страницы, процент плана, предложения на следующий месяц. Короткие факты, красиво, в стиле сайта клиента.</p></div>
+<div class="cd"><span class="tg">клиенту</span>
+<div class="hd">Квартал</div><p>Итог против цели квартала, цели следующего квартала. Раз в 3 месяца.</p></div>
+<div class="cd"><span class="tg">нам</span>
+<div class="hd">Месяц полный</div><p>Честная картина: таблица «хорошо / плохо», разрез по разделам, причины провалов, приложения с данными.</p></div>
+<div class="cd"><span class="tg">нам</span>
+<div class="hd">Неделя компании</div><p>План и факт по людям и агентам, ретро «плюсы / дельта-плюсы».</p></div>
+<div class="cd"><span class="tg">нам</span>
+<div class="hd">Твой отчёт</div><p>Твои задачи недели: сделал / нет / 90&nbsp;%, что снять с тебя.</p></div>
 </div>
 
 Почему у месяца две версии. Клиенту нужен ответ «работает ли», коротко и без кухни. Нам нужна правда целиком: где провалились и почему, иначе не исправим. Это не обман клиента: в обеих версиях одни и те же цифры, но клиенту – главные и с планом, нам – все и с причинами. Образец пары: Balance, декабрь – клиенту https://deford-studio.github.io/balance-poisk-dekabr/ и тебе https://tema-mail.github.io/razbory/seo-otchet-balance-2026-12-polnyy-05c5e7e7/
@@ -148,28 +163,39 @@
 Порядок блоков всегда один. Клиент привыкает и через месяц знает, где смотреть.
 
 <div class="g2">
-<div class="wf"><div class="mu">Отчёт недели клиенту</div>
+<div class="wf">
+<div class="mu">Отчёт недели клиенту</div>
 <div class="b k">Вывод одной фразой: «Людей с сайта вдвое больше, вышли 3 страницы машин»</div>
 <div class="b">Голос, 1 минута</div>
-<div class="row"><div class="kp"><b>1 415</b>визитов</div><div class="kp"><b>34</b>заявки</div><div class="kp"><b>12</b>звонков</div></div>
+<div class="row">
+<div class="kp"><b>1 415</b>визитов</div>
+<div class="kp"><b>34</b>заявки</div>
+<div class="kp"><b>12</b>звонков</div></div>
 <div class="b">Что вышло – списком со ссылками и скрином</div>
 <div class="b">Что не получилось – фактом и что делаем</div>
 <div class="b">План на неделю – 2 главные + до 5 других</div>
 </div>
-<div class="wf"><div class="mu">Отчёт месяца клиенту</div>
+<div class="wf">
+<div class="mu">Отчёт месяца клиенту</div>
 <div class="b k">Вывод: «Людей из поиска в 5 раз больше, 34 заявки»</div>
 <div class="b">Голос, 1 минута</div>
-<div class="row"><div class="kp"><b>×5</b>людей</div><div class="kp"><b>34</b>заявки</div><div class="kp"><b>298</b>страниц в поиске</div><div class="kp"><b>87&nbsp;%</b>плана</div></div>
+<div class="row">
+<div class="kp"><b>×5</b>людей</div>
+<div class="kp"><b>34</b>заявки</div>
+<div class="kp"><b>298</b>страниц в поиске</div>
+<div class="kp"><b>87&nbsp;%</b>плана</div></div>
 <div class="b">Что продаёт: какие страницы дали заявки</div>
 <div class="b">Места в выдаче: 5–6 главных запросов</div>
 <div class="b">Нейросети и карты</div>
 <div class="b k">План на следующий месяц – 3–5 пунктов</div>
 </div>
 </div>
-
-<div class="wf"><div class="mu">Полный отчёт месяца – нам</div>
+<div class="wf">
+<div class="mu">Полный отчёт месяца – нам</div>
 <div class="b k">Честный вывод: что выросло, что провалено и по чьей вине</div>
-<div class="row"><div class="kp"><b>Хорошо</b>таблица фактов</div><div class="kp"><b>Плохо</b>таблица фактов</div></div>
+<div class="row">
+<div class="kp"><b>Хорошо</b>таблица фактов</div>
+<div class="kp"><b>Плохо</b>таблица фактов</div></div>
 <div class="b">Разрез по разделам или филиалам: визиты, заявки, конверсия</div>
 <div class="b">Наши страницы за месяц: что, зачем, дата, было → стало («рано судить», если моложе 14 дней)</div>
 <div class="b">План: процент по штукам и по цели. Нет плана – так и пишем</div>
@@ -225,8 +251,10 @@
 <div class="st"><span class="n">Нейросети и карты</span>Semantica, Яндекс Бизнес</div>
 <div class="st"><span class="n">Наша работа</span>git, состояние проекта, итоги дня</div>
 </div>
-<div class="flow"><div class="ar">↓</div></div>
-<div class="flow"><div class="st" style="flex:1 1 100%"><span class="n">Архив</span>каждый сбор сохраняется в `~/Documents/seo-otchet/<проект>/<дата>/` – следующий отчёт сравнивает с ним, а не собирает прошлое заново</div></div>
+<div class="flow">
+<div class="ar">↓</div></div>
+<div class="flow">
+<div class="st" style="flex:1 1 100%"><span class="n">Архив</span>каждый сбор сохраняется в `~/Documents/seo-otchet/<проект>/<дата>/` – следующий отчёт сравнивает с ним, а не собирает прошлое заново</div></div>
 
 | Правило | Почему |
 |---|---|
@@ -242,9 +270,12 @@
 Это пока предложение от 22.12, ждёт твоего «да»: https://tema-mail.github.io/razbory/produktovaya-lineyka-prodvizheniya-1ff03039/
 
 <div class="g3">
-<div class="cd"><span class="tg">1</span><div class="hd">Видимость</div><p>«Чтобы нас находили и заявки не терялись». Техника, карты, базовое SEO.</p><p class="mu">Главная цифра: заявки с поиска и карт</p><p class="mu">Похожи: Цветы без повода, KitAccess, Розалия, Milovini, mds.by, Звук на Волге</p></div>
-<div class="cd"><span class="tg">2</span><div class="hd">Рост</div><p>«Чтобы из поиска и нейросетей приходило больше людей каждый месяц». Страницы и статьи по спросу.</p><p class="mu">Главная цифра: люди без названия компании и заявки с них</p><p class="mu">Похожи: Balance, EV Sibir, Evolution Service, GRAFIT, Автобалл</p></div>
-<div class="cd"><span class="tg">3</span><div class="hd">Заявки под ключ</div><p>«Поток заявок и видно, сколько стоит каждая». Рост + реклама + конверсия.</p><p class="mu">Главная цифра: заявки и продажи по каналам, цена заявки</p><p class="mu">Похожи: TEYES Sibir, ALEX KROWN, Evolution Car</p></div>
+<div class="cd"><span class="tg">1</span>
+<div class="hd">Видимость</div><p>«Чтобы нас находили и заявки не терялись». Техника, карты, базовое SEO.</p><p class="mu">Главная цифра: заявки с поиска и карт</p><p class="mu">Похожи: Цветы без повода, KitAccess, Розалия, Milovini, mds.by, Звук на Волге</p></div>
+<div class="cd"><span class="tg">2</span>
+<div class="hd">Рост</div><p>«Чтобы из поиска и нейросетей приходило больше людей каждый месяц». Страницы и статьи по спросу.</p><p class="mu">Главная цифра: люди без названия компании и заявки с них</p><p class="mu">Похожи: Balance, EV Sibir, Evolution Service, GRAFIT, Автобалл</p></div>
+<div class="cd"><span class="tg">3</span>
+<div class="hd">Заявки под ключ</div><p>«Поток заявок и видно, сколько стоит каждая». Рост + реклама + конверсия.</p><p class="mu">Главная цифра: заявки и продажи по каналам, цена заявки</p><p class="mu">Похожи: TEYES Sibir, ALEX KROWN, Evolution Car</p></div>
 </div>
 
 | Показатель в отчёте месяца | Видимость | Рост | Заявки |
@@ -264,29 +295,40 @@
 ### Отчёт недели
 
 <div class="flow">
-<div class="st"><span class="n">1 · вс 20:00</span>Таймер запускает сбор по всем клиентам из `klienty.json`</div><div class="ar">→</div>
-<div class="st"><span class="n">2 · агент otchety</span>Читает регламент, границы клиента, итоги дня Штаба, git за неделю</div><div class="ar">→</div>
-<div class="st"><span class="n">3 · yandex-dannye</span>Метрика за 2 недели сразу, заявки из базы</div><div class="ar">→</div>
+<div class="st"><span class="n">1 · вс 20:00</span>Таймер запускает сбор по всем клиентам из `klienty.json`</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">2 · агент otchety</span>Читает регламент, границы клиента, итоги дня Штаба, git за неделю</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">3 · yandex-dannye</span>Метрика за 2 недели сразу, заявки из базы</div>
+<div class="ar">→</div>
 <div class="st"><span class="n">4 · страница</span>`stranitsa.md` + `golos.txt` → `artefakt.py`, свежие скрины</div>
 </div>
 <div class="flow">
-<div class="st"><span class="n">5 · проверка</span>`proverka-artefakta.sh` – код 0</div><div class="ar">→</div>
-<div class="st"><span class="n">6 · очередь</span>`v_ochered.py` – текст 3–5 строк и ссылка</div><div class="ar">→</div>
-<div class="st"><span class="n">7 · бот «Отчёты»</span>Тебе черновик с кнопками «Пн 10:00 / Сейчас / Не отправлять»</div><div class="ar">→</div>
+<div class="st"><span class="n">5 · проверка</span>`proverka-artefakta.sh` – код 0</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">6 · очередь</span>`v_ochered.py` – текст 3–5 строк и ссылка</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">7 · бот «Отчёты»</span>Тебе черновик с кнопками «Пн 10:00 / Сейчас / Не отправлять»</div>
+<div class="ar">→</div>
 <div class="st" style="border-top-color:#1f9d55"><span class="n">8 · клиент</span>Получает только после твоей кнопки</div>
 </div>
 
 ### Отчёт месяца
 
 <div class="flow">
-<div class="st"><span class="n">1 · 1-е число</span>`zapusk.sh` – сверка списка проектов с Вебмастером</div><div class="ar">→</div>
-<div class="st"><span class="n">2 · агент seo-otchet</span>По одному проекту: готовые данные из архива, сторожа, кабинетов</div><div class="ar">→</div>
-<div class="st"><span class="n">3 · внутренний</span>Страница тебе + строка в журнале</div><div class="ar">→</div>
+<div class="st"><span class="n">1 · 1-е число</span>`zapusk.sh` – сверка списка проектов с Вебмастером</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">2 · агент seo-otchet</span>По одному проекту: готовые данные из архива, сторожа, кабинетов</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">3 · внутренний</span>Страница тебе + строка в журнале</div>
+<div class="ar">→</div>
 <div class="st"><span class="n">4 · второй этап</span>`vtoroy-etap.sh` – клиентская в стиле сайта клиента + полная</div>
 </div>
 <div class="flow">
-<div class="st"><span class="n">5 · проверка</span>Все ссылки 200, голос, без длинного тире</div><div class="ar">→</div>
-<div class="st"><span class="n">6 · ты</span>Смотришь обе, правишь план месяца</div><div class="ar">→</div>
+<div class="st"><span class="n">5 · проверка</span>Все ссылки 200, голос, без длинного тире</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">6 · ты</span>Смотришь обе, правишь план месяца</div>
+<div class="ar">→</div>
 <div class="st" style="border-top-color:#1f9d55"><span class="n">7 · клиент</span>Клиентская версия – по твоему «да»</div>
 </div>
 
@@ -316,9 +358,11 @@
 ## 12. Проверки перед отправкой
 
 <div class="g2">
-<div class="cd"><div class="hd">Ловит автоматика</div><ul>
+<div class="cd">
+<div class="hd">Ловит автоматика</div><ul>
 <li>Тёмная тема и голос есть</li><li>Нет длинного тире</li><li>Все ссылки открываются (200)</li><li>Клиент включён в боте, не отправлено дважды</li><li>Список проектов совпадает с Вебмастером</li><li>Журнал: у каждого проекта есть строка за сегодня</li></ul></div>
-<div class="cd"><div class="hd">Ловишь только ты</div><ul>
+<div class="cd">
+<div class="hd">Ловишь только ты</div><ul>
 <li>Поймёт ли клиент за минуту, что мы сделали и что это ему дало</li><li>Нет ли в клиентской версии нашей кухни</li><li>План следующего месяца реальный, а не «продолжим работу»</li><li>Цифры не противоречат тому, что клиент видит сам</li></ul></div>
 </div>
 
@@ -360,14 +404,19 @@
 ## 15. План внедрения – по шагам
 
 <div class="flow">
-<div class="st"><span class="n">Шаг 1 · ты</span>«Да» по 3 пакетам и раскладке проектов, 2–3 цели года</div><div class="ar">→</div>
-<div class="st"><span class="n">Шаг 2 · я</span>Цели I квартала 2027 по каждому проекту в `docs/plan-<проект>.md`</div><div class="ar">→</div>
+<div class="st"><span class="n">Шаг 1 · ты</span>«Да» по 3 пакетам и раскладке проектов, 2–3 цели года</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">Шаг 2 · я</span>Цели I квартала 2027 по каждому проекту в `docs/plan-<проект>.md`</div>
+<div class="ar">→</div>
 <div class="st"><span class="n">Шаг 3 · я</span>Шаблоны отчёта недели и месяца под каждый пакет</div>
 </div>
 <div class="flow">
-<div class="st"><span class="n">Шаг 4 · ты</span>Расширить claude-vps до 4 ядер / 8 ГБ</div><div class="ar">→</div>
-<div class="st"><span class="n">Шаг 5 · я</span>Перенести отчёт месяца на сервер, пробный запуск рядом с тобой</div><div class="ar">→</div>
-<div class="st"><span class="n">Шаг 6 · я</span>Включить отчёт недели по клиентам, которых назовёшь</div><div class="ar">→</div>
+<div class="st"><span class="n">Шаг 4 · ты</span>Расширить claude-vps до 4 ядер / 8 ГБ</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">Шаг 5 · я</span>Перенести отчёт месяца на сервер, пробный запуск рядом с тобой</div>
+<div class="ar">→</div>
+<div class="st"><span class="n">Шаг 6 · я</span>Включить отчёт недели по клиентам, которых назовёшь</div>
+<div class="ar">→</div>
 <div class="st" style="border-top-color:#1f9d55"><span class="n">Шаг 7</span>Первый отчёт квартала – начало апреля 2027</div>
 </div>
 
