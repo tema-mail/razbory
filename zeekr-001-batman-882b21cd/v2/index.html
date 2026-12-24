@@ -50,7 +50,7 @@
 </script>
 <style>
 :root{--y:#ffd400;--k:#0a0a0a;--paper:#f3eee2}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}
 body{background:var(--k);color:var(--paper);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
@@ -81,13 +81,13 @@ h2{font-size:clamp(28px,4.2vw,58px);margin-bottom:20px;max-width:980px}h3{font-s
 .t-dark .btn-y{background:#ffd400;color:#0a0a0a;border-color:#ffd400;box-shadow:6px 6px 0 #f3eee2}
 /* первый экран */
 .hero{min-height:100svh;padding:0;overflow:hidden;background:linear-gradient(#ad6a01,#dc9d06 45%,#f5c734);color:#0a0a0a;display:flex;flex-direction:column;justify-content:space-between}
-.hero .bg{position:absolute;inset:0}.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero .bg{position:absolute;inset:0 -15% 0 15%;mask-image:linear-gradient(90deg,transparent,#000 22%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%)}.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
 .hero .wrap{position:relative;z-index:2;width:100%}
 .hero .top{padding-top:104px}
 .crumbs{font-size:13px;font-weight:600;margin-bottom:22px;opacity:.75}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 .hero h1{font-size:clamp(38px,6.6vw,104px);color:#0a0a0a}
 .hero h1 .y{display:inline-block;background:#0a0a0a;color:#ffd400;padding:.06em .22em .1em;margin:.12em 0 0 -.06em;transform:rotate(-1.5deg);font-size:.62em}
-.hero h1 small{display:block;font:700 clamp(15px,1.5vw,19px)/1.4 Manrope;text-transform:none;letter-spacing:0;margin-top:22px;max-width:520px}
+.hero h1 small{display:block;font:700 clamp(15px,1.5vw,19px)/1.4 Manrope;text-transform:none;letter-spacing:0;margin-top:22px;max-width:400px}
 .hero .bot{padding-bottom:44px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .chips{display:flex;flex-wrap:wrap;gap:8px;max-width:560px}
 .chip{background:#0a0a0a;color:#f3eee2;padding:9px 14px;font-size:13px;font-weight:700}
@@ -108,7 +108,7 @@ h2{font-size:clamp(28px,4.2vw,58px);margin-bottom:20px;max-width:980px}h3{font-s
 .ph{position:relative;overflow:hidden;background:var(--card);cursor:zoom-in;border:2px solid var(--ln);box-shadow:8px 8px 0 var(--sh);transition:transform .2s,box-shadow .2s}
 .t-dark .ph{border-color:#f3eee2}
 .ph:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 var(--sh)}
-.ph img{width:100%;height:100%;object-fit:cover}
+.ph img{width:100%;height:100%;object-fit:cover}.ph.pb img{object-position:50% 100%}
 .ph figcaption{position:absolute;left:12px;bottom:12px;right:auto;max-width:calc(100% - 24px);background:#0a0a0a;color:#f3eee2;padding:9px 13px;font-size:13px;font-weight:600;line-height:1.35}
 .ph figcaption b{display:block;font:800 13px Unbounded;text-transform:uppercase;color:#ffd400;margin-bottom:2px}
 .c12{grid-column:span 12}.c8{grid-column:span 8}.c7{grid-column:span 7}.c6{grid-column:span 6}.c5{grid-column:span 5}.c4{grid-column:span 4}
@@ -173,9 +173,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 @media(max-width:760px){
  section{padding:76px 0}.cut{clip-path:polygon(0 22px,100% 0,100% 100%,0 100%);margin-top:-22px;padding-top:96px}.wrap{padding:0 16px}
  .hdr .wrap{height:60px}.hdr img{width:150px}.hdr .tel{display:none}
- .hero .bg{inset:auto 0 70px 0;height:auto}.hero .bg img{width:185%;max-width:none;height:auto;margin-left:-42%;mask-image:linear-gradient(transparent,#000 22%);-webkit-mask-image:linear-gradient(transparent,#000 22%)}
- .hero .top{padding-top:84px}.hero h1 small{max-width:none}.badge{right:10px;top:auto;bottom:250px;width:96px;height:96px;font-size:9px}.badge b{font-size:19px}
- .hero .bot{padding-bottom:96px}.hero .cta .btn{height:52px;padding:0 18px;font-size:13px}.chips{display:none}
+ .hero{justify-content:flex-start}.hero .top{order:1;padding-top:84px}.hero .bg{order:2;position:relative;inset:auto;margin:-96px 0 -34px;mask-image:linear-gradient(transparent,#000 30%);-webkit-mask-image:linear-gradient(transparent,#000 30%)}.hero .bot{order:3}
+ .hero .bg img{width:150%;max-width:none;height:auto;margin-left:-31%}
+ .hero h1 small{max-width:none;margin-top:16px}.badge{right:12px;top:330px;width:88px;height:88px;font-size:8px}.badge b{font-size:18px}
+ .hero .bot{padding-bottom:96px}.hero .cta{gap:12px;width:100%}.hero .cta .btn{flex:1}.hero .cta .btn{height:52px;padding:0 18px;font-size:13px}.chips{display:none}
  .facts div{grid-template-columns:1fr;gap:2px}
  .scene,.swatch,.wheels{gap:18px}.c8,.c7,.c6,.c5,.c4{grid-column:span 12}.h520{height:300px}.h420{height:280px}.h340{height:240px}
  .ph,.wh,.tw,.facts{box-shadow:5px 5px 0 var(--sh)}.scene .ph:nth-child(n){transform:none}
@@ -291,7 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
   <div class="rv" style="margin-bottom:40px"><div class="kick">Экраны и звук</div><h2>Готэм на четырёх экранах</h2><p class="lead">Центральный экран, приборы, проекция на лобовом и задний экран получают тему Бэтмена: заставку при запуске, приветственную анимацию, обои и свои звуки открытия и закрытия.</p></div>
   <div class="scene" style="margin-bottom:18px">
    <figure class="ph c7 h420 rv" data-full="../img/zeekr-001-batman-edition-ekran-eva-1000.webp"><img loading="lazy" src="../img/zeekr-001-batman-edition-ekran-eva-1000.webp" alt="Центральный экран с ночным Готэмом и ассистент EVA в маске Бэтмена" width="960" height="840"><figcaption><b>Ассистент EVA в маске</b>Своя анимация и реакции</figcaption></figure>
-   <figure class="ph c5 h420 rv" data-full="../img/zeekr-001-batman-edition-pribory-1000.webp"><img loading="lazy" src="../img/zeekr-001-batman-edition-pribory-1000.webp" alt="Приборная панель со знаком Бэтмена в центре спидометра" width="920" height="449"><figcaption><b>Приборы</b>Тема меняется с режимом езды, передачей и поворотником</figcaption></figure>
+   <figure class="ph pb c5 h420 rv" data-full="../img/zeekr-001-batman-edition-pribory-1000.webp"><img loading="lazy" src="../img/zeekr-001-batman-edition-pribory-1000.webp" alt="Приборная панель со знаком Бэтмена в центре спидометра" width="920" height="449"><figcaption><b>Приборы</b>Тема меняется с режимом езды, передачей и поворотником</figcaption></figure>
   </div>
   <div class="vids">
    <div class="vid rv"><video preload="none" playsinline controls poster="../video/poster-gotham.webp" src="../video/zeekr-001-batman-edition-teaser-gotham.mp4"></video><button aria-label="Смотреть тизер «Готэм»" onclick="pv(this)"><span><svg width="26" height="26" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#0a0a0a"/></svg></span></button></div>
@@ -396,7 +397,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 </div></footer>
 
 <nav class="tab" aria-label="Быстрые действия"><a href="tel:+375291358888">Позвонить</a><a href="https://t.me/manager_evolutioncar_bot" rel="nofollow">Telegram</a><a class="y" href="#cena">Рассчитать</a></nav>
-<div id="lb" role="dialog" aria-label="Фото"><button aria-label="Закрыть">×</button><img alt=""></div>
+<div id="lb" role="dialog" aria-label="Фото"><button aria-label="Закрыть">×</button><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></div>
 <script>
 const h=document.getElementById('hdr');let ly=0;addEventListener('scroll',()=>{const y=scrollY;h.classList.toggle('solid',y>40);h.classList.toggle('hide',y>ly&&y>300);ly=y},{passive:true});
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
