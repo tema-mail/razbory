@@ -151,7 +151,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
  .hero .sub{max-width:none;margin-top:16px}.badge{right:12px;top:330px;width:88px;height:88px;font-size:8px}.badge b{font-size:18px}
  .hero .bot{padding-bottom:96px}.hero .cta{gap:12px;width:100%}.hero .cta .btn{flex:1}.hero .cta .btn{height:52px;padding:0 18px;font-size:13px}.chips{display:none}
  .facts div{grid-template-columns:1fr;gap:2px}
- .scene,.swatch,.wheels{gap:18px}.c8,.c7,.c6,.c5,.c4{grid-column:span 12}.h520{height:300px}.h420{height:280px}.h340{height:240px}
+ .scene,.swatch,.wheels{gap:18px}.c8,.c7,.c6,.c5,.c4{grid-column:span 12}.h520{height:300px}.h420{height:280px}.ph.pb img{height:calc(100% - 96px)}.h340{height:240px}
  .ph,.wh,.tw,.facts{box-shadow:5px 5px 0 var(--sh)}.scene .ph:nth-child(n){transform:none}
  .swatch,.wheels{grid-template-columns:1fr}.wh{grid-template-columns:96px 1fr;padding:16px}.wh .n{font-size:30px}
  .vids{grid-template-columns:1fr 1fr;gap:12px}.vid{box-shadow:4px 4px 0 #0a0a0a}
@@ -268,7 +268,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
   <div class="rv" style="margin-bottom:40px"><div class="kick">Экраны и звук</div><h2>Готэм на четырёх экранах</h2><p class="lead">Центральный экран, приборы, проекция на лобовом и задний экран получают тему Бэтмена: заставку при запуске, приветственную анимацию, обои и свои звуки открытия и закрытия.</p></div>
   <div class="scene" style="margin-bottom:18px">
    <figure class="ph c7 h420 rv" data-full="../img/zeekr-001-batman-edition-ekran-eva-1000.webp"><img loading="lazy" src="../img/zeekr-001-batman-edition-ekran-eva-1000.webp" alt="Центральный экран с ночным Готэмом и ассистент EVA в маске Бэтмена" width="960" height="840"><figcaption><b>Ассистент EVA в маске</b>Своя анимация и реакции</figcaption></figure>
-   <figure class="ph pb c5 h420 rv" data-full="../img/zeekr-001-batman-edition-pribory-1000.webp"><img loading="lazy" src="../img/zeekr-001-batman-edition-pribory-1000.webp" alt="Приборная панель со знаком Бэтмена в центре спидометра" width="920" height="449"><figcaption><b>Приборы</b>Тема меняется с режимом езды, передачей и поворотником</figcaption></figure>
+   <figure class="ph pb c5 h420 rv" data-full="../img/zeekr-001-batman-edition-pribory-1000.webp?v=2"><img loading="lazy" src="../img/zeekr-001-batman-edition-pribory-1000.webp?v=2" alt="Приборная панель со знаком Бэтмена в центре спидометра" width="920" height="449"><figcaption><b>Приборы</b>Тема меняется с режимом езды, передачей и поворотником</figcaption></figure>
   </div>
   <div class="vids">
    <div class="vid rv"><video preload="none" playsinline controls poster="../video/poster-gotham.webp" src="../video/zeekr-001-batman-edition-teaser-gotham.mp4"></video><button aria-label="Смотреть тизер «Готэм»" onclick="pv(this)"><span><svg width="26" height="26" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#0a0a0a"/></svg></span></button></div>
@@ -341,7 +341,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
    <label for="n">Ваше имя</label><input id="n" type="text" autocomplete="name" placeholder="Как к вам обращаться">
    <label for="p">Телефон</label><input id="p" type="tel" autocomplete="tel" inputmode="tel" placeholder="+375 (__) ___-__-__" required>
    <label for="c">Цвет</label><select id="c"><option>Чёрный «Полярная ночь»</option><option>Матовый серый «Скала»</option><option>Ещё не решил</option></select>
-   <label class="agree"><input type="checkbox" id="ag" onchange="document.getElementById('sb').disabled=!this.checked">Согласен на обработку персональных данных по <a href="https://evolutioncar.by/policy/">политике</a></label>
+   <label class="agree"><input type="checkbox" id="ag" onchange="document.getElementById('sb').disabled=!this.checked"><span>Согласен на обработку персональных данных по <a href="https://evolutioncar.by/policy/">политике</a></span></label>
    <button class="btn btn-y" id="sb" type="submit" disabled>Заказать расчёт</button>
    <div class="ok" id="ok">Спасибо! Менеджер позвонит в течение 30 минут в рабочее время (ежедневно 09:00–18:00) и пришлёт расчёт в Telegram или Viber.</div>
   </form>
