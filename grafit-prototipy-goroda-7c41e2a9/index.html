@@ -1,0 +1,248 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>GRAFIT: 6 прототипов городов на стенде – копия сайта Москвы без блога, только страницы со спросом города</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>GRAFIT: 6 прототипов городов на стенде – копия сайта Москвы без блога, только страницы со спросом города</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Каждый город получил свой сайт из страниц Москвы. Взяты только те, на которые в городе есть спрос: 46 содержательных страниц на 6 городов вместо 6 × 66. Город стоит в H1, title, адресе, телефоне, разметке и на карте. Файл спроса по 7 городам собран без пропусков. Ниже – как работать с франчайзи под SEO.</p>
+<h2>1. Прототипы: ссылки и что внутри</h2>
+<p>Стенд закрыт от индекса (noindex и запрет в robots), сверху оранжевая полоса «Прототип». Москва – главный сайт как был: https://grafit.deford.ru/</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Город</th>
+<th>Прототип</th>
+<th>Страниц</th>
+<th>Что взяли сверх главной, контактов и отзывов</th>
+<th>Сервис 5 марок, в месяц</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Екатеринбург</td>
+<td><a href="https://grafit.deford.ru/ekb/">grafit.deford.ru/ekb/</a></td>
+<td>9</td>
+<td>LiXiang, Zeekr, Voyah, Voyah Free, русификация, русификация Zeekr</td>
+<td>110</td>
+</tr>
+<tr>
+<td>Новосибирск</td>
+<td><a href="https://grafit.deford.ru/nsk/">grafit.deford.ru/nsk/</a></td>
+<td>11</td>
+<td>LiXiang, Zeekr, Voyah, Voyah Free, Zeekr 001, Zeekr 9X, русификация, русификация Zeekr</td>
+<td>143</td>
+</tr>
+<tr>
+<td>Краснодар</td>
+<td><a href="https://grafit.deford.ru/krd/">grafit.deford.ru/krd/</a></td>
+<td>10</td>
+<td>LiXiang, Zeekr, Voyah, Voyah Free, Zeekr 001, русификация, русификация Zeekr</td>
+<td>137</td>
+</tr>
+<tr>
+<td>Уфа</td>
+<td><a href="https://grafit.deford.ru/ufa/">grafit.deford.ru/ufa/</a></td>
+<td>8</td>
+<td>LiXiang, Zeekr, Voyah, Avatr, русификация – все уже есть на живом ufa.grafit-service.ru</td>
+<td>42</td>
+</tr>
+<tr>
+<td>Махачкала</td>
+<td><a href="https://grafit.deford.ru/makhachkala/">grafit.deford.ru/makhachkala/</a></td>
+<td>5</td>
+<td>LiXiang, Zeekr</td>
+<td>61</td>
+</tr>
+<tr>
+<td>Кемерово</td>
+<td><a href="https://grafit.deford.ru/kemerovo/">grafit.deford.ru/kemerovo/</a></td>
+<td>3</td>
+<td>только главная, контакты, отзывы – ни одна марка не набирает 20</td>
+<td>20</td>
+</tr>
+</tbody>
+</table></div>
+<p>В «Страниц» не считаны политика, согласие и «Спасибо» – они есть в каждом городе. Спрос – Wordstat по городу за 30 дней, снят 22 и 24.12.2026 через XMLRiver.</p>
+<p><img loading="lazy" alt="Екатеринбург, главная, 1440" src="ekb-1440.webp" /></p>
+<p><img loading="lazy" alt="Краснодар, Zeekr 001, телефон" src="krd-zeekr001-390.webp" /></p>
+<h2>2. Как отбирали страницы</h2>
+<div class="box">
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Спрос страницы в городе</th>
+<th>Решение</th>
+<th>Пример</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>от 20 в месяц</td>
+<td>своя страница</td>
+<td>Voyah Free в Екатеринбурге – 45</td>
+</tr>
+<tr>
+<td>5–19</td>
+<td>раздел на странице марки</td>
+<td>Zeekr 9X в Екатеринбурге – 10</td>
+</tr>
+<tr>
+<td>меньше 5</td>
+<td>нет</td>
+<td>Avatr в Екатеринбурге – 0</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<ul>
+<li><strong>Порог – стандарт seo-lead:</strong> страница копии без своего спроса – дубль Москвы, такие страницы Яндекс склеивает. Дубль бьёт по всему поддомену.</li>
+<li><strong>Марку держат модели:</strong> спрос марки – большее из запроса «ремонт LiXiang» и суммы по моделям. Поэтому в Махачкале прошли LiXiang (23) и Zeekr (24), хотя по названию марки у них 19 и 17.</li>
+<li><strong>Уфу не обнуляем:</strong> на живом поддомене Avatr стоит 1-м в Яндексе («сервис avatr»), Voyah – 1-м, Zeekr – 2-м. Эти страницы оставлены при любом спросе.</li>
+<li><strong>Ссылки на то, чего в городе нет,</strong> ведут на страницу марки, на русификацию или на услуги главной. Блог, франшиза, детейлинг и лидар живут на главном сайте. Проверено: 2 205 внутренних ссылок и картинок, битых 0.</li>
+</ul>
+<p>Разделы моделей пока не наполнены: ссылка на модель ведёт на страницу марки. Наполнение – следующий шаг, вместе с ценами партнёров.</p>
+<h2>3. Что в прототипе уже городское, а что ещё московское</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Уже город</th>
+<th>Ещё Москва – нужно от партнёра</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1 и title каждой страницы, текст «в Екатеринбурге» вместо «в Москве»</td>
+<td><strong>цены:</strong> на страницах московский прайс (ТО Zeekr 001 от 22 000 ₽)</td>
+</tr>
+<tr>
+<td>адрес и часы, техцентр города первым в контактах и на карте</td>
+<td><strong>отзывы:</strong> на странице «Отзывы» – московские</td>
+</tr>
+<tr>
+<td>разметка AutoRepair с городом и адресом, canonical и карта сайта на поддомен</td>
+<td><strong>телефон:</strong> свой есть только у Уфы, у остальных основной номер с пометкой</td>
+</tr>
+<tr>
+<td>заявка уходит в общий приёмник, город виден по адресу страницы</td>
+<td><strong>фото и работы</strong> техцентра города</td>
+</tr>
+</tbody>
+</table></div>
+<p>Без цен, отзывов и фото города поддомен – та же Москва с другим названием. КП обещает «сайт города – не копия Москвы», поэтому правый столбец нужен до боя.</p>
+<p><img loading="lazy" alt="Махачкала: контакты – свой техцентр первым, остальная сеть ниже" src="mhk-kontakty-1440.webp" /></p>
+<h2>4. Файл спроса по 7 городам</h2>
+<p><a href="spros-goroda-2026-12-24.xlsx">spros-goroda-2026-12-24.xlsx</a> – Москва, Екатеринбург, Уфа, Кемерово, Махачкала, Краснодар, Новосибирск. Премиум и средний сегмент по маркам и моделям, русификация 5 марок сайта, лист «Страницы прототипов» с решением по каждой из 66 страниц и причиной. Не собрано – 0 запросов. Съём сегодня – около 40 ₽.</p>
+<p>Главное из файла – вторая волна марок. В 5 городах из 6 Tank и Exeed вместе ищут больше, чем все 5 марок сайта:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Город</th>
+<th>5 марок сайта</th>
+<th>Tank + Exeed</th>
+<th>Средний сегмент (Geely, Chery, Haval, Changan…)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Екатеринбург</td>
+<td>110</td>
+<td>215</td>
+<td>2 871</td>
+</tr>
+<tr>
+<td>Новосибирск</td>
+<td>143</td>
+<td>193</td>
+<td>1 964</td>
+</tr>
+<tr>
+<td>Краснодар</td>
+<td>137</td>
+<td>225</td>
+<td>2 654</td>
+</tr>
+<tr>
+<td>Уфа</td>
+<td>42</td>
+<td>133</td>
+<td>1 702</td>
+</tr>
+<tr>
+<td>Кемерово</td>
+<td>20</td>
+<td>79</td>
+<td>657</td>
+</tr>
+<tr>
+<td>Махачкала</td>
+<td>61</td>
+<td>10</td>
+<td>371</td>
+</tr>
+</tbody>
+</table></div>
+<p>КП обещает до 30 марок. Первыми по спросу идут Tank и Exeed, но только если партнёр их реально обслуживает. Массовые марки в Уфе уже ведёт сайт партнёра kitaecufa.ru, там их брать нельзя – подробнее в п. 5.</p>
+<h2>5. Как под SEO работать с франчайзи</h2>
+<p><strong>Вывод: город – поддомен одного бренда, где домен, карточки, номер и отзывы принадлежат GRAFIT. Партнёр даёт точку, цены, фото и работы. Сайт партнёра с тем же адресом не должен ловить те же запросы.</strong></p>
+<p><strong>Структура.</strong> Москва – главный домен, города – поддомены с регионом в Вебмастере. Отдельный регион Яндекс даёт поддомену, папке – нет. Город без точки с адресом не запускаем: поддомен без точки – дорвей. Сейчас точек нет у Новосибирска и Кемерово.</p>
+<p><strong>Уникальность города – обязанность партнёра по договору.</strong> Свой прайс, фото техцентра и мастеров, 2–4 работы в месяц с фото, отзывы клиентов города. Без этого Яндекс склеит поддомены с Москвой как копии. Проще всего сделать это регламентом: партнёр раз в неделю присылает фото работ в бот, мы выкладываем их на поддомен и в карточку.</p>
+<p><strong>Сайт партнёра – главный риск.</strong> Если у партнёра свой сайт с тем же адресом и телефоном, Яндекс считает его и поддомен аффилированными и по одному запросу оставляет один сайт. Это kitaecufa.ru в Уфе и, вероятно, сайт «Правого Поворота» в Екатеринбурге. Выход – поделить запросы: поддомен GRAFIT берёт премиум и русификацию, сайт партнёра – массовые марки. Карточка «Графит Сервис» на Картах ведёт только на поддомен.</p>
+<p><strong>Всё в собственности бренда.</strong> Домен, Вебмастер, Метрика, карточки в Яндекс Бизнесе, 2ГИС и Google – на аккаунтах GRAFIT, партнёр получает доступ. Телефон – сетевой номер с переадресацией партнёру. В договоре франшизы прописать: при уходе партнёра поддомен, карточка с отзывами и номер остаются у бренда, новый партнёр в городе продолжает с накопленным.</p>
+<p><strong>Заявки и отчёт.</strong> Заявки с поддомена идут в бота GRAFIT и партнёру, с городом и каналом. Раз в месяц – отчёт по городу из кабинета, как в КП. Тогда партнёр видит, что поддомен приносит ему клиентов, и сам присылает материал.</p>
+<p><strong>Франшиза и блог – только на главном.</strong> Статьи блога о марках общие, город ссылается на них, а не копирует: копия статьи на 6 поддоменах – 6 дублей.</p>
+<h2>Нужно от тебя</h2>
+<ol>
+<li>Кемерово и Новосибирск – есть ли точки с адресом? Без адреса город не включаем, прототип остаётся на стенде.</li>
+<li>Краснодар: верный адрес – Солнечная, 4Б (контакты) или Ростовское шоссе, 12/3 (франшиза)?</li>
+<li>Телефоны городов: свои номера или сетевой с переадресацией?</li>
+<li>Цены, фото и отзывы партнёров – кто запрашивает у них: ты или я готовлю письмо партнёрам?</li>
+<li>Tank и Exeed – какие партнёры их обслуживают? От этого зависит вторая волна страниц.</li>
+<li>DNS поддоменов всё ещё ждёт: записи правятся только в Тильде клиента. Домен оплачен до 21.01.2027 – клиенту продлить.</li>
+</ol>
+<h2>Что раскрыть</h2>
+<ul>
+<li>Решение по каждой странице каждого города с цифрой – лист «Страницы прототипов» в файле.</li>
+<li>Почему в Уфе не берём массовые марки – разбор Уфы: https://tema-mail.github.io/razbory/grafit-ufa-rynok-8eaffa49/</li>
+<li>Поддомены и Москва на главном – https://tema-mail.github.io/razbory/grafit-poddomeny-94a02e35/</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
