@@ -81,7 +81,7 @@ h2{font-size:clamp(28px,4.2vw,58px);margin-bottom:20px;max-width:980px}h3{font-s
 .ph{position:relative;overflow:hidden;background:var(--card);cursor:zoom-in;border:2px solid var(--ln);box-shadow:8px 8px 0 var(--sh);transition:transform .2s,box-shadow .2s}
 .t-dark .ph{border-color:#f3eee2}
 .ph:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 var(--sh)}
-.ph img{width:100%;height:100%;object-fit:cover}.ph.pb img{object-position:50% 100%}
+.ph img{width:100%;height:100%;object-fit:cover}.ph.pb{background:#050505}.ph.pb img{height:calc(100% - 72px);object-position:50% 100%}
 .ph figcaption{position:absolute;left:12px;bottom:12px;right:auto;max-width:calc(100% - 24px);background:#0a0a0a;color:#f3eee2;padding:9px 13px;font-size:13px;font-weight:600;line-height:1.35}
 .ph figcaption b{display:block;font:800 13px Unbounded;text-transform:uppercase;color:#ffd400;margin-bottom:2px}
 .c12{grid-column:span 12}.c8{grid-column:span 8}.c7{grid-column:span 7}.c6{grid-column:span 6}.c5{grid-column:span 5}.c4{grid-column:span 4}
@@ -94,7 +94,7 @@ h2{font-size:clamp(28px,4.2vw,58px);margin-bottom:20px;max-width:980px}h3{font-s
 .dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--ln)}
 .wheels{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .wh{background:var(--card);border:2px solid var(--ln);box-shadow:8px 8px 0 var(--sh);padding:24px;display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center}
-.wh img{aspect-ratio:1;object-fit:cover;border:2px solid var(--ln)}
+.wh img{aspect-ratio:1;object-fit:cover;border:2px solid var(--ln)}.wh img.wr{object-position:88% 50%}
 .wh .n{font:800 44px Unbounded;line-height:1;background:#0a0a0a;color:#ffd400;display:inline-block;padding:4px 10px;margin-bottom:10px}
 .vids{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:26px;align-items:stretch}
 .vid{position:relative;overflow:hidden;border:3px solid #0a0a0a;background:#000;aspect-ratio:9/16;box-shadow:8px 8px 0 #0a0a0a}
@@ -110,7 +110,7 @@ th{font-weight:600;color:var(--mut);width:40%}td{font-weight:600}tr:last-child t
 thead th,thead td{background:#0a0a0a!important;color:#ffd400!important;font:800 12px Unbounded!important;text-transform:uppercase;letter-spacing:.04em!important}
 thead td:last-child{color:#f3eee2!important}
 .note{font-size:13px;color:var(--mut);margin-top:22px}
-.ogrid{display:grid;grid-template-columns:1.15fr 1fr;gap:60px}
+.ogrid{display:grid;grid-template-columns:1.15fr 1fr;gap:60px;align-items:start}.ogrid h2{font-size:clamp(26px,3.3vw,46px)}
 .steps{counter-reset:s;display:grid;gap:16px;margin-top:30px}
 .steps li{list-style:none;counter-increment:s;display:grid;grid-template-columns:60px 1fr;gap:14px;align-items:start}
 .steps li:before{content:counter(s);font:800 22px Unbounded;background:#0a0a0a;color:#ffd400;width:46px;height:46px;display:grid;place-items:center;transform:rotate(-4deg)}
@@ -242,7 +242,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
   <div class="rv" style="margin:80px 0 26px"><div class="kick">Колёса и тормоза</div><h2 style="font-size:clamp(28px,3.4vw,44px)">Жёлтые Brembo – в обоих вариантах</h2></div>
   <div class="wheels rv">
    <div class="wh"><img loading="lazy" src="../img/zeekr-001-batman-edition-disk-22-1000.webp" alt="Кованый диск 22 дюйма цвета «Тень» с жёлтым суппортом Brembo" width="457" height="402"><div><div class="n">22″</div><h3>Кованые «Тень»</h3><p class="mut">Суппорты Brembo – 6 поршней, увеличенные перфорированные диски.</p></div></div>
-   <div class="wh"><img loading="lazy" src="../img/zeekr-001-batman-edition-disk-brembo-1200.webp" alt="Затемнённый диск 21 дюйм и жёлтый суппорт Brembo" width="1200" height="745"><div><div class="n">21″</div><h3>«Звёздное кольцо»</h3><p class="mut">Затемнённые спортивные диски, суппорты Brembo – 4 поршня.</p></div></div>
+   <div class="wh"><img loading="lazy" src="../img/zeekr-001-batman-edition-disk-brembo-1200.webp" alt="Затемнённый диск 21 дюйм и жёлтый суппорт Brembo" width="1200" height="745" class="wr"><div><div class="n">21″</div><h3>«Звёздное кольцо»</h3><p class="mut">Затемнённые спортивные диски, суппорты Brembo – 4 поршня.</p></div></div>
   </div>
  </div>
 </section>
