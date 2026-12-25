@@ -1,1 +1,0 @@
-import{i as e}from"./obshee.DBv0yTK3.js";e([.3,.52]);

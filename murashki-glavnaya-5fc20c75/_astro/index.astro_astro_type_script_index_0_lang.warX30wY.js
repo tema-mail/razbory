@@ -1,4 +1,4 @@
-import{i as e,n as t,r as n,t as r}from"./obshee.DBv0yTK3.js";e([.79,.55]),n||function(e){let t=e.getContext(`webgl`,{antialias:!1,powerPreference:`low-power`});if(!t)return;let n=t.createProgram();if([[t.VERTEX_SHADER,`attribute vec2 p; void main(){ gl_Position = vec4(p, 0., 1.); }`],[t.FRAGMENT_SHADER,`precision mediump float; uniform vec2 r; uniform float t;
+import{a as e,n as t,r as n,t as r}from"./obshee.CfxymwaH.js";e([.79,.55]),n||function(e){let t=e.getContext(`webgl`,{antialias:!1,powerPreference:`low-power`});if(!t)return;let n=t.createProgram();if([[t.VERTEX_SHADER,`attribute vec2 p; void main(){ gl_Position = vec4(p, 0., 1.); }`],[t.FRAGMENT_SHADER,`precision mediump float; uniform vec2 r; uniform float t;
 void main(){ vec2 p = gl_FragCoord.xy / r.y * 1.5; float a = t * .05;
   for (int i = 1; i < 5; i++) { float f = float(i); p.x += .55 / f * sin(f * 1.35 * p.y + a * 3. + f); p.y += .45 / f * cos(f * 1.15 * p.x - a * 2. + f * 1.7); }
   float s = .5 + .5 * sin(p.x * 1.6 + p.y * 1.9); s = pow(s, 2.2);
