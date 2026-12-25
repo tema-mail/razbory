@@ -38,10 +38,10 @@ h1{font:500 30px/1.15 var(--serif);margin:6px 0 8px}h1 i{font-style:italic;color
 .spacer{flex:1;min-height:16px}
 .lnk{background:none;border:0;color:var(--mut);text-decoration:underline;text-underline-offset:3px;font-size:13px;cursor:pointer;margin:12px auto 0;display:block}
 /* карта-превью */
-.card{position:relative;aspect-ratio:1.6;border-radius:18px;background:#000;border:1px solid #2c2c2c;padding:18px 20px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.card{position:relative;min-height:212px;border-radius:18px;background:#000;border:1px solid #2c2c2c;padding:18px 20px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
 .card::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 100% 0,rgba(255,255,255,.09),transparent 55%);pointer-events:none}
 .card .lg{width:34px}.card .k{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-top:auto}
-.card .sum{font:500 34px/1.1 var(--serif)}.card .who{font-size:12px;color:#bdbdb9;margin-top:4px}
+.card .sum{font:500 clamp(30px,10vw,42px)/1.1 var(--serif)}.card .who{font-size:12px;color:#bdbdb9;margin-top:4px}
 .card .code{position:absolute;top:20px;right:20px;font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;color:#cfcfcb}
 /* конверт и печать */
 .stage{position:relative;display:flex;flex-direction:column;align-items:center;margin:8px 0 0}
@@ -318,7 +318,7 @@ $('#cCopy').onclick=async()=>{await copy(S.code)&&toast('Код '+S.code+' ск�
 $('#cSave').onclick=()=>{const W=960,H=600,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
   const gr=g.createRadialGradient(W,0,10,W,0,W*.9);gr.addColorStop(0,'#2a2a2a');gr.addColorStop(1,'#000');g.fillStyle=gr;g.fillRect(0,0,W,H);
   const lg=new Image();lg.onload=()=>{g.drawImage(lg,56,50,64,72);g.fillStyle='#cfcfcb';g.font='600 26px ui-monospace,Menlo,monospace';g.textAlign='right';g.fillText(S.code,W-56,92);g.textAlign='left';
-    g.fillStyle='#8d8d8a';g.font='600 18px Montserrat,sans-serif';g.fillText('ПОДАРОЧНЫЙ СЕРТИФИКАТ ALEX KROWN',56,H-170);g.fillStyle='#f3f3f1';g.font='500 80px "Playfair Display",Georgia,serif';g.fillText(rub(S.sum),56,H-90);
+    g.fillStyle='#8d8d8a';g.font='600 18px Montserrat,sans-serif';g.fillText('ПОДАРОЧНЫЙ СЕРТИФИКАТ ALEX KROWN',56,H-170);g.fillStyle='#f3f3f1';let fs=96;do{g.font='500 '+fs+'px "Playfair Display",Georgia,serif';fs-=4}while(g.measureText(rub(S.sum)).width>W-112&&fs>30);g.fillText(rub(S.sum),56,H-90);
     g.fillStyle='#bdbdb9';g.font='500 22px Montserrat,sans-serif';g.fillText('Кому: '+S.to+' · от кого: '+S.from,56,H-50);
     const a=document.createElement('a');a.download='ALEX-KROWN-'+S.code+'.png';a.href=c.toDataURL('image/png');a.click();toast('Картинка сохранена')};lg.src='logo.svg'};
 $('#restart').onclick=()=>{history.replaceState(null,'',location.pathname);location.reload()};

@@ -37,11 +37,11 @@ h1{font:800 27px/1.15 var(--font);margin:6px 0 8px}h1 em{font-style:normal;color
 .spacer{flex:1;min-height:16px}
 .lnk{background:none;border:0;color:var(--mut);text-decoration:underline;text-underline-offset:3px;font-size:13px;cursor:pointer;margin:12px auto 0;display:block}
 /* карта */
-.card{position:relative;aspect-ratio:1.6;border-radius:18px;background:linear-gradient(135deg,#0b5ea6,#063a68 55%,#061d33);padding:18px 20px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.55)}
+.card{position:relative;min-height:212px;border-radius:18px;background:linear-gradient(135deg,#0b5ea6,#063a68 55%,#061d33);padding:18px 20px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.55)}
 .card::before{content:"❄";position:absolute;right:-18px;bottom:-40px;font-size:190px;line-height:1;color:rgba(255,255,255,.06)}
 .card::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 100% 0,rgba(255,255,255,.16),transparent 55%);pointer-events:none}
 .card .lg{height:17px;align-self:flex-start}.card .k{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#bfe4f9;margin-top:auto}
-.card .sum{font:800 34px/1.1 var(--font)}.card .who{font-size:12px;color:#d6e9f7;margin-top:4px}
+.card .sum{font:800 clamp(30px,10vw,42px)/1.1 var(--font)}.card .who{font-size:12px;color:#d6e9f7;margin-top:4px}
 .card .code{position:absolute;top:19px;right:20px;font:700 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;color:#e3f3fc}
 /* конверт и кнопка START */
 .stage{position:relative;display:flex;flex-direction:column;align-items:center;margin:8px 0 0}
@@ -317,7 +317,7 @@ $('#cCopy').onclick=async()=>{await copy(S.code)&&toast('Код '+S.code+' ск�
 $('#cSave').onclick=()=>{const W=960,H=600,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
   const gr=g.createLinearGradient(0,0,W,H);gr.addColorStop(0,'#0b5ea6');gr.addColorStop(.55,'#063a68');gr.addColorStop(1,'#061d33');g.fillStyle=gr;g.fillRect(0,0,W,H);
   const lg=new Image();lg.onload=()=>{g.drawImage(lg,56,52,300,40);g.fillStyle='#e3f3fc';g.font='700 26px ui-monospace,Menlo,monospace';g.textAlign='right';g.fillText(S.code,W-56,86);g.textAlign='left';
-    g.fillStyle='#bfe4f9';g.font='700 18px "Open Sans",sans-serif';g.fillText('ПОДАРОЧНЫЙ СЕРТИФИКАТ TEYES SIBIR',56,H-170);g.fillStyle='#fff';g.font='800 80px "Open Sans",sans-serif';g.fillText(rub(S.sum),56,H-90);
+    g.fillStyle='#bfe4f9';g.font='700 18px "Open Sans",sans-serif';g.fillText('ПОДАРОЧНЫЙ СЕРТИФИКАТ TEYES SIBIR',56,H-170);g.fillStyle='#fff';let fs=96;do{g.font='800 '+fs+'px "Open Sans",sans-serif';fs-=4}while(g.measureText(rub(S.sum)).width>W-112&&fs>30);g.fillText(rub(S.sum),56,H-90);
     g.fillStyle='#d6e9f7';g.font='600 22px "Open Sans",sans-serif';g.fillText('Кому: '+S.to+' · от кого: '+S.from,56,H-50);
     const a=document.createElement('a');a.download='TEYES-Sibir-'+S.code+'.png';a.href=c.toDataURL('image/png');a.click();toast('Картинка сохранена')};lg.src='logo.svg'};
 $('#restart').onclick=()=>{history.replaceState(null,'',location.pathname);location.reload()};
