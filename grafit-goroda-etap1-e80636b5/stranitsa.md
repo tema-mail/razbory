@@ -1,22 +1,24 @@
-# GRAFIT, этап 1: в 6 городах подняты все страницы сайта Москвы, кроме блога – 49 страниц на город
+# GRAFIT, этап 1: в 6 городах подняты все страницы сайта Москвы, кроме блога – 48 страниц на город
 
-Каждый город теперь – полная копия сайта Москвы без блога: 49 страниц вместо 3–11 в прототипе по спросу. Город стоит в заголовке и title каждой страницы, в адресе, разметке и на карте. Все 294 страницы открываются (код 200), битых ссылок нет – проверено 10 806 ссылок. Ссылки на блог ведут на блог основного сайта.
+Каждый город теперь – полная копия сайта Москвы без блога: 48 страниц вместо 3–11 в прототипе по спросу. Город стоит в заголовке и title каждой страницы, кроме юридических и «Спасибо», а ещё в адресе, разметке и на карте. Все 288 страниц открываются (код 200), битых ссылок нет – проверено 10 626 ссылок. Ссылки на блог ведут на блог основного сайта.
 
 ## Города
 
 | Город | Главная прототипа | Будущий адрес | Страниц |
 |---|---|---|---|
-| Екатеринбург | [grafit.deford.ru/ekb/](https://grafit.deford.ru/ekb/) | ekb.grafit-service.ru | 49 |
-| Новосибирск | [grafit.deford.ru/nsk/](https://grafit.deford.ru/nsk/) | nsk.grafit-service.ru | 49 |
-| Краснодар | [grafit.deford.ru/krd/](https://grafit.deford.ru/krd/) | krd.grafit-service.ru | 49 |
-| Уфа | [grafit.deford.ru/ufa/](https://grafit.deford.ru/ufa/) | ufa.grafit-service.ru | 49 |
-| Махачкала | [grafit.deford.ru/makhachkala/](https://grafit.deford.ru/makhachkala/) | makhachkala.grafit-service.ru | 49 |
-| Кемерово | [grafit.deford.ru/kemerovo/](https://grafit.deford.ru/kemerovo/) | kemerovo.grafit-service.ru | 49 |
-| Москва (основной сайт) | [grafit.deford.ru](https://grafit.deford.ru/) | grafit-service.ru | 49 + блог 17 |
+| Екатеринбург | [grafit.deford.ru/ekb/](https://grafit.deford.ru/ekb/) | ekb.grafit-service.ru | 48 |
+| Новосибирск | [grafit.deford.ru/nsk/](https://grafit.deford.ru/nsk/) | nsk.grafit-service.ru | 48 |
+| Краснодар | [grafit.deford.ru/krd/](https://grafit.deford.ru/krd/) | krd.grafit-service.ru | 48 |
+| Уфа | [grafit.deford.ru/ufa/](https://grafit.deford.ru/ufa/) | ufa.grafit-service.ru | 48 |
+| Махачкала | [grafit.deford.ru/makhachkala/](https://grafit.deford.ru/makhachkala/) | makhachkala.grafit-service.ru | 48 |
+| Кемерово | [grafit.deford.ru/kemerovo/](https://grafit.deford.ru/kemerovo/) | kemerovo.grafit-service.ru | 48 |
+| Москва (основной сайт) | [grafit.deford.ru](https://grafit.deford.ru/) | grafit-service.ru | 48 + блог 17 |
 
 Стенд закрыт от поисковиков: noindex и запрет в robots. Сверху на каждой странице оранжевая полоса «Прототип».
 
 ## Все ссылки по страницам
+
+<style>td a{white-space:nowrap}</style>
 
 В строке – страница, в столбцах – города: Екб – Екатеринбург, Нск – Новосибирск, Крд – Краснодар, Мхч – Махачкала, Кем – Кемерово, Мск – Москва.
 
@@ -90,7 +92,6 @@
 | Детейлинг китайских автомобилей `/detailing/` | [Екб](https://grafit.deford.ru/ekb/detailing/) | [Нск](https://grafit.deford.ru/nsk/detailing/) | [Крд](https://grafit.deford.ru/krd/detailing/) | [Уфа](https://grafit.deford.ru/ufa/detailing/) | [Мхч](https://grafit.deford.ru/makhachkala/detailing/) | [Кем](https://grafit.deford.ru/kemerovo/detailing/) | [Мск](https://grafit.deford.ru/detailing/) |
 | Франшиза автосервиса китайских авто GRAFIT `/franchise/` | [Екб](https://grafit.deford.ru/ekb/franchise/) | [Нск](https://grafit.deford.ru/nsk/franchise/) | [Крд](https://grafit.deford.ru/krd/franchise/) | [Уфа](https://grafit.deford.ru/ufa/franchise/) | [Мхч](https://grafit.deford.ru/makhachkala/franchise/) | [Кем](https://grafit.deford.ru/kemerovo/franchise/) | [Мск](https://grafit.deford.ru/franchise/) |
 | Герметизация лидара LiXiang L7 и L9 `/germetizaciya-lidara-lixiang/` | [Екб](https://grafit.deford.ru/ekb/germetizaciya-lidara-lixiang/) | [Нск](https://grafit.deford.ru/nsk/germetizaciya-lidara-lixiang/) | [Крд](https://grafit.deford.ru/krd/germetizaciya-lidara-lixiang/) | [Уфа](https://grafit.deford.ru/ufa/germetizaciya-lidara-lixiang/) | [Мхч](https://grafit.deford.ru/makhachkala/germetizaciya-lidara-lixiang/) | [Кем](https://grafit.deford.ru/kemerovo/germetizaciya-lidara-lixiang/) | [Мск](https://grafit.deford.ru/germetizaciya-lidara-lixiang/) |
-| Обслуживание китайских гибридов и электромобилей в Севастопале `/page262023309.html` | [Екб](https://grafit.deford.ru/ekb/page262023309.html) | [Нск](https://grafit.deford.ru/nsk/page262023309.html) | [Крд](https://grafit.deford.ru/krd/page262023309.html) | [Уфа](https://grafit.deford.ru/ufa/page262023309.html) | [Мхч](https://grafit.deford.ru/makhachkala/page262023309.html) | [Кем](https://grafit.deford.ru/kemerovo/page262023309.html) | [Мск](https://grafit.deford.ru/page262023309.html) |
 
 ### Юридические и «Спасибо»
 
@@ -104,10 +105,10 @@
 
 - **Ещё московское:** цены, отзывы, фото и телефон – свой номер есть только у Уфы. В Новосибирске и Кемерово нет адреса точки, там стоит «адрес уточняется».
 - **Франшиза, детейлинг, лидар** теперь есть в каждом городе, раз нужны все страницы. Франшиза на поддомене города обычно не нужна: её продаёт бренд, а не точка. Если не нужна – уберу одной строкой.
-- **Копия страниц без своих данных** склеится у Яндекса с Москвой как дубль. Поэтому в бой город выходит, когда у него есть свои цены, фото и отзывы. Порядок наполнения – по спросу из файла [spros-goroda-2026-12-24.xlsx](https://tema-mail.github.io/razbory/grafit-prototipy-goroda-7c41e2a9/spros-goroda-2026-12-24.xlsx).
-- **Заметил на основном сайте:** страница /page262023309.html на живом сайте называется «…электромобилей в Севастопале» – опечатка и чужой город. В городах я её заменил на свой город, на Москве оставил как на живом сайте.
+- **Копию без своих данных** Яндекс может склеить с Москвой как дубль. Поэтому в бой город выходит, когда у него есть свои цены, фото и отзывы. Порядок наполнения – по спросу из файла [spros-goroda-2026-12-24.xlsx](https://tema-mail.github.io/razbory/grafit-prototipy-goroda-7c41e2a9/spros-goroda-2026-12-24.xlsx).
+- **Не считал страницей** /page262023309.html: это старый дубль главной с Тильды. На стенде он переадресует на главную – и в Москве, и в городах.
 
-Предыдущая страница – прототипы по спросу и SEO с франчайзи: https://tema-mail.github.io/razbory/grafit-prototipy-goroda-7c41e2a9/
+Прошлая страница – какие страницы нужны городу по спросу и как работать с франчайзи под SEO. Ссылки на прототипы там те же, но открывают уже полную копию: https://tema-mail.github.io/razbory/grafit-prototipy-goroda-7c41e2a9/
 
 ## Что раскрыть
 
