@@ -6,7 +6,7 @@
 
 ## 1. Что делать
 
-| Запрос | Ищут в месяц | Наше место | Что делать |
+| Запрос | Ищут в месяц, все регионы | Наше место | Что делать |
 |---|---:|---|---|
 | курсы флориста | 562 | нет в топ-10 | не наша услуга, мимо |
 | как открыть цветочный магазин с нуля | 155 | нет в топ-20 | статья под наших клиентов |
@@ -14,7 +14,75 @@
 | реклама цветочного магазина | 57 | нет в топ-20 | сделать первой: это наша услуга |
 | продвижение цветочного магазина | 3 | нет в топ-20 | закрыть страницей «Реклама цветочного магазина» |
 
-## 2. Конкуренты и чем они берут
+## 2. Структура: как устроены сайты конкурентов
+
+**Конкуренты собирают поиск журналом и статьями для флористов, у нас пятнадцать страниц и ни одной статьи.**
+
+**Что взять себе:**
+
+- Статьи для владельца магазина: как продавать через Яндекс, как работать с Flowwow, как считать прибыль. У 108floristov.ru и novaflo.ru они в десятке.
+- Страницы услуг: реклама, продвижение, сайт, CRM для цветочного магазина.
+- Энциклопедию цветов, как у lbacademy.ru, не повторять: 257 мест, но приходят не наши клиенты.
+
+### Какие типы страниц дают места
+
+| Тип страниц | Есть у конкурентов | Мест в десятке | Страниц у нас | Сильнейший пример |
+|---|---:|---:|---:|---|
+| Статьи | 7 из 7 | 929 | 0 | [lbacademy.ru](https://lbacademy.ru/journal/kitchen/modern_florist_2025) – 122 |
+| Каталог и товары | 5 из 7 | 424 | 3 | [lbacademy.ru](https://lbacademy.ru/enciklopediacvetov) – 248 |
+| Главная | 7 из 7 | 116 | 1 | [lbacademy.ru](https://lbacademy.ru/) – 73 |
+| Город или филиал | 4 из 7 | 47 | 0 | [lbacademy.ru](https://lbacademy.ru/kursy-floristiki-v-moskve) – 32 |
+| Повод и кому | 4 из 7 | 4 | 0 | [lbacademy.ru](https://lbacademy.ru/online/svadebnyj-florist) – 4 |
+| Калькулятор или подбор | 2 из 7 | 3 | 0 | [lbacademy.ru](https://lbacademy.ru/quiz-florist) – 3 |
+| Вопросы и ответы | 3 из 7 | 2 | 0 | [posiflora.com](https://posiflora.com/faq/chernovik-155) – 1 |
+| Акции | 4 из 7 | 1 | 0 | [108floristov.ru](https://108floristov.ru/profitable-florist-sales-channels) – 1 |
+| Цены | 2 из 7 | 1 | 0 | [108floristov.ru](https://108floristov.ru/flowers_shop_price) – 1 |
+| Услуги | 6 из 7 | 0 | 0 | – |
+| Работы и примеры | 4 из 7 | 0 | 0 | – |
+
+«Мест в десятке» – сколько запросов сумели поднять в первую десятку такие страницы у всех конкурентов вместе. Тип определён по адресу страницы, возможны единичные ошибки.
+
+### Разделы пяти самых сильных
+
+
+**[lbacademy.ru](https://lbacademy.ru)** – 357 страниц на сайте, в десятке 54 страниц и 777 запросов:
+
+- /journal – страниц 62, запросов в десятке 312. Сильнейшая: [сколько зарабатывают флористы](https://lbacademy.ru/journal/kitchen/modern_florist_2025), 9-е место
+- /enciklopediacvetov – страниц 178, запросов в десятке 257. Сильнейшая: [цветы названия](https://lbacademy.ru/enciklopediacvetov), 2-е место
+- Главная – страниц 1, запросов в десятке 73. Сильнейшая: [курсы флористики](https://lbacademy.ru/), 6-е место
+- /online – страниц 29, запросов в десятке 62. Сильнейшая: [курсы флориста онлайн с выдачей сертификата](https://lbacademy.ru/online/sovremennyj-florist), 4-е место
+- /kursy-floristiki-v-moskve – страниц 1, запросов в десятке 32. Сильнейшая: [курсы флориста](https://lbacademy.ru/kursy-floristiki-v-moskve), 6-е место
+
+**[posiflora.com](https://posiflora.com)** – 5 695 страниц на сайте, в десятке 220 страниц и 743 запросов:
+
+- /articles – страниц 3 910, запросов в десятке 543. Сильнейшая: [сколько воды нужно розам в вазе](https://posiflora.com/articles/kak-podrezat-rozy-i-skolko-vody-nalivat-v-vazu), 1-е место
+- /kakie-cvety-byvayut-v-cvetochnyh-magazinah – страниц 1, запросов в десятке 32. Сильнейшая: [цветы какие бывают](https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah), 8-е место
+- /kak-sobrat-buket-iz-roz – страниц 1, запросов в десятке 20. Сильнейшая: [как упаковать букет роз](https://posiflora.com/kak-sobrat-buket-iz-roz), 8-е место
+- /kak-upakovat-cvety-v-prozrachnuyu-plenku – страниц 1, запросов в десятке 18. Сильнейшая: [упаковка букета в пленку разными способами](https://posiflora.com/kak-upakovat-cvety-v-prozrachnuyu-plenku), 5-е место
+- /spiralnaya-tekhnika-sborki-buketa – страниц 1, запросов в десятке 16. Сильнейшая: [как собрать букет по спирали](https://posiflora.com/spiralnaya-tekhnika-sborki-buketa), 3-е место
+
+**[108floristov.ru](https://108floristov.ru)** – 117 страниц на сайте, в десятке 17 страниц и 53 запросов:
+
+- /blog – страниц 61, запросов в десятке 21. Сильнейшая: [как назвать цветочный магазин](https://108floristov.ru/blog/nazvanie-tsvetochnogo-magazina), 8-е место
+- Главная – страниц 1, запросов в десятке 8. Сильнейшая: [магазин цветов раскрутка сайта в москве](https://108floristov.ru/), 7-е место
+- /kak-prodavat-tsvety-cherez-yandeks – страниц 1, запросов в десятке 8. Сильнейшая: [как продавать цветы на яндекс маркете](https://108floristov.ru/kak-prodavat-tsvety-cherez-yandeks), 2-е место
+- /pro_avito – страниц 1, запросов в десятке 3. Сильнейшая: [как продать цветы на авито](https://108floristov.ru/pro_avito), 4-е место
+- /what_is_flowwow – страниц 1, запросов в десятке 2. Сильнейшая: [flowwow комиссия для магазинов](https://108floristov.ru/what_is_flowwow), 7-е место
+
+**[novaflo.ru](https://novaflo.ru)** – 17 страниц на сайте, в десятке 7 страниц и 28 запросов:
+
+- /blog – страниц 10, запросов в десятке 28. Сильнейшая: [реклама цветочного магазина](https://novaflo.ru/blog/reklama-cvetochnogo-magazina), 7-е место
+
+**[academy.lacybird.kz](https://academy.lacybird.kz)** – 302 страниц на сайте, в десятке 6 страниц и 24 запросов:
+
+- /journal – страниц 52, запросов в десятке 18. Сильнейшая: [реклама цветочного магазина](https://academy.lacybird.kz/journal/guide/flowershop-promotion), 9-е место
+- /online – страниц 17, запросов в десятке 2. Сильнейшая: [lacy bird курсы флористики](https://academy.lacybird.kz/online), 9-е место
+- Главная – страниц 1, запросов в десятке 2. Сильнейшая: [флористика обучение астана](https://academy.lacybird.kz/), 1-е место
+- /offline – страниц 14, запросов в десятке 1. Сильнейшая: [курсы флористов в алматы](https://academy.lacybird.kz/offline/creative-florist), 9-е место
+- /about – страниц 1, запросов в десятке 1. Сильнейшая: [lba академия](https://academy.lacybird.kz/about), 9-е место
+
+
+## 3. Конкуренты: цифры, ссылки, реклама
 
 | Сайт | Топ-10, Москва | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|
@@ -57,12 +125,12 @@
 - lbacademy.ru: «Курсы по созданию креативных букетов - LBAcademy Москва». Вдохновляющие интенсивы и углубленные 5-дневные курсы - выбирайте удобный формат!
 - lbacademy.ru: «Онлайн-курсы для флористов - в академии Lacy Bird!». 
 
-## 3. Топ-10 Яндекса по нашим запросам
+## 4. Топ-10 Яндекса по нашим запросам
 
 Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.
 
 
-### курсы флориста – 562 в месяц
+### курсы флориста – 562 в месяц, все регионы
 
 Мы: нет в топ-10
 
@@ -77,7 +145,7 @@
 9. [edu.sravni.ru](https://edu.sravni.ru/kursy/rukodelie-floristika/)
 10. [flowernaschool.ru](https://flowernaschool.ru/)
 
-### как открыть цветочный магазин с нуля – 155 в месяц
+### как открыть цветочный магазин с нуля – 155 в месяц, все регионы
 
 Мы: нет в топ-20
 
@@ -92,7 +160,7 @@
 9. [rb.ru](https://rb.ru/reviews/open-flower-shop/)
 10. **[posiflora.com](https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovoe-rukovodstvo-v-2026-godu/)**
 
-### цветочный бизнес – 151 в месяц
+### цветочный бизнес – 151 в месяц, все регионы
 
 Мы: нет в топ-20
 
@@ -106,7 +174,7 @@
 8. [sigma.ru](https://sigma.ru/blog/articles/kak-otkryt-tsvetochnyy-magazin/)
 9. [psbank.ru](https://www.psbank.ru/business/predprinimatelyam/kak-otkryt-cvetochnyy-magazin)
 
-### реклама цветочного магазина – 57 в месяц
+### реклама цветочного магазина – 57 в месяц, все регионы
 
 Мы: нет в топ-20
 
@@ -121,7 +189,7 @@
 9. [itb-company.com](https://itb-company.com/blog/stati/prodvizhenye-chetochnogo-magazina)
 10. [petr-panda.ru](https://petr-panda.ru/reklama-cvetochnogo-magazina-bukety/)
 
-### продвижение цветочного магазина – 3 в месяц
+### продвижение цветочного магазина – 3 в месяц, все регионы
 
 Мы: нет в топ-20
 
@@ -136,14 +204,14 @@
 9. [klnv.ru](https://klnv.ru/blog/marketing-prodvizhenie-tsvetochnogo-magazina)
 10. [victoryagency.ru](https://victoryagency.ru/blog/ads/reklama-cvetochnogo-magazina-kak-privlech-pokupateley)
 
-## 4. Темы, где конкуренты видны, а мы нет
+## 5. Темы, где конкуренты видны, а мы нет
 
 Всего таких тем по данным Кейсо 370. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.
 
 
 **Общие, без города:**
 
-| Запрос | Ищут в месяц | Кто впереди | Его страница |
+| Запрос | Ищут в месяц, все регионы | Кто впереди | Его страница |
 |---|---:|---|---|
 | цветы какие бывают | 1 262 | lbacademy.ru, 2-е | [открыть](https://lbacademy.ru/enciklopediacvetov) |
 | популярные цветы | 1 084 | posiflora.com, 5-е | [открыть](https://posiflora.com/articles/samye-populyarnye-cvety) |
@@ -186,7 +254,7 @@
 | как открыть цветочный магазин | 88 | posiflora.com, 6-е | [открыть](https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovaya-instrukcziya-po-zapusku-biznesa) |
 | популярные цветы для букетов названия и фото | 85 | posiflora.com, 9-е | [открыть](https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah) |
 
-## 5. Кто ссылается на конкурентов, а на нас нет
+## 6. Кто ссылается на конкурентов, а на нас нет
 
 Всего площадок в выгрузке 265. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.
 
@@ -258,7 +326,7 @@
 
 **Что раскрыть:** 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.
 
-Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
+Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Частота – по всем регионам, а не по городу: если город в запросе не назван, местный спрос намного меньше. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
 
 <style>
 @media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}

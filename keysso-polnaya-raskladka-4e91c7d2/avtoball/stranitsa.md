@@ -6,7 +6,7 @@
 
 ## 1. Что делать
 
-| Запрос | Ищут в месяц | Наше место | Что делать |
+| Запрос | Ищут в месяц, все регионы | Наше место | Что делать |
 |---|---:|---|---|
 | лучшие рестораны екатеринбурга | 493 | нет в топ-10 | не наша тема, мимо |
 | кардан сервис екатеринбург | 147 | нет в топ-10 | запрос по названию компании, не первым |
@@ -14,7 +14,82 @@
 | рейтинг автошкол екатеринбурга | 35 | нет в топ-20 | дожать: [открыть](https://avtoball.ru/ekaterinburg/avtoshkoly/) |
 | лучшие автосервисы екатеринбурга | 9 | нет в топ-20 | дожать: [открыть](https://avtoball.ru/ekaterinburg/avtoservisy/) |
 
-## 2. Конкуренты и чем они берут
+## 2. Структура: как устроены сайты конкурентов
+
+**Наша структура по городам и услугам сильнее, чем у прямых конкурентов. Мест не дают пока сами страницы.**
+
+**Что взять себе:**
+
+- Рейтинги с годом в названии: у russianrate.com страницы «Топ-10 … 2026» дают почти все места. У нас год в заголовках рейтингов уже стоит.
+- Новые города не гнать: у needspec.ru 70 тысяч страниц и 55 мест в десятке.
+- Карточки компаний работают по названию сервиса: у repair-top.ru это почти весь поиск.
+
+### Какие типы страниц дают места
+
+| Тип страниц | Есть у конкурентов | Мест в десятке | Страниц у нас | Сильнейший пример |
+|---|---:|---:|---:|---|
+| Город или филиал | 6 из 6 | 1 012 | 3 173 | [russianrate.com](https://russianrate.com/top-10-fitnes-klubov-moskva-2026) – 27 |
+| Услуги | 6 из 6 | 48 | 105 | [repair-top.ru](https://repair-top.ru/mezhdurechensk/fit-service-51626573883) – 2 |
+| Каталог и товары | 6 из 6 | 20 | 19 | [russianrate.com](https://russianrate.com/top-10-barbershopov-nizhniy-novgorod-2026) – 2 |
+| Статьи | 6 из 6 | 18 | 107 | [russianrate.com](https://russianrate.com/top-10-zastroyshchikov-novostroek-spb-2026) – 12 |
+| Калькулятор или подбор | 5 из 6 | 17 | 24 | [russianrate.com](https://russianrate.com/top-10-avtopodbor-moskva-2026) – 14 |
+| Повод и кому | 4 из 6 | 6 | 0 | [russianrate.com](https://russianrate.com/top-10-svadebnye-agentstva-moskva-2026) – 5 |
+| Специалисты | 4 из 6 | 5 | 32 | [needspec.ru](https://needspec.ru/trenery/profile/serdjukova-aljona) – 1 |
+| Главная | 5 из 6 | 3 | 1 | [service-rating.ru](https://service-rating.ru/) – 2 |
+| Работы и примеры | 6 из 6 | 2 | 5 | [russianrate.com](https://russianrate.com/top-10-kadastrovye-raboty-moskva-2026) – 1 |
+| Каталог или страница марки | 5 из 6 | 2 | 151 | [repair-top.ru](https://repair-top.ru/mahachkala/mercedes-tsentr-148620892834) – 1 |
+| Акции | 5 из 6 | 1 | 1 | [repair-top.ru](https://repair-top.ru/tarko-sale) – 1 |
+| Услуга под марку или модель | 4 из 6 | 0 | 30 | – |
+| Цены | 3 из 6 | 0 | 2 | – |
+| Вопросы и ответы | 3 из 6 | 0 | 0 | – |
+
+«Мест в десятке» – сколько запросов сумели поднять в первую десятку такие страницы у всех конкурентов вместе. Тип определён по адресу страницы, возможны единичные ошибки.
+
+### Разделы пяти самых сильных
+
+
+**[russianrate.com](https://russianrate.com)** – 800 страниц на сайте, в десятке 276 страниц и 1 113 запросов:
+
+- /top-10-turoperatorov-rossiya-2026 – страниц 1, запросов в десятке 49. Сильнейшая: [рейтинг туроператоров](https://russianrate.com/top-10-turoperatorov-rossiya-2026), 10-е место
+- /top-10-fitnes-klubov-moskva-2026 – страниц 1, запросов в десятке 27. Сильнейшая: [топ фитнес клубов москвы](https://russianrate.com/top-10-fitnes-klubov-moskva-2026), 3-е место
+- /top-10-poverka-schetchikov-vody-moskva-2026 – страниц 1, запросов в десятке 26. Сильнейшая: [рейтинг компаний по замене счетчиков воды в москве](https://russianrate.com/top-10-poverka-schetchikov-vody-moskva-2026), 4-е место
+- /top-10-karkasnye-doma-moskva-2026 – страниц 1, запросов в десятке 24. Сильнейшая: [рейтинг строительных компаний каркасных домов](https://russianrate.com/top-10-karkasnye-doma-moskva-2026), 3-е место
+- /top-10-barbershopov-moskva-2026 – страниц 1, запросов в десятке 18. Сильнейшая: [лучшие барбершопы москвы](https://russianrate.com/top-10-barbershopov-moskva-2026), 8-е место
+
+**[repair-top.ru](https://repair-top.ru)** – карта сайта закрыта, видно только страницы из поиска, в десятке 200 страниц и 213 запросов:
+
+- /saransk – страниц 24, запросов в десятке 6. Сильнейшая: [магазин вираж саранск](https://repair-top.ru/saransk/virazh-1072473073), 9-е место
+- /moskva – страниц 220, запросов в десятке 5. Сильнейшая: [тайное место бмв](https://repair-top.ru/moskva/tajnoe-mesto-bmv-179773369215), 8-е место
+- /serpuhov – страниц 10, запросов в десятке 4. Сильнейшая: [ремарк авто серпухов](https://repair-top.ru/serpuhov/remark-avto-119038382936), 8-е место
+- /rubtsovsk – страниц 5, запросов в десятке 4. Сильнейшая: [самурай рубцовск](https://repair-top.ru/rubtsovsk/samuraj-3169393727), 8-е место
+- /elets – страниц 3, запросов в десятке 4. Сильнейшая: [автодом елец](https://repair-top.ru/elets/avtodom-206402886131), 10-е место
+
+**[needspec.ru](https://needspec.ru)** – 69 603 страниц на сайте, в десятке 54 страниц и 55 запросов:
+
+- /repetitory – страниц 69 967, запросов в десятке 15. Сильнейшая: [репетитор по программированию](https://needspec.ru/repetitory/programmirovanie), 10-е место
+- /mastera-po-remontu – страниц 373, запросов в десятке 13. Сильнейшая: [мотоэлектрик](https://needspec.ru/mastera-po-remontu/remont-avto/remont-mototehniki/motojelektrika), 4-е место
+- /mastera-krasoty – страниц 642, запросов в десятке 7. Сильнейшая: [татуаж бороды](https://needspec.ru/mastera-krasoty/tatuazh/tatuazh-borody), 9-е место
+- /trenery – страниц 303, запросов в десятке 6. Сильнейшая: [алена сердюкова](https://needspec.ru/trenery/profile/serdjukova-aljona), 5-е место
+- /artisty – страниц 395, запросов в десятке 4. Сильнейшая: [антон шевченко актер](https://needspec.ru/artisty/profile/dmitrievich-shevchenko-anton), 10-е место
+
+**[likengo.ru](https://likengo.ru)** – 59 999 страниц на сайте, в десятке 34 страниц и 39 запросов:
+
+- /voronezh – страниц 9 451, запросов в десятке 9. Сильнейшая: [новый детский магазин воронеж](https://likengo.ru/voronezh/places/odezhda-obuv-aksessuary/odezhda-obuv/novyy-detskiy-12716.html), 10-е место
+- /tambov – страниц 5 152, запросов в десятке 8. Сильнейшая: [магазин данко тамбов](https://likengo.ru/tambov/places/kultura-i-iskusstvo/knizhnye-magaziny/danko-36191.html), 6-е место
+- /msk – страниц 732, запросов в десятке 7. Сильнейшая: [миле строительный гипермаркет](https://likengo.ru/msk/places/stroitelstvo-i-remont/stroitelnaya-tehnika-i-oborudovanie/mile-173481.html), 7-е место
+- /belgorod – страниц 2 510, запросов в десятке 4. Сильнейшая: [амб партс белгород](https://likengo.ru/belgorod/places/avto/avtozapchasti-i-avtotovary/amb-parts-320940.html), 9-е место
+- /tula – страниц 1 820, запросов в десятке 4. Сильнейшая: [интердекор тула официальный сайт](https://likengo.ru/tula/places/stroitelstvo-i-remont/otdelochnye-materialy/interdekor-63676.html), 8-е место
+
+**[topchik.me](https://topchik.me)** – 73 476 страниц на сайте, в десятке 31 страниц и 34 запросов:
+
+- /items – страниц 20 954, запросов в десятке 9. Сильнейшая: [twigo ставрополь айфон](https://topchik.me/items/twigo), 6-е место
+- /kursk – страниц 226, запросов в десятке 2. Сильнейшая: [мегахенд курск](https://topchik.me/kursk/sekond-hendy), 10-е место
+- /sevastopol – страниц 218, запросов в десятке 2. Сильнейшая: [севастопольская азс форум](https://topchik.me/sevastopol/zapravki), 10-е место
+- /simferopol – страниц 216, запросов в десятке 2. Сильнейшая: [секонд хенд симферополь](https://topchik.me/simferopol/sekond-hendy), 6-е место
+- /sochi – страниц 215, запросов в десятке 2. Сильнейшая: [мегахенд сочи календарь скидок](https://topchik.me/sochi/sekond-hendy), 9-е место
+
+
+## 3. Конкуренты: цифры, ссылки, реклама
 
 | Сайт | Топ-10, Москва | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|
@@ -39,12 +114,12 @@
 - topchik.me: [/achinsk/kafe](https://topchik.me/achinsk/kafe) – запросов в топ-10: 3
 - needspec.ru: [/artisty/hudozhniki/portretisty](https://needspec.ru/artisty/hudozhniki/portretisty) – запросов в топ-10: 3
 
-## 3. Топ-10 Яндекса по нашим запросам
+## 4. Топ-10 Яндекса по нашим запросам
 
 Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.
 
 
-### лучшие рестораны екатеринбурга – 493 в месяц
+### лучшие рестораны екатеринбурга – 493 в месяц, все регионы
 
 Мы: нет в топ-10
 
@@ -59,7 +134,7 @@
 9. [путешествуем.рф](https://путешествуем.рф/article/ekaterinburg-top-13-restoranov-uralskoj-stolicy)
 10. [greatlist.ru](https://greatlist.ru/ekb/)
 
-### кардан сервис екатеринбург – 147 в месяц
+### кардан сервис екатеринбург – 147 в месяц, все регионы
 
 Мы: нет в топ-10
 
@@ -74,7 +149,7 @@
 9. [ekb.skv.group](https://ekb.skv.group/?utm_position=none)
 10. [ekaterinburg.kardanbalans.ru](https://ekaterinburg.kardanbalans.ru/lp-remont/)
 
-### гибрид сервис екатеринбург – 90 в месяц
+### гибрид сервис екатеринбург – 90 в месяц, все регионы
 
 Мы: нет в топ-10
 
@@ -89,7 +164,7 @@
 9. [autodata.ru](https://autodata.ru/article/all/ekaterinburg_v_gostyakh_u_fermer_a/)
 10. [drive2.ru](https://www.drive2.ru/l/612383447524065038/)
 
-### рейтинг автошкол екатеринбурга – 35 в месяц
+### рейтинг автошкол екатеринбурга – 35 в месяц, все регионы
 
 Мы: нет в топ-20
 
@@ -104,7 +179,7 @@
 9. [ura.news](https://ura.news/news/1053080131)
 10. [portamur.ru](https://portamur.ru/texts/spacer/top-5-avtoshkol-ekaterinburga-sravnivaem-liderov-reytinga-po-klyuchevym-parametram/)
 
-### лучшие автосервисы екатеринбурга – 9 в месяц
+### лучшие автосервисы екатеринбурга – 9 в месяц, все регионы
 
 Мы: нет в топ-20
 
@@ -119,14 +194,14 @@
 9. [ekaterinburg.fitauto.ru](https://ekaterinburg.fitauto.ru/)
 10. [avito.ru](https://www.avito.ru/ekaterinburg/predlozheniya_uslug?q=автосервис)
 
-## 4. Темы, где конкуренты видны, а мы нет
+## 5. Темы, где конкуренты видны, а мы нет
 
 Всего таких тем по данным Кейсо 93. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.
 
 
 **Со словом города:**
 
-| Запрос | Ищут в месяц | Кто впереди | Его страница |
+| Запрос | Ищут в месяц, все регионы | Кто впереди | Его страница |
 |---|---:|---|---|
 | лучшие рестораны екатеринбурга | 493 | russianrate.com, 14-е | [открыть](https://russianrate.com/top-10-restoranov-ekaterinburg-2026) |
 | топ ресторанов екатеринбурга | 169 | russianrate.com, 9-е | [открыть](https://russianrate.com/top-10-restoranov-ekaterinburg-2026) |
@@ -171,11 +246,11 @@
 
 **Общие, без города:**
 
-| Запрос | Ищут в месяц | Кто впереди | Его страница |
+| Запрос | Ищут в месяц, все регионы | Кто впереди | Его страница |
 |---|---:|---|---|
 | рейтинг автосервисов | 16 | service-rating.ru, 9-е | [открыть](https://service-rating.ru/) |
 
-## 5. Кто ссылается на конкурентов, а на нас нет
+## 6. Кто ссылается на конкурентов, а на нас нет
 
 Всего площадок в выгрузке 176. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.
 
@@ -207,7 +282,7 @@
 
 **Что раскрыть:** 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.
 
-Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
+Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Частота – по всем регионам, а не по городу: если город в запросе не назван, местный спрос намного меньше. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
 
 <style>
 @media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}

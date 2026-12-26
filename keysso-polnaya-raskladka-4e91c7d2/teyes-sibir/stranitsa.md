@@ -6,7 +6,7 @@
 
 ## 1. Что делать
 
-| Запрос | Ищут в месяц | Наше место | Что делать |
+| Запрос | Ищут в месяц, все регионы | Наше место | Что делать |
 |---|---:|---|---|
 | шумоизоляция авто новосибирск | 36 | [**8-е**](https://teyes-sibir.ru/services/installing_sound_insulation) | поднять в тройку |
 | установка сигнализации с автозапуском в новосибирске | 40 | [**10-е**](https://teyes-sibir.ru/services/alarm_installation) | поднять выше 5-го |
@@ -23,7 +23,80 @@
 **Ближе всего к верху:** шумоизоляция авто новосибирск – 8-е; установка сигнализации с автозапуском в новосибирске – 10-е; магнитола teyes – 12-е.
 
 
-## 2. Конкуренты и чем они берут
+## 2. Структура: как устроены сайты конкурентов
+
+**Конкуренты собирают поиск разделами по виду товара. У нас такие разделы в магазине есть, но у двенадцати из них сломаны названия.**
+
+**Что взять себе:**
+
+- Починить названия 12 разделов: в поиске они называются «Магнитолы Teyes на Сигнализация», «…на Автозвук», «…на Камеры», «…на Доводчики», «…на Акции». Шаблон для марок машин подставился к товарам. [Пример](https://teyes-sibir.ru/store/catalog/155839305982-signalizatsiya).
+- Потом добавить внутрь деление по брендам: StarLine, Pandora, брелоки. У SpartaMarket каталог по виду товара даёт 617 мест в десятке из 647.
+- Статьи-инструкции к Teyes: пароль магнитолы, обновление прошивки, приложения. У teyes.com.ru они стоят, у нас в блоге 2 статьи.
+- У fitauto брать нечего: он собирает стёкла, коробки и ремни, это не наши услуги.
+
+### Какие типы страниц дают места
+
+| Тип страниц | Есть у конкурентов | Мест в десятке | Страниц у нас | Сильнейший пример |
+|---|---:|---:|---:|---|
+| Каталог и товары | 15 из 15 | 1 732 | 6 | [spartamarket.ru](https://spartamarket.ru/catalog/avtosignalizatsii/starline) – 30 |
+| Услуги | 14 из 15 | 764 | 33 | [novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru/services/remont-i-zamena-avtomobilnyh-stekol/lobovye/skoly) – 21 |
+| Главная | 15 из 15 | 162 | 1 | [teyes.com.ru](https://teyes.com.ru/) – 48 |
+| Услуга под марку или модель | 4 из 15 | 118 | 232 | [novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru/services/zamena-remnya-grm-zamena-privodnyh-remnej/renault/duster-2-0) – 5 |
+| Каталог или страница марки | 13 из 15 | 75 | 3 642 | [novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru/services/remont-evropeiskih-avto/bmw) – 8 |
+| Статьи | 11 из 15 | 46 | 3 | [teyes.com.ru](https://teyes.com.ru/blog/kak-uznat-zavodskoy-parol-na-magnitoly-teyes) – 9 |
+| Город или филиал | 9 из 15 | 22 | 310 | [azartservice.ru](https://azartservice.ru/nsk) – 4 |
+| Калькулятор или подбор | 6 из 15 | 7 | 4 | [новосибирск.автошум.рф](https://xn--90absbknhbvge.xn--80ae4ahth8a.xn--p1ai/calc) – 3 |
+| Акции | 11 из 15 | 2 | 1 | [nsk.reaktor24.ru](https://nsk.reaktor24.ru/special-offers/maslo-v-dvs-zamena-besplatno-) – 1 |
+| Работы и примеры | 8 из 15 | 2 | 26 | [nsk.reaktor24.ru](https://nsk.reaktor24.ru/service/body-work/stapelnye-raboty) – 1 |
+| Специалисты | 4 из 15 | 1 | 1 | [xenonshop54.ru](https://xenonshop54.ru/catalog/videoregistratory/neoline/videoregistrator_s_radar_detektorom_neoline_x_cop_roadmaster) – 1 |
+| Отзывы | 2 из 15 | 1 | 1 | [teyes.com.ru](https://teyes.com.ru/brand/cc3l/otzyvy) – 1 |
+
+«Мест в десятке» – сколько запросов сумели поднять в первую десятку такие страницы у всех конкурентов вместе. Тип определён по адресу страницы, возможны единичные ошибки.
+
+### Разделы пяти самых сильных
+
+
+**[novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru)** – карта сайта закрыта, видно только страницы из поиска, в десятке 285 страниц и 653 запросов:
+
+- /services – страниц 336, запросов в десятке 545. Сильнейшая: [ремонт лобового стекла](https://novosibirsk.fitauto.ru/services/remont-i-zamena-avtomobilnyh-stekol/lobovye/skoly), 8-е место
+- Главная – страниц 1, запросов в десятке 41. Сильнейшая: [автосервис](https://novosibirsk.fitauto.ru/), 1-е место
+- /booking – страниц 10, запросов в десятке 29. Сильнейшая: [кузовной ремонт](https://novosibirsk.fitauto.ru/booking/kuzovnoj_remont), 10-е место
+- /tech-inspect – страниц 1, запросов в десятке 27. Сильнейшая: [техосмотр](https://novosibirsk.fitauto.ru/tech-inspect), 4-е место
+- /evak – страниц 1, запросов в десятке 9. Сильнейшая: [эвакуатор](https://novosibirsk.fitauto.ru/evak), 7-е место
+
+**[spartamarket.ru](https://spartamarket.ru)** – 23 661 страниц на сайте, в десятке 264 страниц и 647 запросов:
+
+- /catalog – страниц 23 516, запросов в десятке 617. Сильнейшая: [старлайн](https://spartamarket.ru/catalog/avtosignalizatsii/starline), 8-е место
+- /brands – страниц 20, запросов в десятке 13. Сильнейшая: [alphard](https://spartamarket.ru/brands/alphard), 2-е место
+- Главная – страниц 1, запросов в десятке 7. Сильнейшая: [спарта маркет](https://spartamarket.ru/), 1-е место
+- /blog – страниц 157, запросов в десятке 6. Сильнейшая: [эбершпехер](https://spartamarket.ru/blog/podogrevateli-i-otopiteli/avtomobilnye-podogrevateli-eberspacher), 4-е место
+- /company – страниц 11, запросов в десятке 2. Сильнейшая: [тд спарта](https://spartamarket.ru/company/requisites/ooo-td-sparta), 4-е место
+
+**[novosibirsk.globaltuning.com](https://novosibirsk.globaltuning.com)** – 22 791 страниц на сайте, в десятке 192 страниц и 447 запросов:
+
+- /catalog – страниц 22 322, запросов в десятке 432. Сильнейшая: [литий титанат](https://novosibirsk.globaltuning.com/catalog/avtozvuk/pitanie/akkumulyatory/litiy_titanatnyy_akkumulyator_yinlong_40ach), 4-е место
+- /brands – страниц 196, запросов в десятке 10. Сильнейшая: [морель](https://novosibirsk.globaltuning.com/brands/morel), 5-е место
+- /services – страниц 7, запросов в десятке 4. Сильнейшая: [установка би лед линз в фары](https://novosibirsk.globaltuning.com/services/ustanovka-bi-led), 6-е место
+- Главная – страниц 1, запросов в десятке 1. Сильнейшая: [магазин автозвука](https://novosibirsk.globaltuning.com/), 2-е место
+
+**[xenonshop54.ru](https://xenonshop54.ru)** – 5 975 страниц на сайте, в десятке 110 страниц и 344 запросов:
+
+- /catalog – страниц 5 960, запросов в десятке 298. Сильнейшая: [брелок старлайн а93](https://xenonshop54.ru/catalog/breloki_signalizatsiy/starline_1), 8-е место
+- /services – страниц 20, запросов в десятке 33. Сильнейшая: [сигнализация с автозапуском](https://xenonshop54.ru/services/ustanovka-signalizatsiy-s-avtozapuskom), 10-е место
+- Главная – страниц 1, запросов в десятке 9. Сильнейшая: [ксенон](https://xenonshop54.ru/), 4-е место
+- /pick – страниц 1, запросов в десятке 3. Сильнейшая: [подбор ламп по марке автомобиля](https://xenonshop54.ru/pick), 10-е место
+- /contacts – страниц 1, запросов в десятке 1. Сильнейшая: [ксенон шоп 102 уфа](https://xenonshop54.ru/contacts/stores/1016180), 8-е место
+
+**[nsk.reaktor24.ru](https://nsk.reaktor24.ru)** – 90 610 страниц на сайте, в десятке 135 страниц и 297 запросов:
+
+- /service – страниц 276, запросов в десятке 215. Сильнейшая: [вибростенд для диагностики подвески](https://nsk.reaktor24.ru/service/diagnostics/suspension), 2-е место
+- /shop – страниц 1 405, запросов в десятке 68. Сильнейшая: [запчасти](https://nsk.reaktor24.ru/shop), 8-е место
+- /catalog – страниц 89 120, запросов в десятке 7. Сильнейшая: [xyg](https://nsk.reaktor24.ru/catalog/967), 10-е место
+- Главная – страниц 1, запросов в десятке 6. Сильнейшая: [реактор](https://nsk.reaktor24.ru/), 2-е место
+- /special-offers – страниц 35, запросов в десятке 1. Сильнейшая: [бесплатная замена масла](https://nsk.reaktor24.ru/special-offers/maslo-v-dvs-zamena-besplatno-), 2-е место
+
+
+## 3. Конкуренты: цифры, ссылки, реклама
 
 | Сайт | Топ-10, Новосибирск | Топ-50, Новосибирск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|---:|
@@ -80,12 +153,12 @@
 - xenonshop54.ru: «Ксенон в Новосибирске: фары и линзы». Большой выбор фар для Вашего автомобиля! Низкие цены, гарантия, установка!
 - teyes.nsk.ru: «Установка/продажа сигнализации Starline в Новосибирске!». Подберём систему с учётом Вашего бюджета, задач и особенностей автомобиля.
 
-## 3. Топ-10 Яндекса по нашим запросам
+## 4. Топ-10 Яндекса по нашим запросам
 
 Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.
 
 
-### магнитола teyes – 4 273 в месяц
+### магнитола teyes – 4 273 в месяц, все регионы
 
 Мы: [**12-е**](https://teyes-sibir.ru/store/catalog_teyes)
 
@@ -100,7 +173,7 @@
 9. [teyes24.ru](https://teyes24.ru/)
 10. [teyes-market.ru](https://teyes-market.ru/magnitoly-teyes/)
 
-### автозвук новосибирск – 376 в месяц
+### автозвук новосибирск – 376 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -115,7 +188,7 @@
 9. **[avtomaster54.ru](https://avtomaster54.ru/catalog/)**
 10. [yandex.ru](https://yandex.ru/maps/65/novosibirsk/search/Автозвук/)
 
-### автоэлектрик в новосибирске – 258 в месяц
+### автоэлектрик в новосибирске – 258 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -130,7 +203,7 @@
 9. **[novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru/services/avtoelektrika/)**
 10. **[nskavto54.ru](https://nskavto54.ru/diagnostika/avtoelektrik/)**
 
-### полировка фар в новосибирске – 145 в месяц
+### полировка фар в новосибирске – 145 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -145,7 +218,7 @@
 9. [profi.ru](https://profi.ru/geo-nsk/remont/polirovka-far/price/)
 10. [coolbox-nsk.ru](https://coolbox-nsk.ru/)
 
-### старлайн новосибирск – 137 в месяц
+### старлайн новосибирск – 137 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -160,7 +233,7 @@
 9. [starline-nsk.ru](https://starline-nsk.ru/)
 10. [yandex.ru](https://yandex.ru/maps/org/starline/127161453873/prices/)
 
-### пандора новосибирск – 128 в месяц
+### пандора новосибирск – 128 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -175,7 +248,7 @@
 9. [market.yandex.ru](https://market.yandex.ru/category/ukrasheniya-pandora)
 10. [pandora.ru.com](https://pandora.ru.com/)
 
-### купить магнитолу в новосибирске – 49 в месяц
+### купить магнитолу в новосибирске – 49 в месяц, все регионы
 
 Мы: нет в топ-30, по Кейсо [46-е](https://teyes-sibir.ru/)
 
@@ -190,7 +263,7 @@
 9. [mvideo.ru](https://www.mvideo.ru/avtozvuk-7/avtomagnitoly-224)
 10. **[avtomaster54.ru](https://avtomaster54.ru/catalog/avtozvuk/magnitoly/)**
 
-### установка сигнализации с автозапуском в новосибирске – 40 в месяц
+### установка сигнализации с автозапуском в новосибирске – 40 в месяц, все регионы
 
 Мы: [**10-е**](https://teyes-sibir.ru/services/alarm_installation)
 
@@ -205,7 +278,7 @@
 9. **[teyes.nsk.ru](https://teyes.nsk.ru/uslugi/bezopasnost)**
 10. **[teyes-sibir.ru](https://teyes-sibir.ru/services/alarm_installation)** – это мы
 
-### шумоизоляция авто новосибирск – 36 в месяц
+### шумоизоляция авто новосибирск – 36 в месяц, все регионы
 
 Мы: [**8-е**](https://teyes-sibir.ru/services/installing_sound_insulation)
 
@@ -220,7 +293,7 @@
 9. **[teyes.nsk.ru](https://teyes.nsk.ru/uslugi/shumo-i-vibroizolyatsiya)**
 10. [novosibirsk.antikorlab.ru](https://novosibirsk.antikorlab.ru/shumoizolyatsiya-avtomobilya/)
 
-### установка линз в фары в новосибирске – 33 в месяц
+### установка линз в фары в новосибирске – 33 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -235,7 +308,7 @@
 9. [toplightstudio.ru](https://toplightstudio.ru/)
 10. [variuslight.ru](https://variuslight.ru/uslugi/tyuning-optiki/ustanovka-bi-led-linz-v-fary-ot-30-000-rub.html)
 
-### установка вебасто в новосибирске – 31 в месяц
+### установка вебасто в новосибирске – 31 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -250,14 +323,14 @@
 9. [webasto.k25vag.ru](https://webasto.k25vag.ru/)
 10. **[nskavto54.ru](https://nskavto54.ru/obsluzhivanie/avtokonditsioneri/ustanovka-avtonomnyh-otopitelej-v-novosibirske/)**
 
-## 4. Темы, где конкуренты видны, а мы нет
+## 5. Темы, где конкуренты видны, а мы нет
 
 Всего таких тем по данным Кейсо 874. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.
 
 
 **Со словом города:**
 
-| Запрос | Ищут в месяц | Кто впереди | Его страница |
+| Запрос | Ищут в месяц, все регионы | Кто впереди | Его страница |
 |---|---:|---|---|
 | автозвук новосибирск | 376 | novosibirsk.globaltuning.com, 1-е | [открыть](https://novosibirsk.globaltuning.com/catalog/avtozvuk) |
 | автоэлектрик в новосибирске | 258 | novosibirsk.fitauto.ru, 7-е | [открыть](https://novosibirsk.fitauto.ru/services/avtoelektrika) |
@@ -302,7 +375,7 @@
 
 **Общие, без города:**
 
-| Запрос | Ищут в месяц | Кто впереди | Его страница |
+| Запрос | Ищут в месяц, все регионы | Кто впереди | Его страница |
 |---|---:|---|---|
 | старлайн | 15 631 | spartamarket.ru, 6-е | [открыть](https://spartamarket.ru/catalog/avtosignalizatsii/starline) |
 | starline | 8 732 | spartamarket.ru, 5-е | [открыть](https://spartamarket.ru/catalog/avtosignalizatsii/starline) |
@@ -315,7 +388,7 @@
 | автоэлектрик | 5 644 | novosibirsk.fitauto.ru, 9-е | [открыть](https://novosibirsk.fitauto.ru/services/avtoelektrika) |
 | автозвук | 5 241 | novosibirsk.globaltuning.com, 1-е | [открыть](https://novosibirsk.globaltuning.com/catalog/avtozvuk) |
 
-## 5. Кто ссылается на конкурентов, а на нас нет
+## 6. Кто ссылается на конкурентов, а на нас нет
 
 Всего площадок в выгрузке 473. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.
 
@@ -407,7 +480,7 @@
 
 **Что раскрыть:** 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.
 
-Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
+Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Частота – по всем регионам, а не по городу: если город в запросе не назван, местный спрос намного меньше. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
 
 <style>
 @media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}

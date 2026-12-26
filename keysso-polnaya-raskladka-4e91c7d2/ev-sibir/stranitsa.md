@@ -6,7 +6,7 @@
 
 ## 1. Что делать
 
-| Запрос | Ищут в месяц | Наше место | Что делать |
+| Запрос | Ищут в месяц, все регионы | Наше место | Что делать |
 |---|---:|---|---|
 | сервис zeekr | 85 | [**2-е**](https://evolutioncarservice.ru/service/zeekr/) | держать, цель – 1-е |
 | ремонт электромобилей новосибирск | нет данных | [**4-е**](https://evolutioncarservice.ru/) | сейчас ведёт главная – сделать отдельную страницу |
@@ -21,7 +21,74 @@
 **Ближе всего к верху:** сервис zeekr – 2-е; ремонт электромобилей новосибирск – 4-е; русификация авто новосибирск – 12-е; сервис китайских автомобилей новосибирск – 16-е.
 
 
-## 2. Конкуренты и чем они берут
+## 2. Структура: как устроены сайты конкурентов
+
+**Разделы по маркам у нас уже есть, не хватает страниц с ответами владельцам и японских магнитол.**
+
+**Что взять себе:**
+
+- Инструкции по Zeekr: обновления, приложение, регламент обслуживания, мастер-аккаунт, ключи. У zeekr-info.com каждая такая страница даёт до 12 мест.
+- Усилить Honda, Mazda, Volkswagen, Toyota в русификации: у rusifikaciya-avto.ru это 71 место в десятке, у нас страницы есть, но мест не дают.
+- Не копировать kibercar: 19 тысяч страниц услуг и 13 мест в десятке.
+
+### Какие типы страниц дают места
+
+| Тип страниц | Есть у конкурентов | Мест в десятке | Страниц у нас | Сильнейший пример |
+|---|---:|---:|---:|---|
+| Каталог или страница марки | 11 из 13 | 306 | 0 | [rusifikaciya-avto.ru](https://rusifikaciya-avto.ru/honda) – 23 |
+| Услуга под марку или модель | 9 из 13 | 53 | 298 | [evruli.ru](https://evruli.ru/uslugi/rusifikatsiya-elektromobiley/rusifikatsiya-voyah/rusifikatsiya-voyah-free-msk) – 4 |
+| Услуги | 11 из 13 | 31 | 46 | [evruli.ru](https://evruli.ru/uslugi/servis-i-remont-elektromobiley) – 5 |
+| Главная | 13 из 13 | 21 | 1 | [evruli.ru](https://evruli.ru/) – 7 |
+| Город или филиал | 7 из 13 | 12 | 1 | [rusifikaciya-avto.ru](https://rusifikaciya-avto.ru/krasnoyarsk) – 5 |
+| Каталог и товары | 12 из 13 | 11 | 1 | [rusifikaciya-avto.ru](https://rusifikaciya-avto.ru/magnitola) – 8 |
+| Статьи | 9 из 13 | 7 | 111 | [elektroman.pro](https://elektroman.pro/blog/elektronnyy_blok_upravleniya_dvigatelem_ustroystvo_i_priznaki_neispravnosti) – 2 |
+| Работы и примеры | 3 из 13 | 2 | 0 | [kibercar.com](https://kibercar.com/portfolio/rusifikatsiya-toyota-highlander-2025-2026-polnyy-perevod-interfeysa-i-ustanovka-rossiyskikh-servisov) – 1 |
+
+«Мест в десятке» – сколько запросов сумели поднять в первую десятку такие страницы у всех конкурентов вместе. Тип определён по адресу страницы, возможны единичные ошибки.
+
+### Разделы пяти самых сильных
+
+
+**[rusifikaciya-avto.ru](https://rusifikaciya-avto.ru)** – 124 страниц на сайте, в десятке 46 страниц и 167 запросов:
+
+- /honda – страниц 4, запросов в десятке 26. Сильнейшая: [gathers магнитола хонда русификация](https://rusifikaciya-avto.ru/honda), 7-е место
+- /volkswagen – страниц 8, запросов в десятке 18. Сильнейшая: [jetta vs5 русификация](https://rusifikaciya-avto.ru/volkswagen), 8-е место
+- /mazda – страниц 3, запросов в десятке 17. Сильнейшая: [русификация мазда сх5](https://rusifikaciya-avto.ru/mazda), 10-е место
+- /bmw – страниц 2, запросов в десятке 14. Сильнейшая: [русификация бмв из японии](https://rusifikaciya-avto.ru/bmw), 7-е место
+- /toyota – страниц 7, запросов в десятке 10. Сильнейшая: [русификация магнитолы тойота](https://rusifikaciya-avto.ru/toyota), 8-е место
+
+**[navimotors.ru](https://navimotors.ru)** – карта сайта закрыта, видно только страницы из поиска, в десятке 94 страниц и 165 запросов:
+
+- /changan – страниц 11, запросов в десятке 16. Сильнейшая: [русификация changan](https://navimotors.ru/changan), 7-е место
+- /geely – страниц 9, запросов в десятке 13. Сильнейшая: [русификация geely coolray](https://navimotors.ru/geely/geely-coolray), 4-е место
+- /byd – страниц 6, запросов в десятке 11. Сильнейшая: [byd прошивка](https://navimotors.ru/byd), 3-е место
+- /kia – страниц 8, запросов в десятке 10. Сильнейшая: [русификация kia k5 из кореи](https://navimotors.ru/kia/kia-k5), 9-е место
+- /voyah – страниц 4, запросов в десятке 10. Сильнейшая: [русификация voyah free](https://navimotors.ru/voyah/voyah-free), 8-е место
+
+**[zeekr-info.com](https://zeekr-info.com)** – 76 страниц на сайте, в десятке 32 страниц и 137 запросов:
+
+- /chinese-number – страниц 1, запросов в десятке 12. Сильнейшая: [esender китайский номер как получить](https://zeekr-info.com/chinese-number), 5-е место
+- /ota-versions – страниц 1, запросов в десятке 12. Сильнейшая: [обновление zeekr 001](https://zeekr-info.com/ota-versions), 2-е место
+- /mobile-app – страниц 1, запросов в десятке 12. Сильнейшая: [приложение zeekr](https://zeekr-info.com/mobile-app), 4-е место
+- /maintenance-schedule – страниц 1, запросов в десятке 12. Сильнейшая: [замена салонного фильтра zeekr x](https://zeekr-info.com/maintenance-schedule), 7-е место
+- /master-account – страниц 1, запросов в десятке 8. Сильнейшая: [мастер аккаунт zeekr](https://zeekr-info.com/master-account), 2-е место
+
+**[evruli.ru](https://evruli.ru)** – 416 страниц на сайте, в десятке 48 страниц и 72 запросов:
+
+- /uslugi – страниц 336, запросов в десятке 64. Сильнейшая: [ремонт электромобилей](https://evruli.ru/uslugi/servis-i-remont-elektromobiley), 9-е место
+- Главная – страниц 1, запросов в десятке 7. Сильнейшая: [сервис электромобилей](https://evruli.ru/), 2-е место
+- /polezno-ob-elektromobilyah – страниц 76, запросов в десятке 1. Сильнейшая: [интернет в китайский автомобиль](https://evruli.ru/polezno-ob-elektromobilyah/sim-telematika-i-onlayn-servisy/sim-ili-esim-v-kitayskom-avtomobile), 6-е место
+
+**[kibercar.com](https://kibercar.com)** – 23 945 страниц на сайте, в десятке 20 страниц и 26 запросов:
+
+- /services – страниц 19 039, запросов в десятке 13. Сильнейшая: [электротонировка авто](https://kibercar.com/services/avtomaticheskaya-elektrokhromnaya-tonirovka), 10-е место
+- /oborudovanie – страниц 2 446, запросов в десятке 4. Сильнейшая: [q link pro купить](https://kibercar.com/oborudovanie/universalnye-navigatsionnye-bloki-na-android/universalnyy-multimediynyy-blok-dlya-potokovoy-peredachi-android-9-0-q-link-pro-4-64gb), 6-е место
+- Главная – страниц 1, запросов в десятке 4. Сильнейшая: [киберкар](https://kibercar.com/), 1-е место
+- /portfolio – страниц 1 891, запросов в десятке 2. Сильнейшая: [русификация тойота хайлендер 2025 из китая](https://kibercar.com/portfolio/rusifikatsiya-toyota-highlander-2025-2026-polnyy-perevod-interfeysa-i-ustanovka-rossiyskikh-servisov), 10-е место
+- /kontakty – страниц 2, запросов в десятке 1. Сильнейшая: [киберкар москва официальный сайт](https://kibercar.com/kontakty), 2-е место
+
+
+## 3. Конкуренты: цифры, ссылки, реклама
 
 | Сайт | Топ-10, Новосибирск | Топ-50, Новосибирск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|---:|
@@ -76,12 +143,12 @@
 - fanzy-cars.ru: «Предпродажная подготовка авто». Компания Fanzy Cars. Опытные мастера. Доступные цены. Звоните!
 - fanzy-cars.ru: «Ремонт и обслуживание авто». Замена технических жидкостей. Опытные мастера. Доступные цены. Звоните!
 
-## 3. Топ-10 Яндекса по нашим запросам
+## 4. Топ-10 Яндекса по нашим запросам
 
 Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.
 
 
-### русификация китайских автомобилей – 340 в месяц
+### русификация китайских автомобилей – 340 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -96,7 +163,7 @@
 9. [dzen.ru](https://dzen.ru/a/ad_L03PZaQUZQpaR)
 10. [car-hunt.ru](https://car-hunt.ru/blog/rusifikaciya-avto-iz-kitaya)
 
-### русификация changan – 220 в месяц
+### русификация changan – 220 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -111,7 +178,7 @@
 9. **[rusifikaciya-avto.ru](https://rusifikaciya-avto.ru/changan)**
 10. [garage.geely.su](https://garage.geely.su/ruschangan)
 
-### esender китайский номер как получить – 167 в месяц
+### esender китайский номер как получить – 167 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -126,7 +193,7 @@
 9. [voyahchat.ru](https://voyahchat.ru/common/account)
 10. **[zeekr-info.com](https://zeekr-info.com/chinese-number)**
 
-### русификация мазда сх5 из китая – 133 в месяц
+### русификация мазда сх5 из китая – 133 в месяц, все регионы
 
 Мы: нет в топ-30
 
@@ -141,7 +208,7 @@
 9. [japonecufa.ru](https://japonecufa.ru/blog/tpost/rusifikatsiya-mazda-cx5-kitay)
 10. [ozon.ru](https://www.ozon.ru/product/rusifikatsiya-mazda-cx-5-iz-kitaya-2022-2026-5804191725/)
 
-### сервис zeekr – 85 в месяц
+### сервис zeekr – 85 в месяц, все регионы
 
 Мы: [**2-е**](https://evolutioncarservice.ru/service/zeekr/)
 
@@ -216,20 +283,20 @@
 9. [profi.ru](https://profi.ru/geo-nsk/remont/remont-kitajskih-avtomobilej/)
 10. [arshina.su](https://arshina.su/remont-china/)
 
-## 4. Темы, где конкуренты видны, а мы нет
+## 5. Темы, где конкуренты видны, а мы нет
 
 Всего таких тем по данным Кейсо 987. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.
 
 
 **Со словом города:**
 
-| Запрос | Ищут в месяц | Кто впереди | Его страница |
+| Запрос | Ищут в месяц, все регионы | Кто впереди | Его страница |
 |---|---:|---|---|
 | русификация корейских авто в новосибирске | 13 | russification.ru, 11-е | [открыть](https://russification.ru/regions/novosibirsk) |
 
 **Общие, без города:**
 
-| Запрос | Ищут в месяц | Кто впереди | Его страница |
+| Запрос | Ищут в месяц, все регионы | Кто впереди | Его страница |
 |---|---:|---|---|
 | воях пассион | 697 | elektroman.pro, 18-е | [открыть](https://elektroman.pro/blog/gibridnyy_voyah_passion_tekhnicheskie_osobennosti_i_preimushchestva) |
 | зикр 8х цена в россии | 452 | zeekr-cars.com, 4-е | [открыть](https://zeekr-cars.com/models/8x) |
@@ -271,7 +338,7 @@
 | русификация gac gs8 | 64 | russification.ru, 1-е | [открыть](https://russification.ru/rusifikaciya/gac-gs8) |
 | приложение zeekr | 64 | zeekr-info.com, 4-е | [открыть](https://zeekr-info.com/mobile-app) |
 
-## 5. Кто ссылается на конкурентов, а на нас нет
+## 6. Кто ссылается на конкурентов, а на нас нет
 
 Всего площадок в выгрузке 366. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.
 
@@ -319,7 +386,7 @@
 
 **Что раскрыть:** 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.
 
-Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
+Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Частота – по всем регионам, а не по городу: если город в запросе не назван, местный спрос намного меньше. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.
 
 <style>
 @media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}
