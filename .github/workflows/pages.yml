@@ -26,6 +26,17 @@ jobs:
           cp src/robots.txt site/ 2>/dev/null || true
           for d in src/*-*/; do cp -r "$d" site/; done
           printf '<!doctype html><meta charset="utf-8"><title>404</title>' > site/404.html
+      # Сжатие копии для выкладки (26.12.2026): предел Pages 1 ГБ. Исходники в репо не меняются.
+      - uses: actions/cache@v4
+        with:
+          path: szhatoe
+          key: media-v1-${{ github.run_id }}
+          restore-keys: media-v1-
+      - name: Сжать озвучки и PNG
+        continue-on-error: true
+        run: |
+          sudo apt-get install -y -qq lame pngquant >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq lame pngquant >/dev/null; }
+          python3 src/.github/szhat.py site szhatoe
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
