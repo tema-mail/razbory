@@ -1,0 +1,237 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Скилл «Штурман»: помогает понять, чего хочешь, и довести до первого шага</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Скилл «Штурман»: помогает понять, чего хочешь, и довести до первого шага</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод. Прошлое предложение снимаю: там были правила для допроса, а тебе нужна помощь. Новый скилл начинает с цели, а не с вопросов. Ты рассказываешь голосом как есть, он собирает из этого цель и бриф на одну страницу. «Не знаю» и «не готов выбирать» – нормальные ответы: в первом случае он приносит варианты, во втором откладывает решение, и работа идёт дальше.</strong></p>
+<p><strong>Нужно от тебя:</strong> «да» на установку или что поправить. Пока ничего не ставил.</p>
+<h2>1. Что происходит, когда у тебя нет ответа</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ты говоришь</th>
+<th>Что делает Штурман</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>«Не знаю»</strong></td>
+<td>Сам ищет факты и примеры, приносит 2–3 варианта с ценой и говорит, какой взял бы. Не хватает данных – предлагает дешёвую пробу</td>
+</tr>
+<tr>
+<td><strong>«Не готов выбрать»</strong></td>
+<td>Кладёт в список «решим позже»: к какому дню это станет важно и что ставим пока. Раньше этого дня не напоминает</td>
+</tr>
+<tr>
+<td><strong>«Сам реши»</strong></td>
+<td>Решает, пишет в «допущения». Поправить можно в любой момент одной фразой</td>
+</tr>
+<tr>
+<td><strong>Ничего не ответил</strong></td>
+<td>Если решение легко отменить – берёт своё и помечает. Если нет – кладёт в «решим позже». По кругу не гоняет</td>
+</tr>
+<tr>
+<td><strong>«Хватит, давай делать»</strong></td>
+<td>Останавливает вопросы и отдаёт бриф из того, что есть</td>
+</tr>
+</tbody>
+</table></div>
+<p>Одно исключение: без твоего «да» он не тратит деньги, ничего не публикует и не пишет клиентам. Остальная работа при этом не стоит.</p>
+<h2>2. Как идёт разговор: пять шагов</h2>
+<ol>
+<li><strong>Расскажи.</strong> Один открытый вопрос: «Что хочешь и почему сейчас?». Говоришь голосом, сбивчиво, сколько надо. Он молча поднимает то, что уже решено в памяти и проектах.</li>
+<li><strong>Цель.</strong> Пересказывает твоими словами: где мы сейчас, куда хотим, по чему поймём, что получилось, чего точно не хотим, сколько времени и денег не жалко. Ты поправляешь.</li>
+<li><strong>Развилки.</strong> Спрашивает только то, что меняет результат и что трудно отменить. По одному, с вариантами и своим выбором. Остальное решает сам и записывает.</li>
+<li><strong>Что может помешать.</strong> Одна-две главные помехи и сразу обход к каждой. Закон, цены и сроки проверяет сам.</li>
+<li><strong>Бриф и первый шаг.</strong> Одна страница и одно действие, с которого начать сегодня.</li>
+</ol>
+<p>Маленькая задача проходит это за пару сообщений, большая – за несколько заходов: бриф сохраняется, и в следующий раз продолжаем с того же места.</p>
+<h2>3. Как это выглядело бы на твоём клубе</h2>
+<p>Собрал из твоих ответов от 26.12. Где стоит «предлагаю» – это моё, ты этого не говорил.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Раздел брифа</th>
+<th>Что внутри</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Цель</strong></td>
+<td>Клуб ради денег: 500 платящих за год</td>
+</tr>
+<tr>
+<td><strong>Сейчас</strong></td>
+<td>Завод работает у нас, снаружи его не купить: нет мастера подключения и оплаты</td>
+</tr>
+<tr>
+<td><strong>Получилось, если</strong></td>
+<td>В первом квартале до 50 человек на заводе</td>
+</tr>
+<tr>
+<td><strong>Для кого</strong></td>
+<td>Собственники, маркетологи, специалисты. Полных нулей не берём</td>
+</tr>
+<tr>
+<td><strong>Сколько не жалко</strong></td>
+<td>20 часов твоего времени до первой оплаты. Бюджет рекламы – в «решим позже»</td>
+</tr>
+<tr>
+<td><strong>Решено</strong></td>
+<td>Первым продаём завод: 39 900 ₽ за 3 месяца, потом около 2 900 ₽ в месяц. Доступ по логину, код не отдаём. Первых 10 подключаем руками</td>
+</tr>
+<tr>
+<td><strong>Допущения</strong></td>
+<td>Знания за 1 500 ₽ в месяц запускаем позже (предлагаю с мая)</td>
+</tr>
+<tr>
+<td><strong>Решим позже</strong></td>
+<td>Бюджет рекламы – до 15 января, пока считаем от 30 тысяч ₽ (предлагаю). Кто подключает клиентов и ведёт чат – до 30 января, пока ты (предлагаю)</td>
+</tr>
+<tr>
+<td><strong>Помеха и обход</strong></td>
+<td>Реклама в Инстаграме запрещена, поэтому платная идёт через контекст, а рилсы – без рекламы</td>
+</tr>
+<tr>
+<td><strong>Первый шаг</strong></td>
+<td>Предлагаю: список из 10 знакомых компаний, кому предложить завод первым</td>
+</tr>
+</tbody>
+</table></div>
+<p>В прошлый раз бюджет и человек на чат висели на тебе как долг. Здесь у каждого есть срок и временное решение.</p>
+<h2>4. Откуда взято</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Источник</th>
+<th>Что беру</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md">brainstorming</a>, 344 тыс. звёзд</td>
+<td>«Люди часто ещё не поняли, чего хотят»: сначала дать рассказать, потом пересказать и показать набросок. <strong>Это основа</strong></td>
+</tr>
+<tr>
+<td><a href="https://github.com/JHostalek/dotclaude">intent-brief</a>, 11 звёзд</td>
+<td>Список допущений и открытых вопросов. Твоё внимание – самое дорогое</td>
+</tr>
+<tr>
+<td><a href="https://github.com/mattpocock/skills/blob/main/skills/engineering/wayfinder/SKILL.md">wayfinder</a>, автор grill-me</td>
+<td>«Туман»: то, что пока нельзя решить, лежит отдельно и не мешает идти</td>
+</tr>
+<tr>
+<td><a href="https://github.com/garrytan/gstack">office-hours</a>, 146 тыс. звёзд</td>
+<td>В конце всегда одно конкретное действие</td>
+</tr>
+<tr>
+<td><a href="https://en.wikipedia.org/wiki/GROW_model">GROW</a>, коучинг</td>
+<td>Порядок: цель → где сейчас → варианты → что сделаю</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892">WOOP</a>, психология</td>
+<td>Помеха сразу с обходом. По 21 исследованию эффект есть, но небольшой</td>
+</tr>
+<tr>
+<td><a href="https://basecamp.com/shapeup/1.2-chapter-03">Shape Up</a>, Basecamp</td>
+<td>Сначала «сколько не жалко потратить», потом решение. И список «чего не делаем»</td>
+</tr>
+<tr>
+<td><a href="https://www.geekwire.com/2017/full-text-annual-letter-amazon-ceo-jeff-bezos-explains-avoid-becoming-day-2-company/">Письмо Безоса</a></td>
+<td>Легко отменить – решаем быстро, примерно при 70 % данных</td>
+</tr>
+<tr>
+<td>Академия системного бизнеса, наша база</td>
+<td>«Зачем?», измеримый результат и первый шаг на 2–5 минут</td>
+</tr>
+</tbody>
+</table></div>
+<p>Почему цель на первом месте: по <a href="https://ipa.co.uk/news/betterbriefs">опросу BetterBriefs</a> маркетологи и агентства сами считают, что около трети бюджета теряется из-за плохих брифов. Это их оценка, а не замер.</p>
+<p><strong>Что остаётся от grill-me:</strong> готовый вариант к каждому вопросу и то, что факты он ищет сам. <strong>Чем отличается от Брифолога:</strong> Брифолог спрашивает клиента, Штурман помогает тебе.</p>
+<details>
+<summary>Черновик самого скилла</summary>
+<p><strong>Имя:</strong> штурман</p>
+<p><strong>Когда включается:</strong> «штурман», «помоги разобраться», «хочу сделать, не знаю с чего начать», «давай подумаем», «помоги поставить цель», «собери мне бриф», «что-то я запутался», «погоняй меня по идее».</p>
+<p><strong>Когда нет:</strong> бриф клиенту – Брифолог; оффер и тексты – маркетолог; цена – продакт; понятная задача – сразу делать.</p>
+<p><strong>Правила</strong></p>
+<ol>
+<li>Сначала прочитать память и файлы проекта. Не спрашивать то, что можно узнать самому.</li>
+<li>Начать с одного открытого вопроса. Дать выговориться, не перебивать списком.</li>
+<li>Пересказать цель его словами. Своё помечать «предлагаю».</li>
+<li>Спрашивать, только если ответ меняет результат и решение трудно отменить. Один вопрос за раз, с 2–3 вариантами и своим выбором.</li>
+<li>«Не знаю» – принести факты, варианты или пробу. Тот же вопрос второй раз не задавать.</li>
+<li>«Не готов» – в «решим позже»: к какому дню важно, что ставим пока.</li>
+<li>Обратимое решать самому и писать в «допущения».</li>
+<li>Помех – не больше двух, каждая с обходом.</li>
+<li>«Хватит» – сразу бриф из того, что есть.</li>
+<li>Деньги, публикации и сообщения людям – только после «да».</li>
+</ol>
+<p><strong>На выходе</strong> <code>docs/brif.md</code> проекта: цель, сейчас, получилось если, для кого, сколько не жалко, решено, допущения, решим позже, чего не делаем, помеха и обход, первый шаг.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Не так</th>
+<th>А так</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«Ты не ответил на вопрос 3, вернись к нему»</td>
+<td>«Бюджет решим до 15 января, пока считаю от 30 тысяч»</td>
+</tr>
+<tr>
+<td>«Выбери: А, Б или В»</td>
+<td>«Я бы взял Б, потому что его легко отменить. Если не против, иду с ним»</td>
+</tr>
+<tr>
+<td>«Какая у тебя цель?» и ждать</td>
+<td>«Понял так: 500 платящих за год, ради денег. Верно?»</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<h2>Что дальше</h2>
+<p>После «да» ставлю скилл и проверяю на трёх твоих живых темах. До этого он «не проверен»: на бумаге хорош, в разговоре ещё не был.</p>
+<p><strong>Что раскрыть:</strong> 1 – разговор целиком на примере, 2 – любой источник подробнее, 3 – чем отличается от Брифолога.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
