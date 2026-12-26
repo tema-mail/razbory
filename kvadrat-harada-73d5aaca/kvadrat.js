@@ -40,7 +40,7 @@ html[data-theme=dark] #kvadrat{--g:#c0553c;--o:#3d7a69;--os:#22332e}
 .kc[contenteditable]{cursor:text}.kc:focus{outline:3px solid var(--ac);outline-offset:-1px}
 .kh{color:var(--mut);font-size:14px;margin:0 0 10px}
 @media(max-width:820px){.kg{grid-template-columns:1fr}.kb{display:none}.kb.c{display:grid;order:-2}.kb.sel{display:grid;order:-1;outline:0}
-.kc{min-height:88px;font-size:14px}.kc.ol.on{box-shadow:inset 0 0 0 3px var(--o)}}
+.kc{min-height:88px;font-size:14px}.kc.op,.kc.ol,.kc.gl{font-size:14px;padding:4px 2px}.kc.ol.on{box-shadow:inset 0 0 0 3px var(--o)}}
 @media print{.kp,.kh,.kt{display:none}.kb{display:grid!important}}`;
 document.head.append(st);
 const root=document.getElementById('kvadrat');
