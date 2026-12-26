@@ -1,0 +1,108 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Макет: «Мой день» мастера</title>
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}if(!t){var h=new Date().getHours();t=(h>=19||h<7||matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})()</script>
+<style data-tema-v1>
+@font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(shrift/montserrat-Regular.woff) format("woff")}
+@font-face{font-family:Montserrat;font-weight:600;font-display:swap;src:url(shrift/montserrat-SemiBold.woff) format("woff")}
+@font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(shrift/montserrat-Bold.woff) format("woff")}
+:root{--menyu:#1b2946;--sin:#2f6fca;--fon:#eef2f7;--kart:#fff;--pod:#f5f8fc;--ramka:#d3dae3;--t:#1d2433;--ser:#5d6878;--krasn:#c62828;--krasn-f:#fdecec;--zel:#157a43;--zel-f:#e5f5ec;--zhelt:#8a5a00;--zhelt-f:#fff3d6;--gol:#e6effc;--tg:#dfe8ee;color-scheme:light}
+html[data-theme=dark]{--sin:#3b7dd8;--fon:#0f1522;--kart:#182132;--pod:#1d283b;--ramka:#2f3b52;--t:#e6ebf3;--ser:#a3afc1;--krasn:#ff9b95;--krasn-f:#3b2226;--zel:#7fdca6;--zel-f:#17352a;--zhelt:#f4cd7a;--zhelt-f:#3a3018;--gol:#22314d;--tg:#111a28;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--fon);color:var(--t);font:15px/1.45 Montserrat,-apple-system,system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:3px solid #7fb0ff;outline-offset:2px}
+.verh{max-width:1320px;margin:0 auto;padding:20px 16px 12px}h1{font-size:24px;line-height:1.2;margin:0 0 6px}
+.verh p{margin:0 0 12px;color:var(--ser);max-width:70ch}.verh audio{width:100%;max-width:460px;display:block;margin-bottom:14px}
+.ryad{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ryad>span{color:var(--ser)}
+.seg{display:flex;background:var(--kart);border:1px solid var(--ramka);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;border-radius:8px;min-height:44px;padding:0 15px;font-weight:600}.seg [aria-pressed=true]{background:var(--sin);color:#fff}
+.vid{display:none;margin-top:10px}.vid button{flex:1;padding:0 6px;font-size:14px}
+.pole{max-width:1320px;margin:0 auto;padding:8px 16px 90px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start}
+.zag{font-weight:700;margin:0 0 8px;font-size:15px}.zag small{display:block;font-weight:400;color:var(--ser);font-size:13px}
+.tel{background:var(--kart);border:1px solid var(--ramka);border-radius:22px;overflow:hidden;height:720px;display:flex;flex-direction:column}
+.shap{background:var(--menyu);color:#fff;padding:14px 16px}.shap img{height:18px;display:block;margin-bottom:10px}.shap b{font-size:19px;display:block}.shap span{color:#c6d2e6;font-size:14px}
+.dni{display:flex;background:var(--menyu);padding:0 8px}.dni button{flex:1;border:0;background:none;color:#c6d2e6;min-height:46px;font-weight:600;font-size:14px;border-bottom:3px solid transparent}.dni [aria-pressed=true]{color:#fff;border-color:#5497f6}
+.telo{flex:1;overflow-y:auto;padding:12px}
+.kart{display:block;width:100%;text-align:left;background:var(--kart);border:1px solid var(--ramka);border-left:5px solid #9db4d3;border-radius:10px;padding:12px;margin-bottom:10px}
+.kart.priehala{border-left-color:#e0962a}.kart.vrabote{border-left-color:#5497f6}.kart.gotovo{border-left-color:#2fa868}
+.vr{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:4px}.vr b{font-size:18px}
+.avto{font-weight:700;font-size:16px}.nom{color:var(--ser);font-size:14px}.rab{margin:6px 0 8px;font-size:14px}
+.pl{display:inline-block;border-radius:6px;padding:3px 8px;font-size:13px;font-weight:600;background:var(--pod);color:var(--ser)}
+.pl.z{background:var(--zel-f);color:var(--zel)}.pl.k{background:var(--krasn-f);color:var(--krasn)}.pl.j{background:var(--zhelt-f);color:var(--zhelt)}.pl.g{background:var(--gol);color:var(--t)}
+.okno{border:1px dashed var(--ramka);border-radius:10px;padding:9px 12px;margin-bottom:10px;color:var(--ser);font-size:14px}
+.nazad{border:0;background:none;color:#fff;min-height:44px;padding:0;font-weight:600}
+h3{font-size:15px;margin:18px 0 6px}.sp{list-style:none;margin:0;padding:0}.sp li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--ramka);align-items:center}
+label.gal{display:flex;gap:11px;align-items:center;min-height:44px;border-bottom:1px solid var(--ramka)}label.gal input{width:22px;height:22px;flex:none;accent-color:var(--sin)}
+.zam{background:var(--zhelt-f);color:var(--zhelt);border-radius:10px;padding:10px 12px;margin-top:10px}
+.niz{border-top:1px solid var(--ramka);padding:12px;display:grid;gap:8px;background:var(--kart)}
+.kn{border:1px solid var(--ramka);background:var(--kart);border-radius:9px;min-height:46px;padding:8px 14px;font-weight:600}.kn.gl{background:var(--sin);border-color:var(--sin);color:#fff}.kn.mal{min-height:44px;font-size:14px}
+.tgs{background:var(--menyu);color:#fff;padding:12px 16px;display:flex;gap:11px;align-items:center}.ava{width:38px;height:38px;border-radius:50%;background:#5497f6;display:grid;place-items:center;font-weight:700}
+.tgs span{display:block;color:#c6d2e6;font-size:13px}.chat{flex:1;overflow-y:auto;background:var(--tg);padding:12px}
+.sob{background:var(--kart);border-radius:12px 12px 12px 3px;padding:10px 12px;margin-bottom:10px;max-width:94%;white-space:pre-line}
+.sob.nov{outline:2px solid #5497f6}.sob time{display:block;color:var(--ser);font-size:12px;margin-top:4px}.sob button{width:100%;margin-top:9px;border:0;border-radius:8px;background:var(--gol);min-height:44px;font-weight:600}
+.lenta{border-bottom:1px solid var(--ramka);padding:12px;max-height:190px;overflow-y:auto;background:var(--pod)}.lenta b{display:block;margin-bottom:4px}.lenta p{margin:0;padding:6px 0;border-top:1px solid var(--ramka);font-size:14px}
+.str{border:1px solid var(--ramka);border-radius:10px;padding:11px;margin-bottom:9px}.str .kns{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+@media(max-width:1020px){.vid{display:flex}.pole{grid-template-columns:minmax(0,520px);justify-content:center;padding-top:14px}.pane{display:none}.pane.vkl{display:block}.tel{height:min(720px,calc(100vh - 90px));min-height:540px}}
+#tb{width:46px;height:46px;border-radius:10px;border:1px solid var(--ramka);background:var(--kart);font-size:20px}
+#tost{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);background:var(--menyu);color:#fff;border:1px solid #5497f6;border-radius:10px;padding:12px 18px;font-weight:600;transition:transform .2s;z-index:8;max-width:calc(100vw - 32px)}#tost.v{transform:translate(-50%,0)}@media(prefers-reduced-motion:reduce){#tost{transition:none}}
+</style></head><body>
+<div class="verh"><h1>«Мой день»: как мастер видит свои машины</h1>
+<p>Макет, машины выдуманы, ничего не отправляется. Нажимайте кнопки: действие Алексея сразу приходит мастеру, действие мастера – Алексею.</p>
+<audio controls preload="none" src="../itog.mp3"></audio>
+<div class="ryad"><span>Мастер:</span><div class="seg" id="mast"></div><button class="kn mal" id="sbros">Начать заново</button><button id="tb" aria-label="Сменить тему" title="Светлая или тёмная тема">☾</button></div>
+<div class="seg vid" id="vid"></div></div>
+<main class="pole">
+<section class="pane" data-p="tg"><p class="zag">1. Telegram мастера<small>Напоминает и сообщает об изменениях</small></p><div class="tel" id="tg"></div></section>
+<section class="pane" data-p="den"><p class="zag">2. «Мой день»<small>Открывается кнопкой из Telegram, без пароля</small></p><div class="tel" id="den"></div></section>
+<section class="pane" data-p="al"><p class="zag">3. Экран Алексея в «Учёте СТО»<small>Видит всех мастеров и что с машинами</small></p><div class="tel" id="al"></div></section>
+</main><div id="tost" role="status"></div>
+<script data-tema-v1>
+const M={nikita:'Никита',artem:'Артём',maksim:'Максим'},MD={nikita:'Никите',artem:'Артёму',maksim:'Максиму'},DN=['Сегодня','Завтра','Послезавтра'],DR=['сегодня','завтра','послезавтра'];
+const ST={novyj:['Ждём',''],priehala:['Приехала','j'],vrabote:['В работе','g'],gotovo:['Готово','z']};
+const start=()=>[
+ {id:1,m:'nikita',d:0,a:11,b:14,avto:'Toyota Prado 150, 2018',nom:'К 123 КК, белый',mesto:'Установка',rab:['Установка магнитолы','Камера заднего вида','Перенос кнопок руля'],det:[['Магнитола 10"',1],['Рамка под Prado',1],['Камера',1]],zam:'Клиент просит не сверлить крышку багажника',st:'vrabote',ok:[0]},
+ {id:2,m:'nikita',d:0,a:15,b:17,avto:'Haval Jolion, 2023',nom:'М 456 ММ, серый',mesto:'Установка',rab:['Сигнализация с автозапуском'],det:[['Сигнализация',1],['Модуль обхода',0]],zam:'',st:'novyj',ok:[]},
+ {id:3,m:'nikita',d:1,a:11,b:13,avto:'Kia Sportage, 2020',nom:'О 789 ОО, чёрный',mesto:'Установка',rab:['Замена динамиков, 4 двери'],det:[['Динамики, 2 пары',1]],zam:'',st:'novyj',ok:[]},
+ {id:4,m:'nikita',d:2,a:12,b:18,avto:'Geely Monjaro, 2024',nom:'Т 321 ТТ, синий',mesto:'Установка',rab:['Русификация','Видеорегистратор'],det:[['Видеорегистратор',1]],zam:'',st:'novyj',ok:[]},
+ {id:5,m:'artem',d:0,a:11,b:16,avto:'Lixiang L7, 2024',nom:'В 654 ВВ, серый',mesto:'Установка',rab:['Русификация','Сабвуфер в багажник'],det:[['Сабвуфер',1],['Усилитель',1]],zam:'',st:'priehala',ok:[]},
+ {id:6,m:'artem',d:1,a:13,b:16,avto:'Mazda CX-5, 2019',nom:'Е 987 ЕЕ, красный',mesto:'Установка',rab:['Установка магнитолы'],det:[['Магнитола 9"',1],['Рамка под CX-5',0]],zam:'',st:'novyj',ok:[]},
+ {id:7,m:'maksim',d:0,a:12,b:14,avto:'Toyota RAV4, 2021',nom:'Н 147 НН, белый',mesto:'Подъёмник',rab:['Защита от угона, датчики под днищем'],det:[['Комплект датчиков',1]],zam:'Заезд строго на подъёмник',st:'novyj',ok:[]},
+ {id:8,m:'maksim',d:1,a:11,b:15,avto:'Chery Tiggo 8, 2023',nom:'С 258 СС, чёрный',mesto:'Установка',rab:['Шумоизоляция дверей'],det:[['Материал',1]],zam:'',st:'novyj',ok:[]}];
+let Z,tg,len,kto='nikita',den=0,otkr=null,prob=false,pane='den',nid;
+const $=i=>document.getElementById(i),h=x=>x+':00',vr=z=>h(z.a)+'–'+h(z.b),moi=(m,d)=>Z.filter(z=>z.m===m&&z.d===d).sort((x,y)=>x.a-y.a);
+const mash=n=>n+' '+(n%10===1&&n!==11?'машина':n%10>1&&n%10<5&&(n<10||n>20)?'машины':'машин');
+const net=z=>z.det.filter(x=>!x[1]).map(x=>x[0]);
+const spis=(m,d)=>moi(m,d).map(z=>h(z.a)+' – '+z.avto.split(',')[0]+': '+z.rab[0].toLowerCase()).join('\n');
+function msg(m,t,z,v){tg[m].forEach(x=>x.nov=0);tg[m].push({t,z,v:v||'сейчас',nov:!v});if(!v)tost('Ушло '+MD[m]+' в Telegram')}
+let tt;function tost(t){const e=$('tost');e.textContent=t;e.classList.add('v');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('v'),3200)}
+function zanovo(){Z=start();tg={nikita:[],artem:[],maksim:[]};len=[];otkr=null;prob=false;den=0;nid=9;
+ for(const m in M)msg(m,'Завтра у тебя '+mash(moi(m,0).length)+'\n'+spis(m,0),null,'вчера, 20:00');
+ msg('nikita','Не хватает детали: модуль обхода\n15:00 – Haval Jolion. Алексей заказал, ждём поставку.',2,'09:40');risui()}
+const detP=z=>net(z).length?`<span class="pl k">Ждём: ${net(z)[0].toLowerCase()}</span>`:'<span class="pl z">Детали на месте</span>';
+function risui(){
+ $('mast').innerHTML=Object.entries(M).map(([k,v])=>`<button data-m="${k}" aria-pressed="${k===kto}">${v}</button>`).join('');
+ $('vid').innerHTML=[['tg','Telegram'],['den','Мой день'],['al','Алексей']].map(([k,v])=>`<button data-v="${k}" aria-pressed="${k===pane}">${v}</button>`).join('');
+ document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('vkl',p.dataset.p===pane));
+ $('tg').innerHTML=`<div class="tgs"><div class="ava">T</div><div><b>TEYES Сервис</b><span>бот, пишет только ${MD[kto]}</span></div></div><div class="chat" aria-live="polite">`+tg[kto].map(s=>`<div class="sob${s.nov?' nov':''}">${s.t}<time>${s.v}</time><button data-o="${s.z||''}">${s.z?'Открыть машину':'Открыть мой день'}</button></div>`).join('')+'</div>';
+ const c=$('tg').querySelector('.chat');c.scrollTop=c.scrollHeight;
+ const z=Z.find(x=>x.id===otkr);
+ if(z){$('den').innerHTML=`<div class="shap"><button class="nazad" data-n>‹ Мой день</button><b>${z.avto}</b><span>${z.nom}</span></div><div class="telo"><span class="pl g">${DN[z.d]}, ${vr(z)}</span> <span class="pl">${z.mesto}</span> <span class="pl ${ST[z.st][1]}">${ST[z.st][0]}</span>${z.zam?`<div class="zam"><b>От Алексея:</b> ${z.zam}</div>`:''}
+ <h3>Что делаем</h3>${z.rab.map((r,i)=>`<label class="gal"><input type="checkbox" data-g="${i}" ${z.ok.includes(i)?'checked':''}><span>${r}</span></label>`).join('')}
+ <h3>Детали</h3><ul class="sp">${z.det.map(x=>`<li><span>${x[0]}</span><span class="pl ${x[1]?'z':'k'}">${x[1]?'На складе':'Ещё нет'}</span></li>`).join('')}</ul></div>
+ <div class="niz">${prob?['Не хватает детали','Не успеваю, нужно время','Нашёл ещё работу'].map(p=>`<button class="kn" data-pr="${p}">${p}</button>`).join('')+'<button class="kn" data-pn>Отмена</button>':z.st==='gotovo'?'<b>Готово. Алексей получил сообщение и звонит клиенту.</b>':`<button class="kn gl" data-s="${z.st==='vrabote'?'gotovo':'vrabote'}">${z.st==='vrabote'?'Машина готова':'Начал работу'}</button><button class="kn" data-p1>Есть проблема</button>`}</div>`}
+ else{const l=moi(kto,den);let t=11,s='';for(const x of l){if(x.a>t)s+=`<div class="okno">Свободно ${h(t)}–${h(x.a)}</div>`;s+=`<button class="kart ${x.st}" data-o="${x.id}"><div class="vr"><b>${vr(x)}</b><span class="pl ${ST[x.st][1]}">${ST[x.st][0]}</span></div><div class="avto">${x.avto}</div><div class="nom">${x.nom}, ${x.mesto.toLowerCase()}</div><div class="rab">${x.rab.map((r,i)=>i?r.toLowerCase():r).join(', ')}</div>${detP(x)}</button>`;t=Math.max(t,x.b)}
+ if(t<20)s+=`<div class="okno">${l.length?'Свободно '+h(t)+'–20:00':'Записей нет. Появится машина – придёт сообщение.'}</div>`;
+ $('den').innerHTML=`<div class="shap"><img src="logo-teyes-belyj.webp" alt="TEYES Sibir"><b>${M[kto]}, ${DR[den]} ${mash(l.length)}</b><span>${l.length?'Первая в '+h(l[0].a):'День свободен'}</span></div><div class="dni">${DN.map((d,i)=>`<button data-d="${i}" aria-pressed="${i===den}">${d}</button>`).join('')}</div><div class="telo">${s}</div>`}
+ $('al').innerHTML=`<div class="shap"><b>Сегодня: ${mash(Z.filter(x=>!x.d).length)}</b><span>Готово ${Z.filter(x=>!x.d&&x.st==='gotovo').length}, в работе ${Z.filter(x=>!x.d&&x.st==='vrabote').length}</span></div><div class="lenta" aria-live="polite"><b>От мастеров</b>${len.length?len.map(x=>`<p>${x}</p>`).join(''):'<p>Пока тихо. Нажмите что-нибудь на экране мастера.</p>'}</div><div class="telo">${Object.keys(M).flatMap(m=>moi(m,0)).map(x=>`<div class="str"><div class="vr"><b style="font-size:15px">${vr(x)} · ${M[x.m]}</b><span class="pl ${ST[x.st][1]}">${ST[x.st][0]}</span></div>${x.avto}<div class="nom">${x.rab[0]}</div>${x.pr?`<span class="pl k">${x.pr}</span>`:''}${x.st==='gotovo'?'':`<div class="kns">${x.st==='novyj'?`<button class="kn mal" data-pe="${x.id}">Приехала</button>`:''}${x.st==='novyj'&&x.b<20?`<button class="kn mal" data-sd="${x.id}">На час позже</button>`:''}${net(x).length?`<button class="kn mal" data-de="${x.id}">Деталь пришла</button>`:''}</div>`}</div>`).join('')}</div><div class="niz"><button class="kn gl" data-nov>Записать машину: ${M[kto]}, завтра</button></div>`}
+document.addEventListener('change',e=>{const g=e.target.dataset.g;if(g===undefined)return;const z=Z.find(x=>x.id===otkr);z.ok=z.ok.includes(+g)?z.ok.filter(x=>x!==+g):[...z.ok,+g]});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset,z=Z.find(x=>x.id===otkr),n=i=>Z.find(x=>x.id===+i),im=x=>x.avto.split(',')[0];
+ if(b.id==='sbros')return zanovo();if(b.id==='tb'){const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('tema',t)}catch(e){}return}
+ if(q.m){kto=q.m;otkr=null;prob=false;den=0}else if(q.v)pane=q.v;else if('o'in q){otkr=+q.o||null;prob=false;if(otkr)den=n(otkr).d;pane='den'}
+ else if('n'in q){otkr=null;prob=false}else if(q.d)den=+q.d;else if('p1'in q)prob=true;else if('pn'in q)prob=false;
+ else if(q.pr){tost('Алексей получил сообщение');z.pr=q.pr;prob=false;len.unshift(`<b>${M[z.m]}, ${im(z)}</b>${q.pr}`)}
+ else if(q.s){tost('Алексей получил сообщение');z.st=q.s;if(q.s==='gotovo'){z.ok=z.rab.map((_,i)=>i);z.pr=null}len.unshift(`<b>${M[z.m]}, ${im(z)}</b>${q.s==='gotovo'?'Машина готова, можно звонить клиенту':'Начал работу'}`)}
+ else if(q.pe){const x=n(q.pe);x.st='priehala';kto=x.m;otkr=null;msg(x.m,`Машина приехала\n${im(x)}, ${x.nom}. Место: ${x.mesto.toLowerCase()}.`,x.id)}
+ else if(q.sd){const x=n(q.sd),o=h(x.a);x.a++;x.b++;kto=x.m;otkr=null;msg(x.m,`Запись перенесли\n${im(x)}: было ${o}, стало ${h(x.a)}.`,x.id)}
+ else if(q.de){const x=n(q.de),d=net(x)[0];x.det.forEach(y=>y[1]=1);x.pr=null;kto=x.m;otkr=null;msg(x.m,`Деталь пришла: ${d.toLowerCase()}\n${im(x)}, ${DR[x.d]} в ${h(x.a)}.`,x.id)}
+ else if('nov'in q){const l=moi(kto,1),a=Math.max(11,...l.map(x=>x.b));if(a+2>20){len.unshift(`<b>${M[kto]}, завтра</b>День заполнен, свободных двух часов нет`)}else{const x={id:nid++,m:kto,d:1,a,b:a+2,avto:'Hyundai Tucson, 2022',nom:'У 369 УУ, белый',mesto:'Установка',rab:['Камера кругового обзора'],det:[['Комплект камер',1]],zam:'',st:'novyj',ok:[]};Z.push(x);otkr=null;den=1;msg(kto,`Новая запись на завтра, ${h(a)}\n${im(x)}: камера кругового обзора. Детали на месте.`,x.id)}}
+ else return;risui()});
+zanovo();
+</script></body></html>
