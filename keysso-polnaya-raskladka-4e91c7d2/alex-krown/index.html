@@ -1,0 +1,799 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ALEX KROWN: полный разбор</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>ALEX KROWN: полный разбор</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Чужой верх держат два магазина: crocshop и exotickozha. У нас нет разделов по коже и изделиям.</strong></p>
+<p>Живой Яндекс 26.12: проверено 6 запросов, в топ-10 – 0, на местах 11–30 – 0, остальные ниже. <a href="../">Ко всем проектам</a></p>
+<h2>1. Что делать</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Наше место</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>сумка из питона купить</td>
+<td style="text-align: right;">16</td>
+<td>нет в топ-20</td>
+<td>сделать раздел</td>
+</tr>
+<tr>
+<td>изделия из кожи питона</td>
+<td style="text-align: right;">12</td>
+<td>нет в топ-20</td>
+<td>сделать общий раздел</td>
+</tr>
+<tr>
+<td>портмоне из крокодила</td>
+<td style="text-align: right;">нет данных</td>
+<td>нет в топ-20</td>
+<td>сделать раздел</td>
+</tr>
+<tr>
+<td>обувь из крокодила</td>
+<td style="text-align: right;">нет данных</td>
+<td>нет в топ-20</td>
+<td>дожать обувь: <a href="https://alex-krown.com/catalog/menshoes/">открыть</a></td>
+</tr>
+<tr>
+<td>ремень из крокодила</td>
+<td style="text-align: right;">нет данных</td>
+<td>нет в топ-20</td>
+<td>сделать раздел</td>
+</tr>
+<tr>
+<td>чехол для iphone из крокодила</td>
+<td style="text-align: right;">нет данных</td>
+<td>нет в топ-20</td>
+<td>сделать, если есть в продаже</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2. Конкуренты и чем они берут</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Конкурент</th>
+<th style="text-align: right;">Запросов в топ-10</th>
+<th style="text-align: right;">Запросов в топ-50</th>
+<th style="text-align: right;">Сайтов ссылается</th>
+<th style="text-align: right;">Объявлений в Яндексе</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Мы – alex-krown.com</strong></td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td><a href="https://exotickozha.ru">exotickozha.ru</a></td>
+<td style="text-align: right;">764</td>
+<td style="text-align: right;">6 158</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://crocshop.ru">crocshop.ru</a></td>
+<td style="text-align: right;">563</td>
+<td style="text-align: right;">2 979</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">827</td>
+</tr>
+<tr>
+<td><a href="https://exotiqpython.ru">exotiqpython.ru</a></td>
+<td style="text-align: right;">340</td>
+<td style="text-align: right;">849</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://exoticleather.ru">exoticleather.ru</a></td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">1 081</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://afro-ekzotika.ru">afro-ekzotika.ru</a></td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">712</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://detalibags.ru">detalibags.ru</a></td>
+<td style="text-align: right;">163</td>
+<td style="text-align: right;">1 518</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">170</td>
+</tr>
+<tr>
+<td><a href="https://sefaro.ru">sefaro.ru</a></td>
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">831</td>
+<td style="text-align: right;">156</td>
+<td style="text-align: right;">185</td>
+</tr>
+<tr>
+<td><a href="https://sormand.ru">sormand.ru</a></td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">427</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>На нас сейчас ссылаются:</strong> ru.pinterest.com, rting.ru, aromaenergy.ru, alex-krown.clients.site.</p>
+<p>Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.</p>
+<p><strong>Их самые сильные страницы</strong> – готовые образцы, что делать:</p>
+<ul>
+<li>exotickozha.ru: <a href="https://exotickozha.ru/articles/kak-vybrat-koshelek-po-fen-shuy">/articles/kak-vybrat-koshelek-po-fen-shuy</a> – запросов в топ-10: 116</li>
+<li>exotickozha.ru: <a href="https://exotickozha.ru/articles/vybiraem-koshelek-dlya-deneg">/articles/vybiraem-koshelek-dlya-deneg</a> – запросов в топ-10: 59</li>
+<li>crocshop.ru: <a href="https://crocshop.ru/katalog/internet-magazin/obuv-iz-ekzoticheskoj-kozhi">/katalog/internet-magazin/obuv-iz-ekzoticheskoj-kozhi</a> – запросов в топ-10: 34</li>
+<li>exoticleather.ru: <a href="https://exoticleather.ru/category/sumki/zhenskie/iz-kozhi-krokodila">/category/sumki/zhenskie/iz-kozhi-krokodila</a> – запросов в топ-10: 30</li>
+<li>exotiqpython.ru: <a href="https://exotiqpython.ru/collection/sumku-krokodilovye">/collection/sumku-krokodilovye</a> – запросов в топ-10: 29</li>
+<li>detalibags.ru: <a href="https://detalibags.ru/gironacci">/gironacci</a> – запросов в топ-10: 29</li>
+<li>crocshop.ru: <a href="https://crocshop.ru/katalog/internet-magazin/sumki-i-klatchi">/katalog/internet-magazin/sumki-i-klatchi</a> – запросов в топ-10: 28</li>
+<li>afro-ekzotika.ru: <a href="https://afro-ekzotika.ru/koshel">/koshel</a> – запросов в топ-10: 27</li>
+<li>exotiqpython.ru: <a href="https://exotiqpython.ru/page/kak-snyat-merki-dlya-poshiva-kurtki-iz-pitona">/page/kak-snyat-merki-dlya-poshiva-kurtki-iz-pitona</a> – запросов в топ-10: 26</li>
+<li>afro-ekzotika.ru: <a href="https://afro-ekzotika.ru/sumki">/sumki</a> – запросов в топ-10: 21</li>
+<li>sormand.ru: <a href="https://sormand.ru/shop/skat/koshelki-iz-skata">/shop/skat/koshelki-iz-skata</a> – запросов в топ-10: 17</li>
+<li>detalibags.ru: <a href="https://detalibags.ru/ghibli">/ghibli</a> – запросов в топ-10: 17</li>
+<li>exoticleather.ru: <a href="https://exoticleather.ru/category/sumki/zhenskie/iz-kozhi-zmey-pitona">/category/sumki/zhenskie/iz-kozhi-zmey-pitona</a> – запросов в топ-10: 16</li>
+<li>sormand.ru: <a href="https://sormand.ru/shop/krokodil/koshelki-iz-krokodila">/shop/krokodil/koshelki-iz-krokodila</a> – запросов в топ-10: 15</li>
+</ul>
+<p><strong>Что они пишут в рекламе:</strong></p>
+<ul>
+<li>sefaro.ru: «Дорожные сумки из натуральной кожи купить». Купить на sefaro.ru</li>
+<li>crocshop.ru: «Кошельки и портмоне - Каталог CrocShop. Изделия из натуральной экзотической кожи». В данном разделе представлены кошельки, бумажники, портмоне, кошельки на молнии, зажимы для денег и монетницы из кожи экзотических животных: крокодила, аллигатора...</li>
+<li>crocshop.ru: «Сумки и клатчи - Каталог CrocShop. Изделия из натуральной экзотической кожи». В разделе предлагается выбрать и купить сумки из кожи экзотических животных: крокодила, каймана, морского ската, питона, кобры.</li>
+<li>detalibags.ru: «Интернет-магазин итальянских сумок из натуральной кожи». Купить сумки из натуральной кожи из Италии по выгодной цене.</li>
+<li>sefaro.ru: «Sefaro - Интернет магазин итальянских сумок...». Купить на sefaro.ru</li>
+<li>detalibags.ru: «Итальянские кожаные сумки с доставкой по России». Сумки из натуральной кожи высочайшего качества. Скидки для постоянных покупателей!</li>
+<li>exotickozha.ru: «Ремни из кожи крокодила». Кожаные ремни из крокодиловой кожи. Большой выбор. Стильные аксессуары. Заказывайте!</li>
+<li>exotickozha.ru: «Подарки и сувениры в Москве». Большой выбор подарков и сувениров для разных поводов. Выбирайте прямо сейчас!</li>
+<li>exotiqpython.ru: «Большой выбор сумок». Сумки-мешки, сэтчелы, top-handle. Приходите и покупайте!</li>
+<li>exotiqpython.ru: «Стильная обувь в наличии». Кроссовки, Слипоны, Сапоги. Переходите в каталог!</li>
+</ul>
+<h2>3. Топ-10 Яндекса по нашим запросам</h2>
+<p>Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.</p>
+<h3>сумка из питона купить – 16 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://www.livemaster.ru/tag/item/99681/sumka-iz-pitona">livemaster.ru</a></li>
+<li><strong><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/zmeja/sumki/">exotickozha.ru</a></strong></li>
+<li><strong><a href="https://exoticleather.ru/neobychnaya-sumka-iz-pitona/">exoticleather.ru</a></strong></li>
+<li><a href="https://www.wildberries.ru/catalog/tags/sumka-iz-kozhi-pitona">wildberries.ru</a></li>
+<li><a href="https://www.avito.ru/all/odezhda_obuv_aksessuary/category-sumka-naturalnaya-kozha-iz-pitona">avito.ru</a></li>
+<li><strong><a href="https://exotiqpython.ru/collection/sumki">exotiqpython.ru</a></strong></li>
+<li><a href="https://la-1007.ru/catalog/kozhanye_sumki_zhenskie/sumki_iz_kozhi_pitona/">la-1007.ru</a></li>
+<li><strong><a href="https://sormand.ru/shop/piton/sumki-iz-pitona/">sormand.ru</a></strong></li>
+<li><a href="https://python-style.ru/">python-style.ru</a></li>
+<li><a href="https://www.kurguzova.com/catalog/vse/vse_860.html">kurguzova.com</a></li>
+</ol>
+<h3>изделия из кожи питона – 12 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><strong><a href="https://www.crocshop.ru/">crocshop.ru</a></strong></li>
+<li><strong><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/zmeja/aksessuary/">exotickozha.ru</a></strong></li>
+<li><a href="https://python-style.ru/">python-style.ru</a></li>
+<li><a href="https://www.livemaster.ru/tag/item/177303/izdeliya-iz-pitona">livemaster.ru</a></li>
+<li><strong><a href="https://exotiqpython.ru/">exotiqpython.ru</a></strong></li>
+<li><a href="https://www.avito.ru/all/odezhda_obuv_aksessuary/category-sumka-naturalnaya-kozha-iz-pitona">avito.ru</a></li>
+<li><a href="https://vietmagazin.ru/portmone-kozhi-pitona">vietmagazin.ru</a></li>
+<li><a href="https://bagstar.ru/category/izdeliya-iz-kozhi-pitona/">bagstar.ru</a></li>
+<li><strong><a href="https://detalibags.ru/ghibli">detalibags.ru</a></strong></li>
+<li><a href="https://zeusboutique.ru/collection/izdeliya-iz-kozhi-krokodila-i-pitona">zeusboutique.ru</a></li>
+</ol>
+<h3>портмоне из крокодила</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><strong><a href="https://www.crocshop.ru/katalog/internet-magazin/koshelki-i-portmone/portmone">crocshop.ru</a></strong></li>
+<li><strong><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/krokodil/koshelki/">exotickozha.ru</a></strong></li>
+<li><a href="https://www.avito.ru/all/odezhda_obuv_aksessuary/sumki_ryukzaki_i_chemodany/koshelki_vizitnicy_klyuchnicy-ASgBAgICAkTeArip1gKy2g7eqdYC?q=мужское%20портмоне%20из%20кожи%20крокодила">avito.ru</a></li>
+<li><a href="https://www.livemaster.ru/tag/item/2594995/koshelek-iz-krokodila">livemaster.ru</a></li>
+<li><a href="https://www.wildberries.ru/catalog/tags/koshelek-iz-krokodilovoi-kozhi">wildberries.ru</a></li>
+<li><a href="https://market.yandex.ru/category/koshelki-iz-krokodilovoy-kozhi-muzhskiye">market.yandex.ru</a></li>
+<li><a href="https://www.lamoda.ru/p/mp002xu096jm/bags-exoticleather-koshelek/">lamoda.ru</a></li>
+<li><a href="https://www.letu.ru/product/exotic-leather-genuine-premium-accessories-bolshoi-zhenskii-koshelek-iz-naturalnoi-kozhi-krokodila/183800286">letu.ru</a></li>
+<li><strong><a href="https://exotiqpython.ru/collection/koshelki-krokodil">exotiqpython.ru</a></strong></li>
+<li><a href="https://www.tsum.ru/product/7152371-portmone-iz-kozhi-krokodila-stefano-ricci-chernyi/">tsum.ru</a></li>
+</ol>
+<h3>обувь из крокодила</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://www.wildberries.ru/catalog/obuv/tags/obuvb-iz-kozhi-krokodila">wildberries.ru</a></li>
+<li><strong><a href="https://www.crocshop.ru/katalog/internet-magazin/obuv-iz-ekzoticheskoj-kozhi">crocshop.ru</a></strong></li>
+<li><a href="https://www.livemaster.ru/popular/39271-obuv-iz-kozhi-krokodila">livemaster.ru</a></li>
+<li><strong><a href="https://exotickozha.ru/category/shoes/">exotickozha.ru</a></strong></li>
+<li><a href="https://www.ozon.ru/category/muzhskie-botinki-iz-krokodilovoy-kozhi/">ozon.ru</a></li>
+<li><a href="https://arbat-store.ru/collection/obuv-iz-kozhi-krokodila-i-pitona">arbat-store.ru</a></li>
+<li><a href="https://www.avito.ru/all/odezhda_obuv_aksessuary/category-muzhskaya-obuv-iz-krokodila">avito.ru</a></li>
+<li><a href="https://migliori.ru/catalog/croco">migliori.ru</a></li>
+<li><a href="https://bardiniofficial.com/catalog/footwear/">bardiniofficial.com</a></li>
+<li><a href="https://aliexpress.ru/popular/туфли-мужские-из-кожи-крокодила">aliexpress.ru</a></li>
+</ol>
+<h3>ремень из крокодила</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><strong><a href="https://www.crocshop.ru/katalog/internet-magazin/remni/iz_krokodila">crocshop.ru</a></strong></li>
+<li><strong><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/krokodil/remni/">exotickozha.ru</a></strong></li>
+<li><a href="https://www.livemaster.ru/item/51986674-aksessuary-remen-iz-kozhi-krokodila">livemaster.ru</a></li>
+<li><a href="https://vipavenue.ru/product/434603-remeny-iz-koghi-krokodila-zilli/">vipavenue.ru</a></li>
+<li><a href="https://www.avito.ru/all/odezhda_obuv_aksessuary/category-remen-iz-kozhi-krokodila">avito.ru</a></li>
+<li><a href="https://aliexpress.ru/popular/ремень-из-кожи-крокодила">aliexpress.ru</a></li>
+<li><a href="https://kansory.com/catalog/men/remni/">kansory.com</a></li>
+<li><a href="https://www.letu.ru/product/exotic-leather-genuine-premium-accessories-muzhskoi-remen-iz-naturalnoi-kozhi-krokodila/185400255">letu.ru</a></li>
+<li><a href="https://www.lamoda.ru/p/mp002xm0d87j/accs-exoticleather-remen/">lamoda.ru</a></li>
+<li><strong><a href="https://sefaro.ru/catalog/remni/remen-iz-kozhi-krokodila-RK-1027HS-7pl.html/">sefaro.ru</a></strong></li>
+</ol>
+<h3>чехол для iphone из крокодила</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://www.ozon.ru/category/chehol-na-ayfon-krokodil/">ozon.ru</a></li>
+<li><a href="https://zeusboutique.ru/collection/chehly-dlya-telefona">zeusboutique.ru</a></li>
+<li><a href="https://marigo.ru/product-brand/crocodile/">marigo.ru</a></li>
+<li><a href="https://omariodamore.com/catalog/exotic_collection_17/chekhol_crocblack_iz_krokodila/">omariodamore.com</a></li>
+<li><a href="https://www.euphoria-hm.ru/product/euphoria-skull-snake-crocodile-lux">euphoria-hm.ru</a></li>
+<li><a href="https://www.livemaster.ru/item/55494044-sumki-i-aksessuary-chehol-dlya-iphone-17-pro-max-iz-naturalno">livemaster.ru</a></li>
+<li><strong><a href="https://www.crocshop.ru/katalog/internet-magazin/izdeliya_po_vidam_kozhi/izdeliya_iz_kozhi_krokodila/chekhol_na_lyubuyu_model_iphone_iz_kozhi_krokodila_A8002BG">crocshop.ru</a></strong></li>
+<li><a href="https://bardiniofficial.com/catalog/phone-cases/">bardiniofficial.com</a></li>
+<li><a href="https://www.wildberries.ru/catalog/tags/czehol-iz-kozhi-krokodila">wildberries.ru</a></li>
+<li><a href="https://www.avito.ru/all/telefony/aksessuari/chehly_i_plenki/chekhly-ASgBAgICA0TAB4JOsMENjvw36NsXkNqaAw?q=чехол%20на%20iphone%2017%20pro%20max%20из%20кожи%20крокодила">avito.ru</a></li>
+</ol>
+<h2>4. Темы, где конкуренты видны, а мы нет</h2>
+<p>Всего таких тем по данным Кейсо 683. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.</p>
+<p><strong>Со словом города:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Кто впереди</th>
+<th>Его страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>итальянские сумки в москве</td>
+<td style="text-align: right;">46</td>
+<td>detalibags.ru, 8-е</td>
+<td><a href="https://detalibags.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>страна кожи интернет магазин в москве</td>
+<td style="text-align: right;">22</td>
+<td>crocshop.ru, 13-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/katalog-kozhi/stingray_skin">открыть</a></td>
+</tr>
+<tr>
+<td>кожаные изделия москва</td>
+<td style="text-align: right;">10</td>
+<td>exotickozha.ru, 12-е</td>
+<td><a href="https://exotickozha.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>пошив кожаных изделий на заказ москва</td>
+<td style="text-align: right;">7</td>
+<td>crocshop.ru, 18-е</td>
+<td><a href="https://crocshop.ru/atelier">открыть</a></td>
+</tr>
+<tr>
+<td>кроссовки ручной работы москва</td>
+<td style="text-align: right;">6</td>
+<td>exotickozha.ru, 12-е</td>
+<td><a href="https://exotickozha.ru/category/shoes">открыть</a></td>
+</tr>
+<tr>
+<td>сумка из питона купить в москве</td>
+<td style="text-align: right;">5</td>
+<td>exotickozha.ru, 2-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/zmeja/sumki">открыть</a></td>
+</tr>
+<tr>
+<td>кожа страуса купить в москве</td>
+<td style="text-align: right;">4</td>
+<td>exotickozha.ru, 3-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/straus">открыть</a></td>
+</tr>
+<tr>
+<td>сумка женская из натуральной кожи купить в москве италия</td>
+<td style="text-align: right;">3</td>
+<td>detalibags.ru, 1-е</td>
+<td><a href="https://detalibags.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>кожа питона купить в москве</td>
+<td style="text-align: right;">2</td>
+<td>crocshop.ru, 1-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/katalog-kozhi/Python_Skin">открыть</a></td>
+</tr>
+<tr>
+<td>магазин питон в москве</td>
+<td style="text-align: right;">1</td>
+<td>exotiqpython.ru, 10-е</td>
+<td><a href="https://exotiqpython.ru/collection/dlya-muzhchin">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Общие, без города:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Кто впереди</th>
+<th>Его страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>дипломат сумка</td>
+<td style="text-align: right;">1 368</td>
+<td>exotickozha.ru, 6-е</td>
+<td><a href="https://exotickozha.ru/diplomat-keys-muzhskoy-iz-krokodilovoy-kozhi">открыть</a></td>
+</tr>
+<tr>
+<td>клатч мужской</td>
+<td style="text-align: right;">1 189</td>
+<td>exotickozha.ru, 19-е</td>
+<td><a href="https://exotickozha.ru/category/klatchi/muzhskie/iz-kozhi-krokodila">открыть</a></td>
+</tr>
+<tr>
+<td>ремешок</td>
+<td style="text-align: right;">909</td>
+<td>crocshop.ru, 19-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/remeshki_dlya_chasov3996">открыть</a></td>
+</tr>
+<tr>
+<td>изделия из кожи</td>
+<td style="text-align: right;">578</td>
+<td>exotickozha.ru, 10-е</td>
+<td><a href="https://exotickozha.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>кожа ската</td>
+<td style="text-align: right;">559</td>
+<td>exotickozha.ru, 2-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/skat">открыть</a></td>
+</tr>
+<tr>
+<td>ремешок для часов кожаный купить</td>
+<td style="text-align: right;">342</td>
+<td>crocshop.ru, 11-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/remeshki_dlya_chasov3996">открыть</a></td>
+</tr>
+<tr>
+<td>змеиная кожа</td>
+<td style="text-align: right;">312</td>
+<td>exotickozha.ru, 5-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/zmeja">открыть</a></td>
+</tr>
+<tr>
+<td>обувь ручной работы</td>
+<td style="text-align: right;">302</td>
+<td>crocshop.ru, 13-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/obuv-iz-ekzoticheskoj-kozhi">открыть</a></td>
+</tr>
+<tr>
+<td>ключница кожаная</td>
+<td style="text-align: right;">295</td>
+<td>crocshop.ru, 18-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/accessories/klyuchnitsy">открыть</a></td>
+</tr>
+<tr>
+<td>дипломат портфель</td>
+<td style="text-align: right;">245</td>
+<td>exotickozha.ru, 13-е</td>
+<td><a href="https://exotickozha.ru/diplomat-keys-muzhskoy-iz-krokodilovoy-kozhi">открыть</a></td>
+</tr>
+<tr>
+<td>магазин кожи</td>
+<td style="text-align: right;">230</td>
+<td>exotickozha.ru, 18-е</td>
+<td><a href="https://exotickozha.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>ремень с шипами</td>
+<td style="text-align: right;">226</td>
+<td>crocshop.ru, 19-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/remni/iz_pitona_i_zmei">открыть</a></td>
+</tr>
+<tr>
+<td>кожа акулы</td>
+<td style="text-align: right;">191</td>
+<td>exotickozha.ru, 4-е</td>
+<td><a href="https://exotickozha.ru/articles/akuly-i-akulya-kozha">открыть</a></td>
+</tr>
+<tr>
+<td>ключница из кожи</td>
+<td style="text-align: right;">187</td>
+<td>exotickozha.ru, 8-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/skat/aksessuary/klyuchnitsy">открыть</a></td>
+</tr>
+<tr>
+<td>страусиная кожа</td>
+<td style="text-align: right;">179</td>
+<td>exotickozha.ru, 1-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/straus">открыть</a></td>
+</tr>
+<tr>
+<td>мужской клатч из натуральной кожи</td>
+<td style="text-align: right;">171</td>
+<td>exotickozha.ru, 18-е</td>
+<td><a href="https://exotickozha.ru/category/klatchi/muzhskie/iz-kozhi-skata">открыть</a></td>
+</tr>
+<tr>
+<td>клатч мужской из натуральной кожи купить</td>
+<td style="text-align: right;">156</td>
+<td>exotickozha.ru, 15-е</td>
+<td><a href="https://exotickozha.ru/category/klatchi/muzhskie/iz-kozhi-skata">открыть</a></td>
+</tr>
+<tr>
+<td>сумка из кожи ската</td>
+<td style="text-align: right;">147</td>
+<td>exotickozha.ru, 1-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/skat/sumki">открыть</a></td>
+</tr>
+<tr>
+<td>туфли из кожи ската</td>
+<td style="text-align: right;">147</td>
+<td>exotickozha.ru, 1-е</td>
+<td><a href="https://exotickozha.ru/muzhskie-tufli-iz-kozhi-skata">открыть</a></td>
+</tr>
+<tr>
+<td>кошелек из кожи ската</td>
+<td style="text-align: right;">143</td>
+<td>exotickozha.ru, 1-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/skat/koshelki">открыть</a></td>
+</tr>
+<tr>
+<td>кошелек из кожи</td>
+<td style="text-align: right;">142</td>
+<td>exotickozha.ru, 5-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/skat/koshelki">открыть</a></td>
+</tr>
+<tr>
+<td>сумка из питона</td>
+<td style="text-align: right;">127</td>
+<td>exotickozha.ru, 1-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/zmeja/sumki">открыть</a></td>
+</tr>
+<tr>
+<td>кожа змеи</td>
+<td style="text-align: right;">119</td>
+<td>crocshop.ru, 5-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/katalog-kozhi/Python_Skin">открыть</a></td>
+</tr>
+<tr>
+<td>сумка из кожи питона</td>
+<td style="text-align: right;">118</td>
+<td>exotickozha.ru, 2-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/zmeja/sumki">открыть</a></td>
+</tr>
+<tr>
+<td>кошелек из натуральной кожи</td>
+<td style="text-align: right;">116</td>
+<td>exotickozha.ru, 14-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/skat/koshelki">открыть</a></td>
+</tr>
+<tr>
+<td>необычные сумки</td>
+<td style="text-align: right;">114</td>
+<td>crocshop.ru, 15-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/sumki-i-klatchi/sumki-zhenskie">открыть</a></td>
+</tr>
+<tr>
+<td>кожа ската купить</td>
+<td style="text-align: right;">111</td>
+<td>exotickozha.ru, 3-е</td>
+<td><a href="https://exotickozha.ru/category/izdelija-iz-kozhi/skat">открыть</a></td>
+</tr>
+<tr>
+<td>ботинки ручной работы</td>
+<td style="text-align: right;">110</td>
+<td>exotickozha.ru, 12-е</td>
+<td><a href="https://exotickozha.ru/category/shoes">открыть</a></td>
+</tr>
+<tr>
+<td>кожа питона</td>
+<td style="text-align: right;">105</td>
+<td>crocshop.ru, 1-е</td>
+<td><a href="https://crocshop.ru/katalog/internet-magazin/katalog-kozhi/Python_Skin">открыть</a></td>
+</tr>
+<tr>
+<td>портмоне и кошелек в чем разница</td>
+<td style="text-align: right;">102</td>
+<td>exotickozha.ru, 9-е</td>
+<td><a href="https://exotickozha.ru/articles/koshelek-ili-portmone---chto-vybrat">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. Кто ссылается на конкурентов, а на нас нет</h2>
+<p>Всего площадок в выгрузке 132. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.</p>
+<p><strong>Передают вес: статьи, СМИ, форумы, вакансии:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>hh.ru</td>
+<td><a href="https://hh.ru/employer/1420253">Работа в компании Сорманд в Москве – актуальные вакансии на hh.ru</a></td>
+<td>sormand.ru</td>
+</tr>
+<tr>
+<td>shopogolik.club</td>
+<td><a href="https://shopogolik.club/moskva/crocshop.html">Магазин сумок Crocshop в Москве – официальный сайт, каталог, цены, отзывы</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>masterveda.ru</td>
+<td><a href="https://masterveda.ru/kak-uznat-krokodilovuyu-kozhu">Как узнать крокодиловую кожу</a></td>
+<td>exotickozha.ru, sormand.ru</td>
+</tr>
+<tr>
+<td>24-ok.ru</td>
+<td><a href="https://24-ok.ru/purchase/417974/lot/774738535/0">Сумка женская из телячьей кожи / 24-OK.RU - Клуб уСПешных приобретений</a></td>
+<td>sefaro.ru</td>
+</tr>
+<tr>
+<td>penza-post.ru</td>
+<td><a href="http://penza-post.ru/sumka-iz-kozhi-krokodila-kak-ne-oshibitsja-s-vyborom-.dhtm">Сумка из кожи крокодила - как не ошибиться с выбором</a></td>
+<td>exotiqpython.ru</td>
+</tr>
+<tr>
+<td>icon-art.info</td>
+<td><a href="https://icon-art.info/phpBB2/viewtopic.php?t=175489">Икона на черепе крокодила. № 175489 1</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>kokos.ru</td>
+<td><a href="https://kokos.ru/lot/20552630">Портмоне мужское из кожи страуса (Артикул. GST-1762)</a></td>
+<td>sefaro.ru</td>
+</tr>
+<tr>
+<td>smolclub.ru</td>
+<td><a href="https://smolclub.ru/lot.php?l=39976986">Клуб совместных покупок в Смоленске • Портмоне мужское из телячьей кожи</a></td>
+<td>sefaro.ru</td>
+</tr>
+<tr>
+<td>wowlol.ru</td>
+<td><a href="https://wowlol.ru/forum/showthread.php?t=11113">Чехол и переходник macbook - Форум вовлола</a></td>
+<td>sormand.ru</td>
+</tr>
+<tr>
+<td>remni-store.ru</td>
+<td><a href="https://remni-store.ru/category/remni-naturalnyy-krokodil">Купить ремни натуральный крокодил</a></td>
+<td>crocshop.ru</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Справочники: вес не передают, дают упоминание:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>totadres.ru</td>
+<td><a href="https://totadres.ru/moskva/org/exotiq_python/268034">Exotiq Python, Интернет-магазин, Москва – часы работы, телефон</a></td>
+<td>crocshop.ru, exotiqpython.ru</td>
+</tr>
+<tr>
+<td>msk.spravka.city</td>
+<td><a href="http://msk.spravka.city/company/exotiq-python">Exotiq Python в Москве - телефон, отзывы клиентов, услуги, как добраться - Интер</a></td>
+<td>exotiqpython.ru, sormand.ru</td>
+</tr>
+<tr>
+<td>moskva.ya77.ru</td>
+<td><a href="https://moskva.ya77.ru/exotiq-python">Exotiq Python в Москве: отзывы, телефон, адрес</a></td>
+<td>exotiqpython.ru, sormand.ru</td>
+</tr>
+<tr>
+<td>moscow.moyaspravka.ru</td>
+<td><a href="http://moscow.moyaspravka.ru/company/Exotiq-Python-internet-magazin">Exotiq Python – Москва, – телефон, режим работы, сайт</a></td>
+<td>crocshop.ru, exotiqpython.ru</td>
+</tr>
+<tr>
+<td>orgzz.ru</td>
+<td><a href="https://orgzz.ru/msk/co/ekzoticheskaya_kozha/1246736">Экзотическая Кожа, Интернет-магазин, Шарикоподшипниковская ул., дом 11, с. 7, Мо</a></td>
+<td>exotickozha.ru</td>
+</tr>
+<tr>
+<td>firms.city</td>
+<td><a href="https://firms.city/russia/sormand">Бутик изделий из кожи Sormand в Москве (адрес Шаболовка, 15 и вид деятельности –</a></td>
+<td>sormand.ru</td>
+</tr>
+<tr>
+<td>spravkainform.ru</td>
+<td><a href="https://spravkainform.ru/russia/moskva/magaziny-sumok-i-kozhgalanterei/crocshop">Crocshop, интернет-магазин в Москве - адрес, телефон, отзывы</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>2sp.me</td>
+<td><a href="https://2sp.me/ru/moskva/company/crocshop-internet-magazin_1566011">Crocshop, шоурум изделий из экзотической кожи - Сумки / Кожгалантерея в Москве</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>moskva.nashaspravka.ru</td>
+<td><a href="https://moskva.nashaspravka.ru/firm-3113988-crocshop-internet-magazin/reviews">Отзывы о Crocshop, интернет-магазин – 💬 в Москве</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>help-tel.ru</td>
+<td><a href="https://help-tel.ru/moskva-city/spec-magazini/odezhda/sumki-i-kozhgalantereya/open-1919256">Crocshop в Москве по адресу Малая Семёновская, 5 ст10 Контакты</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>msk.ruspravochnik.com</td>
+<td><a href="https://msk.ruspravochnik.com/company/crocshopru">Crocshop.ru в Москве - адреса на карте, отзывы клиентов про Crocshop.ru</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>complan.pro</td>
+<td><a href="https://complan.pro/organization/1147746693885-leodr">Компания "ЛЕОДР" - Москва - Гендиректор - Федорченко Александр Андреевич</a></td>
+<td>sormand.ru</td>
+</tr>
+<tr>
+<td>companyinform.ru</td>
+<td><a href="https://companyinform.ru/ru/moskva/magaziny-obuvi-prodaja-obuvnoy-kosmetiki-kojgalanterei-sumok/crocshop">Интернет-магазин "Crocshop", как добраться Краснопресненская набережная, 12 и ча</a></td>
+<td>crocshop.ru</td>
+</tr>
+<tr>
+<td>checko.ru</td>
+<td><a href="https://checko.ru/company/ehkzoticheskaya-kozha-1097746514568">ООО "ЭКЗОТИЧЕСКАЯ КОЖА" - Гендиректор Ткаченко Александр Иванович - ИНН 77247169</a></td>
+<td>exotickozha.ru, sormand.ru</td>
+</tr>
+<tr>
+<td>ru.complete-reviews.com</td>
+<td><a href="http://ru.complete-reviews.com/review/crocshop.ru">Отзывы о crocshop.ru Читайте реальные независимые отзывы о CrocShop</a></td>
+<td>crocshop.ru, sormand.ru</td>
+</tr>
+<tr>
+<td>cloudparser.ru</td>
+<td><a href="https://cloudparser.ru/catalog?ref=SAT12&amp;page=82">Купить товары оптом - Облачный парсер - Страница 82</a></td>
+<td>exotickozha.ru, sefaro.ru</td>
+</tr>
+<tr>
+<td>spravka-region.ru</td>
+<td><a href="https://spravka-region.ru/moskovskiy50-city/open-1526/Exotiq-Python-sourum-82">Exotiq Python, шоурум в Московском, Маршала Рыбалко, 2 к6 адрес, телефон, режим </a></td>
+<td>exotiqpython.ru, sormand.ru</td>
+</tr>
+<tr>
+<td>viberi-verno.ru</td>
+<td><a href="http://viberi-verno.ru/company/exotickozharu">exotickozha.ru - отзывы покупателей про интернет-магазин Экзотическая кожа</a></td>
+<td>exotickozha.ru</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Прочие без веса: отзывы, форумы, каталоги:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>companium.ru</td>
+<td><a href="https://companium.ru/id/1147746693885-leodr">ООО "ЛЕОДР" – Москва – Гендиректор Федорченко А. А. – ИНН 7710964098</a></td>
+<td>sormand.ru</td>
+</tr>
+<tr>
+<td>urbanplaces.su</td>
+<td><a href="https://urbanplaces.su/ru_moskva/moskva/card-826621-sormand">Sormand, Москва (Комсомольская площадь, 6) ― UrbanPlaces.su</a></td>
+<td>sormand.ru</td>
+</tr>
+<tr>
+<td>tapki.com</td>
+<td><a href="https://tapki.com/rus/s/sormand.ru">sormand.ru – вся информация о сайте и компании, Москва, 749597986░░, ИНН 7710964</a></td>
+<td>sormand.ru</td>
+</tr>
+<tr>
+<td>soboly.com</td>
+<td><a href="https://soboly.com/обувь-из-питона-мужская">обувь из питона мужская</a></td>
+<td>crocshop.ru, exoticleather.ru, exotiqpython.ru</td>
+</tr>
+<tr>
+<td>msk.yp.ru</td>
+<td><a href="https://msk.yp.ru/metro/volgogradskii_prospekt/magaziny_podarki_podarochnaya_upakovka">Магазины - подарки, подарочная упаковка у метро Волгоградский проспект</a></td>
+<td>crocshop.ru, exotickozha.ru</td>
+</tr>
+<tr>
+<td>babyblog.ru</td>
+<td><a href="https://babyblog.ru/user/sheverdinamaria/1856180">КОЖГАЛАНТЕРЕЯ из экзотической кожи (скат, змея, ящерица, страус, крокодил, кожа </a></td>
+<td>exotickozha.ru</td>
+</tr>
+<tr>
+<td>nn.ru</td>
+<td><a href="https://nn.ru/community/vp/elder/sbor_zakazov_sumki_iz_naturalnoy_kozhi_italiya_a_takzhe_dlya_lyubiteley_ekzotiki_sumki_iz_pitona__morskoy_zmei_skata_iz_taylanda.html">Сбор заказов: Сумки из натуральной кожи. Италия. А также для любителей экзотики:</a></td>
+<td>sefaro.ru</td>
+</tr>
+<tr>
+<td>eva.ru</td>
+<td><a href="https://eva.ru/beauty/messages-1991640.htm">Фирменную сумку посоветуйте, плиз!</a></td>
+<td>exotickozha.ru</td>
+</tr>
+<tr>
+<td>asktel.ru</td>
+<td><a href="https://asktel.ru/chelyabinsk/sumki/page2">Сумки и кожгалантерея в Челябинске – страница 2 – AskTel</a></td>
+<td>sefaro.ru</td>
+</tr>
+<tr>
+<td>molly-sp.ru</td>
+<td><a href="https://molly-sp.ru/sovmiestnyie-pokupki/sefaro-sumki-i-aksiessuary-zakupka-2">Sefaro. Сумки и аксессуары - Закупка 2. Выдаем с 14-00 26 мая</a></td>
+<td>sefaro.ru</td>
+</tr>
+<tr>
+<td>crm.supermamki.ru</td>
+<td><a href="https://crm.supermamki.ru/index.php?curpage=3&amp;order=name&amp;action=zakups&amp;zakup=2820082&amp;razd=10&amp;sort=desc">Sefaro exotic - экзотическая натуральная кожа, новинки (213), страница #3 :: Зак</a></td>
+<td>sefaro.ru</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Что раскрыть:</strong> 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.</p>
+<p>Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.</p>
+<style>
+@media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}
+</style></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>

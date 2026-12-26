@@ -1,0 +1,978 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>МДС, Минск, детейлинг: полный разбор</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>МДС, Минск, детейлинг: полный разбор</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Четыре запроса в десятке, детейлинг на 2-м. Поднять полировку и антикор, дожать тонировку.</strong></p>
+<p>Живой Яндекс 26.12: проверено 8 запросов, в топ-10 – 4, на местах 11–30 – 0, остальные ниже. <a href="../">Ко всем проектам</a></p>
+<h2>1. Что делать</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Наше место</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>детейлинг минск</td>
+<td style="text-align: right;">нет данных</td>
+<td><strong>2-е</strong> – <a href="https://mds.by/">страница</a></td>
+<td>держать</td>
+</tr>
+<tr>
+<td>полировка авто минск</td>
+<td style="text-align: right;">нет данных</td>
+<td><strong>5-е</strong> – <a href="https://mds.by/">страница</a></td>
+<td>ведёт главная – усилить страницу: <a href="https://mds.by/services/detailing_and_care/polishing">открыть</a></td>
+</tr>
+<tr>
+<td>антикоррозийная обработка автомобиля в минске</td>
+<td style="text-align: right;">нет данных</td>
+<td><strong>7-е</strong> – <a href="https://mds.by/services/anti-corrosion_treatment">страница</a></td>
+<td>поднять</td>
+</tr>
+<tr>
+<td>химчистка салона автомобиля в минске</td>
+<td style="text-align: right;">нет данных</td>
+<td><strong>10-е</strong> – <a href="https://mds.by/services/detailing_and_care/car_interior_cleaning">страница</a></td>
+<td>поднять</td>
+</tr>
+<tr>
+<td>тонировка авто в минске</td>
+<td style="text-align: right;">166</td>
+<td>нет в топ-20</td>
+<td>дожать: <a href="https://mds.by/services/glasses_and_tinting/tinting">открыть</a></td>
+</tr>
+<tr>
+<td>беспокрасочное удаление вмятин в минске</td>
+<td style="text-align: right;">126</td>
+<td>нет в топ-20</td>
+<td>делаем? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>полировка фар минск</td>
+<td style="text-align: right;">62</td>
+<td>нет в топ-20</td>
+<td>страницы не нашёл – сделать</td>
+</tr>
+<tr>
+<td>перетяжка руля в минске</td>
+<td style="text-align: right;">62</td>
+<td>нет в топ-20</td>
+<td>добавить отдельную страницу к разделу: <a href="https://mds.by/services/salon_and_interior/interior_tailoring_and_repair">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ближе всего к верху:</strong> детейлинг минск – 2-е; полировка авто минск – 5-е; антикоррозийная обработка автомобиля в минске – 7-е; химчистка салона автомобиля в минске – 10-е.</p>
+<h2>2. Конкуренты и чем они берут</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Конкурент</th>
+<th style="text-align: right;">Запросов в топ-10</th>
+<th style="text-align: right;">Запросов в топ-50</th>
+<th style="text-align: right;">Сайтов ссылается</th>
+<th style="text-align: right;">Объявлений в Яндексе</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Мы – mds.by</strong></td>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td><a href="https://mxauto.by">mxauto.by</a></td>
+<td style="text-align: right;">376</td>
+<td style="text-align: right;">1 081</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td><a href="https://avtotop.by">avtotop.by</a></td>
+<td style="text-align: right;">307</td>
+<td style="text-align: right;">305</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://vinylstudio.by">vinylstudio.by</a></td>
+<td style="text-align: right;">198</td>
+<td style="text-align: right;">755</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://nicecar-center.by">nicecar-center.by</a></td>
+<td style="text-align: right;">177</td>
+<td style="text-align: right;">254</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">95</td>
+</tr>
+<tr>
+<td><a href="https://krown.by">krown.by</a></td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">611</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">87</td>
+</tr>
+<tr>
+<td><a href="https://riancar.by">riancar.by</a></td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">164</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://d2.by">d2.by</a></td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">676</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://detailing-minsk.by">detailing-minsk.by</a></td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">153</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://detailing-pro.by">detailing-pro.by</a></td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">541</td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://glossguru.by">glossguru.by</a></td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">193</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://autoltddetailing.by">autoltddetailing.by</a></td>
+<td style="text-align: right;">74</td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">45</td>
+</tr>
+<tr>
+<td><a href="https://wrapex.by">wrapex.by</a></td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>На нас сейчас ссылаются:</strong> rutube.ru, drive2ru.turbopages.org, yandex.ru, rubrikator.org, yandex.by, abw.by, av.by, goszakupki.by, bizkontakte.com, chinamobil.ru, spisok.by, niti.by и ещё 8.</p>
+<p>Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.</p>
+<p><strong>Их самые сильные страницы</strong> – готовые образцы, что делать:</p>
+<ul>
+<li>mxauto.by: <a href="https://mxauto.by/faqs/chto-delat-esli-slez-lak-s-lakokrasochnogo-pokrytiya">/faqs/chto-delat-esli-slez-lak-s-lakokrasochnogo-pokrytiya</a> – запросов в топ-10: 159</li>
+<li>mxauto.by: <a href="https://mxauto.by/faqs/polirovka-mashiny-bolgarkoj">/faqs/polirovka-mashiny-bolgarkoj</a> – запросов в топ-10: 38</li>
+<li>autoltddetailing.by: <a href="https://autoltddetailing.by/articles/tonirovka-v-belarusi-novye-pravila-2026-i-kak-ne-poluchit-shtraf">/articles/tonirovka-v-belarusi-novye-pravila-2026-i-kak-ne-poluchit-sh</a> – запросов в топ-10: 38</li>
+<li>vinylstudio.by: <a href="https://vinylstudio.by/kak-pravilno-nanesti-zashhitnuyu-plenku-na-avto">/kak-pravilno-nanesti-zashhitnuyu-plenku-na-avto</a> – запросов в топ-10: 28</li>
+<li>wrapex.by: <a href="https://wrapex.by/articles/tonirovka-belarus-2026">/articles/tonirovka-belarus-2026</a> – запросов в топ-10: 26</li>
+<li>vinylstudio.by: <a href="https://vinylstudio.by/chto-takoe-alkantara-plyusy-i-osobennosti-materiala">/chto-takoe-alkantara-plyusy-i-osobennosti-materiala</a> – запросов в топ-10: 26</li>
+<li>d2.by: <a href="https://d2.by/services/remont-salona-avto/peretyazhka-sideniy">/services/remont-salona-avto/peretyazhka-sideniy</a> – запросов в топ-10: 16</li>
+<li>glossguru.by: <a href="https://glossguru.by/blog/ssonzdxkf1-kak-ubrat-ostatki-polirovalnoi-pasti-iz">/blog/ssonzdxkf1-kak-ubrat-ostatki-polirovalnoi-pasti-iz</a> – запросов в топ-10: 16</li>
+<li>d2.by: <a href="https://d2.by/obtyajka-ryley">/obtyajka-ryley</a> – запросов в топ-10: 15</li>
+<li>glossguru.by: <a href="https://glossguru.by/blog/cpevvnvg21-sol-i-reagenti-na-kovroline-salona-avtom">/blog/cpevvnvg21-sol-i-reagenti-na-kovroline-salona-avtom</a> – запросов в топ-10: 14</li>
+<li>krown.by: <a href="https://krown.by/news/skolko-derzhitsya-antikorroziynaya-obrabotka-mify-i-realnost">/news/skolko-derzhitsya-antikorroziynaya-obrabotka-mify-i-realnost</a> – запросов в топ-10: 14</li>
+<li>krown.by: <a href="https://krown.by/product/dlya-zashchity-ot-korrozii/antikorroziynoe-sredstvo-t-40">/product/dlya-zashchity-ot-korrozii/antikorroziynoe-sredstvo-t-40</a> – запросов в топ-10: 14</li>
+<li>detailing-pro.by: <a href="https://detailing-pro.by/blog/sovety-pokupatelyam/vy-znaete-kak-primenyaetsya-zhidkaya-kozha-dlya-remonta-sideniy-avtomobilya">/blog/sovety-pokupatelyam/vy-znaete-kak-primenyaetsya-zhidkaya-kozha-d</a> – запросов в топ-10: 14</li>
+<li>wrapex.by: <a href="https://wrapex.by/articles/dvuhfaznaya-moyka-avtomobilya">/articles/dvuhfaznaya-moyka-avtomobilya</a> – запросов в топ-10: 14</li>
+</ul>
+<p><strong>Что они пишут в рекламе:</strong></p>
+<ul>
+<li>nicecar-center.by: «Примерь новый цвет на своё авто бесплатно за 1 минуту!». 400+ оттенков. Гарантия на плёнку до 10 лет, рассрочка 3–6 мес. Рейтинг 4,9.</li>
+<li>krown.by: «Антикоррозийная обработка авто в Минске. Без цвета и запаха. Быстрое нанесение - 2 ч.». Не замазываем ржавчину, а останавливаем процесс коррозии! Обработка в любую погоду.</li>
+<li>nicecar-center.by: «Цветная защитная плёнка на авто – рассрочка 3 и 6 мес.». 400+ оттенков. Гарантия на плёнку до 10 лет, рассрочка 3–6 мес. Рейтинг 4,9.</li>
+<li>krown.by: «Центр антикор обработки авто в Минске». Антикоррозийная обработка без цвета и запаха. 100% проникновение в скрытые полости!</li>
+<li>autoltddetailing.by: «Оклейка GEELY в Минске – По заводским лекалам!». +10 лет к жизни авто. Проф. мастера и оборудование. Полная сохранность ЛКП. Звоните!</li>
+<li>autoltddetailing.by: «Оклейка Belgee X80 в Минске: защита от потертостей». +10 лет к жизни авто. Работаем с Топ-пленкой FENIX. Гарантия сохраняется. Звоните!</li>
+<li>mxauto.by: «Полировка фар автомобиля в студии детейлинга MXAuto». Популярная студия детейлинг в Минске!</li>
+<li>mxauto.by: «Cтудия детейлинга MXAuto». Работаем только с премиум материалами: Hexis и Llumar. Топ-3 студий в РБ.</li>
+<li>wrapex.by: «Оклейка авто плёнкой в Минске. Отдельные детали. Полная оклейка. Индивидуальный расчёт». PPF для защиты кузова и винил для смены цвета. Получите расчёт для своего авто.</li>
+<li>vinylstudio.by: «Оклейка авто защитной пленкой». Оклейка авто защитной полиуретановой антигравийной пленкой. Гарантия - 2 года.</li>
+</ul>
+<h2>3. Топ-10 Яндекса по нашим запросам</h2>
+<p>Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.</p>
+<h3>тонировка авто в минске – 166 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://yandex.by/maps/157/minsk/category/car_window_tinting/184105258/">yandex.by</a></li>
+<li><a href="https://megamoika.by/uslugi/tonirovka-avto/">megamoika.by</a></li>
+<li><a href="https://uslugi.yandex.ru/157-minsk/category?text=где%20затонировать%20авто">uslugi.yandex.ru</a></li>
+<li><a href="https://proffilm.by/tonirovka/">proffilm.by</a></li>
+<li><a href="https://sprauto.by/tonirovka">sprauto.by</a></li>
+<li><a href="https://2gis.by/minsk/search/Тонировка%20автомобилей">2gis.by</a></li>
+<li><a href="https://tonirovka-minsk.by/">tonirovka-minsk.by</a></li>
+<li><a href="https://oklei.by/tonirovka/">oklei.by</a></li>
+<li><a href="https://carline.by/uslugi/tonirovka-stekol-avto">carline.by</a></li>
+<li><strong><a href="https://nicecar-center.by/klassicheskaja-kleevaja-tonirovka/">nicecar-center.by</a></strong></li>
+</ol>
+<h3>беспокрасочное удаление вмятин в минске – 126 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://bezvmyatin.by/">bezvmyatin.by</a></li>
+<li><a href="https://yandex.by/maps/157/minsk/search/Беспокрасочное%20удаление%20вмятин/">yandex.by</a></li>
+<li><a href="https://tehcentr.by/udalenie-vmyatin-bez-pokraski">tehcentr.by</a></li>
+<li><a href="https://nopaint.by/">nopaint.by</a></li>
+<li><a href="https://www.pdrcenter.by/">pdrcenter.by</a></li>
+<li><a href="https://vmyatina.by/">vmyatina.by</a></li>
+<li><a href="https://uslugi.yandex.ru/157-minsk/category?text=убрать%20вмятину%20без%20покраски">uslugi.yandex.ru</a></li>
+<li><a href="https://ровно.бел/">ровно.бел</a></li>
+<li><a href="https://dolservise.by/">dolservise.by</a></li>
+<li><a href="https://2gis.by/minsk/search/Удаление%20вмятин%20без%20покраски">2gis.by</a></li>
+</ol>
+<h3>полировка фар минск – 62 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://yandex.by/maps/157/minsk/search/Полировка%20фар/?page=2">yandex.by</a></li>
+<li><a href="https://remont-far.by/services/polirovka-far">remont-far.by</a></li>
+<li><a href="https://megamoika.by/polirovka-avtomobilya/polirovka-far/">megamoika.by</a></li>
+<li><a href="https://zoon.by/minsk/autoservice/type/polirovka_far/">zoon.by</a></li>
+<li><a href="https://minsk100.by/polirovka-far/">minsk100.by</a></li>
+<li><a href="https://dits-servis.by/uslugi/polirovka-far">dits-servis.by</a></li>
+<li><a href="https://uslugi.yandex.ru/157-minsk/category?text=полировка%20фар%20на%20карте">uslugi.yandex.ru</a></li>
+<li><a href="https://retrofitminsk.by/zaschita-far/">retrofitminsk.by</a></li>
+<li><a href="https://www.kufar.by/l/r~minsk/avtosvet-remont-far">kufar.by</a></li>
+<li><strong><a href="https://nicecar-center.by/polirovka-far/">nicecar-center.by</a></strong></li>
+</ol>
+<h3>перетяжка руля в минске – 62 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://yandex.by/maps/157/minsk/search/Перетяжка%20руля/">yandex.by</a></li>
+<li><a href="https://rulevoy.by/">rulevoy.by</a></li>
+<li><a href="https://opletka.by/">opletka.by</a></li>
+<li><a href="https://m-rul.by/">m-rul.by</a></li>
+<li><strong><a href="https://avtotop.by/remont-salona/peretyashka-pokraska-rulya/">avtotop.by</a></strong></li>
+<li><strong><a href="https://d2.by/obtyajka-ryley">d2.by</a></strong></li>
+<li><a href="https://remont-salona.by/uslugi/peretyazhka-salona/peretyazhka-rulya.html">remont-salona.by</a></li>
+<li><a href="https://stozapad.by/uslugi/pereshivka-rulja/">stozapad.by</a></li>
+<li><a href="https://2gis.by/minsk/search/Перетяжка%20руля">2gis.by</a></li>
+<li><a href="https://rs-auto.by/peretyazhka-salona-avto/pereshivka-rulja">rs-auto.by</a></li>
+</ol>
+<h3>химчистка салона автомобиля в минске</h3>
+<p>Мы: <strong>10-е</strong> – <a href="https://mds.by/services/detailing_and_care/car_interior_cleaning">страница</a></p>
+<ol>
+<li><a href="https://yandex.by/maps/157/minsk/search/Химчистка%20салона%20автомобиля/?page=2">yandex.by</a></li>
+<li><a href="https://megamoika.by/himchistka-salona/">megamoika.by</a></li>
+<li><a href="https://texx.by/texx-detailing-car-wash/spektr-uslug/khimchistka-salona/">texx.by</a></li>
+<li><a href="https://2gis.by/minsk/search/Химчистка%20салона%20автомобиля">2gis.by</a></li>
+<li><strong><a href="https://glossguru.by/himchistka">glossguru.by</a></strong></li>
+<li><a href="https://uslugi.yandex.ru/157-minsk/category?text=химчистка%20салона%20автомобиля">uslugi.yandex.ru</a></li>
+<li><a href="https://zoon.by/minsk/autoservice/type/himchistka/">zoon.by</a></li>
+<li><a href="https://drycleaning.by/cars">drycleaning.by</a></li>
+<li><a href="https://dan-mark.by/services/chemical-cleaning.html">dan-mark.by</a></li>
+<li><strong><a href="https://mds.by/services/detailing_and_care/car_interior_cleaning">mds.by</a></strong> – это мы</li>
+</ol>
+<h3>антикоррозийная обработка автомобиля в минске</h3>
+<p>Мы: <strong>7-е</strong> – <a href="https://mds.by/services/anti-corrosion_treatment">страница</a></p>
+<ol>
+<li><a href="https://antikorim.by/antikorrozijnaya-obrabotka-avto">antikorim.by</a></li>
+<li><a href="https://yandex.by/maps/157/minsk/search/Антикор/">yandex.by</a></li>
+<li><strong><a href="https://krown.by/">krown.by</a></strong></li>
+<li><a href="https://24pds.by/antikorroziynaya-obrabotka/">24pds.by</a></li>
+<li><a href="https://megaservice.by/antikorrozijnaya-obrabotka-avto/price/">megaservice.by</a></li>
+<li><a href="https://wurth-antikor.by/">wurth-antikor.by</a></li>
+<li><strong><a href="https://mds.by/services/anti-corrosion_treatment">mds.by</a></strong> – это мы</li>
+<li><a href="https://antikor-podlodka.by/uslugi">antikor-podlodka.by</a></li>
+<li><a href="https://2gis.by/minsk/search/antikorrozijjnaya_obrabotka_avto/rubricId/410">2gis.by</a></li>
+<li><a href="https://antikorr.by/">antikorr.by</a></li>
+</ol>
+<h3>полировка авто минск</h3>
+<p>Мы: <strong>5-е</strong> – <a href="https://mds.by/">страница</a></p>
+<ol>
+<li><a href="https://yandex.by/maps/157/minsk/search/Полировка%20кузова%20автомобиля/">yandex.by</a></li>
+<li><a href="https://avtopolirovka.by/uslugi/polirovka-avtomobilya/polirovka-kuzova">avtopolirovka.by</a></li>
+<li><a href="https://megamoika.by/polirovka-avtomobilya/">megamoika.by</a></li>
+<li><a href="https://texx.by/texx-detailing-car-wash/spektr-uslug/polirovka-kuzova/">texx.by</a></li>
+<li><strong><a href="https://mds.by/">mds.by</a></strong> – это мы</li>
+<li><strong><a href="https://nicecar-center.by/polirovka-kuzova/">nicecar-center.by</a></strong></li>
+<li><a href="https://kwoter.by/uslugi/eksterer/polirovka-kuzova">kwoter.by</a></li>
+<li><strong><a href="https://detailing-pro.by/services/polirovka-avtomobilya/">detailing-pro.by</a></strong></li>
+<li><a href="https://rddetailing.by/prices">rddetailing.by</a></li>
+<li><a href="https://tehcentr.by/polirovka-kuzova-minsk">tehcentr.by</a></li>
+</ol>
+<h3>детейлинг минск</h3>
+<p>Мы: <strong>2-е</strong> – <a href="https://mds.by/">страница</a></p>
+<ol>
+<li><a href="https://yandex.by/maps/157/minsk/category/auto_detailing/9561111444/">yandex.by</a></li>
+<li><strong><a href="https://mds.by/">mds.by</a></strong> – это мы</li>
+<li><strong><a href="https://detailing-pro.by/">detailing-pro.by</a></strong></li>
+<li><a href="https://2gis.by/minsk/search/detejjling/rubricId/110301">2gis.by</a></li>
+<li><strong><a href="https://detailing-minsk.by/">detailing-minsk.by</a></strong></li>
+<li><a href="https://yandex.by/an/count/~h1guIotS_9YyfhCVmnAqUWAGMpoEtgQ5oUpSu2HaRmeMi5AXbUBDp1RkXhlSU7jqLygBZDkFOAt7PeHsFEBfxcEhQlBqTuUhcp4QROwJxAleYTuzsoCHg9ArqJBjhIKpVK5QFdSgCh9YY7X7_j9YY73BuXPu3cjkrzKfSO4s57ajulTjyX2lKgaTTIanXaTufUeZ3aUju_ndMnUJSElWgEDhGQiLZ2wJTNIKkMhASAKv0CkiMCIAAFBh3HHcoCyOcSzucCmiwLCBNJQhWgJZJ8KkBLJOlUgJZIsqkALZEktgAtkZWzArREVswK0BJZKStAS2SlW4CWyAq3AC2RFbICtERWxgrQEkk65XxNSGbNWFwh9crp0oBtRtxMGHbw9SQDF-kAX3kKKz6C00ZVBg8EF5yYwcHWaIdVnChhQ_LjxtvBF-ARJFbkzsBudugXEUN8XJ3PN0w2XjrOZv-BTTaA6Q3fADZwPZAvdVUbtr4O8SusQdx8MqTuyZA6mm0bDsMH0mpICOCLSNIpgK0DbFomJgxhBwowgDDQChxXX1vDoNVAi9giFzbPy9jC1sIOXG3IzJbClQqZLL0no99cAVMw0xS2noIOM6Esk2QHlRhyU8feMelRYDFiZowO86VBQ_QUbLKAJExXg8QrqvcCunFTz4uJm186rsml45q7_40HSJG_ePlN8sMzeJIfXCIw8n8PkDL83gOkDD_X-Vj4d--opO5rPZDxlp_1QMZbmOYJX8wyc-mdIcLIQ45ulKHBG7Ku-uh9Q9ZVH73VobO-DvEr7M01fPl30aAePfmfJXnS_Zj2YAX0AtPE_gvdW8sKN51RGfTaP7kIRoRLY6vIuVKpVNIgYciB_SILQ1n_mObkjcfgYwIZ_HofWXhNKjq7fBDAKwCaF8M0PxnY3rafUV0fBlcfhNBHdWVbljsBvDRax8uZPLCAtcijyohhd65orIXiaDa1xI7aLq4GKtKRbG8qstL0a4s">yandex.by</a></li>
+<li><strong><a href="https://avtotop.by/deteiling/">avtotop.by</a></strong></li>
+<li><a href="https://detailing4me.by/">detailing4me.by</a></li>
+<li><a href="https://texx.by/texx-detailing-car-wash/">texx.by</a></li>
+<li><a href="https://megamoika.by/detejling/">megamoika.by</a></li>
+</ol>
+<h2>4. Темы, где конкуренты видны, а мы нет</h2>
+<p>Всего таких тем по данным Кейсо 694. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.</p>
+<p><strong>Со словом города:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Кто впереди</th>
+<th>Его страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>тонировка авто в минске цены</td>
+<td style="text-align: right;">195</td>
+<td>vinylstudio.by, 3-е</td>
+<td><a href="https://vinylstudio.by/services/tonirovka-stekol">открыть</a></td>
+</tr>
+<tr>
+<td>антикоррозийная обработка автомобиля в минске цены</td>
+<td style="text-align: right;">189</td>
+<td>krown.by, 7-е</td>
+<td><a href="https://krown.by/price/antikor-price">открыть</a></td>
+</tr>
+<tr>
+<td>тонировка авто в минске</td>
+<td style="text-align: right;">166</td>
+<td>glossguru.by, 1-е</td>
+<td><a href="https://glossguru.by/tonirovka">открыть</a></td>
+</tr>
+<tr>
+<td>беспокрасочное удаление вмятин в минске</td>
+<td style="text-align: right;">126</td>
+<td>avtotop.by, 4-е</td>
+<td><a href="https://avtotop.by/deteiling/bespokrasochnoe-udalenie-vmyatin">открыть</a></td>
+</tr>
+<tr>
+<td>химчистка салона автомобиля в минске цены</td>
+<td style="text-align: right;">105</td>
+<td>glossguru.by, 3-е</td>
+<td><a href="https://glossguru.by/himchistka">открыть</a></td>
+</tr>
+<tr>
+<td>тонировка минск</td>
+<td style="text-align: right;">96</td>
+<td>nicecar-center.by, 5-е</td>
+<td><a href="https://nicecar-center.by/klassicheskaja-kleevaja-tonirovka">открыть</a></td>
+</tr>
+<tr>
+<td>krown антикор минск</td>
+<td style="text-align: right;">92</td>
+<td>krown.by, 1-е</td>
+<td><a href="https://krown.by/">открыть</a></td>
+</tr>
+<tr>
+<td>полировка лобового стекла в минске</td>
+<td style="text-align: right;">77</td>
+<td>mxauto.by, 6-е</td>
+<td><a href="https://mxauto.by/services/polirovka-avto/polirovka_lobovogo_stekla_v_minske">открыть</a></td>
+</tr>
+<tr>
+<td>удаление вмятин без покраски в минске</td>
+<td style="text-align: right;">77</td>
+<td>avtotop.by, 4-е</td>
+<td><a href="https://avtotop.by/deteiling/bespokrasochnoe-udalenie-vmyatin">открыть</a></td>
+</tr>
+<tr>
+<td>полировка фар в минске цены</td>
+<td style="text-align: right;">75</td>
+<td>nicecar-center.by, 7-е</td>
+<td><a href="https://nicecar-center.by/polirovka-far">открыть</a></td>
+</tr>
+<tr>
+<td>винил студио минск</td>
+<td style="text-align: right;">67</td>
+<td>vinylstudio.by, 1-е</td>
+<td><a href="https://vinylstudio.by/">открыть</a></td>
+</tr>
+<tr>
+<td>полировка фар минск</td>
+<td style="text-align: right;">62</td>
+<td>nicecar-center.by, 10-е</td>
+<td><a href="https://nicecar-center.by/polirovka-far">открыть</a></td>
+</tr>
+<tr>
+<td>перетяжка руля в минске</td>
+<td style="text-align: right;">62</td>
+<td>d2.by, 2-е</td>
+<td><a href="https://d2.by/obtyajka-ryley">открыть</a></td>
+</tr>
+<tr>
+<td>разрешена ли тонировка в беларуси</td>
+<td style="text-align: right;">62</td>
+<td>wrapex.by, 1-е</td>
+<td><a href="https://wrapex.by/articles/tonirovka-belarus-2026">открыть</a></td>
+</tr>
+<tr>
+<td>краун антикор в минске</td>
+<td style="text-align: right;">61</td>
+<td>krown.by, 1-е</td>
+<td><a href="https://krown.by/">открыть</a></td>
+</tr>
+<tr>
+<td>химчистка авто минск</td>
+<td style="text-align: right;">55</td>
+<td>krown.by, 6-е</td>
+<td><a href="https://krown.by/services/moyka/khimchistka-salon">открыть</a></td>
+</tr>
+<tr>
+<td>кроун антикор минск</td>
+<td style="text-align: right;">51</td>
+<td>krown.by, 1-е</td>
+<td><a href="https://krown.by/">открыть</a></td>
+</tr>
+<tr>
+<td>перетяжка потолка автомобиля в минске цены</td>
+<td style="text-align: right;">46</td>
+<td>avtotop.by, 1-е</td>
+<td><a href="https://avtotop.by/remont-salona/peretyazhka-potolka-v-avtomobile">открыть</a></td>
+</tr>
+<tr>
+<td>мойка двигателя в минске</td>
+<td style="text-align: right;">45</td>
+<td>mxauto.by, 5-е</td>
+<td><a href="https://mxauto.by/services/mojka-v-minske/mojka-dvigatelya">открыть</a></td>
+</tr>
+<tr>
+<td>мойка днища автомобиля в минске</td>
+<td style="text-align: right;">42</td>
+<td>krown.by, 3-е</td>
+<td><a href="https://krown.by/services/moyka/moyka-dnishcha-na-podemnike">открыть</a></td>
+</tr>
+<tr>
+<td>локальная покраска авто в минске</td>
+<td style="text-align: right;">42</td>
+<td>detailing-minsk.by, 8-е</td>
+<td><a href="https://detailing-minsk.by/zashhita-lkp/lokalnaya-pokraska">открыть</a></td>
+</tr>
+<tr>
+<td>тонировка в беларуси</td>
+<td style="text-align: right;">40</td>
+<td>wrapex.by, 2-е</td>
+<td><a href="https://wrapex.by/articles/tonirovka-belarus-2026">открыть</a></td>
+</tr>
+<tr>
+<td>безпокрасочное удаление вмятин минск цены</td>
+<td style="text-align: right;">38</td>
+<td>avtotop.by, 5-е</td>
+<td><a href="https://avtotop.by/deteiling/bespokrasochnoe-udalenie-vmyatin">открыть</a></td>
+</tr>
+<tr>
+<td>перетяжка потолка автомобиля в минске</td>
+<td style="text-align: right;">34</td>
+<td>nicecar-center.by, 4-е</td>
+<td><a href="https://nicecar-center.by/peretjazhka-potolka">открыть</a></td>
+</tr>
+<tr>
+<td>перетяжка салона автомобиля в минске</td>
+<td style="text-align: right;">32</td>
+<td>avtotop.by, 1-е</td>
+<td><a href="https://avtotop.by/peretyazhka-salona-avtomobilya">открыть</a></td>
+</tr>
+<tr>
+<td>перетяжка салона автомобиля в минске цены</td>
+<td style="text-align: right;">28</td>
+<td>avtotop.by, 6-е</td>
+<td><a href="https://avtotop.by/peretyazhka-salona-avtomobilya">открыть</a></td>
+</tr>
+<tr>
+<td>штраф за тонировку в беларуси</td>
+<td style="text-align: right;">28</td>
+<td>autoltddetailing.by, 2-е</td>
+<td><a href="https://autoltddetailing.by/articles/tonirovka-v-belarusi-novye-pravila-2026-i-kak-ne-poluchit-shtraf">открыть</a></td>
+</tr>
+<tr>
+<td>антикорозийка днища автомобиля цена в минске</td>
+<td style="text-align: right;">24</td>
+<td>krown.by, 5-е</td>
+<td><a href="https://krown.by/price/antikor-price">открыть</a></td>
+</tr>
+<tr>
+<td>ремонт салона автомобиля в минске</td>
+<td style="text-align: right;">22</td>
+<td>avtotop.by, 1-е</td>
+<td><a href="https://avtotop.by/remont-salona">открыть</a></td>
+</tr>
+<tr>
+<td>мойка днища автомобиля в минске на подъемнике</td>
+<td style="text-align: right;">21</td>
+<td>krown.by, 1-е</td>
+<td><a href="https://krown.by/services/moyka/moyka-dnishcha-na-podemnike">открыть</a></td>
+</tr>
+<tr>
+<td>химчистка машины минск</td>
+<td style="text-align: right;">20</td>
+<td>glossguru.by, 3-е</td>
+<td><a href="https://glossguru.by/himchistka">открыть</a></td>
+</tr>
+<tr>
+<td>тонировка стекол автомобиля цена минск</td>
+<td style="text-align: right;">20</td>
+<td>avtotop.by, 2-е</td>
+<td><a href="https://avtotop.by/deteiling/tonirovka-stekol-avto">открыть</a></td>
+</tr>
+<tr>
+<td>кровн антикоррозийная обработка минск</td>
+<td style="text-align: right;">20</td>
+<td>krown.by, 1-е</td>
+<td><a href="https://krown.by/">открыть</a></td>
+</tr>
+<tr>
+<td>полировка лобового стекла в минске цены и адреса</td>
+<td style="text-align: right;">19</td>
+<td>riancar.by, 4-е</td>
+<td><a href="https://riancar.by/uslugi/polirovka-avto/polirovka-stekol">открыть</a></td>
+</tr>
+<tr>
+<td>тонировка в рб</td>
+<td style="text-align: right;">19</td>
+<td>autoltddetailing.by, 2-е</td>
+<td><a href="https://autoltddetailing.by/articles/tonirovka-v-belarusi-novye-pravila-2026-i-kak-ne-poluchit-shtraf">открыть</a></td>
+</tr>
+<tr>
+<td>антикорозийка для авто в минске</td>
+<td style="text-align: right;">19</td>
+<td>mxauto.by, 13-е</td>
+<td><a href="https://mxauto.by/services/antikorrozijnaya-obrabotka-avto">открыть</a></td>
+</tr>
+<tr>
+<td>мойка минск</td>
+<td style="text-align: right;">19</td>
+<td>krown.by, 11-е</td>
+<td><a href="https://krown.by/services/moyka/ruchnaya-moyka">открыть</a></td>
+</tr>
+<tr>
+<td>химчистка авто минск цены</td>
+<td style="text-align: right;">17</td>
+<td>glossguru.by, 4-е</td>
+<td><a href="https://glossguru.by/himchistka">открыть</a></td>
+</tr>
+<tr>
+<td>какая тонировка разрешена в беларуси</td>
+<td style="text-align: right;">17</td>
+<td>wrapex.by, 2-е</td>
+<td><a href="https://wrapex.by/articles/tonirovka-belarus-2026">открыть</a></td>
+</tr>
+<tr>
+<td>мойка двигателя паром в минске</td>
+<td style="text-align: right;">17</td>
+<td>detailing-minsk.by, 3-е</td>
+<td><a href="https://detailing-minsk.by/czeny/mojka-avto/dvigatelya/parom">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Общие, без города:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Кто впереди</th>
+<th>Его страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>детейлинг</td>
+<td style="text-align: right;">13 921</td>
+<td>detailing-pro.by, 6-е</td>
+<td><a href="https://detailing-pro.by/">открыть</a></td>
+</tr>
+<tr>
+<td>тонировка</td>
+<td style="text-align: right;">3 957</td>
+<td>nicecar-center.by, 18-е</td>
+<td><a href="https://nicecar-center.by/klassicheskaja-kleevaja-tonirovka">открыть</a></td>
+</tr>
+<tr>
+<td>атермальная пленка</td>
+<td style="text-align: right;">3 130</td>
+<td>avtotop.by, 18-е</td>
+<td><a href="https://avtotop.by/deteiling/atermalnaya-tonirovka">открыть</a></td>
+</tr>
+<tr>
+<td>атермальная тонировка</td>
+<td style="text-align: right;">2 955</td>
+<td>avtotop.by, 19-е</td>
+<td><a href="https://avtotop.by/deteiling/atermalnaya-tonirovka">открыть</a></td>
+</tr>
+<tr>
+<td>тонировка авто</td>
+<td style="text-align: right;">1 952</td>
+<td>nicecar-center.by, 9-е</td>
+<td><a href="https://nicecar-center.by/klassicheskaja-kleevaja-tonirovka">открыть</a></td>
+</tr>
+<tr>
+<td>шумоизоляция автомобиля</td>
+<td style="text-align: right;">1 647</td>
+<td>mxauto.by, 14-е</td>
+<td><a href="https://mxauto.by/services/shumoizolyatsiya-avto-v-minske">открыть</a></td>
+</tr>
+<tr>
+<td>бронепленка</td>
+<td style="text-align: right;">1 581</td>
+<td>avtotop.by, 15-е</td>
+<td><a href="https://avtotop.by/deteiling/okleyka-avto-antigraviynoy-plenkoy">открыть</a></td>
+</tr>
+<tr>
+<td>удаление вмятин без покраски</td>
+<td style="text-align: right;">1 536</td>
+<td>avtotop.by, 3-е</td>
+<td><a href="https://avtotop.by/deteiling/bespokrasochnoe-udalenie-vmyatin">открыть</a></td>
+</tr>
+<tr>
+<td>оклейка авто пленкой</td>
+<td style="text-align: right;">1 472</td>
+<td>avtotop.by, 3-е</td>
+<td><a href="https://avtotop.by/deteiling/okleyka-avto-plenkoy">открыть</a></td>
+</tr>
+<tr>
+<td>шумоизоляция авто</td>
+<td style="text-align: right;">1 386</td>
+<td>mxauto.by, 12-е</td>
+<td><a href="https://mxauto.by/services/shumoizolyatsiya-avto-v-minske">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. Кто ссылается на конкурентов, а на нас нет</h2>
+<p>Всего площадок в выгрузке 184. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.</p>
+<p><strong>Передают вес: статьи, СМИ, форумы, вакансии:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>avtopoisk.top</td>
+<td><a href="https://avtopoisk.top/remont-sidenya-avtomobilya-v-minske">ремонт сиденья автомобиля в минске</a></td>
+<td>d2.by, detailing-pro.by, krown.by</td>
+</tr>
+<tr>
+<td>npr.by</td>
+<td><a href="https://npr.by/avtomobil-mozhno-prosto-obsluzhit-a-mozhno-podarit-cheloveku-emociju-novaya-studiya-mxauto-v-minske">Детейлинг в Минске: новая студия MXauto с уникальным подходом</a></td>
+<td>avtotop.by, mxauto.by</td>
+</tr>
+<tr>
+<td>101-auto.by</td>
+<td><a href="https://101-auto.by/stati/obtyajka-ryley-avto.html">Перетяжка руля авто кожей в Минске: D2 вернет вашему рулевому колесу идеальное с</a></td>
+<td>d2.by, detailing-pro.by</td>
+</tr>
+<tr>
+<td>peugeot-club.by</td>
+<td><a href="https://peugeot-club.by/stati/2023/109_leto/naskolko-effektivna-ustanovka-shumoizolyatsii-na-avtomobili-srednego-klassa-r2174">Насколько эффективна установка шумоизоляции на автомобили среднего класса - Лето</a></td>
+<td>detailing-pro.by, vinylstudio.by</td>
+</tr>
+<tr>
+<td>kufar.by</td>
+<td><a href="https://kufar.by/item/183396139">Антикор KROWN без пескоструя - с гарантией в Минске, цена от 795 р.. - Объявлени</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>teletype.in</td>
+<td><a href="https://teletype.in/@mxauto/QmmM_oJEiB_">MXauto – студия оклейки пленкой в Минске – Teletype</a></td>
+<td>mxauto.by</td>
+</tr>
+<tr>
+<td>rabota.by</td>
+<td><a href="https://rabota.by/employer/4617019">Работа в компании КарПротект в Минске – 4 вакансии на rabota.by</a></td>
+<td>vinylstudio.by</td>
+</tr>
+<tr>
+<td>auto.onliner.by</td>
+<td><a href="https://auto.onliner.by/2026/02/05/tonirovka-5">Тонировка в Минске</a></td>
+<td>avtotop.by</td>
+</tr>
+<tr>
+<td>minsknews.by</td>
+<td><a href="https://minsknews.by/kak-sdelat-himchistku-salona-avtomobilya-svoimi-rukami-poshagovaya-instrukcziya">Как сделать химчистку салона автомобиля своими руками: пошаговая инструкция - Ми</a></td>
+<td>detailing-pro.by</td>
+</tr>
+<tr>
+<td>komkur.info</td>
+<td><a href="https://komkur.info/news-company/chto-takoe-detejling-mashiny-segodnya-v-belarusi">Что такое детейлинг машины сегодня в Беларуси?</a></td>
+<td>avtotop.by</td>
+</tr>
+<tr>
+<td>deal.by</td>
+<td><a href="https://deal.by/cs/9054/p188963-remont-obivki-sidenij.html">Ремонт обивки сидений салона авто: продажа, цена в Минске. Тюнинг и стайлинг авт</a></td>
+<td>d2.by</td>
+</tr>
+<tr>
+<td>moya-semya.ru</td>
+<td><a href="http://moya-semya.ru/index.php?option=com_content&amp;view=category&amp;layout=blog&amp;id=88&amp;Itemid=170&amp;limitstart=26">ВСЕ ЧУДЕСА СВЕТА</a></td>
+<td>glossguru.by</td>
+</tr>
+<tr>
+<td>kv.by</td>
+<td><a href="https://kv.by/information/2015/08/17/gde-mozhno-zakazat-udalenie-vmyatin-bez-pokraski-v-minske-lichnyi-opyt">Где можно заказать удаление вмятин без покраски в Минске. Личный опыт KV.by</a></td>
+<td>detailing-pro.by</td>
+</tr>
+<tr>
+<td>moscow.krown.ru</td>
+<td><a href="https://moscow.krown.ru/news/istoriya-audi-a6-s4-kotoraya-v-seme-uzhe-15-let">История Audi A6 (С4), которая в семье уже 15 лет обзор</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>voran.by</td>
+<td><a href="https://voran.by/news/ekonomika-i-selskoe-khozyaystvo/chto-takoe-deteyling-avto-i-pochemu-on-stal-osobenno-vostrebovan-v-belarusi.html">Что такое детейлинг авто и почему он стал особенно востребован в Беларуси</a></td>
+<td>avtotop.by</td>
+</tr>
+<tr>
+<td>spb.krown.ru</td>
+<td><a href="https://spb.krown.ru/news/jac-j7-kakie-slabye-mesta-kuzova-nashli">Какие слабые места нашли у JAC J7</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>minsk-city.by</td>
+<td><a href="https://minsk-city.by/companies/krown">Краун / Krown центр антикоррозийной обработки в Минске</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>websmi.by</td>
+<td><a href="http://websmi.by/2023/06/gde-v-minske-sleduet-zakazyvat-uslugi-po-shumoizolyacii-avtomobilya">Где в Минске следует заказывать услуги по шумоизоляции автомобиля – Веб-журналис</a></td>
+<td>detailing-pro.by</td>
+</tr>
+<tr>
+<td>krown.ru</td>
+<td><a href="https://krown.ru/news/posmotreli-na-mercedes-benz-w210">"Лупатый», который выжил! Mercedes W210</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>gs.by</td>
+<td><a href="https://gs.by/2026/04/17/kakie-uslugi-deteylinga-samye-populyarnye-v-belarusi">Какие услуги детейлинга самые популярные в Беларуси? - GS.BY</a></td>
+<td>avtotop.by</td>
+</tr>
+<tr>
+<td>yaspravka.com</td>
+<td><a href="https://yaspravka.com/by/minsk/tsentr-antikorroziynoy-obrabotki-krown-1">Центр Антикоррозийной Обработки Krown в Минске</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>forum.onliner.by</td>
+<td><a href="https://forum.onliner.by/viewtopic.php?t=393415">Отделка салона под дерево. - Форум onliner.by</a></td>
+<td>d2.by, detailing-pro.by, krown.by и ещё 1</td>
+</tr>
+<tr>
+<td>realbrest.by</td>
+<td><a href="https://realbrest.by/prosto-dlja-vas/antikorroziinaja-obrabotka-avtomobilja-zachem-i-kakie-preimuschestva-ona-imee.html">Антикоррозийная обработка автомобиля : зачем и какие преимущества она имее – Реа</a></td>
+<td>detailing-pro.by, krown.by, vinylstudio.by</td>
+</tr>
+<tr>
+<td>hh.ru</td>
+<td><a href="https://hh.ru/employer/1018519">Работа в компании Тюнинг - ателье D2 в Москве – актуальные вакансии на hh.ru</a></td>
+<td>d2.by, krown.by</td>
+</tr>
+<tr>
+<td>lidanews.by</td>
+<td><a href="https://lidanews.by/news/life/42699news.html">СКОЛЬКО ВРЕМЕНИ ЗАНИМАЕТ ХИМЧИСТКА АВТО?</a></td>
+<td>avtotop.by, detailing-pro.by</td>
+</tr>
+<tr>
+<td>avgrodno.by</td>
+<td><a href="http://avgrodno.by/samostoyatelnaya-uborka-salona-avto-vs-professionalnaya-himchistka">Самостоятельная уборка салона авто VS профессиональная химчистка - АвтоГродно</a></td>
+<td>avtotop.by, detailing-pro.by</td>
+</tr>
+<tr>
+<td>4esnok.by</td>
+<td><a href="https://4esnok.by/novosti-kompanij/kak-polzovatsya-mojkoj-samoobsluzhivaniya-instrukciya-po-samostoyatelnoj-mojke-avtomobilya">Мойка самообслуживания - удобный и экономичный способ поддерживать автомобиль в </a></td>
+<td>avtotop.by, detailing-pro.by</td>
+</tr>
+<tr>
+<td>smartclub.by</td>
+<td><a href="https://smartclub.by/news/kompleksnaja_shumoizoljacija_avtomobilja_novaja_usluga_v_detejling_centre_detailing_pro/2023-06-28-4072">Комплексная шумоизоляция автомобиля - новая услуга в детейлинг-центре Detailing-</a></td>
+<td>avtotop.by, detailing-pro.by</td>
+</tr>
+<tr>
+<td>bobr.by</td>
+<td><a href="https://bobr.by/news/press-releases/126068">Эффективный локальный кузовной ремонт без покраски. В чём особенности? :: Бобруй</a></td>
+<td>detailing-pro.by</td>
+</tr>
+<tr>
+<td>gorkiv.by</td>
+<td><a href="http://gorkiv.by/dlya-chego-okleivayut-avtomobili-plenkami">Для чего оклеивают автомобили пленками? - Горецкие Новости</a></td>
+<td>avtotop.by</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Справочники: вес не передают, дают упоминание:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>waze.com</td>
+<td><a href="https://waze.com/es-419/live-map/directions/tyuning-atele-d2-proezd-masyukovshina-10-minsk?to=place.w.18022939.179901713.17822734">Información de tráfico en tiempo real para llegar a Тюнинг-ателье D2, проезд Мас</a></td>
+<td>d2.by</td>
+</tr>
+<tr>
+<td>borisov.spravka.by</td>
+<td><a href="https://borisov.spravka.by/tonirovanie-stekol/vinyl-studio-345690500">Vinyl Studio - Минск, ул. Ротмистрова, 61а - адрес, режим работы, телефон и сайт</a></td>
+<td>vinylstudio.by</td>
+</tr>
+<tr>
+<td>evplus.by</td>
+<td><a href="https://evplus.by/katalog-kompanij/mxauto">MXAuto - EVplus.by</a></td>
+<td>autoltddetailing.by, krown.by, mxauto.by и ещё 1</td>
+</tr>
+<tr>
+<td>praca.by</td>
+<td><a href="https://praca.by/organization/131971">ООО "Найскар Центр"</a></td>
+<td>krown.by, nicecar-center.by, vinylstudio.by</td>
+</tr>
+<tr>
+<td>ru.complete-reviews.com</td>
+<td><a href="https://ru.complete-reviews.com/review/krown.by">Отзывы о krown.by Читайте реальные независимые отзывы о Центр антикоррозийной об</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>by.gorodwiki.ru</td>
+<td><a href="https://by.gorodwiki.ru/minsk/centr-antikorroziynoy-zaschity-krown-194505-otzyvy">Центр Антикоррозийной Защиты KROWN ул. Ваупшасова 7а, 43 отзыва</a></td>
+<td>krown.by</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Прочие без веса: отзывы, форумы, каталоги:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ibiz.by</td>
+<td><a href="https://ibiz.by/avtomobilnaya-tehnika-uslugi-transport/avtozapchasti-i-prinadlejnosti/page9">Автозапчасти и принадлежности Беларуси iBiz.by. Cтр. 9</a></td>
+<td>krown.by, nicecar-center.by</td>
+</tr>
+<tr>
+<td>urbanplaces.su</td>
+<td><a href="https://urbanplaces.su/rb_minsk/minsk/card-70000001041945231-riansar">RianСar, Минск (улица Ленина, 50) ― UrbanPlaces.su</a></td>
+<td>riancar.by</td>
+</tr>
+<tr>
+<td>belauction.by</td>
+<td><a href="https://belauction.by/izuchaem-pervyj-sobrannyj-v-belarusi-geely">БелАукцион • «На нем даже Президент проехал». Изучаем первый собранный в Беларус</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>localgo.by</td>
+<td><a href="https://localgo.by/minsk/avtomoyki/krown-avtorizovannyy-tsentr-antikorroziynoy-obrabotki-ooo-oazis-star-13283">Центр антикоррозийной защиты Krown Автомойки в Минске, Ваупшасова 7а-21</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>geely-clubs.ru</td>
+<td><a href="https://geely-clubs.ru/forums/topic/186-antikor-dzhili-atlas-atlas?page=2">Антикор Джили Атлас / Atlas - Страница 2 - Кузов, салон, багажник Geely Atlas - </a></td>
+<td>krown.by, vinylstudio.by</td>
+</tr>
+<tr>
+<td>oil-club.ru</td>
+<td><a href="https://oil-club.ru/forum/topic/18620-antikor-krown?do=findComment&amp;comment=2544190">Антикор KROWN - Страница 5 - Антикоры и преобразователи ржавчины. - Форум oil-cl</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>2ch.life</td>
+<td><a href="https://2ch.life/bi/arch/2017-05-16/res/501249.html">/bi/ - Прикрепленный для ньюфагов.</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>bmwclub.ru</td>
+<td><a href="https://bmwclub.ru/threads/kto-okleival-avto-vinilom.790253">Кто оклеивал авто винилом? BMW Club</a></td>
+<td>vinylstudio.by</td>
+</tr>
+<tr>
+<td>slivki.by</td>
+<td><a href="https://slivki.by/okleyka-avto-minsk-skidka-vinyistudio">Смотрите, какая акция: оклейка автомобиля антигравийной пленкой "Llumar" от комп</a></td>
+<td>vinylstudio.by</td>
+</tr>
+<tr>
+<td>blizko.by</td>
+<td><a href="https://blizko.by/companies/avtomoyka-akwatrans">Автомойка «Акватранс» - ул. Свердлова, 23</a></td>
+<td>nicecar-center.by</td>
+</tr>
+<tr>
+<td>korandovod.ru</td>
+<td><a href="https://korandovod.ru/forum/topic/2628-антикоррозийная-обработка-кто-чем-делал/page/3">Антикоррозийная обработка - кто чем делал? - Страница 3 - Кузов/Тюнинг/Автозвук </a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>2ch.hk</td>
+<td><a href="https://2ch.hk/bi/arch/2017-05-16/res/501249.html">/bi/ - Прикрепленный для ньюфагов.</a></td>
+<td>krown.by</td>
+</tr>
+<tr>
+<td>h9-club.ru</td>
+<td><a href="https://h9-club.ru/threads/Антикорозийная-обработка-Российских-авто.440/page-2">Антикорозийная обработка Российских авто Страница 2 Haval H9 Club</a></td>
+<td>krown.by</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Что раскрыть:</strong> 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.</p>
+<p>Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.</p>
+<style>
+@media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}
+</style></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>

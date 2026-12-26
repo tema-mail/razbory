@@ -1,0 +1,948 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Газ-маг, Болотное: полный разбор</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Газ-маг, Болотное: полный разбор</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>В своём городе первые. По Новосибирску не видны: там начать с котлов.</strong></p>
+<p>Живой Яндекс 26.12: проверено 7 запросов, в топ-10 – 1, на местах 11–30 – 0, остальные ниже. <a href="../">Ко всем проектам</a></p>
+<h2>1. Что делать</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Наше место</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>газовое оборудование болотное</td>
+<td style="text-align: right;">нет данных</td>
+<td><strong>1-е</strong> – <a href="https://gaz-mag.ru/">страница</a></td>
+<td>держать</td>
+</tr>
+<tr>
+<td>радиаторы отопления купить в новосибирске</td>
+<td style="text-align: right;">184</td>
+<td>нет в топ-20</td>
+<td>продаём? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>магазин газового оборудования в новосибирске</td>
+<td style="text-align: right;">113</td>
+<td>нет в топ-20</td>
+<td>дожать каталог: <a href="https://gaz-mag.ru/katalog">открыть</a></td>
+</tr>
+<tr>
+<td>газовый котел купить в новосибирске</td>
+<td style="text-align: right;">80</td>
+<td>нет в топ-20</td>
+<td>дожать первым: <a href="https://gaz-mag.ru/katalog/gazovye-kotly">открыть</a></td>
+</tr>
+<tr>
+<td>купить газовый баллон в новосибирске</td>
+<td style="text-align: right;">72</td>
+<td>нет в топ-20</td>
+<td>продаём? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>электрокотел купить в новосибирске</td>
+<td style="text-align: right;">35</td>
+<td>нет в топ-20</td>
+<td>есть в наличии? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>газгольдер новосибирск</td>
+<td style="text-align: right;">32</td>
+<td>нет в топ-20</td>
+<td>продаём? Тогда сделать страницу.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ближе всего к верху:</strong> газовое оборудование болотное – 1-е.</p>
+<h2>2. Конкуренты и чем они берут</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Конкурент</th>
+<th style="text-align: right;">Запросов в топ-10</th>
+<th style="text-align: right;">Запросов в топ-50</th>
+<th style="text-align: right;">Сайтов ссылается</th>
+<th style="text-align: right;">Объявлений в Яндексе</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Мы – gaz-mag.ru</strong></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td><a href="https://digitronicgas.ru">digitronicgas.ru</a></td>
+<td style="text-align: right;">1 671</td>
+<td style="text-align: right;">12 979</td>
+<td style="text-align: right;">215</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://mirgaza.ru">mirgaza.ru</a></td>
+<td style="text-align: right;">1 481</td>
+<td style="text-align: right;">12 325</td>
+<td style="text-align: right;">489</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://teplovoz-nsk.ru">teplovoz-nsk.ru</a></td>
+<td style="text-align: right;">1 178</td>
+<td style="text-align: right;">4 097</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">76</td>
+</tr>
+<tr>
+<td><a href="https://santsib.ru">santsib.ru</a></td>
+<td style="text-align: right;">748</td>
+<td style="text-align: right;">4 726</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">126</td>
+</tr>
+<tr>
+<td><a href="https://kotel-54.ru">kotel-54.ru</a></td>
+<td style="text-align: right;">584</td>
+<td style="text-align: right;">1 263</td>
+<td style="text-align: right;">798</td>
+<td style="text-align: right;">1 393</td>
+</tr>
+<tr>
+<td><a href="https://gazovyj.ru">gazovyj.ru</a></td>
+<td style="text-align: right;">570</td>
+<td style="text-align: right;">1 042</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://stmsib.ru">stmsib.ru</a></td>
+<td style="text-align: right;">392</td>
+<td style="text-align: right;">2 491</td>
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://atgas.ru">atgas.ru</a></td>
+<td style="text-align: right;">359</td>
+<td style="text-align: right;">1 010</td>
+<td style="text-align: right;">133</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://nsk.kotel-market.ru">nsk.kotel-market.ru</a></td>
+<td style="text-align: right;">253</td>
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">151</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://vezemgaz.ru">vezemgaz.ru</a></td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">712</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.</p>
+<p><strong>Их самые сильные страницы</strong> – готовые образцы, что делать:</p>
+<ul>
+<li>atgas.ru: <a href="https://atgas.ru/katalog/gazgoldery">/katalog/gazgoldery</a> – запросов в топ-10: 190</li>
+<li>teplovoz-nsk.ru: <a href="https://teplovoz-nsk.ru/articles/konditsioner-shchelkaet-treshchit-ili-gudit-diagnostika-zvukov-i-ikh-prichiny">/articles/konditsioner-shchelkaet-treshchit-ili-gudit-diagnostika-zvuk</a> – запросов в топ-10: 128</li>
+<li>digitronicgas.ru: <a href="https://digitronicgas.ru/catalog/ballony_gbo">/catalog/ballony gbo</a> – запросов в топ-10: 110</li>
+<li>gazovyj.ru: <a href="https://gazovyj.ru/sakz-mk-sistema-avtomaticheskogo-kontrolya-zagazovannosti">/sakz-mk-sistema-avtomaticheskogo-kontrolya-zagazovannosti</a> – запросов в топ-10: 80</li>
+<li>mirgaza.ru: <a href="https://mirgaza.ru/brc">/brc</a> – запросов в топ-10: 78</li>
+<li>mirgaza.ru: <a href="https://mirgaza.ru/blog/gbo-na-dizel">/blog/gbo-na-dizel</a> – запросов в топ-10: 72</li>
+<li>digitronicgas.ru: <a href="https://digitronicgas.ru/catalog/4_pokoleniya">/catalog/4 pokoleniya</a> – запросов в топ-10: 65</li>
+<li>vezemgaz.ru: <a href="https://vezemgaz.ru/articles/ustroystvo-propanovogo-ballona">/articles/ustroystvo-propanovogo-ballona</a> – запросов в топ-10: 56</li>
+<li>gazovyj.ru: <a href="https://gazovyj.ru/grpsh-gazoregulyatornyj-punkt-shkafnoj">/grpsh-gazoregulyatornyj-punkt-shkafnoj</a> – запросов в топ-10: 50</li>
+<li>atgas.ru: <a href="https://atgas.ru/katalog/gazgoldery/nazemnye-gazgoldery">/katalog/gazgoldery/nazemnye-gazgoldery</a> – запросов в топ-10: 29</li>
+<li>santsib.ru: <a href="https://santsib.ru/articles/vse_o_akrilovix_vannax/montag_akrilovoi_vanni">/articles/vse o akrilovix vannax/montag akrilovoi vanni</a> – запросов в топ-10: 26</li>
+<li>kotel-54.ru: <a href="https://kotel-54.ru/collection/modulnye-kotelnye-na-dvuh-kotlah">/collection/modulnye-kotelnye-na-dvuh-kotlah</a> – запросов в топ-10: 21</li>
+<li>teplovoz-nsk.ru: <a href="https://teplovoz-nsk.ru/catalog">/catalog</a> – запросов в топ-10: 20</li>
+<li>kotel-54.ru: <a href="https://kotel-54.ru/product/ifs-200-16-izoliruyuschee-soedinenie-dvuhflantsevoe-2">/product/ifs-200-16-izoliruyuschee-soedinenie-dvuhflantsevoe-2</a> – запросов в топ-10: 18</li>
+</ul>
+<p><strong>Что они пишут в рекламе:</strong></p>
+<ul>
+<li>kotel-54.ru: «Модульные котельные с защитой от БПЛА». Большой склад готовой продукции, актуальные цены, актуальные остатки</li>
+<li>kotel-54.ru: «Котлы электрические ФАРТА ИП Волынская Н.Г». Заказывайте товары из категории «Котлы электрические ФАРТА»</li>
+<li>santsib.ru: «Магазин сантехники «Сантехника Сибири» – Новосибирск. Оплата при получении». Сделаем скидку, цена не окончательная! Доставка бесплатно. Оплата по получению. Акция!</li>
+<li>santsib.ru: «Магазин сантехники в Новосибирске». Качественная сантехника в Новосибирске. Поможем с выбором. Приходите!</li>
+<li>teplovoz-nsk.ru: «Интернет-магазин «Тепловоз» в Новосибирске – сантехника». Широкий ассортимент оборудования для инженерных систем отопления и водоснабжения</li>
+<li>teplovoz-nsk.ru: «Тепловоз Новосибирск». Все для отопления и водоснабжения. Большой выбор, выгодные цены.</li>
+<li>digitronicgas.ru: «Магазин автозапчастей для ГБО». Широкий ассортимент. Доступные цены. Высокое качество.</li>
+<li>digitronicgas.ru: «Газовое оборудование для отопления». Широкий выбор газового оборудования. Низкие цены.</li>
+<li>vezemgaz.ru: «Проектирование и монтаж газгольдеров. Под ключ за 1 день». Автономная газификация частных домов и промышленных объектов в Новосибирске и обл.</li>
+<li>stmsib.ru: «Недорогие газовые котлы Hubert. Производство - Шотландия». Работают при –25 °С, при низком давлении воды и газа. Гарантийный срок до 5 лет.</li>
+</ul>
+<h2>3. Топ-10 Яндекса по нашим запросам</h2>
+<p>Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.</p>
+<h3>радиаторы отопления купить в новосибирске – 184 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://novosibirsk.lemanapro.ru/catalogue/radiatory-otopleniya/">novosibirsk.lemanapro.ru</a></li>
+<li><a href="https://variant-a.ru/catalog/alyuminievye_i_bimetallicheskie_radiatory/">variant-a.ru</a></li>
+<li><a href="https://novosibirsk.santehnica.ru/catalog/radiatori/">novosibirsk.santehnica.ru</a></li>
+<li><a href="https://новосибирск.водолей.рф/catalog/otoplenie/radiatory_otopleniya/">новосибирск.водолей.рф</a></li>
+<li><a href="https://colorlon-vtd.ru/catalog/santekhnika_vodosnabzhenie_ventilyatsiya/radiatory_otopleniya/">colorlon-vtd.ru</a></li>
+<li><a href="https://www.vseinstrumenti.ru/category/radiatory-otopleniya-2803/">vseinstrumenti.ru</a></li>
+<li><a href="https://ingenerseti.ru/catalog/radiatory-otopleniya/">ingenerseti.ru</a></li>
+<li><a href="https://novosibirsk.elfgroup.ru/catalog/radiatory-i-komplektuyushchie/">novosibirsk.elfgroup.ru</a></li>
+<li><a href="https://www.avito.ru/novosibirsk/remont_i_stroitelstvo?q=продажа%20радиаторы%20отопления">avito.ru</a></li>
+<li><a href="https://www.rusklimat.ru/novosibirsk/catalog/otopitelnoe-oborudovanie/radiatory-otopleniya">rusklimat.ru</a></li>
+</ol>
+<h3>магазин газового оборудования в новосибирске – 113 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://2gis.ru/novosibirsk/search/Газовое%20оборудование%20магазины">2gis.ru</a></li>
+<li><a href="https://yandex.ru/maps/65/novosibirsk/search/Магазины%20газового%20оборудования/">yandex.ru</a></li>
+<li><a href="https://novosibirsk.lemanapro.ru/catalogue/tovary-dlya-otopleniya-kvartiry-i-dachi/gazovoe-oborudovanie/">novosibirsk.lemanapro.ru</a></li>
+<li><a href="https://zoon.ru/nsk/building/type/gazovoe_oborudovanie/">zoon.ru</a></li>
+<li><a href="https://variant-a.ru/">variant-a.ru</a></li>
+<li><a href="https://sibgazkomplekt.ru/">sibgazkomplekt.ru</a></li>
+<li><a href="https://новосибирск.котельныйсервис.рф/">новосибирск.котельныйсервис.рф</a></li>
+<li><a href="https://navi-novosibirsk.ru/">navi-novosibirsk.ru</a></li>
+<li><a href="https://fakeln.ru/">fakeln.ru</a></li>
+<li><strong><a href="https://www.mirgaza.ru/novosibirsk/">mirgaza.ru</a></strong></li>
+</ol>
+<h3>газовый котел купить в новосибирске – 80 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://novosibirsk.lemanapro.ru/catalogue/kotly-otopitelnye-gazovye/">novosibirsk.lemanapro.ru</a></li>
+<li><a href="https://variant-a.ru/catalog/kotly_gazovye/">variant-a.ru</a></li>
+<li><a href="https://navi-novosibirsk.ru/">navi-novosibirsk.ru</a></li>
+<li><strong><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/gazovye-kotly/">teplovoz-nsk.ru</a></strong></li>
+<li><a href="https://lidertepla.ru/catalog/kotli/gazovie/">lidertepla.ru</a></li>
+<li><a href="https://новосибирск.водолей.рф/catalog/otoplenie/kotelnoe_oborudovanie/kotly_otopitelnye_gazovye/">новосибирск.водолей.рф</a></li>
+<li><a href="https://www.dns-shop.ru/catalog/recipe/5d5095185abc2177/nastennyj/">dns-shop.ru</a></li>
+<li><a href="https://www.vseinstrumenti.ru/category/nastennye-gazovye-kotly-2819/">vseinstrumenti.ru</a></li>
+<li><a href="https://novosibirsk.ttnn.su/category/gazovye-kotly/">novosibirsk.ttnn.su</a></li>
+<li><a href="https://master-water.ru/katalog/kotly-otopitelnye/gazovye/napolnye-gazovye">master-water.ru</a></li>
+</ol>
+<h3>купить газовый баллон в новосибирске – 72 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://novosibirsk.lemanapro.ru/catalogue/gazovye-ballony/">novosibirsk.lemanapro.ru</a></li>
+<li><a href="https://russvoin.ru/gazovyy-ballon">russvoin.ru</a></li>
+<li><a href="https://www.wildberries.ru/catalog/tags/gazovyi-kompozitnyi-ballon">wildberries.ru</a></li>
+<li><a href="https://www.vseinstrumenti.ru/tag-page/gazovye-ballony-polimerno-kompozitnye-74288/">vseinstrumenti.ru</a></li>
+<li><a href="https://www.vseinstrumenti.ru/category/gazovye-ballony-dlya-gorelok-7146/">vseinstrumenti.ru</a></li>
+<li><a href="https://www.avito.ru/novosibirsk/remont_i_stroitelstvo/instrumenty/svarochnoe_oborudovanie/gazovoe_oborudovanie/gazovye_ballony-ASgBAgICBERYoku4ww2a3znKww3w3zm66hS0l5AD?q=газовый%20баллон">avito.ru</a></li>
+<li><strong><a href="https://www.mirgaza.ru/novosibirsk/catalog/ballony-propan/ballony-toroidalnye/">mirgaza.ru</a></strong></li>
+<li><a href="https://promgasnovosib.ru/prays-list_na_ballony">promgasnovosib.ru</a></li>
+<li><a href="https://www.promgaznovosib.ru/catalog/k-8441854-ballony_s_ventilem_kb_2_i_vb_2_dlya_propana">promgaznovosib.ru</a></li>
+<li><a href="https://nsk.artem-tools.ru/catalog/klimaticheskaya-tekhnika/gazovye-ballony/">nsk.artem-tools.ru</a></li>
+</ol>
+<h3>электрокотел купить в новосибирске – 35 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://novosibirsk.lemanapro.ru/catalogue/kotly-otopitelnye-elektricheskie/">novosibirsk.lemanapro.ru</a></li>
+<li><a href="https://www.dns-shop.ru/catalog/recipe/ffeaeacc45610825/elektrokotly/">dns-shop.ru</a></li>
+<li><a href="https://variant-a.ru/catalog/kotly_elektricheskie/">variant-a.ru</a></li>
+<li><strong><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/elektricheskie-kotly/">teplovoz-nsk.ru</a></strong></li>
+<li><a href="https://www.teplodar.ru/catalog/section/otopitelnye-kotly/filter/fuel-is-elektrichestvo/apply/">teplodar.ru</a></li>
+<li><a href="https://www.ozon.ru/category/elektrokotel/">ozon.ru</a></li>
+<li><a href="https://www.vseinstrumenti.ru/category/elektricheskie-kotly-2821/">vseinstrumenti.ru</a></li>
+<li><a href="https://новосибирск.водолей.рф/catalog/otoplenie/kotelnoe_oborudovanie/kotly_otopitelnye_elektricheskie/">новосибирск.водолей.рф</a></li>
+<li><a href="https://katalogtepla.ru/category/otopitelnoe-oborudovanie/elektricheskie-kotly/220-v/">katalogtepla.ru</a></li>
+<li><a href="https://www.etm.ru/catalog/600915_kotly_elektricheskie">etm.ru</a></li>
+</ol>
+<h3>газгольдер новосибирск – 32 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><strong><a href="https://vezemgaz.ru/catalog/">vezemgaz.ru</a></strong></li>
+<li><a href="https://teplovsibiri.ru/">teplovsibiri.ru</a></li>
+<li><a href="https://www.avito.ru/novosibirsk?q=газгольдер">avito.ru</a></li>
+<li><a href="https://novosibirsk.zavod-uzsk.ru/produkciya/rezervuary/gazgoldery-rezervuary-dlya-gaza/">novosibirsk.zavod-uzsk.ru</a></li>
+<li><a href="https://magda-t.ru/gazgolder">magda-t.ru</a></li>
+<li><a href="https://sgg-sib.ru/">sgg-sib.ru</a></li>
+<li><a href="https://teplogazpremium.regtorg.ru/catalog/rubric_4582/">teplogazpremium.regtorg.ru</a></li>
+<li><strong><a href="https://stmsib.ru/catalog/avtonomnaya_gazifikatsiya/mobilnye_gazgoldery/gazgolder_2200litrov/">stmsib.ru</a></strong></li>
+<li><a href="https://novosibirsk.trubtekh.ru/katalog/avtonomnoe_gazosnabzhenie_gazgolder/">novosibirsk.trubtekh.ru</a></li>
+<li><a href="https://www.sibgazservice.ru/avtonomnoe-gazosnabzhenie/">sibgazservice.ru</a></li>
+</ol>
+<h3>газовое оборудование болотное</h3>
+<p>Мы: <strong>1-е</strong> – <a href="https://gaz-mag.ru/">страница</a></p>
+<ol>
+<li><strong><a href="https://gaz-mag.ru/">gaz-mag.ru</a></strong> – это мы</li>
+<li><a href="https://2gis.ru/bolotnoe/firm/70000001075776543">2gis.ru</a></li>
+<li><a href="https://yandex.ru/maps/org/gaz_mag/27999874278/">yandex.ru</a></li>
+<li><a href="https://zoon.ru/nsk/building/magazin_gazovogo_oborudovaniya_v_bolotnom/">zoon.ru</a></li>
+<li><a href="https://m.vk.ru/gazequipshop">m.vk.ru</a></li>
+<li><a href="https://bolotnoe.jsprav.ru/gazovoe-oborudovanie/">bolotnoe.jsprav.ru</a></li>
+<li><a href="https://www.avito.ru/bolotnoe/remont_i_stroitelstvo/instrumenty/svarochnoe_oborudovanie/gazovoe_oborudovanie-ASgBAgICA0RYoku4ww2a3znKww3w3zk">avito.ru</a></li>
+<li><a href="https://novosibirsk.lemanapro.ru/catalogue/tovary-dlya-otopleniya-kvartiry-i-dachi/gazovoe-oborudovanie/">novosibirsk.lemanapro.ru</a></li>
+<li><a href="https://bolotnoe.splitcenter.ru/catalog/kotly/gazovye-kotly/">bolotnoe.splitcenter.ru</a></li>
+<li><a href="https://ruscatalog.org/bolotnoe/6178183-gazovoe-oborudovanie/">ruscatalog.org</a></li>
+</ol>
+<h2>4. Темы, где конкуренты видны, а мы нет</h2>
+<p>Всего таких тем по данным Кейсо 1 046. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.</p>
+<p><strong>Со словом города:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Кто впереди</th>
+<th>Его страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>радиаторы отопления купить в новосибирске</td>
+<td style="text-align: right;">184</td>
+<td>santsib.ru, 9-е</td>
+<td><a href="https://santsib.ru/shop/otoplenie/radiatory">открыть</a></td>
+</tr>
+<tr>
+<td>магазин сантехники в новосибирске</td>
+<td style="text-align: right;">116</td>
+<td>santsib.ru, 2-е</td>
+<td><a href="https://santsib.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>магазин газового оборудования в новосибирске</td>
+<td style="text-align: right;">113</td>
+<td>mirgaza.ru, 3-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk">открыть</a></td>
+</tr>
+<tr>
+<td>счетчик воды купить в новосибирске</td>
+<td style="text-align: right;">72</td>
+<td>teplovoz-nsk.ru, 9-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/schetchiki-vody-i-tepla">открыть</a></td>
+</tr>
+<tr>
+<td>купить газовый баллон в новосибирске</td>
+<td style="text-align: right;">72</td>
+<td>mirgaza.ru, 7-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk/catalog/ballony-propan/ballony-tsilindricheskie">открыть</a></td>
+</tr>
+<tr>
+<td>установка газа на авто в новосибирске цена</td>
+<td style="text-align: right;">58</td>
+<td>mirgaza.ru, 10-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk/ustanovka-gbo">открыть</a></td>
+</tr>
+<tr>
+<td>радиаторы отопления новосибирск</td>
+<td style="text-align: right;">56</td>
+<td>santsib.ru, 9-е</td>
+<td><a href="https://santsib.ru/shop/otoplenie/radiatory">открыть</a></td>
+</tr>
+<tr>
+<td>газовое оборудование новосибирск</td>
+<td style="text-align: right;">35</td>
+<td>mirgaza.ru, 3-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk">открыть</a></td>
+</tr>
+<tr>
+<td>электрокотел купить в новосибирске</td>
+<td style="text-align: right;">35</td>
+<td>teplovoz-nsk.ru, 2-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/elektricheskie-kotly">открыть</a></td>
+</tr>
+<tr>
+<td>котлы новосибирск</td>
+<td style="text-align: right;">35</td>
+<td>nsk.kotel-market.ru, 20-е</td>
+<td><a href="https://nsk.kotel-market.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>купить газовый котел ардерия в новосибирске</td>
+<td style="text-align: right;">33</td>
+<td>nsk.kotel-market.ru, 3-е</td>
+<td><a href="https://nsk.kotel-market.ru/catalog/arderia_1">открыть</a></td>
+</tr>
+<tr>
+<td>газгольдер новосибирск</td>
+<td style="text-align: right;">32</td>
+<td>vezemgaz.ru, 1-е</td>
+<td><a href="https://vezemgaz.ru/catalog">открыть</a></td>
+</tr>
+<tr>
+<td>установка газа на авто в новосибирске</td>
+<td style="text-align: right;">32</td>
+<td>mirgaza.ru, 10-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk/ustanovka-gbo">открыть</a></td>
+</tr>
+<tr>
+<td>редуктор новосибирск</td>
+<td style="text-align: right;">27</td>
+<td>mirgaza.ru, 17-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk/catalog/reduktory">открыть</a></td>
+</tr>
+<tr>
+<td>газгольдер купить в новосибирске для дома</td>
+<td style="text-align: right;">25</td>
+<td>vezemgaz.ru, 1-е</td>
+<td><a href="https://vezemgaz.ru/product-category/gazgoldery-2">открыть</a></td>
+</tr>
+<tr>
+<td>радиатор отопления биметаллический купить в новосибирске</td>
+<td style="text-align: right;">23</td>
+<td>nsk.kotel-market.ru, 14-е</td>
+<td><a href="https://nsk.kotel-market.ru/catalog/bimetallicheskie_radiatory">открыть</a></td>
+</tr>
+<tr>
+<td>электрокотел для отопления частного дома купить в новосибирске</td>
+<td style="text-align: right;">23</td>
+<td>nsk.kotel-market.ru, 13-е</td>
+<td><a href="https://nsk.kotel-market.ru/catalog/elektricheskie_kotly">открыть</a></td>
+</tr>
+<tr>
+<td>купить батарею отопления для квартиры в новосибирске</td>
+<td style="text-align: right;">22</td>
+<td>santsib.ru, 9-е</td>
+<td><a href="https://santsib.ru/shop/otoplenie/radiatory">открыть</a></td>
+</tr>
+<tr>
+<td>радиаторы биметаллические купить в новосибирске</td>
+<td style="text-align: right;">19</td>
+<td>santsib.ru, 8-е</td>
+<td><a href="https://santsib.ru/shop/otoplenie/radiatory/radiatory_bimetallicheskie">открыть</a></td>
+</tr>
+<tr>
+<td>продажа газовых котлов в новосибирске</td>
+<td style="text-align: right;">15</td>
+<td>teplovoz-nsk.ru, 4-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/gazovye-kotly/nastennye">открыть</a></td>
+</tr>
+<tr>
+<td>купить радиаторы отопления в новосибирске дешево биметаллические</td>
+<td style="text-align: right;">14</td>
+<td>teplovoz-nsk.ru, 12-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/pribory-otopleniya-i-komplektuyushchie/radiatory-bimetallicheskie">открыть</a></td>
+</tr>
+<tr>
+<td>заправка газгольдера новосибирск</td>
+<td style="text-align: right;">13</td>
+<td>vezemgaz.ru, 2-е</td>
+<td><a href="https://vezemgaz.ru/services/dostavka-gaza">открыть</a></td>
+</tr>
+<tr>
+<td>купить газгольдер в новосибирске</td>
+<td style="text-align: right;">12</td>
+<td>vezemgaz.ru, 1-е</td>
+<td><a href="https://vezemgaz.ru/catalog">открыть</a></td>
+</tr>
+<tr>
+<td>магазин газовых котлов в новосибирске</td>
+<td style="text-align: right;">12</td>
+<td>teplovoz-nsk.ru, 4-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/gazovye-kotly">открыть</a></td>
+</tr>
+<tr>
+<td>купить батареи для отопления в новосибирске биметаллические</td>
+<td style="text-align: right;">9</td>
+<td>teplovoz-nsk.ru, 7-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/pribory-otopleniya-i-komplektuyushchie/radiatory-bimetallicheskie">открыть</a></td>
+</tr>
+<tr>
+<td>котельное оборудование новосибирск</td>
+<td style="text-align: right;">7</td>
+<td>kotel-54.ru, 2-е</td>
+<td><a href="https://kotel-54.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>полипропиленовые трубы и фитинги купить в новосибирске</td>
+<td style="text-align: right;">7</td>
+<td>teplovoz-nsk.ru, 4-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/truby-i-fasonnye-chasti-k-nim/polipropilenovye-truby-i-fitingi">открыть</a></td>
+</tr>
+<tr>
+<td>магазины сантехники в новосибирске на левом берегу</td>
+<td style="text-align: right;">6</td>
+<td>santsib.ru, 9-е</td>
+<td><a href="https://santsib.ru/shop">открыть</a></td>
+</tr>
+<tr>
+<td>редуктор давления воды купить в новосибирске</td>
+<td style="text-align: right;">6</td>
+<td>teplovoz-nsk.ru, 15-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/zaporno-reguliruyushchaya-armatura/latunnye-regulyatory-davleniya-i-raskhoda">открыть</a></td>
+</tr>
+<tr>
+<td>купить электрический котел в новосибирске</td>
+<td style="text-align: right;">5</td>
+<td>teplovoz-nsk.ru, 3-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/elektricheskie-kotly">открыть</a></td>
+</tr>
+<tr>
+<td>трубчатые радиаторы отопления купить в новосибирске</td>
+<td style="text-align: right;">4</td>
+<td>teplovoz-nsk.ru, 15-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/pribory-otopleniya-i-komplektuyushchie/radiatory-trubchatye">открыть</a></td>
+</tr>
+<tr>
+<td>купить котел китурами в новосибирске</td>
+<td style="text-align: right;">4</td>
+<td>teplovoz-nsk.ru, 1-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/gazovye-kotly/kiturami">открыть</a></td>
+</tr>
+<tr>
+<td>магазины сантехники в новосибирске ассортимент и цены</td>
+<td style="text-align: right;">3</td>
+<td>santsib.ru, 5-е</td>
+<td><a href="https://santsib.ru/shop">открыть</a></td>
+</tr>
+<tr>
+<td>купить радиатор в новосибирске</td>
+<td style="text-align: right;">2</td>
+<td>santsib.ru, 8-е</td>
+<td><a href="https://santsib.ru/shop/otoplenie/radiatory">открыть</a></td>
+</tr>
+<tr>
+<td>газовый котел купить в новосибирске цена для отопления частного дома</td>
+<td style="text-align: right;">1</td>
+<td>nsk.kotel-market.ru, 20-е</td>
+<td><a href="https://nsk.kotel-market.ru/catalog/gazovye_kotly">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Общие, без города:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Кто впереди</th>
+<th>Его страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>газовый баллон</td>
+<td style="text-align: right;">11 290</td>
+<td>mirgaza.ru, 7-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk/catalog/ballony-propan/ballony-tsilindricheskie">открыть</a></td>
+</tr>
+<tr>
+<td>газгольдер</td>
+<td style="text-align: right;">10 153</td>
+<td>vezemgaz.ru, 2-е</td>
+<td><a href="https://vezemgaz.ru/product-category/gazgoldery-2">открыть</a></td>
+</tr>
+<tr>
+<td>радиатор</td>
+<td style="text-align: right;">9 359</td>
+<td>teplovoz-nsk.ru, 13-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/pribory-otopleniya-i-komplektuyushchie/radiatory-bimetallicheskie">открыть</a></td>
+</tr>
+<tr>
+<td>баллон</td>
+<td style="text-align: right;">8 804</td>
+<td>mirgaza.ru, 5-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk/catalog/ballony-propan/ballony-toroidalnye">открыть</a></td>
+</tr>
+<tr>
+<td>газовый котел</td>
+<td style="text-align: right;">7 387</td>
+<td>teplovoz-nsk.ru, 4-е</td>
+<td><a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/gazovye-kotly">открыть</a></td>
+</tr>
+<tr>
+<td>газовое оборудование на автомобиль</td>
+<td style="text-align: right;">6 285</td>
+<td>mirgaza.ru, 1-е</td>
+<td><a href="https://mirgaza.ru/msk/ustanovka-gbo">открыть</a></td>
+</tr>
+<tr>
+<td>установка газового оборудования на автомобиль</td>
+<td style="text-align: right;">3 326</td>
+<td>mirgaza.ru, 1-е</td>
+<td><a href="https://mirgaza.ru/msk/ustanovka-gbo">открыть</a></td>
+</tr>
+<tr>
+<td>газовое оборудование</td>
+<td style="text-align: right;">3 109</td>
+<td>mirgaza.ru, 3-е</td>
+<td><a href="https://mirgaza.ru/msk/ustanovka-gbo">открыть</a></td>
+</tr>
+<tr>
+<td>газовый баллон 50 литров</td>
+<td style="text-align: right;">2 150</td>
+<td>digitronicgas.ru, 12-е</td>
+<td><a href="https://digitronicgas.ru/catalog/ballony_gazovye_50_litrov">открыть</a></td>
+</tr>
+<tr>
+<td>газовый баллон купить</td>
+<td style="text-align: right;">2 063</td>
+<td>mirgaza.ru, 8-е</td>
+<td><a href="https://mirgaza.ru/novosibirsk/catalog/ballony-propan/ballony-tsilindricheskie">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. Кто ссылается на конкурентов, а на нас нет</h2>
+<p>Всего площадок в выгрузке 771. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.</p>
+<p><strong>Передают вес: статьи, СМИ, форумы, вакансии:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>novosibirsk.hh.ru</td>
+<td><a href="https://novosibirsk.hh.ru/employer/5707873">Работа в компании Везёмгаз в Новосибирске – актуальные вакансии на novosibirsk.h</a></td>
+<td>vezemgaz.ru</td>
+</tr>
+<tr>
+<td>nsk.rabota.ru</td>
+<td><a href="https://nsk.rabota.ru/company/5000999">Компания Тепловоз в Новосибирске: информация о компании, проверка работодателя</a></td>
+<td>teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>ntdtv.ru</td>
+<td><a href="https://ntdtv.ru/biznes-vozmozhnosti/akrilovye-vanny-v-novosibirske">Акриловые ванны в Новосибирске – Новости мира сегодня NTD</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>chiptuner.ru</td>
+<td><a href="http://chiptuner.ru/forum/showthread.php?t=92228">ГБО не диагностируется - ChipTuner Forum</a></td>
+<td>digitronicgas.ru, mirgaza.ru</td>
+</tr>
+<tr>
+<td>manuali.top</td>
+<td><a href="https://manuali.top/vt-mr01-n-0603-instrukcziya">Vt mr01 n 0603 инструкция - Инструкции, руководства, мануалы</a></td>
+<td>stmsib.ru, teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>propan.ru</td>
+<td><a href="https://propan.ru/forum/viewtopic.php?t=8786">Upgrade Digitronic-Lovato to Digitronic 3d Power - Пропан .Ру</a></td>
+<td>digitronicgas.ru, mirgaza.ru</td>
+</tr>
+<tr>
+<td>penza-post.ru</td>
+<td><a href="http://penza-post.ru/chto-mozhet-predlozhit-magazin-gbo.dhtm">Что может предложить магазин ГБО</a></td>
+<td>digitronicgas.ru</td>
+</tr>
+<tr>
+<td>baxi.ru</td>
+<td><a href="https://baxi.ru/sales/shops">Где купить BAXI – адреса дилеров и магазинов котлы БАКСИ</a></td>
+<td>teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>ffclub.ru</td>
+<td><a href="https://ffclub.ru/post/16077252">газ-бензин архив (с. 304) - Мусор</a></td>
+<td>digitronicgas.ru</td>
+</tr>
+<tr>
+<td>astana.hh.kz</td>
+<td><a href="https://astana.hh.kz/employer/5707873">Работа в компании Везёмгаз в Астане – актуальные вакансии на astana.hh.kz</a></td>
+<td>vezemgaz.ru</td>
+</tr>
+<tr>
+<td>mirgbo.ru</td>
+<td><a href="https://mirgbo.ru/car/show/gaz-3302-biznes-2017-106-2-7-l-c">Установка ГБО на ГАЗ 3302 Бизнес 2017 2.7 106л.c. в Сочи, цены подключения газа </a></td>
+<td>mirgaza.ru</td>
+</tr>
+<tr>
+<td>ruward.ru</td>
+<td><a href="https://ruward.ru/cases/7465">Альянс Транс Газ</a></td>
+<td>atgas.ru</td>
+</tr>
+<tr>
+<td>rosstin.ru</td>
+<td><a href="https://rosstin.ru/dilery-v-regionah">Где купить дымоходы РосстИН в регионах России</a></td>
+<td>stmsib.ru</td>
+</tr>
+<tr>
+<td>lada-largus.com</td>
+<td><a href="http://lada-largus.com/forum/thread99-1085.html">Газовое оборудование, ГБО на Ларгус см. пост #1 - Лада Ларгус клуб</a></td>
+<td>mirgaza.ru</td>
+</tr>
+<tr>
+<td>iqquran.org</td>
+<td><a href="https://iqquran.org/arts/gazovy-adapter-perekhodnik">Газовый адаптер переходник</a></td>
+<td>atgas.ru</td>
+</tr>
+<tr>
+<td>duster-clubs.ru</td>
+<td><a href="http://duster-clubs.ru/forum/showthread.php?t=1351&amp;page=69">Бензин Газ - Страница 69 - Форум Клуба Рено Дастер / Renault Duster Club</a></td>
+<td>mirgaza.ru</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Справочники: вес не передают, дают упоминание:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spravkainform.ru</td>
+<td><a href="https://spravkainform.ru/russia/novosibirsk/teplovoz-105774919">ТЕПЛОВОЗ в Новосибирске - адрес, телефон, отзывы</a></td>
+<td>atgas.ru, mirgaza.ru, santsib.ru и ещё 2</td>
+</tr>
+<tr>
+<td>asktel.ru</td>
+<td><a href="https://asktel.ru/novosibirsk/kotel/kotel-54">Котел-54, интернет-магазин оборудования, Новосибирск, Аникина, 6 - 325 офис, 3 э</a></td>
+<td>gazovyj.ru, kotel-54.ru, mirgaza.ru и ещё 1</td>
+</tr>
+<tr>
+<td>urbanplaces.su</td>
+<td><a href="https://urbanplaces.su/ru_novosibirskaya-oblast/novosibirsk-gorodskoj-okrug-novosibirsk/card-2465178-teplovoz">ТЕПЛОВОЗ, Новосибирск (Троллейная, 87 к1) ― UrbanPlaces.su</a></td>
+<td>atgas.ru, stmsib.ru, teplovoz-nsk.ru и ещё 1</td>
+</tr>
+<tr>
+<td>aqua-grad.ru</td>
+<td><a href="https://aqua-grad.ru/komp/teplovoz-novosibirsk">Купить сантехнику в компании Тепловоз в г. Новосибирск, Троллейная ул., 87, корп</a></td>
+<td>gazovyj.ru, stmsib.ru, teplovoz-nsk.ru и ещё 1</td>
+</tr>
+<tr>
+<td>novosibirsk.spravka.city</td>
+<td><a href="https://novosibirsk.spravka.city/company/gazagrosnab">ВезёмГаз на проспект Димитрова - отзывы, адрес и телефон, режим работы - Газовое</a></td>
+<td>santsib.ru, stmsib.ru, vezemgaz.ru</td>
+</tr>
+<tr>
+<td>2sp.me</td>
+<td><a href="https://2sp.me/ru/novosibirsk/company/teplovoz">ТЕПЛОВОЗ, офис - Насосное оборудование в Новосибирске</a></td>
+<td>mirgaza.ru, teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>ofcheck.ru</td>
+<td><a href="https://ofcheck.ru/organization/5404095920/540401001/teplovoz">ИНН 5404095920 - ООО "ТЕПЛОВОЗ" - Новосибирск</a></td>
+<td>atgas.ru, teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>help-tel.ru</td>
+<td><a href="https://help-tel.ru/novosibirsk-city/prom-tovari/oborudovanie/nasosnoe-oborudovanie/open-2616209">ТЕПЛОВОЗ в Новосибирске по адресу Троллейная, 87 к1, 7 офис, 2 этаж Контакты</a></td>
+<td>atgas.ru, teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>ruscatalog.org</td>
+<td><a href="https://ruscatalog.org/novosibirsk/1161322-santekhnika-sibiri">Сантехника Сибири в Новосибирске, проспект Дзержинского, 81А: телефон, режим раб</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>otzyvru.com</td>
+<td><a href="https://otzyvru.com/internet-magazin-santehnika-sibiri/novosibirsk-kombinatskiy-pereulok-3-korpus-6">Интернет магазин «Сантехника Сибири», Новосибирск, Комбинатский переулок, 3 корп</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>cityorg.net</td>
+<td><a href="http://cityorg.net/novosibirsk/gazagrosnab">ВезёмГаз ( 73832991001) по адресу: Новосибирск, Инская, 67, 2 блок. Контакты, от</a></td>
+<td>vezemgaz.ru</td>
+</tr>
+<tr>
+<td>firmdigest.ru</td>
+<td><a href="https://firmdigest.ru/novosibirsk/santehnika-sibiri_PWU3IE">Сантехника Сибири, Новосибирск, интернет-магазин, 7 (383) 380-65-98, на ул. Инду</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>strananaladoni.ru</td>
+<td><a href="https://strananaladoni.ru/russia/novosibirsk/firm/santehnika-sibiri-koroleva-40-k15">Сантехника Сибири, контакты 73833806598 и индекс в Новосибирске</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>complan.pro</td>
+<td><a href="https://complan.pro/organization/1195476078324-teplovoz">Компания "ТЕПЛОВОЗ" - Новосибирск - Директор - Житков Илья Владимирович</a></td>
+<td>teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>totadres.ru</td>
+<td><a href="https://totadres.ru/samara/org/mir_gaza/1215409">Мир газа, улица Товарная, дом 8, Самара – адрес, часы работы, телефон</a></td>
+<td>atgas.ru, mirgaza.ru, santsib.ru</td>
+</tr>
+<tr>
+<td>rting.ru</td>
+<td><a href="https://rting.ru/gorno-altajsk/co/vezem_gaz/477441">ВЕЗЕМ ГАЗ, ул. Чемальская, д. 24, Горно-Алтайск</a></td>
+<td>atgas.ru, santsib.ru, vezemgaz.ru</td>
+</tr>
+<tr>
+<td>orgzz.ru</td>
+<td><a href="https://orgzz.ru/msk/co/didzhitronik/979005">Диджитроник, Ильменский проезд, 9, с. 1, Москва</a></td>
+<td>digitronicgas.ru, santsib.ru, vezemgaz.ru</td>
+</tr>
+<tr>
+<td>bigspravka.ru</td>
+<td><a href="https://bigspravka.ru/samara/gbo">Гбо в Самаре - сайты, телефоны, адреса, отзывы и графики работы</a></td>
+<td>atgas.ru, mirgaza.ru, santsib.ru</td>
+</tr>
+<tr>
+<td>checko.ru</td>
+<td><a href="https://checko.ru/company/teplovoz-1195476078324">ООО "ТЕПЛОВОЗ" - Директор Житков Илья Владимирович - ИНН 5404095920</a></td>
+<td>stmsib.ru, teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>zachestnyibiznes.ru</td>
+<td><a href="https://zachestnyibiznes.ru/company/ul/1112031003248_2013002841_">КОНТРОЛЬНО-СЧЕТНАЯ «ПАЛАТА ГОРОДА ГРОЗНОГО» (ИНН 2013002841) Грозный – реквизиты</a></td>
+<td>atgas.ru, mirgaza.ru</td>
+</tr>
+<tr>
+<td>orgpage.ru</td>
+<td><a href="https://orgpage.ru/moskva/digitronic-5526676.html">DIGITRONIC, ООО Москва - телефон, адрес, контакты. Отзывы о DIGITRONIC (Бескудни</a></td>
+<td>atgas.ru, digitronicgas.ru</td>
+</tr>
+<tr>
+<td>rubrikator.org</td>
+<td><a href="https://rubrikator.org/russia/svetlograd/mir-gaza">Мир Газа – Октябрьская улица 116, Светлоград (отзывы, телефон и режим работы) Ру</a></td>
+<td>mirgaza.ru, vezemgaz.ru</td>
+</tr>
+<tr>
+<td>ru.complete-reviews.com</td>
+<td><a href="https://ru.complete-reviews.com/review/mirgaza.ru">Отзывы о mirgaza.ru Читайте реальные независимые отзывы о "Мир газа" - газобалон</a></td>
+<td>mirgaza.ru, stmsib.ru</td>
+</tr>
+<tr>
+<td>tindal.ru</td>
+<td><a href="https://tindal.ru/aksay/auto/mir-gaza-avtoservis-na-ulice-sholokhova-3">Мир Газа, торговая компания в Аксае - адрес, телефон ☎️, отзывы о автосервисе ℹ️</a></td>
+<td>atgas.ru, mirgaza.ru</td>
+</tr>
+<tr>
+<td>spravka-region.ru</td>
+<td><a href="https://spravka-region.ru/aksay-city/open-131/Mir-Gaza-torgovaa-kompania-56">Мир Газа, торговая компания в Аксае, Шолохова, 3/2 адрес, телефон, режим работы,</a></td>
+<td>mirgaza.ru, vezemgaz.ru</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Прочие без веса: отзывы, форумы, каталоги:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>companium.ru</td>
+<td><a href="https://companium.ru/id/1195476078324-teplovoz">ООО "ТЕПЛОВОЗ" – Новосибирск – Директор Житков И. В. – ИНН 5404095920</a></td>
+<td>atgas.ru, teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>electric-220.ru</td>
+<td><a href="https://electric-220.ru/store/novosibirsk/santehnika-sibiri-158312379853">Сантехника Сибири - купить электрику в Новосибирске на Комбинатский переулок, 3,</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>plumberonline.ru</td>
+<td><a href="https://plumberonline.ru/schetchik/novosibirsk/teplovoz-120516115929">"Тепловоз" - установка и поверка счетчиков воды в Новосибирске: 100 отзывов, цен</a></td>
+<td>teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>странаналадони.рф</td>
+<td><a href="https://странаналадони.рф/новосибирск/фирма/сантехника-сибири">Сантехника Сибири, вид деятельности и отзывы в Новосибирске</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>soboly.com</td>
+<td><a href="https://soboly.com/купить-унитаз-в-леруа-мерлен-новосибирск">купить унитаз в леруа мерлен новосибирск</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>agrobook.ru</td>
+<td><a href="https://agrobook.ru/ads/3638">Объявления: Новосибирск agrobook.ru</a></td>
+<td>vezemgaz.ru</td>
+</tr>
+<tr>
+<td>watermeterpro.ru</td>
+<td><a href="https://watermeterpro.ru/novosibirsk/teplovoz-120516115929">Тепловоз - замена счетчиков воды в Новосибирске: Рейтинг 4.9/5 ★ на основе 120 о</a></td>
+<td>teplovoz-nsk.ru</td>
+</tr>
+<tr>
+<td>novosibirsk.yp.ru</td>
+<td><a href="https://novosibirsk.yp.ru/detail/id/santekhnika_sibiri_internet_magazin_1694101">САНТЕХНИКА СИБИРИ, интернет-магазин, Новосибирск, Красный проспект, дом 220, кор</a></td>
+<td>santsib.ru</td>
+</tr>
+<tr>
+<td>gazelleclub.ru</td>
+<td><a href="https://gazelleclub.ru/forum/topic/579-metan-ekspluatatciia-ustanovka-zapravki/page/129">Метан-эксплуатация, установка, заправки - Страница 129 - ГБО (газ на авто) - Клу</a></td>
+<td>digitronicgas.ru, mirgaza.ru</td>
+</tr>
+<tr>
+<td>forum.adact.ru</td>
+<td><a href="https://forum.adact.ru/topic/28043-programmyobnovlenijadokumentacija-g-b-o/page/4">Программы,обновления,документация Г Б О - Страница 4 - диагностика и настройка Г</a></td>
+<td>digitronicgas.ru, mirgaza.ru</td>
+</tr>
+<tr>
+<td>auto-bk.ru</td>
+<td><a href="https://auto-bk.ru/forum/topic/6514-digitronic/page/12">DIGITRONIC - Страница 12 - Диагностика ГБО - AUTO-BK.RU FORUM</a></td>
+<td>digitronicgas.ru, mirgaza.ru</td>
+</tr>
+<tr>
+<td>t-j.ru</td>
+<td><a href="https://t-j.ru/gazgolder">Газгольдер: что это, виды, принцип действия, как выбрать, плюсы и минусы</a></td>
+<td>atgas.ru</td>
+</tr>
+<tr>
+<td>oil-club.ru</td>
+<td><a href="https://oil-club.ru/forum/topic/9982-gbo-gazoballonnoe-oborudovanie/page/35">ГБО - газобаллонное оборудование - Страница 35 - Топливо и АЗС - Форум oil-club.</a></td>
+<td>mirgaza.ru</td>
+</tr>
+<tr>
+<td>novosibirsk.zarplata.ru</td>
+<td><a href="https://novosibirsk.zarplata.ru/employer/8340752">Активные и проверенные вакансии в компании СоюзТеплоМонтаж. Начни работу в СоюзТ</a></td>
+<td>stmsib.ru</td>
+</tr>
+<tr>
+<td>bmwclub.ru</td>
+<td><a href="https://bmwclub.ru/threads/modulnye-kotelnye.846211">Модульные котельные BMW Club</a></td>
+<td>kotel-54.ru</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Что раскрыть:</strong> 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.</p>
+<p>Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.</p>
+<style>
+@media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}
+</style></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>

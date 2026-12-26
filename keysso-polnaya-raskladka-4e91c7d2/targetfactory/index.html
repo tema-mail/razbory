@@ -1,0 +1,807 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>TargetFactory: полный разбор</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>TargetFactory: полный разбор</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Сайт – одна страница про рекламу во ВКонтакте. Конкурент Posiflora берёт цветочников статьями.</strong></p>
+<p>Живой Яндекс 26.12: проверено 5 запросов, в топ-10 – 0, на местах 11–30 – 0, остальные ниже. <a href="../">Ко всем проектам</a></p>
+<h2>1. Что делать</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Наше место</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>курсы флориста</td>
+<td style="text-align: right;">562</td>
+<td>нет в топ-10</td>
+<td>не наша услуга, мимо</td>
+</tr>
+<tr>
+<td>как открыть цветочный магазин с нуля</td>
+<td style="text-align: right;">155</td>
+<td>нет в топ-20</td>
+<td>статья под наших клиентов</td>
+</tr>
+<tr>
+<td>цветочный бизнес</td>
+<td style="text-align: right;">151</td>
+<td>нет в топ-20</td>
+<td>статья, не первой</td>
+</tr>
+<tr>
+<td>реклама цветочного магазина</td>
+<td style="text-align: right;">57</td>
+<td>нет в топ-20</td>
+<td>сделать первой: это наша услуга</td>
+</tr>
+<tr>
+<td>продвижение цветочного магазина</td>
+<td style="text-align: right;">3</td>
+<td>нет в топ-20</td>
+<td>закрыть страницей «Реклама цветочного магазина»</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2. Конкуренты и чем они берут</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Конкурент</th>
+<th style="text-align: right;">Запросов в топ-10</th>
+<th style="text-align: right;">Запросов в топ-50</th>
+<th style="text-align: right;">Сайтов ссылается</th>
+<th style="text-align: right;">Объявлений в Яндексе</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Мы – targetfactory.ru</strong></td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td><a href="https://lbacademy.ru">lbacademy.ru</a></td>
+<td style="text-align: right;">754</td>
+<td style="text-align: right;">3 089</td>
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://posiflora.com">posiflora.com</a></td>
+<td style="text-align: right;">723</td>
+<td style="text-align: right;">14 300</td>
+<td style="text-align: right;">481</td>
+<td style="text-align: right;">1 472</td>
+</tr>
+<tr>
+<td><a href="https://108floristov.ru">108floristov.ru</a></td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">187</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://novaflo.ru">novaflo.ru</a></td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td><a href="https://academy.lacybird.kz">academy.lacybird.kz</a></td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">163</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://florist.inspiro.pro">florist.inspiro.pro</a></td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">212</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">89</td>
+</tr>
+<tr>
+<td><a href="https://cvetbiz.ru">cvetbiz.ru</a></td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">131</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>На нас сейчас ссылаются:</strong> xploredomains.com.</p>
+<p>Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.</p>
+<p><strong>Их самые сильные страницы</strong> – готовые образцы, что делать:</p>
+<ul>
+<li>lbacademy.ru: <a href="https://lbacademy.ru/enciklopediacvetov">/enciklopediacvetov</a> – запросов в топ-10: 260</li>
+<li>lbacademy.ru: <a href="https://lbacademy.ru/journal/kitchen/modern_florist_2025">/journal/kitchen/modern florist 2025</a> – запросов в топ-10: 124</li>
+<li>posiflora.com: <a href="https://posiflora.com/articles/cvetochnye-rynki-v-moskve">/articles/cvetochnye-rynki-v-moskve</a> – запросов в топ-10: 80</li>
+<li>posiflora.com: <a href="https://posiflora.com/articles/buket-iz-gipsofily-kak-sohranit-svezhest">/articles/buket-iz-gipsofily-kak-sohranit-svezhest</a> – запросов в топ-10: 76</li>
+<li>academy.lacybird.kz: <a href="https://academy.lacybird.kz/journal/guide/flowershop-promotion">/journal/guide/flowershop-promotion</a> – запросов в топ-10: 16</li>
+<li>108floristov.ru: <a href="https://108floristov.ru/blog/nazvanie-tsvetochnogo-magazina">/blog/nazvanie-tsvetochnogo-magazina</a> – запросов в топ-10: 9</li>
+<li>108floristov.ru: <a href="https://108floristov.ru/blog/flowwow-seller">/blog/flowwow-seller</a> – запросов в топ-10: 8</li>
+<li>novaflo.ru: <a href="https://novaflo.ru/blog/reklama-cvetochnogo-magazina">/blog/reklama-cvetochnogo-magazina</a> – запросов в топ-10: 8</li>
+<li>novaflo.ru: <a href="https://novaflo.ru/blog/marketplejsy-cvetov">/blog/marketplejsy-cvetov</a> – запросов в топ-10: 7</li>
+<li>florist.inspiro.pro: <a href="https://florist.inspiro.pro?ybaip=1">?ybaip=1</a> – запросов в топ-10: 4</li>
+</ul>
+<p><strong>Что они пишут в рекламе:</strong></p>
+<ul>
+<li>posiflora.com: «Как запустить прибыльный цветочный бизнес: Открытый магазин, ОКВЭД, продажа букетов». Всё о цветочном бизнесе: как открыть цветочный магазин с нуля, прибыльный бизнес на цветах, какой ОКВЭД выбрать, эффективная продажа цветов и букетов.</li>
+<li>posiflora.com: «Приложение для ведения и контроля цветочного магазина! Учёт товаров и услуг». Не живите в магазине! Контроль заказов и курьеров, касса и учет, поддержка 24/7</li>
+<li>florist.inspiro.pro: «Программа для флористов, цветочного магазина Автоматизация магазина цветов, учет продаж, ведение бизнеса – CRM Inspiro». Программа для цветочного магазина и флористов - CRM Inspiro: автоматизация и учет цветов, касса, система контроля бизнеса Техподдержка, безопасность данных Более 450...</li>
+<li>florist.inspiro.pro: «Программа для управления салоном цветов INSPIRO. Быстро работает. На любом устройстве. Москва». Одна система для всего. Заказы, клиенты, CRM, склад, логистика, витрина, финансы.</li>
+<li>novaflo.ru: «Система для цветочного бизнеса – окупится за месяц». Сайт + Telegram + Max в одной системе. Букеты, склад, доставка, аналитика.</li>
+<li>novaflo.ru: «Программа для цветочного магазина и бизнеса – NovaFlo». Программа для цветочного бизнеса: продажи в Telegram, MAX, на сайте и Флаувау (Flowwow) с единого склада, учёт со сроком годности, букеты, курьеры и CRM.</li>
+<li>lbacademy.ru: «Курсы по созданию креативных букетов - LBAcademy Москва». Вдохновляющие интенсивы и углубленные 5-дневные курсы - выбирайте удобный формат!</li>
+<li>lbacademy.ru: «Онлайн-курсы для флористов - в академии Lacy Bird!». </li>
+</ul>
+<h2>3. Топ-10 Яндекса по нашим запросам</h2>
+<p>Жирным – наши прямые конкуренты и мы сами. Каждая ссылка ведёт на страницу из выдачи.</p>
+<h3>курсы флориста – 562 в месяц</h3>
+<p>Мы: нет в топ-10</p>
+<ol>
+<li><a href="https://www.flowers-details.ru/">flowers-details.ru</a></li>
+<li><a href="https://moscowflowerschool.ru/">moscowflowerschool.ru</a></li>
+<li><a href="https://ncpo.ru/rabochie-spetsialnosti/florist/">ncpo.ru</a></li>
+<li><strong><a href="https://lbacademy.ru/kursy-floristiki-v-moskve">lbacademy.ru</a></strong></li>
+<li><a href="https://skillbox.ru/course/floristics-2/">skillbox.ru</a></li>
+<li><a href="https://kurs-prof.ru/msk/iskusstvo-i-dizayn-msk/kursy-floristov-v-moskve/">kurs-prof.ru</a></li>
+<li><a href="https://www.rbc.ru/courses/floristics">rbc.ru</a></li>
+<li><a href="https://yandex.ru/maps/1/moscow-and-moscow-oblast/search/Курсы%20флористики/">yandex.ru</a></li>
+<li><a href="https://edu.sravni.ru/kursy/rukodelie-floristika/">edu.sravni.ru</a></li>
+<li><a href="https://flowernaschool.ru/">flowernaschool.ru</a></li>
+</ol>
+<h3>как открыть цветочный магазин с нуля – 155 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://e-kontur.ru/enquiry/2576/otkryt-cvetochnyy-magazin-s-nulya">e-kontur.ru</a></li>
+<li><a href="https://www.psbank.ru/business/predprinimatelyam/kak-otkryt-cvetochnyy-magazin">psbank.ru</a></li>
+<li><a href="https://www.moysklad.ru/poleznoe/shablony/biznes-plan-cvetochnogo-magazina/">moysklad.ru</a></li>
+<li><a href="https://www.rbc.ru/industries/news/685013219a7947816a0b0b55">rbc.ru</a></li>
+<li><a href="http://secrets.tbank.ru/biznes-s-nulya/otkryt-cvetochnyy-magazin/">secrets.tbank.ru</a></li>
+<li><a href="https://www.ubrr.ru/dlya-biznesa/podderzhka-biznesa/spravochnik-predprinimatelya/kak-otkryt-cvetochnyy-magazin">ubrr.ru</a></li>
+<li><a href="https://www.lockobank.ru/articles/biznes/kak-otkryt-cvetochnyj-biznes-i-chego-nachat/">lockobank.ru</a></li>
+<li><a href="https://sigma.ru/blog/articles/kak-otkryt-tsvetochnyy-magazin/">sigma.ru</a></li>
+<li><a href="https://rb.ru/reviews/open-flower-shop/">rb.ru</a></li>
+<li><strong><a href="https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovoe-rukovodstvo-v-2026-godu/">posiflora.com</a></strong></li>
+</ol>
+<h3>цветочный бизнес – 151 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="http://secrets.tbank.ru/biznes-s-nulya/otkryt-cvetochnyy-magazin/">secrets.tbank.ru</a></li>
+<li><a href="https://pay.yandex.ru/blog/articles/cvetochnyj-magazin-s-nulya">pay.yandex.ru</a></li>
+<li><a href="https://www.moysklad.ru/poleznoe/shablony/biznes-plan-cvetochnogo-magazina/">moysklad.ru</a></li>
+<li><a href="https://e-kontur.ru/enquiry/2576/otkryt-cvetochnyy-magazin-s-nulya">e-kontur.ru</a></li>
+<li><a href="https://flowwow.com/blog/s-otkrytie-cvetochnogo-magazina/">flowwow.com</a></li>
+<li><a href="https://www.rbc.ru/industries/news/685013219a7947816a0b0b55">rbc.ru</a></li>
+<li><a href="https://tochka.com/knowledge/novyj-biznes/kak-otkryt-cvetochnyj-magazin/">tochka.com</a></li>
+<li><a href="https://sigma.ru/blog/articles/kak-otkryt-tsvetochnyy-magazin/">sigma.ru</a></li>
+<li><a href="https://www.psbank.ru/business/predprinimatelyam/kak-otkryt-cvetochnyy-magazin">psbank.ru</a></li>
+</ol>
+<h3>реклама цветочного магазина – 57 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://flowwow.com/blog/s-reklama-cvetochnogo-magazina/">flowwow.com</a></li>
+<li><strong><a href="https://posiflora.com/advertisement/">posiflora.com</a></strong></li>
+<li><a href="https://ads.vk.ru/insights/kak-reklamirovat-tsvetochnii-magazin-chtobi-uvelichit-prodazhi">ads.vk.ru</a></li>
+<li><a href="https://ru.pinterest.com/ideas/реклама-цветочного-магазина/957819475799/">ru.pinterest.com</a></li>
+<li><a href="https://b2b.yandex.ru/adv/solutions/cases/studiya-tsvetov-sdelala-reklamu-kotoruyu-posmotreli-bolshe-200-000-raz">b2b.yandex.ru</a></li>
+<li><strong><a href="https://novaflo.ru/blog/reklama-cvetochnogo-magazina/">novaflo.ru</a></strong></li>
+<li><a href="https://foodsoul.ru/ru/blog/301-flower-shop-marketing-strategy-guide">foodsoul.ru</a></li>
+<li><strong><a href="https://lbacademy.ru/journal/guide/flowershoppromotion-2025">lbacademy.ru</a></strong></li>
+<li><a href="https://itb-company.com/blog/stati/prodvizhenye-chetochnogo-magazina">itb-company.com</a></li>
+<li><a href="https://petr-panda.ru/reklama-cvetochnogo-magazina-bukety/">petr-panda.ru</a></li>
+</ol>
+<h3>продвижение цветочного магазина – 3 в месяц</h3>
+<p>Мы: нет в топ-20</p>
+<ol>
+<li><a href="https://flowwow.com/blog/s-reklama-cvetochnogo-magazina/">flowwow.com</a></li>
+<li><strong><a href="https://posiflora.com/articles/marketing-dlya-czvetochnogo-magazina-kak-privlech-klientov/">posiflora.com</a></strong></li>
+<li><a href="https://www.sostav.ru/blogs/288080/100688">sostav.ru</a></li>
+<li><strong><a href="https://lbacademy.ru/journal/guide/flowershoppromotion-2025">lbacademy.ru</a></strong></li>
+<li><a href="https://ads.vk.ru/insights/kak-reklamirovat-tsvetochnii-magazin-chtobi-uvelichit-prodazhi">ads.vk.ru</a></li>
+<li><a href="https://www.rush-agency.ru/blog/prodvizhenie-internet-magazina-czvetov/">rush-agency.ru</a></li>
+<li><a href="https://alt-agency.ru/media/tpost/ohff79ckc1-kak-uvelichit-prodazhi-internet-magazina">alt-agency.ru</a></li>
+<li><a href="https://foodsoul.ru/ru/blog/301-flower-shop-marketing-strategy-guide">foodsoul.ru</a></li>
+<li><a href="https://klnv.ru/blog/marketing-prodvizhenie-tsvetochnogo-magazina">klnv.ru</a></li>
+<li><a href="https://victoryagency.ru/blog/ads/reklama-cvetochnogo-magazina-kak-privlech-pokupateley">victoryagency.ru</a></li>
+</ol>
+<h2>4. Темы, где конкуренты видны, а мы нет</h2>
+<p>Всего таких тем по данным Кейсо 370. Ниже – самые нужные: сначала со словом города, потом общие. У общих место конкурента – по Москве.</p>
+<p><strong>Общие, без города:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос</th>
+<th style="text-align: right;">Ищут в месяц</th>
+<th>Кто впереди</th>
+<th>Его страница</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>цветы какие бывают</td>
+<td style="text-align: right;">1 262</td>
+<td>lbacademy.ru, 2-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>популярные цветы</td>
+<td style="text-align: right;">1 084</td>
+<td>posiflora.com, 5-е</td>
+<td><a href="https://posiflora.com/articles/samye-populyarnye-cvety">открыть</a></td>
+</tr>
+<tr>
+<td>флористика</td>
+<td style="text-align: right;">1 037</td>
+<td>posiflora.com, 17-е</td>
+<td><a href="https://posiflora.com/articles/sekrety-floristicheskogo-masterstva">открыть</a></td>
+</tr>
+<tr>
+<td>какие есть цветы</td>
+<td style="text-align: right;">943</td>
+<td>lbacademy.ru, 2-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>цветы список</td>
+<td style="text-align: right;">696</td>
+<td>lbacademy.ru, 3-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>виды цветов для букетов</td>
+<td style="text-align: right;">588</td>
+<td>posiflora.com, 4-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>курсы флориста</td>
+<td style="text-align: right;">562</td>
+<td>lbacademy.ru, 6-е</td>
+<td><a href="https://lbacademy.ru/kursy-floristiki-v-moskve">открыть</a></td>
+</tr>
+<tr>
+<td>цветы для букетов названия с картинками</td>
+<td style="text-align: right;">539</td>
+<td>posiflora.com, 3-е</td>
+<td><a href="https://posiflora.com/katalog-czvetov">открыть</a></td>
+</tr>
+<tr>
+<td>цветы для букетов названия</td>
+<td style="text-align: right;">470</td>
+<td>posiflora.com, 3-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>популярные цветы для букетов</td>
+<td style="text-align: right;">450</td>
+<td>posiflora.com, 13-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>самые популярные цветы</td>
+<td style="text-align: right;">429</td>
+<td>posiflora.com, 7-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>цветы названия с картинками</td>
+<td style="text-align: right;">372</td>
+<td>lbacademy.ru, 3-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>цветы виды и названия</td>
+<td style="text-align: right;">367</td>
+<td>lbacademy.ru, 2-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>красивые названия цветов</td>
+<td style="text-align: right;">338</td>
+<td>lbacademy.ru, 11-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>цветы для букета названия и фото</td>
+<td style="text-align: right;">293</td>
+<td>posiflora.com, 4-е</td>
+<td><a href="https://posiflora.com/katalog-czvetov">открыть</a></td>
+</tr>
+<tr>
+<td>цветы какие бывают для букетов</td>
+<td style="text-align: right;">263</td>
+<td>posiflora.com, 6-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>названия цветов растений</td>
+<td style="text-align: right;">245</td>
+<td>lbacademy.ru, 8-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>мелкие цветы в букете как называются</td>
+<td style="text-align: right;">229</td>
+<td>posiflora.com, 13-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>пассифлора программа для цветочного бизнеса</td>
+<td style="text-align: right;">192</td>
+<td>posiflora.com, 1-е</td>
+<td><a href="https://posiflora.com/">открыть</a></td>
+</tr>
+<tr>
+<td>курсы флористики в москве</td>
+<td style="text-align: right;">187</td>
+<td>lbacademy.ru, 6-е</td>
+<td><a href="https://lbacademy.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>флорист обучение</td>
+<td style="text-align: right;">186</td>
+<td>lbacademy.ru, 6-е</td>
+<td><a href="https://lbacademy.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>lacy bird цветы</td>
+<td style="text-align: right;">178</td>
+<td>lbacademy.ru, 4-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>как открыть цветочный магазин с нуля</td>
+<td style="text-align: right;">155</td>
+<td>posiflora.com, 6-е</td>
+<td><a href="https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovaya-instrukcziya-po-zapusku-biznesa">открыть</a></td>
+</tr>
+<tr>
+<td>школа флористики</td>
+<td style="text-align: right;">153</td>
+<td>lbacademy.ru, 3-е</td>
+<td><a href="https://lbacademy.ru/kursy-floristiki-v-moskve">открыть</a></td>
+</tr>
+<tr>
+<td>виды цветов названия и фото</td>
+<td style="text-align: right;">152</td>
+<td>lbacademy.ru, 2-е</td>
+<td><a href="https://lbacademy.ru/enciklopediacvetov">открыть</a></td>
+</tr>
+<tr>
+<td>цветочный бизнес</td>
+<td style="text-align: right;">151</td>
+<td>posiflora.com, 2-е</td>
+<td><a href="https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovaya-instrukcziya-po-zapusku-biznesa">открыть</a></td>
+</tr>
+<tr>
+<td>какие есть цветы для букетов</td>
+<td style="text-align: right;">148</td>
+<td>posiflora.com, 4-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>название букетов</td>
+<td style="text-align: right;">142</td>
+<td>posiflora.com, 7-е</td>
+<td><a href="https://posiflora.com/articles/kak-pisat-nazvaniya-buketov-dlya-czvetochnogo-magazina-chtoby-ih-bylo-legko-vybirat-klientu-polnoe-rukovodstvo">открыть</a></td>
+</tr>
+<tr>
+<td>цветы в цветочном магазине названия</td>
+<td style="text-align: right;">135</td>
+<td>posiflora.com, 4-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>пышные цветы название</td>
+<td style="text-align: right;">128</td>
+<td>posiflora.com, 17-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+<tr>
+<td>необычные цветы для букетов названия и фото</td>
+<td style="text-align: right;">126</td>
+<td>posiflora.com, 17-е</td>
+<td><a href="https://posiflora.com/articles/neobychnye-czvety-dlya-smelyh-buketov-otkrojte-dlya-sebya-krasotu-protei-banksii-i-kraspedii">открыть</a></td>
+</tr>
+<tr>
+<td>яндекс еда цветы</td>
+<td style="text-align: right;">106</td>
+<td>posiflora.com, 10-е</td>
+<td><a href="https://posiflora.com/yandeks-eda-dlya-czvetochnogo-magazina-kak-podklyuchitsya-i-uvelichit-vyruchku">открыть</a></td>
+</tr>
+<tr>
+<td>цветочный бизнес с нуля с чего начать</td>
+<td style="text-align: right;">94</td>
+<td>posiflora.com, 7-е</td>
+<td><a href="https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovaya-instrukcziya-po-zapusku-biznesa">открыть</a></td>
+</tr>
+<tr>
+<td>курсы флористики в москве для начинающих</td>
+<td style="text-align: right;">93</td>
+<td>lbacademy.ru, 11-е</td>
+<td><a href="https://lbacademy.ru/">открыть</a></td>
+</tr>
+<tr>
+<td>флорист это кто и чем занимается</td>
+<td style="text-align: right;">93</td>
+<td>lbacademy.ru, 4-е</td>
+<td><a href="https://lbacademy.ru/journal/kitchen/modern_florist_2025">открыть</a></td>
+</tr>
+<tr>
+<td>сколько стоит открыть цветочный магазин</td>
+<td style="text-align: right;">92</td>
+<td>posiflora.com, 4-е</td>
+<td><a href="https://posiflora.com/articles/otkrytie-cvetochnogo-magazina-s-nulya-realnaya-smeta-i-chto-obyazatelno-zalozhit-v-byudzhet">открыть</a></td>
+</tr>
+<tr>
+<td>сколько учиться на флориста</td>
+<td style="text-align: right;">90</td>
+<td>posiflora.com, 9-е</td>
+<td><a href="https://posiflora.com/articles/gde-obuchayut-floristov-skolko-stoit-obuchenie-na-florista">открыть</a></td>
+</tr>
+<tr>
+<td>флорист это простыми словами</td>
+<td style="text-align: right;">89</td>
+<td>lbacademy.ru, 5-е</td>
+<td><a href="https://lbacademy.ru/journal/kitchen/modern_florist_2025">открыть</a></td>
+</tr>
+<tr>
+<td>как открыть цветочный магазин</td>
+<td style="text-align: right;">88</td>
+<td>posiflora.com, 6-е</td>
+<td><a href="https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovaya-instrukcziya-po-zapusku-biznesa">открыть</a></td>
+</tr>
+<tr>
+<td>популярные цветы для букетов названия и фото</td>
+<td style="text-align: right;">85</td>
+<td>posiflora.com, 9-е</td>
+<td><a href="https://posiflora.com/kakie-cvety-byvayut-v-cvetochnyh-magazinah">открыть</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. Кто ссылается на конкурентов, а на нас нет</h2>
+<p>Всего площадок в выгрузке 265. Здесь подходящие по теме или городу. По данным Кейсо, нас на них нет; перед размещением проверим каждую вживую.</p>
+<p><strong>Передают вес: статьи, СМИ, форумы, вакансии:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lacybird.com</td>
+<td><a href="https://lacybird.com/ru/academy/online/modern-floral-design">Курс флористики – Современная флористика от Lacy Bird Lacy Bird</a></td>
+<td>academy.lacybird.kz, lbacademy.ru</td>
+</tr>
+<tr>
+<td>skillbox.ru</td>
+<td><a href="https://skillbox.ru/media/design/become-florist">Где учиться на флориста: 10 курсов, которые помогут овладеть навыками / Skillbox</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>thecity.m24.ru</td>
+<td><a href="https://thecity.m24.ru/articles/9637">Где любителям учиться флористике: 5 крутых мастер-классов – Сити</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>smolensk-i.ru</td>
+<td><a href="https://smolensk-i.ru/partners/gde-zakupayut-optom-czvety-dlya-czvetochnyh-magazinov_535122">Где закупают оптом цветы для цветочных магазинов - Это интересно Информагентство</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>kaluga-poisk.ru</td>
+<td><a href="https://kaluga-poisk.ru/news/novosti-kompanii/vendingovyy-apparat-po-prodazhe-tsvetov-innovatsiya-dlya-tsvetochnogo-biznesa">Вендинговый аппарат по продаже цветов: инновация для цветочного бизнеса</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>hf.ru</td>
+<td><a href="https://hf.ru/services/c/crm_dlya_cvetochnogo_magazina">ТОП 5 CRM для цветочного магазина – рейтинг лучших CRM-систем для цветочного биз</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>kam24.ru</td>
+<td><a href="https://kam24.ru/news/materials/florist-kak-profjessional-v-rabotje-s-cvjetami">Флорист как профессионал в работе с цветами: ИА «Кам 24»</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>tvoy-bor.ru</td>
+<td><a href="https://tvoy-bor.ru/articles/all/2024/06/17/325244.html">К вопросу об актуальности работы флористов –</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>gus-info.ru</td>
+<td><a href="https://gus-info.ru/digest/digest_1847.html">Оптовая покупка цветов</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>picktech.ru</td>
+<td><a href="https://picktech.ru/catalog/tsvetochnyy-magazin/compare/posiflora-vs-florapoint">Сравнить решения для цветочного магазина POSiFLORA с FloraPoint 2024: функции пр</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>crmindex.ru</td>
+<td><a href="https://crmindex.ru/products/posiflora">POSIFLORA - Обзор и Сравнение с другими CRM CRMindex</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>journal.timepad.ru</td>
+<td><a href="https://journal.timepad.ru/news/floristika">Флористика с нуля: Как заняться цветочным хобби - Спасите мои выходные</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>alataucitybank.kz</td>
+<td><a href="https://alataucitybank.kz/business/osim/articles/kak-otkryt-cvetochnyy-magazin">Как открыть цветочный магазин с нуля - пошаговый бизнес-план</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>manuali.top</td>
+<td><a href="https://manuali.top/spiralnaya-tehnika-sborki-buketa-poshagovaya-instrukcziya-dlya-nachinayushhih">Спиральная техника сборки букета пошаговая инструкция для начинающих - Инструкци</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>instruko.top</td>
+<td><a href="https://instruko.top/kak-zavernut-buket-v-plenku-poshagovaya-instrukcziya">Как завернуть букет в пленку пошаговая инструкция - Самые разные инструкции по п</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>e-xecutive.ru</td>
+<td><a href="https://e-xecutive.ru/companies/1983907-simple/news/2097936-servis-posiflora-zapustil-reshenie-dlya-tsvetochnogo-biznesa">Сервис «Посифлора» запустил решение для цветочного бизнеса Executive.ru</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>flowers-expo.ru</td>
+<td><a href="https://flowers-expo.ru/flowers-conf/2022_autumn.html">О конференции - ЦветыCONF 2022 (осень) - Прошедшие конференции - Конференция Цве</a></td>
+<td>florist.inspiro.pro</td>
+</tr>
+<tr>
+<td>cvetloff-ufa.ru</td>
+<td><a href="https://cvetloff-ufa.ru/bukety-do-3500/tproduct/620351570213-buket-rozovaya-elegantnost">Букет "Розовая элегантность"</a></td>
+<td>cvetbiz.ru</td>
+</tr>
+<tr>
+<td>lupinyar.ru</td>
+<td><a href="https://lupinyar.ru/tproduct/308748656312-duo-buket-36">Дуо-букет №36</a></td>
+<td>cvetbiz.ru</td>
+</tr>
+<tr>
+<td>kladovayakatalog.ru</td>
+<td><a href="https://kladovayakatalog.ru/product/lba-букеты-и-композиции-в-стиле-lacy-bird-оксана">LBA Букеты и композиции в стиле Lacy Bird (Оксана Аникина, Павел Полков) - КЛАДО</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>about.flowwow.com</td>
+<td><a href="https://about.flowwow.com/palisadnik">Конкурс проектов 2026 для цветочных предпринимателей от Флаувау</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>i38.ru</td>
+<td><a href="https://i38.ru/ekonomika-potrebitel/chto-nuzhno-dlya-togo-chtobi-otkrit-tsvetochniy-magazin-kommentiruiut-predprinimateli">Что нужно для того, чтобы открыть цветочный магазин? Комментируют предпринимател</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>quasa.io</td>
+<td><a href="https://quasa.io/ru/media/50-kursov-floristiki-luchshie-onlayn-uroki-dlya-sostaviteley-cvetochnyh-kompoziciy">50 курсов флористики: лучшие онлайн-уроки для составителей цветочных композиций</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>pfo.volga.news</td>
+<td><a href="https://pfo.volga.news/694428/article/prilozhenie-uproshayushee-rabotu-floristov-vozmozhnosti-i-preimushestva.html">Приложение, упрощающее работу флористов: возможности и преимущества - Волга Ньюс</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>gardenbgd.ru</td>
+<td><a href="https://gardenbgd.ru/contacts">Контакты Garden Цветы Белгород</a></td>
+<td>cvetbiz.ru</td>
+</tr>
+<tr>
+<td>rostov-na-donu.orgsinfo.ru</td>
+<td><a href="https://rostov-na-donu.orgsinfo.ru/company/3588194-posiflora">Posiflora, программа для учета и контроля в цветочном магазине - Ростов-на-Дону,</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>tvoybuket-tlt.ru</td>
+<td><a href="https://tvoybuket-tlt.ru/8mart">8 Марта Твой Букет Тольятти Лучший выбор цветов и подарков</a></td>
+<td>cvetbiz.ru</td>
+</tr>
+<tr>
+<td>pyatimenutka.ru</td>
+<td><a href="https://pyatimenutka.ru/oformlenie-fasada-tsvetochnogo-magazina">оформление фасада цветочного магазина</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>цветыотдуши.рф</td>
+<td><a href="https://цветыотдуши.рф/tproduct/933940540972-buket-v-korzine-yarkost-dnya">Букет в корзине яркость дня</a></td>
+<td>cvetbiz.ru</td>
+</tr>
+<tr>
+<td>kompanii.top</td>
+<td><a href="https://kompanii.top/istoriya-czvetochnogo-biznesa-v-rossii">История цветочного бизнеса в россии - Kompanii.top - большой справочный портал</a></td>
+<td>florist.inspiro.pro</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Справочники: вес не передают, дают упоминание:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tbank.ru</td>
+<td><a href="https://tbank.ru/reviews/company/posiflora/298298">Posiflora - отзывы и оценки реальных клиентов о компании</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>rting.ru</td>
+<td><a href="https://rting.ru/moskva/co/lacy_bird_academy/1476246">Lacy Bird Academy, Школа современной флористики, Кутузовский пр-кт, 36, строение</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>webcatalog.io</td>
+<td><a href="https://webcatalog.io/ru/apps/posiflora">POSiFLORA – настольное приложение для Mac, Windows, Linux - WebCatalog</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>place-rw.com</td>
+<td><a href="https://place-rw.com/companies/prodaza-programmnogo-obespeceniya/posiflora-prodaza-programmnogo-obespeceniia-0qhj">Отзывы о компании №644290 - Posiflora, Ростов-на-Дону, улица Максима Горького, 1</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>2sp.me</td>
+<td><a href="https://2sp.me/ru/moskva_1656367223/company/lacy-bird-academy-shkola-sovremennoy-floristiki">Lacy bird academy, школа современной флористики - Дизайнерские курсы, Москва</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>tindal.ru</td>
+<td><a href="https://tindal.ru/moskva/training/lacy-bird-academy-shkola-dizayna-na-prospekte-kutuzovskom-36s10">Lacy Bird Academy, школа современной флористики в Москве - адрес, телефон ☎️, от</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>pawetta.ru</td>
+<td><a href="https://pawetta.ru/company/posiflora">Вакансии Posiflora - удаленная работа в компании Posiflora – Паветта</a></td>
+<td>posiflora.com</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Прочие без веса: отзывы, форумы, каталоги:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Страница со ссылкой</th>
+<th>На кого ссылается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rutube.ru</td>
+<td><a href="https://rutube.ru/video/9e6ac877cc95583a5aec14cb78183bca">КАК ВЫБРАТЬ ЦВЕТЫ ДЛЯ БУКЕТА СОЧЕТАНИЕ ЦВЕТОВ Мастер-класс флористика - смотреть</a></td>
+<td>lbacademy.ru, posiflora.com</td>
+</tr>
+<tr>
+<td>secrets.tbank.ru</td>
+<td><a href="http://secrets.tbank.ru/biznes-s-nulya/otkryt-cvetochnyy-magazin">Как открыть цветочный магазин с нуля в 2026: пошаговая инструкция, стоимость, с </a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>vc.ru</td>
+<td><a href="https://vc.ru/u/1198303-gde-kurs/710016-top-20-kursov-floristiki-dlya-nachinayushchih-ot-luchshih-onlayn-shkol">ТОП-20 курсов флористики для начинающих от лучших онлайн-школ – Курсы на vc.ru</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>adme.media</td>
+<td><a href="https://adme.media/articles/6-hitrostej-kotorye-pozvolyayut-bez-krupnyh-trat-ukrasit-dom-shikarnym-dolgovechnym-buketom-2526234">Как украсить дом цветами так, чтобы они стояли долго и радовали глаз</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>qna.habr.com</td>
+<td><a href="https://qna.habr.com/q/278316">CRM для небольшого цветочного магазина? – Хабр Q&amp;A</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>tgstat.com</td>
+<td><a href="https://tgstat.com/ru/channel/@posiflora">Telegram-канал "Это ещё цветочки 🌸 POSiFLORA" – @posiflora – TGStat</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>st.org.ru</td>
+<td><a href="http://st.org.ru/Курсы_Цветочный_Бизнес">Бизнес-курсы «открытие цветочного бизнеса»: ТОП-13</a></td>
+<td>lbacademy.ru</td>
+</tr>
+<tr>
+<td>km.ru</td>
+<td><a href="https://km.ru/economics/912381-franshiza-tsvetochnogo-magazina-preimushchestva-biznesa">Франшиза цветочного магазина: преимущества бизнеса KM.RU</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>newsomsk.ru</td>
+<td><a href="https://newsomsk.ru/news/141765-pokupka_jivx_tsvetov_optom_klyucheve_moment_vbora_">Покупка живых цветов оптом: ключевые моменты выбора и приобретения</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>soboly.com</td>
+<td><a href="https://soboly.com/мастер-класс-флористика">мастер класс флористика</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>topsitessearch.com</td>
+<td><a href="https://topsitessearch.com/posiflora.com">Posiflora.com Site</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>forum.opencart-russia.ru</td>
+<td><a href="https://forum.opencart-russia.ru/threads/integracija-s-posiflora.11001">Работа! - Интеграция с posiflora - OpenCart Russia Форум</a></td>
+<td>posiflora.com</td>
+</tr>
+<tr>
+<td>theoryandpractice.ru</td>
+<td><a href="https://theoryandpractice.ru/posts/18097-blizhe-k-prirode-kursy-po-sadovodstvu-floristike-i-landshaftnomu-dizaynu">Ближе к природе: курсы по садоводству, флористике и ландшафтному дизайну</a></td>
+<td>lbacademy.ru</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Что раскрыть:</strong> 1 – задание на первую страницу; 2 – карточки для справочников; 3 – остальные темы и площадки из выгрузки.</p>
+<p>Места – живой Яндекс 26.12.2026, наш город. Число запросов, ссылки и объявления – Кейсо, это оценка. Места после десятого примерные: одна страница выдачи отдаёт от 8 до 14 сайтов.</p>
+<style>
+@media(max-width:640px){td,th{padding:6px;font-size:14px}td{overflow-wrap:break-word}}
+</style></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
