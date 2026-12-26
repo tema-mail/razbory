@@ -669,3 +669,8 @@
 </details>
 
 Прошлые разборы: [что снимать в Кейсо](https://tema-mail.github.io/razbory/keysso-chto-snimat-7b3e94d1/) и [что умеет только он](https://tema-mail.github.io/razbory/keysso-tolko-on-2c8f5a17/).
+
+<style>
+@media(max-width:640px){details thead{display:none}details table,details tbody,details tr,details td{display:block;width:100%}details table{border:0;background:none}details tr{background:var(--card);border:1px solid var(--ln);border-radius:10px;margin:0 0 10px;padding:8px 0}details td{border:0;padding:3px 12px}details td:nth-child(1){font-weight:600}details td:nth-child(2)::before{content:"Мы: ";color:var(--mut)}details td:nth-child(3)::before{content:"Выше: ";color:var(--mut)}details td:nth-child(4)::before{content:"Делать: ";color:var(--mut)}}
+summary{cursor:pointer;color:var(--ac);padding:6px 0}
+</style>
