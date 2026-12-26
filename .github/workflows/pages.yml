@@ -9,7 +9,7 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false  # 26.12.2026: true обрывал сборку при каждом пуше соседних чатов, страницы не выходили
 jobs:
   deploy:
     runs-on: ubuntu-latest
