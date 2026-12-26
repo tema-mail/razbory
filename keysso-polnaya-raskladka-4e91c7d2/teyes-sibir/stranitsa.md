@@ -8,15 +8,15 @@
 
 | Запрос | Ищут в месяц | Наше место | Что делать |
 |---|---:|---|---|
-| шумоизоляция авто новосибирск | 36 | **8-е** – [страница](https://teyes-sibir.ru/services/installing_sound_insulation) | поднять в тройку |
-| установка сигнализации с автозапуском в новосибирске | 40 | **10-е** – [страница](https://teyes-sibir.ru/services/alarm_installation) | поднять выше 5-го |
-| магнитола teyes | 4 273 | **12-е** – [страница](https://teyes-sibir.ru/store/catalog_teyes) | дожать страницу, которая уже стоит в выдаче |
+| шумоизоляция авто новосибирск | 36 | [**8-е**](https://teyes-sibir.ru/services/installing_sound_insulation) | поднять в тройку |
+| установка сигнализации с автозапуском в новосибирске | 40 | [**10-е**](https://teyes-sibir.ru/services/alarm_installation) | поднять выше 5-го |
+| магнитола teyes | 4 273 | [**12-е**](https://teyes-sibir.ru/store/catalog_teyes) | дожать страницу, которая уже стоит в выдаче |
 | автозвук новосибирск | 376 | нет в топ-30 | дожать: [открыть](https://teyes-sibir.ru/services/installing_car_audio) |
 | автоэлектрик в новосибирске | 258 | нет в топ-30 | страницы нет. Делаем услугу – сделать |
 | полировка фар в новосибирске | 145 | нет в топ-30 | страницы нет. Делаем услугу – сделать |
 | старлайн новосибирск | 137 | нет в топ-30 | дожать: [открыть](https://teyes-sibir.ru/services/starline) |
 | пандора новосибирск | 128 | нет в топ-30 | отдельной страницы услуги нет – сделать рядом со StarLine |
-| купить магнитолу в новосибирске | 49 | нет в топ-30, по Кейсо 46-е – [страница](https://teyes-sibir.ru/) | дожать раздел магазина: [открыть](https://teyes-sibir.ru/store/catalog/200450602982-magnitoli) |
+| купить магнитолу в новосибирске | 49 | нет в топ-30, по Кейсо [46-е](https://teyes-sibir.ru/) | дожать раздел магазина: [открыть](https://teyes-sibir.ru/store/catalog/200450602982-magnitoli) |
 | установка линз в фары в новосибирске | 33 | нет в топ-30 | страницы нет. Делаем услугу – сделать |
 | установка вебасто в новосибирске | 31 | нет в топ-30 | слова «вебасто» нет в заголовках – добавить: [открыть](https://teyes-sibir.ru/services/installation_of_heating_devices) |
 
@@ -25,29 +25,29 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – teyes-sibir.ru** | 104 | 2 | 5 | |
-| [spartamarket.ru](https://spartamarket.ru) | 1 635 | 69 682 | 367 | 439 |
-| [teyes.com.ru](https://teyes.com.ru) | 1 494 | 28 736 | 363 | 3 434 |
-| [novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru) | 1 084 | 907 | 288 | 0 |
-| [nsk.reaktor24.ru](https://nsk.reaktor24.ru) | 891 | 2 266 | 117 | 0 |
-| [xenonshop54.ru](https://xenonshop54.ru) | 883 | 4 147 | 59 | 120 |
-| [novosibirsk.globaltuning.com](https://novosibirsk.globaltuning.com) | 606 | 354 | 54 | 0 |
-| [azartservice.ru](https://azartservice.ru) | 576 | 1 751 | 107 | 0 |
-| [nskavto54.ru](https://nskavto54.ru) | 290 | 1 368 | 64 | 20 |
-| [r-podkova.ru](https://r-podkova.ru) | 240 | 1 244 | 259 | 71 |
-| [novosibirsk.pandora-alarm.ru](https://novosibirsk.pandora-alarm.ru) | 143 | 170 | 26 | 0 |
-| [avtomaster54.ru](https://avtomaster54.ru) | 127 | 1 756 | 215 | 0 |
-| [nsib.teyes-russia.com](https://nsib.teyes-russia.com) | 120 | 70 | 16 | 0 |
-| [новосибирск.автошум.рф](https://новосибирск.автошум.рф) | 69 | 96 | 74 | 0 |
-| [teyes.nsk.ru](https://teyes.nsk.ru) | 35 | 240 | 4 | 72 |
-| [shumoff54.ru](https://shumoff54.ru) | 14 | 364 | 58 | 0 |
+| Сайт | Топ-10, Новосибирск | Топ-50, Новосибирск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – teyes-sibir.ru** | 19 | 97 | 607 | 5 | 37 |
+| [novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru) | 653 | 903 | 907 | 288 | 0 |
+| [spartamarket.ru](https://spartamarket.ru) | 647 | 1 130 | 69 682 | 367 | 439 |
+| [novosibirsk.globaltuning.com](https://novosibirsk.globaltuning.com) | 447 | 605 | 354 | 54 | 0 |
+| [xenonshop54.ru](https://xenonshop54.ru) | 344 | 596 | 4 147 | 59 | 120 |
+| [nsk.reaktor24.ru](https://nsk.reaktor24.ru) | 297 | 1 054 | 2 266 | 117 | 0 |
+| [teyes.com.ru](https://teyes.com.ru) | 162 | 412 | 28 736 | 363 | 3 434 |
+| [r-podkova.ru](https://r-podkova.ru) | 130 | 726 | 1 244 | 259 | 71 |
+| [nskavto54.ru](https://nskavto54.ru) | 94 | 443 | 1 368 | 64 | 20 |
+| [nsib.teyes-russia.com](https://nsib.teyes-russia.com) | 92 | 131 | 70 | 16 | 0 |
+| [novosibirsk.pandora-alarm.ru](https://novosibirsk.pandora-alarm.ru) | 82 | 118 | 170 | 26 | 0 |
+| [новосибирск.автошум.рф](https://новосибирск.автошум.рф) | 21 | 39 | 96 | 74 | 0 |
+| [avtomaster54.ru](https://avtomaster54.ru) | 17 | 251 | 1 756 | 215 | 0 |
+| [azartservice.ru](https://azartservice.ru) | 15 | 124 | 1 751 | 107 | 0 |
+| [teyes.nsk.ru](https://teyes.nsk.ru) | 0 | 32 | 240 | 4 | 72 |
+| [shumoff54.ru](https://shumoff54.ru) | 0 | 26 | 364 | 58 | 0 |
 
 **На нас сейчас ссылаются:** 2gis.ru, yandex.ru, avtopred.ru, avtoball.ru.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:
@@ -87,7 +87,7 @@
 
 ### магнитола teyes – 4 273 в месяц
 
-Мы: **12-е** – [страница](https://teyes-sibir.ru/store/catalog_teyes)
+Мы: [**12-е**](https://teyes-sibir.ru/store/catalog_teyes)
 
 1. **[teyes.com.ru](https://teyes.com.ru/)**
 2. [ozon.ru](https://www.ozon.ru/category/golovnye-ustroystva-8740/teyes-87208738/)
@@ -177,7 +177,7 @@
 
 ### купить магнитолу в новосибирске – 49 в месяц
 
-Мы: нет в топ-30, по Кейсо 46-е – [страница](https://teyes-sibir.ru/)
+Мы: нет в топ-30, по Кейсо [46-е](https://teyes-sibir.ru/)
 
 1. [dns-shop.ru](https://www.dns-shop.ru/catalog/cf40e206d7d32a88/avtomagnitoly-1din/)
 2. [ozon.ru](https://www.ozon.ru/category/avtomobilnaya-avtomagnitola/)
@@ -192,7 +192,7 @@
 
 ### установка сигнализации с автозапуском в новосибирске – 40 в месяц
 
-Мы: **10-е** – [страница](https://teyes-sibir.ru/services/alarm_installation)
+Мы: [**10-е**](https://teyes-sibir.ru/services/alarm_installation)
 
 1. [avito.ru](https://www.avito.ru/novosibirsk/predlozheniya_uslug?q=установка%20сигнализаций%20с%20автозапуском)
 2. [uslugi.yandex.ru](https://uslugi.yandex.ru/65-novosibirsk/category/remont-avto/tyuning-i-dopoborudovanie/ustanovka-avtosignalizatsij-s-avtozapuskom--5395)
@@ -207,7 +207,7 @@
 
 ### шумоизоляция авто новосибирск – 36 в месяц
 
-Мы: **8-е** – [страница](https://teyes-sibir.ru/services/installing_sound_insulation)
+Мы: [**8-е**](https://teyes-sibir.ru/services/installing_sound_insulation)
 
 1. **[новосибирск.автошум.рф](https://новосибирск.автошум.рф/)**
 2. [2gis.ru](https://2gis.ru/novosibirsk/search/Шумоизоляция%20авто)

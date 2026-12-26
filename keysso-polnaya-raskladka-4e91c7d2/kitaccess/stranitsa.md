@@ -8,9 +8,9 @@
 
 | Запрос | Ищут в месяц | Наше место | Что делать |
 |---|---:|---|---|
-| аксессуары для китайских авто | нет данных | **4-е** – [страница](https://kitaccess.by/) | поднять в тройку: [открыть](https://kitaccess.by/catalog) |
-| запчасти для китайских автомобилей | 576 | **7-е** – [страница](https://kitaccess.by/) | поднять, самый большой спрос: [открыть](https://kitaccess.by/catalog/parts) |
-| аксессуары для lixiang | нет данных | **8-е** – [страница](https://kitaccess.by/cataloglixiang) | поднять: [открыть](https://kitaccess.by/catalog/accessories/lixiang) |
+| аксессуары для китайских авто | нет данных | [**4-е**](https://kitaccess.by/) | поднять в тройку: [открыть](https://kitaccess.by/catalog) |
+| запчасти для китайских автомобилей | 576 | [**7-е**](https://kitaccess.by/) | поднять, самый большой спрос: [открыть](https://kitaccess.by/catalog/parts) |
+| аксессуары для lixiang | нет данных | [**8-е**](https://kitaccess.by/cataloglixiang) | поднять: [открыть](https://kitaccess.by/catalog/accessories/lixiang) |
 | аксессуары для zeekr | нет данных | нет в топ-20 | дожать: [открыть](https://kitaccess.by/catalog/accessories/zeekr) |
 | коврики lixiang l7 | нет данных | нет в топ-20 | есть только товары – сделать раздел ковриков |
 | коврики для zeekr | нет данных | нет в топ-20 | сделать раздел ковриков Zeekr |
@@ -21,24 +21,24 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – kitaccess.by** | 3 | 2 | 2 | |
-| [autofanatik.ru](https://autofanatik.ru) | 1 209 | 7 743 | 260 | 0 |
-| [li-store.ru](https://li-store.ru) | 389 | 816 | 4 | 276 |
-| [liparts.ru](https://liparts.ru) | 340 | 1 015 | 20 | 0 |
-| [liautorussia.ru](https://liautorussia.ru) | 106 | 674 | 19 | 0 |
-| [lizeekr.ru](https://lizeekr.ru) | 74 | 925 | 3 | 0 |
-| [chinadetal.by](https://chinadetal.by) | 58 | 529 | 443 | 3 |
-| [chinazap.by](https://chinazap.by) | 32 | 157 | 5 | 0 |
-| [zeekrtools.ru](https://zeekrtools.ru) | 8 | 102 | 0 | 0 |
-| [lixiang-store.by](https://lixiang-store.by) | 2 | 76 | 0 | 0 |
-| [china-parts.by](https://china-parts.by) | 1 | 22 | 1 | 0 |
+| Сайт | Топ-10, Минск | Топ-50, Минск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – kitaccess.by** | 0 | 1 | 2 | 2 | 0 |
+| [chinadetal.by](https://chinadetal.by) | 32 | 220 | 529 | 443 | 3 |
+| [chinazap.by](https://chinazap.by) | 17 | 43 | 157 | 5 | 0 |
+| [autofanatik.ru](https://autofanatik.ru) | 3 | 16 | 7 743 | 260 | 0 |
+| [china-parts.by](https://china-parts.by) | 0 | 23 | 22 | 1 | 0 |
+| [liautorussia.ru](https://liautorussia.ru) | 0 | 10 | 674 | 19 | 0 |
+| [liparts.ru](https://liparts.ru) | 0 | 5 | 1 015 | 20 | 0 |
+| [li-store.ru](https://li-store.ru) | 0 | 4 | 816 | 4 | 276 |
+| [lixiang-store.by](https://lixiang-store.by) | 0 | 3 | 76 | 0 | 0 |
+| [lizeekr.ru](https://lizeekr.ru) | 0 | 0 | 925 | 3 | 0 |
+| [zeekrtools.ru](https://zeekrtools.ru) | 0 | 0 | 102 | 0 | 0 |
 
 **На нас сейчас ссылаются:** abw.by, china-spareparts.ru.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:
@@ -71,7 +71,7 @@
 
 ### запчасти для китайских автомобилей – 576 в месяц
 
-Мы: **7-е** – [страница](https://kitaccess.by/)
+Мы: [**7-е**](https://kitaccess.by/)
 
 1. **[chinadetal.by](https://chinadetal.by/)**
 2. [armtek.by](https://armtek.by/catalog/chinese-cars)
@@ -100,7 +100,7 @@
 
 ### аксессуары для lixiang
 
-Мы: **8-е** – [страница](https://kitaccess.by/cataloglixiang)
+Мы: [**8-е**](https://kitaccess.by/cataloglixiang)
 
 1. **[lixiang-store.by](https://lixiang-store.by/accessories)**
 2. [ozon.by](https://ozon.by/category/avtoaksessuary-i-oborudovanie-8608/lixiang-100278317/)
@@ -160,7 +160,7 @@
 
 ### аксессуары для китайских авто
 
-Мы: **4-е** – [страница](https://kitaccess.by/)
+Мы: [**4-е**](https://kitaccess.by/)
 
 1. [wildberries.by](https://www.wildberries.by/catalog/tags/dongfeng-aksessuary)
 2. **[chinadetal.by](https://chinadetal.by/)**

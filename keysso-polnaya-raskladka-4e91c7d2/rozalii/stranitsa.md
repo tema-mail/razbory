@@ -16,25 +16,25 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
+| Сайт | Топ-10, Москва | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|
-| **Мы – rozalii.ru** | 0 | 2 | 0 | |
-| [venkionline24.ru](https://venkionline24.ru) | 1 539 | 3 908 | 1 | 3 |
-| [nika-ritual.ru](https://nika-ritual.ru) | 1 063 | 2 734 | 106 | 0 |
-| [купить-венок.рф](https://купить-венок.рф) | 807 | 2 159 | 276 | 158 |
-| [венки24.рф](https://венки24.рф) | 766 | 3 916 | 40 | 0 |
-| [venokshop24.ru](https://venokshop24.ru) | 757 | 20 589 | 267 | 40 |
-| [floritus.com](https://floritus.com) | 670 | 4 336 | 120 | 0 |
-| [venkov.ru](https://venkov.ru) | 568 | 1 358 | 105 | 0 |
-| [horonim-venki.ru](https://horonim-venki.ru) | 468 | 1 717 | 36 | 13 |
-| [mos-venok.ru](https://mos-venok.ru) | 202 | 473 | 20 | 406 |
-| [venki-ritualnye.ru](https://venki-ritualnye.ru) | 144 | 765 | 42 | 0 |
-| [venki-optom.ru](https://venki-optom.ru) | 130 | 790 | 43 | 0 |
-| [ritualopt.su](https://ritualopt.su) | 108 | 500 | 19 | 0 |
-| [ritual-venok.com](https://ritual-venok.com) | 68 | 473 | 13 | 0 |
-| [venki-fenix.ru](https://venki-fenix.ru) | 67 | 267 | 13 | 0 |
+| **Мы – rozalii.ru** | 0 | 0 | 0 | 0 |
+| [venkionline24.ru](https://venkionline24.ru) | от 1 610 | 3 908 | 1 | 3 |
+| [nika-ritual.ru](https://nika-ritual.ru) | 1 181 | 2 734 | 106 | 0 |
+| [купить-венок.рф](https://купить-венок.рф) | 845 | 2 159 | 276 | 158 |
+| [венки24.рф](https://венки24.рф) | от 784 | 3 916 | 40 | 0 |
+| [venokshop24.ru](https://venokshop24.ru) | от 775 | 20 589 | 267 | 40 |
+| [floritus.com](https://floritus.com) | от 740 | 4 336 | 120 | 0 |
+| [venkov.ru](https://venkov.ru) | 580 | 1 358 | 105 | 0 |
+| [horonim-venki.ru](https://horonim-venki.ru) | 495 | 1 717 | 36 | 13 |
+| [mos-venok.ru](https://mos-venok.ru) | 203 | 473 | 20 | 406 |
+| [venki-ritualnye.ru](https://venki-ritualnye.ru) | 151 | 765 | 42 | 0 |
+| [venki-optom.ru](https://venki-optom.ru) | 139 | 790 | 43 | 0 |
+| [ritualopt.su](https://ritualopt.su) | 113 | 500 | 19 | 0 |
+| [venki-fenix.ru](https://venki-fenix.ru) | 76 | 267 | 13 | 0 |
+| [ritual-venok.com](https://ritual-venok.com) | 69 | 473 | 13 | 0 |
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

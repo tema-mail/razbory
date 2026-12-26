@@ -17,22 +17,22 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
+| Сайт | Топ-10, Москва | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|
-| **Мы – alex-krown.com** | 50 | 2 | 4 | |
-| [exotickozha.ru](https://exotickozha.ru) | 764 | 6 158 | 220 | 0 |
-| [crocshop.ru](https://crocshop.ru) | 563 | 2 979 | 121 | 827 |
-| [exotiqpython.ru](https://exotiqpython.ru) | 340 | 849 | 20 | 0 |
-| [exoticleather.ru](https://exoticleather.ru) | 251 | 1 081 | 46 | 0 |
-| [afro-ekzotika.ru](https://afro-ekzotika.ru) | 240 | 712 | 4 | 0 |
-| [detalibags.ru](https://detalibags.ru) | 163 | 1 518 | 6 | 170 |
-| [sefaro.ru](https://sefaro.ru) | 152 | 831 | 156 | 185 |
+| **Мы – alex-krown.com** | 37 | 238 | 4 | 0 |
+| [exotickozha.ru](https://exotickozha.ru) | от 784 | 6 158 | 220 | 0 |
+| [crocshop.ru](https://crocshop.ru) | 600 | 2 979 | 121 | 827 |
+| [exotiqpython.ru](https://exotiqpython.ru) | 341 | 849 | 20 | 0 |
+| [exoticleather.ru](https://exoticleather.ru) | 256 | 1 081 | 46 | 0 |
+| [afro-ekzotika.ru](https://afro-ekzotika.ru) | 242 | 712 | 4 | 0 |
+| [detalibags.ru](https://detalibags.ru) | 174 | 1 518 | 6 | 170 |
+| [sefaro.ru](https://sefaro.ru) | 159 | 831 | 156 | 185 |
 | [sormand.ru](https://sormand.ru) | 99 | 427 | 80 | 0 |
 
 **На нас сейчас ссылаются:** ru.pinterest.com, rting.ru, aromaenergy.ru, alex-krown.clients.site.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

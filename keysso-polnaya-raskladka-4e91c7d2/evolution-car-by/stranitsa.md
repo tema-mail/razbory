@@ -8,41 +8,41 @@
 
 | Запрос | Ищут в месяц | Наше место | Что делать |
 |---|---:|---|---|
-| deepal s05 купить в минске | 230 | **13-е** – [страница](https://evolutioncar.by/catalog/deepal/s05/) | дожать страницу, которая уже стоит в выдаче |
+| deepal s05 купить в минске | 230 | [**13-е**](https://evolutioncar.by/catalog/deepal/s05/) | дожать страницу, которая уже стоит в выдаче |
 | калькулятор растаможки авто в беларуси | 1 049 | нет в топ-30 | дожать первым: [открыть](https://evolutioncar.by/customs-calculator/) |
 | растаможка авто в беларуси | 820 | нет в топ-20 | дожать: [открыть](https://evolutioncar.by/blog/rastamozhka-avto-belarus/) |
 | byd купить в минске | 621 | нет в топ-30 | дожать: [открыть](https://evolutioncar.by/catalog/byd/) |
 | купить электромобиль в беларуси | 593 | нет в топ-30 | отдельной страницы не нашёл – сделать |
 | джили купить в минске | 329 | нет в топ-20 | дожать: [открыть](https://evolutioncar.by/catalog/geely/) |
 | авто из кореи в беларусь | 270 | нет в топ-30 | дожать: [открыть](https://evolutioncar.by/korea/) |
-| авто из китая под заказ в беларусь | 247 | нет в топ-20, по Кейсо 38-е – [страница](https://evolutioncar.by/catalog2) | дожать: [открыть](https://evolutioncar.by/china/) |
-| zeekr купить минск | 16 | нет в топ-20, по Кейсо 25-е – [страница](https://evolutioncar.by/zeekrx) | дожать: [открыть](https://evolutioncar.by/catalog/zeekr/) |
+| авто из китая под заказ в беларусь | 247 | нет в топ-20, по Кейсо [38-е](https://evolutioncar.by/catalog2) | дожать: [открыть](https://evolutioncar.by/china/) |
+| zeekr купить минск | 16 | нет в топ-20, по Кейсо [25-е](https://evolutioncar.by/zeekrx) | дожать: [открыть](https://evolutioncar.by/catalog/zeekr/) |
 
 **Ближе всего к верху:** deepal s05 купить в минске – 13-е.
 
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – evolutioncar.by** | 108 | 2 | 9 | |
-| [yankeemotors.by](https://yankeemotors.by) | 980 | 3 751 | 31 | 1 174 |
-| [westmotors.by](https://westmotors.by) | 746 | 18 700 | 175 | 224 |
-| [avtokorea.by](https://avtokorea.by) | 737 | 4 784 | 2 | 0 |
-| [ev-motors.by](https://ev-motors.by) | 704 | 3 287 | 33 | 0 |
-| [autogroup.by](https://autogroup.by) | 681 | 2 811 | 104 | 2 |
-| [autogarage.by](https://autogarage.by) | 555 | 4 703 | 39 | 0 |
-| [intercargo.by](https://intercargo.by) | 544 | 6 909 | 279 | 0 |
-| [chinamotor.by](https://chinamotor.by) | 470 | 2 218 | 11 | 0 |
-| [electro-car.by](https://electro-car.by) | 412 | 3 626 | 104 | 0 |
-| [emmetcars.by](https://emmetcars.by) | 401 | 982 | 7 | 3 |
-| [nsv-ev.by](https://nsv-ev.by) | 227 | 1 103 | 15 | 57 |
-| [encarrus.by](https://encarrus.by) | 156 | 1 064 | 0 | 9 |
+| Сайт | Топ-10, Минск | Топ-50, Минск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – evolutioncar.by** | 21 | 289 | 452 | 9 | 0 |
+| [yankeemotors.by](https://yankeemotors.by) | от 495 | 1 838 | 3 751 | 31 | 1 174 |
+| [chinamotor.by](https://chinamotor.by) | от 435 | 1 565 | 2 218 | 11 | 0 |
+| [avtokorea.by](https://avtokorea.by) | 412 | 1 238 | 4 784 | 2 | 0 |
+| [autogroup.by](https://autogroup.by) | от 332 | 1 674 | 2 811 | 104 | 2 |
+| [autogarage.by](https://autogarage.by) | от 293 | 3 037 | 4 703 | 39 | 0 |
+| [intercargo.by](https://intercargo.by) | от 223 | 4 550 | 6 909 | 279 | 0 |
+| [westmotors.by](https://westmotors.by) | от 192 | 7 670 | 18 700 | 175 | 224 |
+| [ev-motors.by](https://ev-motors.by) | 127 | 953 | 3 287 | 33 | 0 |
+| [emmetcars.by](https://emmetcars.by) | 127 | 220 | 982 | 7 | 3 |
+| [electro-car.by](https://electro-car.by) | 116 | 1 273 | 3 626 | 104 | 0 |
+| [nsv-ev.by](https://nsv-ev.by) | 57 | 291 | 1 103 | 15 | 57 |
+| [encarrus.by](https://encarrus.by) | 0 | 0 | 1 064 | 0 | 9 |
 
 **На нас сейчас ссылаются:** drive2ru.turbopages.org, yandex.ru, yandex.by, abw.by, av.by, evolutioncarservice.com, m15.by, evolution-grodno.pro, franshiza-evolution.ru.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:
@@ -172,7 +172,7 @@
 
 ### авто из китая под заказ в беларусь – 247 в месяц
 
-Мы: нет в топ-20, по Кейсо 38-е – [страница](https://evolutioncar.by/catalog2)
+Мы: нет в топ-20, по Кейсо [38-е](https://evolutioncar.by/catalog2)
 
 1. **[westmotors.by](https://westmotors.by/catalog-avto-china)**
 2. **[chinamotor.by](https://chinamotor.by/)**
@@ -187,7 +187,7 @@
 
 ### deepal s05 купить в минске – 230 в месяц
 
-Мы: **13-е** – [страница](https://evolutioncar.by/catalog/deepal/s05/)
+Мы: [**13-е**](https://evolutioncar.by/catalog/deepal/s05/)
 
 1. [cars.av.by](https://cars.av.by/shenlan-deepal/s05)
 2. [deepal-auto.by](https://deepal-auto.by/s05/)
@@ -202,7 +202,7 @@
 
 ### zeekr купить минск – 16 в месяц
 
-Мы: нет в топ-20, по Кейсо 25-е – [страница](https://evolutioncar.by/zeekrx)
+Мы: нет в топ-20, по Кейсо [25-е](https://evolutioncar.by/zeekrx)
 
 1. [cars.av.by](https://cars.av.by/zeekr)
 2. [zeekr.by](https://zeekr.by/)

@@ -19,25 +19,25 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – deford-studio.ru** | 3 | 2 | 43 | |
-| [lpmotor.ru](https://lpmotor.ru) | 895 | 25 242 | 4 186 | 0 |
-| [sitepro.by](https://sitepro.by) | 542 | 1 733 | 246 | 0 |
-| [cropas.by](https://cropas.by) | 521 | 5 157 | 566 | 48 |
-| [yalstudio.ru](https://yalstudio.ru) | 327 | 3 992 | 768 | 0 |
-| [imedia.by](https://imedia.by) | 194 | 674 | 289 | 0 |
-| [cosmos-web.ru](https://cosmos-web.ru) | 175 | 1 005 | 608 | 0 |
-| [cbgram.ru](https://cbgram.ru) | 147 | 330 | 100 | 177 |
-| [itpanda.by](https://itpanda.by) | 55 | 88 | 78 | 0 |
-| [redline.by](https://redline.by) | 36 | 272 | 261 | 0 |
-| [whale.by](https://whale.by) | 19 | 53 | 105 | 0 |
-| [likeit.pro](https://likeit.pro) | 11 | 111 | 89 | 0 |
+| Сайт | Топ-10, Новосибирск | Топ-50, Новосибирск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – deford-studio.ru** | 0 | 0 | 7 | 43 | 0 |
+| [lpmotor.ru](https://lpmotor.ru) | 267 | 1 131 | 25 242 | 4 186 | 0 |
+| [cropas.by](https://cropas.by) | 47 | 612 | 5 157 | 566 | 48 |
+| [yalstudio.ru](https://yalstudio.ru) | 22 | 217 | 3 992 | 768 | 0 |
+| [cosmos-web.ru](https://cosmos-web.ru) | 13 | 53 | 1 005 | 608 | 0 |
+| [sitepro.by](https://sitepro.by) | 3 | 33 | 1 733 | 246 | 0 |
+| [imedia.by](https://imedia.by) | 1 | 13 | 674 | 289 | 0 |
+| [redline.by](https://redline.by) | 1 | 11 | 272 | 261 | 0 |
+| [cbgram.ru](https://cbgram.ru) | 0 | 0 | 330 | 100 | 177 |
+| [likeit.pro](https://likeit.pro) | 0 | 0 | 111 | 89 | 0 |
+| [itpanda.by](https://itpanda.by) | 0 | 0 | 88 | 78 | 0 |
+| [whale.by](https://whale.by) | 0 | 0 | 53 | 105 | 0 |
 
 **На нас сейчас ссылаются:** yandex.ru, teyes-sibir.ru, evolutioncar.by, mirakb52.ru, alex-krown.com, compliment-32.ru, doctor-e.ru, holiflori.ru, med-tender.ru, yarvolna.net, mds.by, спецмебель28.рф и ещё 31.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

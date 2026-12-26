@@ -17,23 +17,23 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
+| Сайт | Топ-10, Москва | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|
-| **Мы – plutosauto.ru** | 6 | 2 | 2 | |
-| [millionmiles.ru](https://millionmiles.ru) | 985 | 14 740 | 30 | 0 |
-| [weoneauto.ru](https://weoneauto.ru) | 866 | 2 862 | 11 | 96 |
-| [dss-g.com](https://dss-g.com) | 793 | 18 125 | 83 | 28 |
-| [carexkorea.ru](https://carexkorea.ru) | 761 | 2 926 | 98 | 220 |
-| [koreacars.me](https://koreacars.me) | 482 | 6 837 | 170 | 635 |
-| [encar-russia.ru](https://encar-russia.ru) | 468 | 5 446 | 14 | 0 |
-| [chinaimportcars.ru](https://chinaimportcars.ru) | 343 | 5 352 | 28 | 1 470 |
-| [electrodrivemoscow.ru](https://electrodrivemoscow.ru) | 277 | 12 590 | 141 | 0 |
-| [redpandamotors.ru](https://redpandamotors.ru) | 121 | 1 173 | 17 | 298 |
+| **Мы – plutosauto.ru** | 3 | 22 | 2 | 0 |
+| [millionmiles.ru](https://millionmiles.ru) | от 993 | 14 740 | 30 | 0 |
+| [weoneauto.ru](https://weoneauto.ru) | 898 | 2 862 | 11 | 96 |
+| [dss-g.com](https://dss-g.com) | от 810 | 18 125 | 83 | 28 |
+| [carexkorea.ru](https://carexkorea.ru) | 783 | 2 926 | 98 | 220 |
+| [koreacars.me](https://koreacars.me) | от 494 | 6 837 | 170 | 635 |
+| [encar-russia.ru](https://encar-russia.ru) | от 478 | 5 446 | 14 | 0 |
+| [chinaimportcars.ru](https://chinaimportcars.ru) | от 353 | 5 352 | 28 | 1 470 |
+| [electrodrivemoscow.ru](https://electrodrivemoscow.ru) | от 282 | 12 590 | 141 | 0 |
+| [redpandamotors.ru](https://redpandamotors.ru) | 125 | 1 173 | 17 | 298 |
 
 **На нас сейчас ссылаются:** asroad.org, koroche-dealer.ru.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

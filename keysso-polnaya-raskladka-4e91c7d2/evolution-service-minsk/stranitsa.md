@@ -8,12 +8,12 @@
 
 | Запрос | Ищут в месяц | Наше место | Что делать |
 |---|---:|---|---|
-| ремонт zeekr минск | нет данных | **7-е** – [страница](https://evolutioncarservice.com/brands/zeekr/) | поднять |
-| ремонт электромобилей минск | 8 | **8-е** – [страница](https://evolutioncarservice.com/) | поднять в тройку, усилить главную |
-| ремонт byd в минске | 24 | **9-е** – [страница](https://evolutioncarservice.com/brands/byd/) | поднять |
-| обслуживание электромобилей в минске | 13 | **9-е** – [страница](https://evolutioncarservice.com/) | есть статья – сделать страницу услуги |
-| ремонт гибридов минск | нет данных | **9-е** – [страница](https://evolutioncarservice.com/) | поднять, усилить главную |
-| русификация авто минск | 27 | нет в топ-20, по Кейсо 24-е – [страница](https://evolutioncarservice.com/) | есть только статьи по маркам – сделать общую страницу |
+| ремонт zeekr минск | нет данных | [**7-е**](https://evolutioncarservice.com/brands/zeekr/) | поднять |
+| ремонт электромобилей минск | 8 | [**8-е**](https://evolutioncarservice.com/) | поднять в тройку, усилить главную |
+| ремонт byd в минске | 24 | [**9-е**](https://evolutioncarservice.com/brands/byd/) | поднять |
+| обслуживание электромобилей в минске | 13 | [**9-е**](https://evolutioncarservice.com/) | есть статья – сделать страницу услуги |
+| ремонт гибридов минск | нет данных | [**9-е**](https://evolutioncarservice.com/) | поднять, усилить главную |
+| русификация авто минск | 27 | нет в топ-20, по Кейсо [24-е](https://evolutioncarservice.com/) | есть только статьи по маркам – сделать общую страницу |
 | сервисный центр джили в минске | 11 | нет в топ-20 | дожать: [открыть](https://evolutioncarservice.com/brands/geely/) |
 | ремонт пневмоподвески в минске | 11 | нет в топ-20 | есть статья, усилить: [открыть](https://evolutioncarservice.com/blog/pnevmopodveska-kitayskogo-avto/) |
 
@@ -22,25 +22,25 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – evolutioncarservice.com** | 15 | 2 | 16 | |
-| [multimotors.by](https://multimotors.by) | 635 | 4 646 | 120 | 0 |
-| [ets-auto.by](https://ets-auto.by) | 62 | 373 | 13 | 0 |
-| [evmaster.by](https://evmaster.by) | 61 | 286 | 11 | 0 |
-| [service.edriver.by](https://service.edriver.by) | 60 | 183 | 3 | 0 |
-| [chinacarservice.by](https://chinacarservice.by) | 58 | 485 | 7 | 0 |
-| [marscars.by](https://marscars.by) | 42 | 136 | 6 | 1 |
-| [hybrid-service.by](https://hybrid-service.by) | 17 | 99 | 19 | 0 |
-| [eastservice.by](https://eastservice.by) | 14 | 54 | 2 | 0 |
-| [zeekrminsk.by](https://zeekrminsk.by) | 10 | 75 | 9 | 0 |
-| [electro-car-service.by](https://electro-car-service.by) | 9 | 89 | 5 | 0 |
-| [tsk.by](https://tsk.by) | 7 | 34 | 1 | 0 |
+| Сайт | Топ-10, Минск | Топ-50, Минск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – evolutioncarservice.com** | 3 | 8 | 42 | 16 | 0 |
+| [multimotors.by](https://multimotors.by) | от 289 | 2 018 | 4 646 | 120 | 0 |
+| [ets-auto.by](https://ets-auto.by) | 19 | 98 | 373 | 13 | 0 |
+| [marscars.by](https://marscars.by) | 7 | 87 | 136 | 6 | 1 |
+| [chinacarservice.by](https://chinacarservice.by) | 5 | 33 | 485 | 7 | 0 |
+| [hybrid-service.by](https://hybrid-service.by) | 2 | 26 | 99 | 19 | 0 |
+| [electro-car-service.by](https://electro-car-service.by) | 1 | 34 | 89 | 5 | 0 |
+| [tsk.by](https://tsk.by) | 1 | 2 | 34 | 1 | 0 |
+| [evmaster.by](https://evmaster.by) | 0 | 19 | 286 | 11 | 0 |
+| [zeekrminsk.by](https://zeekrminsk.by) | 0 | 8 | 75 | 9 | 0 |
+| [service.edriver.by](https://service.edriver.by) | 0 | 0 | 183 | 3 | 0 |
+| [eastservice.by](https://eastservice.by) | 0 | 0 | 54 | 2 | 0 |
 
 **На нас сейчас ссылаются:** drive2ru.turbopages.org, yandex.ru, yandex.by, abw.by, edriver.by, evolutioncar.by, eplus.by, защитазикр.рф, service.edriver.by, kitaccess.by, china-spareparts.ru, m15.by и ещё 4.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:
@@ -73,7 +73,7 @@
 
 ### русификация авто минск – 27 в месяц
 
-Мы: нет в топ-20, по Кейсо 24-е – [страница](https://evolutioncarservice.com/)
+Мы: нет в топ-20, по Кейсо [24-е](https://evolutioncarservice.com/)
 
 1. [av.by](https://av.by/company/tuning_rusification-car)
 2. [usaminsk.by](https://usaminsk.by/)
@@ -88,7 +88,7 @@
 
 ### ремонт byd в минске – 24 в месяц
 
-Мы: **9-е** – [страница](https://evolutioncarservice.com/brands/byd/)
+Мы: [**9-е**](https://evolutioncarservice.com/brands/byd/)
 
 1. [bydminsk.by](https://bydminsk.by/)
 2. **[electro-car-service.by](https://electro-car-service.by/byd/)**
@@ -103,7 +103,7 @@
 
 ### обслуживание электромобилей в минске – 13 в месяц
 
-Мы: **9-е** – [страница](https://evolutioncarservice.com/)
+Мы: [**9-е**](https://evolutioncarservice.com/)
 
 1. **[electro-car-service.by](https://electro-car-service.by/)**
 2. **[evmaster.by](https://evmaster.by/)**
@@ -148,7 +148,7 @@
 
 ### ремонт электромобилей минск – 8 в месяц
 
-Мы: **8-е** – [страница](https://evolutioncarservice.com/)
+Мы: [**8-е**](https://evolutioncarservice.com/)
 
 1. **[electro-car-service.by](https://electro-car-service.by/)**
 2. **[evmaster.by](https://evmaster.by/)**
@@ -163,7 +163,7 @@
 
 ### ремонт zeekr минск
 
-Мы: **7-е** – [страница](https://evolutioncarservice.com/brands/zeekr/)
+Мы: [**7-е**](https://evolutioncarservice.com/brands/zeekr/)
 
 1. **[zeekrminsk.by](https://zeekrminsk.by/)**
 2. [yandex.by](https://yandex.by/maps/org/zikrminsk/63470151159/)
@@ -178,7 +178,7 @@
 
 ### ремонт гибридов минск
 
-Мы: **9-е** – [страница](https://evolutioncarservice.com/)
+Мы: [**9-е**](https://evolutioncarservice.com/)
 
 1. **[hybrid-service.by](https://hybrid-service.by/)**
 2. [2gis.by](https://2gis.by/minsk/search/remont_gibridnykh_avtomobilejj/rubricId/111509)

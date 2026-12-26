@@ -20,21 +20,21 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
+| Сайт | Топ-10, Москва | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
 |---|---:|---:|---:|---:|
-| **Мы – grafit-service.ru** | 497 | 2 | 17 | |
-| [geellux.ru](https://geellux.ru) | 1 048 | 4 552 | 10 | 3 |
-| [uservice.ru](https://uservice.ru) | 793 | 15 087 | 500 | 0 |
-| [rusgeely.ru](https://rusgeely.ru) | 784 | 5 171 | 27 | 383 |
-| [autoliga77.ru](https://autoliga77.ru) | 780 | 2 175 | 16 | 415 |
+| **Мы – grafit-service.ru** | 471 | 1 209 | 17 | 871 |
+| [geellux.ru](https://geellux.ru) | от 1 071 | 4 552 | 10 | 3 |
+| [autoliga77.ru](https://autoliga77.ru) | 843 | 2 175 | 16 | 415 |
+| [uservice.ru](https://uservice.ru) | от 805 | 15 087 | 500 | 0 |
+| [rusgeely.ru](https://rusgeely.ru) | от 791 | 5 171 | 27 | 383 |
 | [ruslixiang.ru](https://ruslixiang.ru) | 298 | 1 200 | 2 | 0 |
-| [helperservice.ru](https://helperservice.ru) | 150 | 739 | 11 | 0 |
+| [helperservice.ru](https://helperservice.ru) | 167 | 739 | 11 | 0 |
 | [chinnamon.ru](https://chinnamon.ru) | 143 | 580 | 1 | 0 |
-| [chinatown-service.ru](https://chinatown-service.ru) | 114 | 887 | 0 | 0 |
-| [voyah-artmotors-ufa.ru](https://voyah-artmotors-ufa.ru) | 85 | 523 | 16 | 97 |
-| [lixiang-sto.ru](https://lixiang-sto.ru) | 83 | 247 | 3 | 0 |
-| [connectservicecar.ru](https://connectservicecar.ru) | 77 | 265 | 8 | 52 |
-| [autoservice-changan.ru](https://autoservice-changan.ru) | 72 | 123 | 18 | 0 |
+| [chinatown-service.ru](https://chinatown-service.ru) | 118 | 887 | 0 | 0 |
+| [voyah-artmotors-ufa.ru](https://voyah-artmotors-ufa.ru) | 86 | 523 | 16 | 97 |
+| [lixiang-sto.ru](https://lixiang-sto.ru) | 84 | 247 | 3 | 0 |
+| [connectservicecar.ru](https://connectservicecar.ru) | 78 | 265 | 8 | 52 |
+| [autoservice-changan.ru](https://autoservice-changan.ru) | 73 | 123 | 18 | 0 |
 | [remont-voyah.pro](https://remont-voyah.pro) | 49 | 210 | 50 | 0 |
 | [lubanservice.ru](https://lubanservice.ru) | 46 | 115 | 3 | 77 |
 | [techsystemcenter.ru](https://techsystemcenter.ru) | 27 | 109 | 3 | 0 |
@@ -43,7 +43,7 @@
 **На нас сейчас ссылаются:** drive2ru.turbopages.org, yandex.ru, hh.ru, yandex.com, c-inform.info, zarplata.ru, avtopoligon.hh.ru, rg62.info, gus-info.ru, istoki.tv, yelp.su, yelll.ru и ещё 5.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

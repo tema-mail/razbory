@@ -16,18 +16,18 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| [novosibirsk.flowlove.ru](https://novosibirsk.flowlove.ru) | 1 564 | 787 | 841 | 0 |
-| [buketopt.ru](https://buketopt.ru) | 1 202 | 3 111 | 185 | 723 |
-| [sfinksflowers.ru](https://sfinksflowers.ru) | 685 | 2 035 | 41 | 0 |
-| [de-la-flor.ru](https://de-la-flor.ru) | 650 | 903 | 547 | 0 |
-| [buketsib.ru](https://buketsib.ru) | 455 | 411 | 20 | 238 |
-| [nskfloraopt.ru](https://nskfloraopt.ru) | 381 | 1 001 | 221 | 26 |
-| [la-rose.ru](https://la-rose.ru) | 180 | 966 | 139 | 310 |
-| [flostyle.ru](https://flostyle.ru) | 118 | 384 | 163 | 36 |
+| Сайт | Топ-10, Новосибирск | Топ-50, Новосибирск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| [novosibirsk.flowlove.ru](https://novosibirsk.flowlove.ru) | 978 | 1 358 | 787 | 841 | 0 |
+| [buketopt.ru](https://buketopt.ru) | 640 | 1 090 | 3 111 | 185 | 723 |
+| [de-la-flor.ru](https://de-la-flor.ru) | 389 | 797 | 903 | 547 | 0 |
+| [sfinksflowers.ru](https://sfinksflowers.ru) | 232 | 689 | 2 035 | 41 | 0 |
+| [buketsib.ru](https://buketsib.ru) | 214 | 460 | 411 | 20 | 238 |
+| [nskfloraopt.ru](https://nskfloraopt.ru) | 156 | 696 | 1 001 | 221 | 26 |
+| [la-rose.ru](https://la-rose.ru) | 67 | 330 | 966 | 139 | 310 |
+| [flostyle.ru](https://flostyle.ru) | 29 | 280 | 384 | 163 | 36 |
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

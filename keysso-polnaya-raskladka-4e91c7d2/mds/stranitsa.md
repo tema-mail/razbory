@@ -8,10 +8,10 @@
 
 | Запрос | Ищут в месяц | Наше место | Что делать |
 |---|---:|---|---|
-| детейлинг минск | нет данных | **2-е** – [страница](https://mds.by/) | держать |
-| полировка авто минск | нет данных | **5-е** – [страница](https://mds.by/) | ведёт главная – усилить страницу: [открыть](https://mds.by/services/detailing_and_care/polishing) |
-| антикоррозийная обработка автомобиля в минске | нет данных | **7-е** – [страница](https://mds.by/services/anti-corrosion_treatment) | поднять |
-| химчистка салона автомобиля в минске | нет данных | **10-е** – [страница](https://mds.by/services/detailing_and_care/car_interior_cleaning) | поднять |
+| детейлинг минск | нет данных | [**2-е**](https://mds.by/) | держать |
+| полировка авто минск | нет данных | [**5-е**](https://mds.by/) | ведёт главная – усилить страницу: [открыть](https://mds.by/services/detailing_and_care/polishing) |
+| антикоррозийная обработка автомобиля в минске | нет данных | [**7-е**](https://mds.by/services/anti-corrosion_treatment) | поднять |
+| химчистка салона автомобиля в минске | нет данных | [**10-е**](https://mds.by/services/detailing_and_care/car_interior_cleaning) | поднять |
 | тонировка авто в минске | 166 | нет в топ-20 | дожать: [открыть](https://mds.by/services/glasses_and_tinting/tinting) |
 | беспокрасочное удаление вмятин в минске | 126 | нет в топ-20 | делаем? Тогда сделать страницу. |
 | полировка фар минск | 62 | нет в топ-20 | страницы не нашёл – сделать |
@@ -22,26 +22,26 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – mds.by** | 89 | 2 | 20 | |
-| [mxauto.by](https://mxauto.by) | 376 | 1 081 | 42 | 2 |
-| [avtotop.by](https://avtotop.by) | 307 | 305 | 37 | 0 |
-| [vinylstudio.by](https://vinylstudio.by) | 198 | 755 | 66 | 0 |
-| [nicecar-center.by](https://nicecar-center.by) | 177 | 254 | 33 | 95 |
-| [krown.by](https://krown.by) | 143 | 611 | 112 | 87 |
-| [riancar.by](https://riancar.by) | 103 | 164 | 13 | 0 |
-| [d2.by](https://d2.by) | 88 | 676 | 124 | 0 |
-| [detailing-minsk.by](https://detailing-minsk.by) | 88 | 153 | 5 | 0 |
-| [detailing-pro.by](https://detailing-pro.by) | 82 | 541 | 74 | 0 |
-| [glossguru.by](https://glossguru.by) | 78 | 193 | 5 | 0 |
-| [autoltddetailing.by](https://autoltddetailing.by) | 74 | 138 | 9 | 45 |
-| [wrapex.by](https://wrapex.by) | 54 | 200 | 0 | 3 |
+| Сайт | Топ-10, Минск | Топ-50, Минск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – mds.by** | 21 | 386 | 130 | 20 | 0 |
+| [avtotop.by](https://avtotop.by) | 177 | 444 | 305 | 37 | 0 |
+| [riancar.by](https://riancar.by) | 92 | 385 | 164 | 13 | 0 |
+| [nicecar-center.by](https://nicecar-center.by) | 91 | 347 | 254 | 33 | 95 |
+| [vinylstudio.by](https://vinylstudio.by) | 84 | 375 | 755 | 66 | 0 |
+| [detailing-minsk.by](https://detailing-minsk.by) | 61 | 300 | 153 | 5 | 0 |
+| [mxauto.by](https://mxauto.by) | 42 | 219 | 1 081 | 42 | 2 |
+| [detailing-pro.by](https://detailing-pro.by) | 30 | 370 | 541 | 74 | 0 |
+| [d2.by](https://d2.by) | 15 | 93 | 676 | 124 | 0 |
+| [autoltddetailing.by](https://autoltddetailing.by) | 11 | 94 | 138 | 9 | 45 |
+| [krown.by](https://krown.by) | 10 | 163 | 611 | 112 | 87 |
+| [glossguru.by](https://glossguru.by) | 0 | 1 | 193 | 5 | 0 |
+| [wrapex.by](https://wrapex.by) | 0 | 0 | 200 | 0 | 3 |
 
 **На нас сейчас ссылаются:** rutube.ru, drive2ru.turbopages.org, yandex.ru, rubrikator.org, yandex.by, abw.by, av.by, goszakupki.by, bizkontakte.com, chinamobil.ru, spisok.by, niti.by и ещё 8.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:
@@ -141,7 +141,7 @@
 
 ### химчистка салона автомобиля в минске
 
-Мы: **10-е** – [страница](https://mds.by/services/detailing_and_care/car_interior_cleaning)
+Мы: [**10-е**](https://mds.by/services/detailing_and_care/car_interior_cleaning)
 
 1. [yandex.by](https://yandex.by/maps/157/minsk/search/Химчистка%20салона%20автомобиля/?page=2)
 2. [megamoika.by](https://megamoika.by/himchistka-salona/)
@@ -156,7 +156,7 @@
 
 ### антикоррозийная обработка автомобиля в минске
 
-Мы: **7-е** – [страница](https://mds.by/services/anti-corrosion_treatment)
+Мы: [**7-е**](https://mds.by/services/anti-corrosion_treatment)
 
 1. [antikorim.by](https://antikorim.by/antikorrozijnaya-obrabotka-avto)
 2. [yandex.by](https://yandex.by/maps/157/minsk/search/Антикор/)
@@ -171,7 +171,7 @@
 
 ### полировка авто минск
 
-Мы: **5-е** – [страница](https://mds.by/)
+Мы: [**5-е**](https://mds.by/)
 
 1. [yandex.by](https://yandex.by/maps/157/minsk/search/Полировка%20кузова%20автомобиля/)
 2. [avtopolirovka.by](https://avtopolirovka.by/uslugi/polirovka-avtomobilya/polirovka-kuzova)
@@ -186,7 +186,7 @@
 
 ### детейлинг минск
 
-Мы: **2-е** – [страница](https://mds.by/)
+Мы: [**2-е**](https://mds.by/)
 
 1. [yandex.by](https://yandex.by/maps/157/minsk/category/auto_detailing/9561111444/)
 2. **[mds.by](https://mds.by/)** – это мы

@@ -18,27 +18,27 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – milovinisamara.ru** | 26 | 2 | 3 | |
-| [luxury-flowers.ru](https://luxury-flowers.ru) | 1 440 | 4 778 | 159 | 731 |
-| [samara.flowlove.ru](https://samara.flowlove.ru) | 1 081 | 636 | 841 | 0 |
-| [ya-buket.ru](https://ya-buket.ru) | 917 | 3 413 | 33 | 114 |
-| [orangesmr.ru](https://orangesmr.ru) | 582 | 644 | 25 | 28 |
-| [samara-buket.ru](https://samara-buket.ru) | 487 | 358 | 18 | 0 |
-| [ohapka63.ru](https://ohapka63.ru) | 384 | 287 | 58 | 0 |
-| [buket-ug.ru](https://buket-ug.ru) | 346 | 853 | 209 | 103 |
-| [butonika.ru](https://butonika.ru) | 183 | 554 | 15 | 110 |
-| [cvetisamara63.ru](https://cvetisamara63.ru) | 127 | 200 | 9 | 0 |
-| [vsepuchkom63.ru](https://vsepuchkom63.ru) | 116 | 205 | 25 | 0 |
-| [cveti63.ru](https://cveti63.ru) | 115 | 346 | 97 | 48 |
-| [srazuvvazu.ru](https://srazuvvazu.ru) | 91 | 237 | 19 | 41 |
-| [verba63.ru](https://verba63.ru) | 42 | 312 | 57 | 0 |
+| Сайт | Топ-10, Самара | Топ-50, Самара | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – milovinisamara.ru** | 2 | 8 | 60 | 3 | 117 |
+| [samara.flowlove.ru](https://samara.flowlove.ru) | 666 | 1 036 | 636 | 841 | 0 |
+| [luxury-flowers.ru](https://luxury-flowers.ru) | 577 | 897 | 4 778 | 159 | 731 |
+| [samara-buket.ru](https://samara-buket.ru) | 374 | 545 | 358 | 18 | 0 |
+| [ohapka63.ru](https://ohapka63.ru) | 361 | 479 | 287 | 58 | 0 |
+| [orangesmr.ru](https://orangesmr.ru) | 275 | 421 | 644 | 25 | 28 |
+| [butonika.ru](https://butonika.ru) | 107 | 201 | 554 | 15 | 110 |
+| [cvetisamara63.ru](https://cvetisamara63.ru) | 105 | 167 | 200 | 9 | 0 |
+| [buket-ug.ru](https://buket-ug.ru) | 95 | 388 | 853 | 209 | 103 |
+| [vsepuchkom63.ru](https://vsepuchkom63.ru) | 71 | 85 | 205 | 25 | 0 |
+| [cveti63.ru](https://cveti63.ru) | 23 | 269 | 346 | 97 | 48 |
+| [ya-buket.ru](https://ya-buket.ru) | 22 | 176 | 3 413 | 33 | 114 |
+| [verba63.ru](https://verba63.ru) | 13 | 281 | 312 | 57 | 0 |
+| [srazuvvazu.ru](https://srazuvvazu.ru) | 13 | 63 | 237 | 19 | 41 |
 
 **На нас сейчас ссылаются:** yandex.ru, cvetizdes.ru, milovini-flowers-pervomajskaja-ulitsa.clients.site.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

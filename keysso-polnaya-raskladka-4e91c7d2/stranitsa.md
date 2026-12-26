@@ -86,7 +86,7 @@
 
 - **Где стоим:** шумоизоляция авто новосибирск – 8-е; установка сигнализации с автозапуском в новосибирске – 10-е; магнитола teyes – 12-е.
 - **Где нас нет в десятке:** автозвук новосибирск (376 в месяц); автоэлектрик в новосибирске (258 в месяц); полировка фар в новосибирске (145 в месяц); старлайн новосибирск (137 в месяц); пандора новосибирск (128 в месяц).
-- **Главные конкуренты:** [spartamarket.ru](https://spartamarket.ru), [teyes.com.ru](https://teyes.com.ru), [novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru), [nsk.reaktor24.ru](https://nsk.reaktor24.ru), [xenonshop54.ru](https://xenonshop54.ru).
+- **Главные конкуренты:** [novosibirsk.fitauto.ru](https://novosibirsk.fitauto.ru), [spartamarket.ru](https://spartamarket.ru), [novosibirsk.globaltuning.com](https://novosibirsk.globaltuning.com), [xenonshop54.ru](https://xenonshop54.ru), [nsk.reaktor24.ru](https://nsk.reaktor24.ru).
 - **Где взять ссылку первой:** [ngs.ru](https://ngs.ru/text/longread/2026/05/07/76408543) – большая статья главного городского СМИ, стоят трое конкурентов; [novosibirsk.hh.ru](https://novosibirsk.hh.ru/employer/49588) – карточка работодателя, трое конкурентов; [nsk.rabota.ru](https://nsk.rabota.ru/company/nsk-avto12) – то же, двое конкурентов.
 - **[Открыть полный разбор](teyes-sibir/):** 15 конкурентов, топ-10 по каждому из 11 запросов, 50 тем, 70 площадок со ссылками.
 
@@ -96,7 +96,7 @@
 
 - **Где стоим:** сервис zeekr – 2-е; ремонт электромобилей новосибирск – 4-е; русификация авто новосибирск – 12-е; сервис китайских автомобилей новосибирск – 16-е.
 - **Где нас нет в десятке:** русификация китайских автомобилей (340 в месяц); русификация changan (220 в месяц); esender китайский номер как получить (167 в месяц); русификация мазда сх5 из китая (133 в месяц); гибрид сервис новосибирск.
-- **Главные конкуренты:** [elektroman.pro](https://elektroman.pro), [russification.ru](https://russification.ru), [kibercar.com](https://kibercar.com), [zeekr-cars.com](https://zeekr-cars.com), [axto.ru](https://axto.ru).
+- **Главные конкуренты:** [kibercar.com](https://kibercar.com), [zeekr-cars.com](https://zeekr-cars.com), [elektroman.pro](https://elektroman.pro), [russification.ru](https://russification.ru), [axto.ru](https://axto.ru).
 - **Где взять ссылку первой:** [autonews.ru](https://autonews.ru/news/6b1a93f70cc5d70705cfad8b) – федеральное автоиздание, ссылается на конкурента; [potokmedia.ru](http://potokmedia.ru/761907/rusifikaciya-avtomobilej-iz-kitaya-korei-i-yaponii-chto-nuzhno-znat) – статья «Русификация автомобилей из Китая, Кореи и Японии»; [chinamobil.ru](https://chinamobil.ru/gac/trumpchi-gs8?view=chats&chat=gac-gs8-ii-club&topic=11098&pageid=3) – клубы владельцев китайских машин.
 - **[Открыть полный разбор](ev-sibir/):** 13 конкурентов, топ-10 по каждому из 9 запросов, 40 тем, 26 площадок со ссылками.
 
@@ -106,7 +106,7 @@
 
 - **Где стоим:** deepal s05 купить в минске – 13-е.
 - **Где нас нет в десятке:** калькулятор растаможки авто в беларуси (1 049 в месяц); растаможка авто в беларуси (820 в месяц); byd купить в минске (621 в месяц); купить электромобиль в беларуси (593 в месяц); джили купить в минске (329 в месяц).
-- **Главные конкуренты:** [yankeemotors.by](https://yankeemotors.by), [westmotors.by](https://westmotors.by), [avtokorea.by](https://avtokorea.by), [ev-motors.by](https://ev-motors.by), [autogroup.by](https://autogroup.by).
+- **Главные конкуренты:** [yankeemotors.by](https://yankeemotors.by), [chinamotor.by](https://chinamotor.by), [avtokorea.by](https://avtokorea.by), [autogroup.by](https://autogroup.by), [autogarage.by](https://autogarage.by).
 - **Где взять ссылку первой:** [idriver.by](https://idriver.by/3602-intercargo) – карточка конкурента, передаёт вес; [bobr.by](https://bobr.by/news/press-releases/183553) – пресс-релизы, двое конкурентов; [miory.by](https://miory.by/economy/12932-avto-iz-kitaya-v-belarusi-novyj-vzglyad-na-avtomobilnyj-rynok-i-vozmozhnosti-dl) – статья «Авто из Китая в Беларуси».
 - **[Открыть полный разбор](evolution-car-by/):** 12 конкурентов, топ-10 по каждому из 9 запросов, 50 тем, 44 площадок со ссылками.
 
@@ -116,7 +116,7 @@
 
 - **Где стоим:** ремонт zeekr минск – 7-е; ремонт электромобилей минск – 8-е; ремонт byd в минске – 9-е; обслуживание электромобилей в минске – 9-е; ремонт гибридов минск – 9-е.
 - **Где нас нет в десятке:** русификация авто минск (27 в месяц); сервисный центр джили в минске (11 в месяц); ремонт пневмоподвески в минске (11 в месяц).
-- **Главные конкуренты:** [multimotors.by](https://multimotors.by), [ets-auto.by](https://ets-auto.by), [evmaster.by](https://evmaster.by), [service.edriver.by](https://service.edriver.by), [chinacarservice.by](https://chinacarservice.by).
+- **Главные конкуренты:** [multimotors.by](https://multimotors.by), [ets-auto.by](https://ets-auto.by), [marscars.by](https://marscars.by), [chinacarservice.by](https://chinacarservice.by), [hybrid-service.by](https://hybrid-service.by).
 - **Где взять ссылку первой:** [smartpress.by](https://smartpress.by/idea/avto/) – материал «Кто в Беларуси занимается ремонтом китайских авто» – предложить себя экспертом; [idriver.by](https://idriver.by/gibrid-servis) – карточка гибрид-сервиса, передаёт вес; [nev.by](https://nev.by/) – белорусский сайт об электромобилях, двое конкурентов.
 - **[Открыть полный разбор](evolution-service-minsk/):** 11 конкурентов, топ-10 по каждому из 8 запросов, 50 тем, 38 площадок со ссылками.
 
@@ -126,7 +126,7 @@
 
 - **Где стоим:** фитнес клуб краснодар – 17-е.
 - **Где нас нет в десятке:** бассейн краснодар (3 212 в месяц); спа краснодар (787 в месяц); пилатес краснодар (274 в месяц); тайский массаж краснодар (271 в месяц); тренажерный зал краснодар (245 в месяц).
-- **Главные конкуренты:** [megafitness.club](https://megafitness.club), [krasnodar.termoland.ru](https://krasnodar.termoland.ru), [orangefit.ru](https://orangefit.ru), [boomfitness.ru](https://boomfitness.ru), [forma-fit.com](https://forma-fit.com).
+- **Главные конкуренты:** [krasnodar.termoland.ru](https://krasnodar.termoland.ru), [aloe-spa.ru](https://aloe-spa.ru), [megafitness.club](https://megafitness.club), [diggerfit.ru](https://diggerfit.ru), [bcroc.ru](https://bcroc.ru).
 - **Где взять ссылку первой:** [e.yuga.ru](https://e.yuga.ru/krasnodar/sportzaly_fitnes-kluby/forma) – справочник клубов города, двое конкурентов, передаёт вес; [ki-news.ru](https://ki-news.ru/news/fitnes-landshaft-krasnodara-gde-trenirovatsya-s-komfortom-i-polzoj) – обзор «где тренироваться в Краснодаре»; [dvnak.ru](https://dvnak.ru/stati/1467-top-5-populjarnyh-fitnes-centrov-krasnodara.html) – «Топ-5 фитнес-центров Краснодара» без нас.
 - **[Открыть полный разбор](balance/):** 15 конкурентов, топ-10 по каждому из 9 запросов, 50 тем, 70 площадок со ссылками.
 
@@ -135,7 +135,7 @@
 **Страницы по Lixiang, Zeekr, Voyah и русификации есть, но до десятки не дотянулись. По Geely, Chery и Haval страниц нет.**
 
 - **Где нас нет в десятке:** русификация китайских автомобилей в москве (245 в месяц); ремонт китайских автомобилей в москве (54 в месяц); сервис lixiang (38 в месяц); то джили монджаро в москве (32 в месяц); автосервис geely москва (12 в месяц).
-- **Главные конкуренты:** [geellux.ru](https://geellux.ru), [uservice.ru](https://uservice.ru), [rusgeely.ru](https://rusgeely.ru), [autoliga77.ru](https://autoliga77.ru), [ruslixiang.ru](https://ruslixiang.ru).
+- **Главные конкуренты:** [geellux.ru](https://geellux.ru), [autoliga77.ru](https://autoliga77.ru), [uservice.ru](https://uservice.ru), [rusgeely.ru](https://rusgeely.ru), [ruslixiang.ru](https://ruslixiang.ru).
 - **Где взять ссылку первой:** [tver24.com](http://tver24.com/2026/12/top-5-nadezhnyh-avtoservisov-dlya-planovogo-to-avtomobilej-changan-v-moskve) – свежая подборка сервисов Changan в Москве, передаёт вес; [rabota.ru](https://rabota.ru/company/u-servis2) – карточка работодателя.
 - **[Открыть полный разбор](grafit/):** 16 конкурентов, топ-10 по каждому из 9 запросов, 50 тем, 69 площадок со ссылками.
 
@@ -145,7 +145,7 @@
 
 - **Где стоим:** аксессуары для китайских авто – 4-е; запчасти для китайских автомобилей – 7-е; аксессуары для lixiang – 8-е.
 - **Где нас нет в десятке:** аксессуары для zeekr; коврики lixiang l7; коврики для zeekr; коврики в авто минск.
-- **Главные конкуренты:** [autofanatik.ru](https://autofanatik.ru), [li-store.ru](https://li-store.ru), [liparts.ru](https://liparts.ru), [liautorussia.ru](https://liautorussia.ru), [lizeekr.ru](https://lizeekr.ru).
+- **Главные конкуренты:** [chinadetal.by](https://chinadetal.by), [chinazap.by](https://chinazap.by), [autofanatik.ru](https://autofanatik.ru), [china-parts.by](https://china-parts.by), [liautorussia.ru](https://liautorussia.ru).
 - **Где взять ссылку первой:** [texx.by](https://texx.by/remont_kitayskikh_avtomobiley) – страница о ремонте китайских авто; [niti.by](https://niti.by/card/43206) – каталог, двое конкурентов.
 - **[Открыть полный разбор](kitaccess/):** 10 конкурентов, топ-10 по каждому из 7 запросов, 40 тем, 18 площадок со ссылками.
 
@@ -154,7 +154,7 @@
 **Спрос большой, нас нет нигде. На главной нет слов «доставка цветов» в названии страницы и не найден главный заголовок.**
 
 - **Где нас нет в десятке:** доставка цветов самара (1 986 в месяц); цветы самара (1 871 в месяц); клубника в шоколаде самара (367 в месяц); купить цветы в самаре (321 в месяц); цветы оптом самара (144 в месяц).
-- **Главные конкуренты:** [luxury-flowers.ru](https://luxury-flowers.ru), [samara.flowlove.ru](https://samara.flowlove.ru), [ya-buket.ru](https://ya-buket.ru), [orangesmr.ru](https://orangesmr.ru), [samara-buket.ru](https://samara-buket.ru).
+- **Главные конкуренты:** [samara.flowlove.ru](https://samara.flowlove.ru), [luxury-flowers.ru](https://luxury-flowers.ru), [samara-buket.ru](https://samara-buket.ru), [ohapka63.ru](https://ohapka63.ru), [orangesmr.ru](https://orangesmr.ru).
 - **Где взять ссылку первой:** [edagda.ru](https://edagda.ru/samara/article/gde-pokupat-cvety-pyat-originalnykh-masterskikh-v-samare) – «Где покупать цветы: пять мастерских Самары», трое конкурентов; [samara.hh.ru](https://samara.hh.ru/employer/5732921) – карточка работодателя, четверо конкурентов.
 - **[Открыть полный разбор](milovini/):** 13 конкурентов, топ-10 по каждому из 7 запросов, 50 тем, 54 площадок со ссылками.
 
@@ -164,7 +164,7 @@
 
 - **Где стоим:** букеты курск – 17-е; цветочный магазин курск – 19-е.
 - **Где нас нет в десятке:** цветы курск (1 554 в месяц); доставка цветов курск (1 202 в месяц); шары курск (140 в месяц); цветы круглосуточно курск (57 в месяц); 101 роза курск (51 в месяц).
-- **Главные конкуренты:** [vanda.su](https://vanda.su), [cvety-versal.ru](https://cvety-versal.ru), [tcvety.ru](https://tcvety.ru), [cveti-kursk.ru](https://cveti-kursk.ru), [kupi-buket46.ru](https://kupi-buket46.ru).
+- **Главные конкуренты:** [vanda.su](https://vanda.su), [tcvety.ru](https://tcvety.ru), [cvety-versal.ru](https://cvety-versal.ru), [cveti-kursk.ru](https://cveti-kursk.ru), [kupi-buket46.ru](https://kupi-buket46.ru).
 - **Где взять ссылку первой:** [kursk.hh.ru](https://kursk.hh.ru/employer/5775461) – карточка работодателя, передаёт вес; [spravkainform.ru](https://spravkainform.ru/russia/kursk/oformlenie-prazdnikov-yubileev/vanda) – карточка «Ванды», она лидер в Курске.
 - **[Открыть полный разбор](tsveti-kursk/):** 7 конкурентов, топ-10 по каждому из 7 запросов, 50 тем, 49 площадок со ссылками.
 
@@ -173,7 +173,7 @@
 **В Яндексе сайта нет. Спрос есть, но ниша занята сильными магазинами: сначала решить, запускаем ли в бой.**
 
 - **Где нас нет в десятке:** доставка цветов новосибирск (2 953 в месяц); цветы новосибирск (1 828 в месяц); цветочный магазин новосибирск (272 в месяц); 101 роза новосибирск (61 в месяц); цветы круглосуточно новосибирск (58 в месяц).
-- **Главные конкуренты:** [novosibirsk.flowlove.ru](https://novosibirsk.flowlove.ru), [buketopt.ru](https://buketopt.ru), [sfinksflowers.ru](https://sfinksflowers.ru), [de-la-flor.ru](https://de-la-flor.ru), [buketsib.ru](https://buketsib.ru).
+- **Главные конкуренты:** [novosibirsk.flowlove.ru](https://novosibirsk.flowlove.ru), [buketopt.ru](https://buketopt.ru), [de-la-flor.ru](https://de-la-flor.ru), [sfinksflowers.ru](https://sfinksflowers.ru), [buketsib.ru](https://buketsib.ru).
 - **Где взять ссылку первой:** [novosibirsk.hh.ru](https://novosibirsk.hh.ru/employer/6149374) – карточка работодателя, трое конкурентов.
 - **[Открыть полный разбор](elite-rose/):** 8 конкурентов, топ-10 по каждому из 5 запросов, 50 тем, 50 площадок со ссылками.
 
@@ -183,7 +183,7 @@
 
 - **Где стоим:** газовое оборудование болотное – 1-е.
 - **Где нас нет в десятке:** радиаторы отопления купить в новосибирске (184 в месяц); магазин газового оборудования в новосибирске (113 в месяц); газовый котел купить в новосибирске (80 в месяц); купить газовый баллон в новосибирске (72 в месяц); электрокотел купить в новосибирске (35 в месяц).
-- **Главные конкуренты:** [digitronicgas.ru](https://digitronicgas.ru), [mirgaza.ru](https://mirgaza.ru), [teplovoz-nsk.ru](https://teplovoz-nsk.ru), [santsib.ru](https://santsib.ru), [kotel-54.ru](https://kotel-54.ru).
+- **Главные конкуренты:** [teplovoz-nsk.ru](https://teplovoz-nsk.ru), [santsib.ru](https://santsib.ru), [nsk.kotel-market.ru](https://nsk.kotel-market.ru), [mirgaza.ru](https://mirgaza.ru), [digitronicgas.ru](https://digitronicgas.ru).
 - **Где взять ссылку первой:** [propan.ru](https://propan.ru/forum/viewtopic.php?t=8786) – профильный форум, двое конкурентов.
 - **[Открыть полный разбор](gaz-mag/):** 10 конкурентов, топ-10 по каждому из 7 запросов, 45 тем, 56 площадок со ссылками.
 
@@ -202,7 +202,7 @@
 **Весь сайт – одна страница, поэтому по отдельным услугам она не показывается. Начать с бровей и губ.**
 
 - **Где нас нет в десятке:** татуаж бровей краснодар (55 в месяц); татуаж губ краснодар (39 в месяц); перманентный макияж краснодар (30 в месяц); курсы перманентного макияжа краснодар (3 в месяц); удаление татуажа краснодар.
-- **Главные конкуренты:** [olga-drobot-center.ru](https://olga-drobot-center.ru), [viostyle.com](https://viostyle.com), [iwantbrows.ru](https://iwantbrows.ru), [pmu-luxury.ru](https://pmu-luxury.ru), [tatuajkrd.ru](https://tatuajkrd.ru).
+- **Главные конкуренты:** [viostyle.com](https://viostyle.com), [iwantbrows.ru](https://iwantbrows.ru), [bonnko.ru](https://bonnko.ru), [pmu-luxury.ru](https://pmu-luxury.ru), [olga-drobot-center.ru](https://olga-drobot-center.ru).
 - **Где взять ссылку первой:** [dikidi.net](https://dikidi.net/profile/kotova_alma_851698) – профиль мастера, передаёт вес; [e.yuga.ru](https://e.yuga.ru/krasnodar/kosmetologiya/studiya_krasoty_violetty_averyanovoj) – городской справочник, передаёт вес; [kleos.ru](https://kleos.ru/krasnodar/cosmetic/65956-studiya-hochubrovi) – каталог салонов, трое конкурентов.
 - **[Открыть полный разбор](angela/):** 9 конкурентов, топ-10 по каждому из 5 запросов, 50 тем, 23 площадок со ссылками.
 
@@ -212,7 +212,7 @@
 
 - **Где стоим:** детейлинг минск – 2-е; полировка авто минск – 5-е; антикоррозийная обработка автомобиля в минске – 7-е; химчистка салона автомобиля в минске – 10-е.
 - **Где нас нет в десятке:** тонировка авто в минске (166 в месяц); беспокрасочное удаление вмятин в минске (126 в месяц); полировка фар минск (62 в месяц); перетяжка руля в минске (62 в месяц).
-- **Главные конкуренты:** [mxauto.by](https://mxauto.by), [avtotop.by](https://avtotop.by), [vinylstudio.by](https://vinylstudio.by), [nicecar-center.by](https://nicecar-center.by), [krown.by](https://krown.by).
+- **Главные конкуренты:** [avtotop.by](https://avtotop.by), [riancar.by](https://riancar.by), [nicecar-center.by](https://nicecar-center.by), [vinylstudio.by](https://vinylstudio.by), [detailing-minsk.by](https://detailing-minsk.by).
 - **Где взять ссылку первой:** [npr.by](https://npr.by/avtomobil-mozhno-prosto-obsluzhit-a-mozhno-podarit-cheloveku-emociju-novaya-studiya-mxauto-v-mi) – рассказ о новой студии-конкуренте, передаёт вес; [101-auto.by](https://101-auto.by/stati/obtyajka-ryley-avto.html) – статья о перетяжке руля, двое конкурентов; [kv.by](https://kv.by/information/2015/08/17/gde-mozhno-zakazat-udalenie-vmyatin-bez-pokraski-v-minske-lichnyi-opyt) – личный опыт: где убрать вмятины в Минске.
 - **[Открыть полный разбор](mds/):** 12 конкурентов, топ-10 по каждому из 8 запросов, 50 тем, 49 площадок со ссылками.
 
@@ -265,7 +265,7 @@
 **Спрос в городе крошечный: 7–15 запросов в месяц. Ставку на эти слова не делать.**
 
 - **Где нас нет в десятке:** разработка сайтов минск (67 в месяц); создание сайтов минск (21 в месяц); продвижение сайтов в минске (18 в месяц); создание сайтов в новосибирске (15 в месяц); smm агентство новосибирск (12 в месяц).
-- **Главные конкуренты:** [lpmotor.ru](https://lpmotor.ru), [sitepro.by](https://sitepro.by), [cropas.by](https://cropas.by), [yalstudio.ru](https://yalstudio.ru), [imedia.by](https://imedia.by).
+- **Главные конкуренты:** [lpmotor.ru](https://lpmotor.ru), [cropas.by](https://cropas.by), [yalstudio.ru](https://yalstudio.ru), [cosmos-web.ru](https://cosmos-web.ru), [sitepro.by](https://sitepro.by).
 - **[Открыть полный разбор](deford/):** 11 конкурентов, топ-10 по каждому из 8 запросов, 50 тем, 1 площадок со ссылками.
 
 ## 4. Где взять ссылки

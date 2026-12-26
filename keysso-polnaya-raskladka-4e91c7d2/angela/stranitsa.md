@@ -16,20 +16,20 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – permanentbogatyryova.ru** | 0 | 2 | 0 | |
-| [olga-drobot-center.ru](https://olga-drobot-center.ru) | 210 | 611 | 10 | 0 |
-| [viostyle.com](https://viostyle.com) | 170 | 1 101 | 207 | 24 |
-| [iwantbrows.ru](https://iwantbrows.ru) | 41 | 405 | 59 | 0 |
-| [pmu-luxury.ru](https://pmu-luxury.ru) | 16 | 57 | 0 | 19 |
-| [tatuajkrd.ru](https://tatuajkrd.ru) | 13 | 98 | 25 | 0 |
-| [bonnko.ru](https://bonnko.ru) | 9 | 41 | 2 | 40 |
-| [permanentkrd.ru](https://permanentkrd.ru) | 4 | 17 | 2 | 0 |
-| [instabrows.ru](https://instabrows.ru) | 2 | 42 | 1 | 16 |
-| [permanent-krasnodar.ru](https://permanent-krasnodar.ru) | 0 | 12 | 0 | 0 |
+| Сайт | Топ-10, Краснодар | Топ-50, Краснодар | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – permanentbogatyryova.ru** | 0 | 0 | 1 | 0 | 0 |
+| [viostyle.com](https://viostyle.com) | 18 | 194 | 1 101 | 207 | 24 |
+| [iwantbrows.ru](https://iwantbrows.ru) | 6 | 56 | 405 | 59 | 0 |
+| [bonnko.ru](https://bonnko.ru) | 2 | 11 | 41 | 2 | 40 |
+| [pmu-luxury.ru](https://pmu-luxury.ru) | 2 | 4 | 57 | 0 | 19 |
+| [olga-drobot-center.ru](https://olga-drobot-center.ru) | 1 | 23 | 611 | 10 | 0 |
+| [tatuajkrd.ru](https://tatuajkrd.ru) | 0 | 19 | 98 | 25 | 0 |
+| [instabrows.ru](https://instabrows.ru) | 0 | 7 | 42 | 1 | 16 |
+| [permanentkrd.ru](https://permanentkrd.ru) | 0 | 0 | 17 | 2 | 0 |
+| [permanent-krasnodar.ru](https://permanent-krasnodar.ru) | 0 | 0 | 12 | 0 | 0 |
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:

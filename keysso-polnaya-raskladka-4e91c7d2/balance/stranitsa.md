@@ -8,10 +8,10 @@
 
 | Запрос | Ищут в месяц | Наше место | Что делать |
 |---|---:|---|---|
-| фитнес клуб краснодар | нет данных | **17-е** – [страница](https://balance-fit.ru/) | усилить главную |
-| бассейн краснодар | 3 212 | нет в топ-20, по Кейсо 31-е – [страница](https://balance-fit.ru/main) | самый большой спрос. сделать страницу. |
+| фитнес клуб краснодар | нет данных | [**17-е**](https://balance-fit.ru/) | усилить главную |
+| бассейн краснодар | 3 212 | нет в топ-20, по Кейсо [31-е](https://balance-fit.ru/main) | самый большой спрос. сделать страницу. |
 | спа краснодар | 787 | нет в топ-20 | дожать: [открыть](https://balance-fit.ru/imperial/spa) |
-| пилатес краснодар | 274 | нет в топ-20, по Кейсо 36-е – [страница](https://balance-fit.ru/imperial) | сделать страницу. |
+| пилатес краснодар | 274 | нет в топ-20, по Кейсо [36-е](https://balance-fit.ru/imperial) | сделать страницу. |
 | тайский массаж краснодар | 271 | нет в топ-20 | есть в спа? Тогда сделать страницу. |
 | тренажерный зал краснодар | 245 | нет в топ-20 | сделать страницу. |
 | бокс краснодар | 175 | нет в топ-20 | есть в клубах? Тогда сделать страницу. |
@@ -23,29 +23,29 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – balance-fit.ru** | 242 | 2 | 88 | |
-| [megafitness.club](https://megafitness.club) | 646 | 4 470 | 116 | 0 |
-| [krasnodar.termoland.ru](https://krasnodar.termoland.ru) | 326 | 1 003 | 31 | 84 |
-| [orangefit.ru](https://orangefit.ru) | 326 | 882 | 249 | 49 |
-| [boomfitness.ru](https://boomfitness.ru) | 242 | 943 | 48 | 97 |
-| [forma-fit.com](https://forma-fit.com) | 194 | 608 | 199 | 10 |
-| [domfk.ru](https://domfk.ru) | 181 | 655 | 148 | 0 |
-| [bcroc.ru](https://bcroc.ru) | 181 | 625 | 47 | 831 |
-| [galaktika.darkfit.ru](https://galaktika.darkfit.ru) | 172 | 483 | 13 | 0 |
-| [aloe-spa.ru](https://aloe-spa.ru) | 159 | 521 | 109 | 191 |
-| [domfk-vostochka.ru](https://domfk-vostochka.ru) | 128 | 478 | 9 | 0 |
-| [50gym.com](https://50gym.com) | 108 | 207 | 12 | 39 |
-| [diggerfit.ru](https://diggerfit.ru) | 106 | 239 | 39 | 126 |
-| [krasnodar.alexfitness.ru](https://krasnodar.alexfitness.ru) | 92 | 170 | 94 | 50 |
-| [bull-gym.ru](https://bull-gym.ru) | 58 | 266 | 32 | 224 |
-| [energymfit.ru](https://energymfit.ru) | 15 | 297 | 3 | 43 |
+| Сайт | Топ-10, Краснодар | Топ-50, Краснодар | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – balance-fit.ru** | 16 | 115 | 756 | 88 | 623 |
+| [krasnodar.termoland.ru](https://krasnodar.termoland.ru) | 114 | 378 | 1 003 | 31 | 84 |
+| [aloe-spa.ru](https://aloe-spa.ru) | 48 | 200 | 521 | 109 | 191 |
+| [megafitness.club](https://megafitness.club) | 46 | 248 | 4 470 | 116 | 0 |
+| [diggerfit.ru](https://diggerfit.ru) | 44 | 112 | 239 | 39 | 126 |
+| [bcroc.ru](https://bcroc.ru) | 41 | 100 | 625 | 47 | 831 |
+| [galaktika.darkfit.ru](https://galaktika.darkfit.ru) | 37 | 86 | 483 | 13 | 0 |
+| [forma-fit.com](https://forma-fit.com) | 32 | 111 | 608 | 199 | 10 |
+| [krasnodar.alexfitness.ru](https://krasnodar.alexfitness.ru) | 32 | 67 | 170 | 94 | 50 |
+| [orangefit.ru](https://orangefit.ru) | 28 | 126 | 882 | 249 | 49 |
+| [50gym.com](https://50gym.com) | 27 | 65 | 207 | 12 | 39 |
+| [domfk.ru](https://domfk.ru) | 26 | 107 | 655 | 148 | 0 |
+| [boomfitness.ru](https://boomfitness.ru) | 20 | 82 | 943 | 48 | 97 |
+| [domfk-vostochka.ru](https://domfk-vostochka.ru) | 18 | 128 | 478 | 9 | 0 |
+| [energymfit.ru](https://energymfit.ru) | 7 | 62 | 297 | 3 | 43 |
+| [bull-gym.ru](https://bull-gym.ru) | 5 | 52 | 266 | 32 | 224 |
 
 **На нас сейчас ссылаются:** 2gis.ru, yandex.ru, kommersant.ru, tbank.ru, apps.apple.com, hh.ru, bloknot-krasnodar.ru, o-eda-dostavka.ru, urbanplaces.su, spravkainform.ru, spravka-region.ru, yandex.com и ещё 74.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:
@@ -85,7 +85,7 @@
 
 ### бассейн краснодар – 3 212 в месяц
 
-Мы: нет в топ-20, по Кейсо 31-е – [страница](https://balance-fit.ru/main)
+Мы: нет в топ-20, по Кейсо [31-е](https://balance-fit.ru/main)
 
 1. [2gis.ru](https://2gis.ru/krasnodar/search/Краснодар%20бассейны)
 2. [yandex.ru](https://yandex.ru/maps/35/krasnodar/search/бассейны/?page=2)
@@ -115,7 +115,7 @@
 
 ### пилатес краснодар – 274 в месяц
 
-Мы: нет в топ-20, по Кейсо 36-е – [страница](https://balance-fit.ru/imperial)
+Мы: нет в топ-20, по Кейсо [36-е](https://balance-fit.ru/imperial)
 
 1. [yandex.ru](https://yandex.ru/maps/35/krasnodar/category/pilates/244074623723/?page=2)
 2. [2gis.ru](https://2gis.ru/krasnodar/search/Студии%20пилатеса)
@@ -190,7 +190,7 @@
 
 ### фитнес клуб краснодар
 
-Мы: **17-е** – [страница](https://balance-fit.ru/)
+Мы: [**17-е**](https://balance-fit.ru/)
 
 1. [yandex.ru](https://yandex.ru/maps/35/krasnodar/category/fitness_club/184107363/?page=2)
 2. [2gis.ru](https://2gis.ru/krasnodar/search/Фитнес%20клубы%20краснодара)

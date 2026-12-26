@@ -8,10 +8,10 @@
 
 | Запрос | Ищут в месяц | Наше место | Что делать |
 |---|---:|---|---|
-| сервис zeekr | 85 | **2-е** – [страница](https://evolutioncarservice.ru/service/zeekr/) | держать, цель – 1-е |
-| ремонт электромобилей новосибирск | нет данных | **4-е** – [страница](https://evolutioncarservice.ru/) | сейчас ведёт главная – сделать отдельную страницу |
-| русификация авто новосибирск | нет данных | **12-е** – [страница](https://evolutioncarservice.ru/rusifikaciya/) | добавить город в заголовки |
-| сервис китайских автомобилей новосибирск | нет данных | **16-е** – [страница](https://evolutioncarservice.ru/) | дожать страницу, которая уже стоит в выдаче |
+| сервис zeekr | 85 | [**2-е**](https://evolutioncarservice.ru/service/zeekr/) | держать, цель – 1-е |
+| ремонт электромобилей новосибирск | нет данных | [**4-е**](https://evolutioncarservice.ru/) | сейчас ведёт главная – сделать отдельную страницу |
+| русификация авто новосибирск | нет данных | [**12-е**](https://evolutioncarservice.ru/rusifikaciya/) | добавить город в заголовки |
+| сервис китайских автомобилей новосибирск | нет данных | [**16-е**](https://evolutioncarservice.ru/) | дожать страницу, которая уже стоит в выдаче |
 | русификация китайских автомобилей | 340 | нет в топ-30 | дожать: [открыть](https://evolutioncarservice.ru/rusifikaciya/) |
 | русификация changan | 220 | нет в топ-30 | дожать: [открыть](https://evolutioncarservice.ru/rusifikaciya/changan/) |
 | esender китайский номер как получить | 167 | нет в топ-30 | написать статью |
@@ -23,27 +23,27 @@
 
 ## 2. Конкуренты и чем они берут
 
-| Конкурент | Запросов в топ-10 | Запросов в топ-50 | Сайтов ссылается | Объявлений в Яндексе |
-|---|---:|---:|---:|---:|
-| **Мы – evolutioncarservice.ru** | 117 | 2 | 3 | |
-| [elektroman.pro](https://elektroman.pro) | 634 | 4 799 | 15 | 0 |
-| [russification.ru](https://russification.ru) | 505 | 1 342 | 189 | 0 |
-| [kibercar.com](https://kibercar.com) | 404 | 31 114 | 732 | 3 594 |
-| [zeekr-cars.com](https://zeekr-cars.com) | 355 | 2 523 | 3 | 0 |
-| [axto.ru](https://axto.ru) | 343 | 800 | 3 | 22 |
-| [rusifikaciya-avto.ru](https://rusifikaciya-avto.ru) | 167 | 448 | 0 | 0 |
-| [navimotors.ru](https://navimotors.ru) | 165 | 497 | 36 | 0 |
-| [evcar.ru](https://evcar.ru) | 152 | 1 089 | 24 | 0 |
-| [provolta.ru](https://provolta.ru) | 151 | 448 | 27 | 2 |
-| [zeekr-info.com](https://zeekr-info.com) | 137 | 322 | 0 | 0 |
-| [evruli.ru](https://evruli.ru) | 72 | 228 | 8 | 82 |
-| [fanzy-cars.ru](https://fanzy-cars.ru) | 67 | 302 | 9 | 0 |
-| [hybridsib.ru](https://hybridsib.ru) | 8 | 29 | 0 | 0 |
+| Сайт | Топ-10, Новосибирск | Топ-50, Новосибирск | Топ-50, Москва | Сайтов ссылается | Объявлений в Яндексе |
+|---|---:|---:|---:|---:|---:|
+| **Мы – evolutioncarservice.ru** | 2 | 2 | 43 | 3 | 0 |
+| [kibercar.com](https://kibercar.com) | 26 | 311 | 31 114 | 732 | 3 594 |
+| [zeekr-cars.com](https://zeekr-cars.com) | 18 | 105 | 2 523 | 3 | 0 |
+| [elektroman.pro](https://elektroman.pro) | 4 | 161 | 4 799 | 15 | 0 |
+| [russification.ru](https://russification.ru) | 2 | 17 | 1 342 | 189 | 0 |
+| [axto.ru](https://axto.ru) | 2 | 9 | 800 | 3 | 22 |
+| [fanzy-cars.ru](https://fanzy-cars.ru) | 2 | 8 | 302 | 9 | 0 |
+| [provolta.ru](https://provolta.ru) | 1 | 10 | 448 | 27 | 2 |
+| [hybridsib.ru](https://hybridsib.ru) | 1 | 3 | 29 | 0 | 0 |
+| [evcar.ru](https://evcar.ru) | 0 | 28 | 1 089 | 24 | 0 |
+| [navimotors.ru](https://navimotors.ru) | 0 | 0 | 497 | 36 | 0 |
+| [rusifikaciya-avto.ru](https://rusifikaciya-avto.ru) | 0 | 0 | 448 | 0 | 0 |
+| [zeekr-info.com](https://zeekr-info.com) | 0 | 0 | 322 | 0 | 0 |
+| [evruli.ru](https://evruli.ru) | 0 | 0 | 228 | 8 | 82 |
 
 **На нас сейчас ссылаются:** yandex.ru, evolutioncarservice.com, avtoball.ru.
 
 
-Топ-10 посчитан по всем снятым базам вместе (город, Москва, Google), топ-50 – по Москве. Это данные Кейсо.
+Сколько запросов сайта Яндекс показывает в первой десятке и в первых пятидесяти, по данным Кейсо. «От» – у крупного сайта скачаны не все запросы, на деле больше.
 
 
 **Их самые сильные страницы** – готовые образцы, что делать:
@@ -143,7 +143,7 @@
 
 ### сервис zeekr – 85 в месяц
 
-Мы: **2-е** – [страница](https://evolutioncarservice.ru/service/zeekr/)
+Мы: [**2-е**](https://evolutioncarservice.ru/service/zeekr/)
 
 1. [2gis.ru](https://2gis.ru/novosibirsk/firm/70000001081833742)
 2. **[evolutioncarservice.ru](https://evolutioncarservice.ru/service/zeekr/)** – это мы
@@ -158,7 +158,7 @@
 
 ### русификация авто новосибирск
 
-Мы: **12-е** – [страница](https://evolutioncarservice.ru/rusifikaciya/)
+Мы: [**12-е**](https://evolutioncarservice.ru/rusifikaciya/)
 
 1. [русификацияавто.рф](https://русификацияавто.рф/)
 2. [54navi.ru](https://54navi.ru/)
@@ -188,7 +188,7 @@
 
 ### ремонт электромобилей новосибирск
 
-Мы: **4-е** – [страница](https://evolutioncarservice.ru/)
+Мы: [**4-е**](https://evolutioncarservice.ru/)
 
 1. [2gis.ru](https://2gis.ru/novosibirsk/search/remont_ehlektroavtomobilejj/rubricId/112779)
 2. [yandex.ru](https://yandex.ru/maps/65/novosibirsk/search/Ремонт%20электромобилей/)
@@ -203,7 +203,7 @@
 
 ### сервис китайских автомобилей новосибирск
 
-Мы: **16-е** – [страница](https://evolutioncarservice.ru/)
+Мы: [**16-е**](https://evolutioncarservice.ru/)
 
 1. [2gis.ru](https://2gis.ru/novosibirsk/search/Автомастерская%20по%20ремонту%20китайских%20авто)
 2. [yandex.ru](https://yandex.ru/maps/65/novosibirsk/search/Сервисы%20китайских%20авто/)
