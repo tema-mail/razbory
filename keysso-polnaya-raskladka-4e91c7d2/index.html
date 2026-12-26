@@ -1,0 +1,1675 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Кейсо: что сняли и куда идём по каждому проекту</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Кейсо: что сняли и куда идём по каждому проекту</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод: снято всё, подписка нам больше не нужна. В первой десятке Яндекса мы стоим по 17 запросам из 144 проверенных. Дальше три работы: дожать то, что уже рядом с верхом, сделать недостающие страницы и пройти один общий список справочников.</strong></p>
+<p><strong>Нужно от тебя:</strong></p>
+<ol>
+<li><strong>«Да» на справочники.</strong> Начну с TEYES: подготовлю карточки, размещение – после твоего просмотра.</li>
+<li><strong>Услуги под вопросом.</strong> По каким из них делаем страницы: фары, линзы и автоэлектрика в TEYES; Geely, Chery и Haval в GRAFIT; тонировка и фары в Ярославле.</li>
+<li><strong>evolutioncar.by сейчас не открывается.</strong> Хостинг снова подставил негодный сертификат, как 19 декабря. Нужен чат проекта или поддержка hoster.by.</li>
+<li><strong>deford.by не находится в интернете.</strong> Проверь, продлён ли домен и куда он направлен.</li>
+</ol>
+<h2>1. Что у нас сейчас</h2>
+<p>Ссылок не хватает не везде. <strong>У Баланса, GRAFIT и Evolution Service их уже больше, чем у среднего конкурента: там решают страницы.</strong> У TEYES, Evolution Car, цветов, Газ-мага и Ярославля ссылок в разы меньше.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Проект</th>
+<th>В десятке Яндекса</th>
+<th style="text-align: right;">Сайтов ссылается на нас</th>
+<th style="text-align: right;">У среднего конкурента</th>
+<th>Чего не хватает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Evolution Service, Минск</td>
+<td>5 из 8</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">7</td>
+<td>страниц</td>
+</tr>
+<tr>
+<td>МДС, Минск</td>
+<td>4 из 8</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">35</td>
+<td>страниц и ссылок</td>
+</tr>
+<tr>
+<td>TEYES Sibir</td>
+<td>2 из 11</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">74</td>
+<td>ссылок</td>
+</tr>
+<tr>
+<td>EV Sibir</td>
+<td>2 из 9</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">9</td>
+<td>и того и другого</td>
+</tr>
+<tr>
+<td>KitAccess</td>
+<td>3 из 7</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5</td>
+<td>и того и другого</td>
+</tr>
+<tr>
+<td>Газ-маг</td>
+<td>1 из 7</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">142</td>
+<td>ссылок и разделов</td>
+</tr>
+<tr>
+<td>Balance</td>
+<td>0 из 9</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">47</td>
+<td>страниц</td>
+</tr>
+<tr>
+<td>GRAFIT</td>
+<td>0 из 9</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">9</td>
+<td>доработки страниц</td>
+</tr>
+<tr>
+<td>Evolution Car, пригон</td>
+<td>0 из 9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">32</td>
+<td>ссылок</td>
+</tr>
+<tr>
+<td>Звук на Волге</td>
+<td>0 из 8</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">106</td>
+<td>ссылок</td>
+</tr>
+<tr>
+<td>Milovini</td>
+<td>0 из 7</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">33</td>
+<td>и того и другого</td>
+</tr>
+<tr>
+<td>Цветы, Курск</td>
+<td>0 из 7</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">103</td>
+<td>ссылок</td>
+</tr>
+<tr>
+<td>ALEX KROWN</td>
+<td>0 из 6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">63</td>
+<td>разделов</td>
+</tr>
+<tr>
+<td>Plutos</td>
+<td>0 из 6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">30</td>
+<td>страниц</td>
+</tr>
+<tr>
+<td>Розалии</td>
+<td>0 из 5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">41</td>
+<td>и того и другого</td>
+</tr>
+<tr>
+<td>Анжела</td>
+<td>0 из 5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td>страниц</td>
+</tr>
+<tr>
+<td>Автобалл</td>
+<td>0 из 5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">162</td>
+<td>ссылок</td>
+</tr>
+<tr>
+<td>TargetFactory</td>
+<td>0 из 5</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">105</td>
+<td>страниц</td>
+</tr>
+<tr>
+<td>Elite Rose</td>
+<td>0 из 5</td>
+<td style="text-align: right;">сайта в поиске нет</td>
+<td style="text-align: right;">174</td>
+<td>решения о запуске</td>
+</tr>
+<tr>
+<td>Дефорд, НСК и Минск</td>
+<td>0 из 8</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">261</td>
+<td>спроса почти нет</td>
+</tr>
+</tbody>
+</table></div>
+<p>Места – живой Яндекс 26.12, свой город у каждого проекта. Ссылки – данные Кейсо, Вебмастер может показать больше.</p>
+<h2>2. Что вытащил</h2>
+<p><strong>Снято 2 087 отчётов: 215 конкурентов и наши сайты. Незакрытых ошибок нет.</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Зачем нам</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Все запросы конкурентов и их места</td>
+<td>видно, какие темы кормят их, а не нас</td>
+</tr>
+<tr>
+<td>Их лучшие страницы</td>
+<td>готовый образец, что делать</td>
+</tr>
+<tr>
+<td>Кто на них ссылается</td>
+<td>список площадок, где нас нет</td>
+</tr>
+<tr>
+<td>Их объявления в Яндексе с 2019 года</td>
+<td>готовые заходы для нашего Директа</td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary>Что интересного в чужой рекламе</summary>
+<p>Суммы – расчёт Кейсо, самый большой месяц из последних трёх. Точных трат он не знает.</p>
+<ul>
+<li><strong>kibercar.com, конкурент EV Sibir:</strong> около 1 042 000 ₽. Продаёт дооснащение дорогих машин, а не русификацию.</li>
+<li><strong>yankeemotors.by, конкурент Evolution Car:</strong> около 262 000 ₽. Заход «Машина из Беларуси в РФ под ключ». Это спрос москвичей, который ты уже смотрел 19 декабря.</li>
+<li><strong>teyes.com.ru:</strong> около 204 000 ₽. spartamarket.ru – 72 000 ₽, Резиновая подкова – 65 000 ₽.</li>
+<li><strong>evruli.ru:</strong> около 55 000 ₽. Заход «Русификация Geely за 1,5–2 часа, без вмешательства в прошивку».</li>
+<li><strong>krown.by, Минск:</strong> «Не замазываем ржавчину, а останавливаем коррозию». Хороший пример для антикора МДС.</li>
+<li><strong>ya-buket.ru, Самара:</strong> «Пришлём фото до отправки. Свежесть минимум 3 дня, иначе заменим». Подходит цветам.</li>
+</ul>
+</details>
+<details>
+<summary>Где лежат файлы</summary>
+<p>На маке, папка <code>~/Documents/keysso/vse-2026-12-26/itog/&lt;проект&gt;/</code>. Открываются в Excel:</p>
+<ul>
+<li><code>temy-koroche.csv</code> – темы конкурентов, где нас нет, со ссылками на их страницы;</li>
+<li><code>ssylki.csv</code> – площадки со ссылками на конкурентов;</li>
+<li><code>reklama.csv</code> – объявления;</li>
+<li><code>stranitsy.csv</code> – сильные страницы конкурентов.</li>
+</ul>
+</details>
+<h2>3. Куда идти: по проектам</h2>
+<p>В раскрывашке у каждого проекта: запрос и сколько раз его ищут в месяц, наше место, конкурент выше со ссылкой, что делать с нашей страницей. «Нет» значит, что нас нет в первой десятке, ниже я не смотрел.</p>
+<h3>TEYES Sibir, Новосибирск</h3>
+<p><strong>Шумка и автозапуск уже в десятке. Дожать автозвук и StarLine, проверить, берём ли фары и автоэлектрику.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>автозвук новосибирск – 376</td>
+<td>нет</td>
+<td>1-е – <a href="https://novosibirsk.globaltuning.com/catalog/avtozvuk/">novosibirsk.globaltuning.com</a></td>
+<td>дожать: <a href="https://teyes-sibir.ru/services/installing_car_audio">наша страница</a></td>
+</tr>
+<tr>
+<td>полировка фар в новосибирске – 145</td>
+<td>нет</td>
+<td>7-е – <a href="https://xenonshop54.ru/services/polirovka-far-vnutri-i-snaruzhi-po-sisteme-menzerna/">xenonshop54.ru</a></td>
+<td>страницы нет. Делаем услугу – сделать</td>
+</tr>
+<tr>
+<td>старлайн новосибирск – 137</td>
+<td>нет</td>
+<td>5-е – <a href="https://xenonshop54.ru/catalog/avtosignalizatsii_i_komplektuyushchie/avtosignalizatsii/starline/">xenonshop54.ru</a></td>
+<td>дожать: <a href="https://teyes-sibir.ru/services/starline">наша страница</a></td>
+</tr>
+<tr>
+<td>пандора новосибирск – 128</td>
+<td>нет</td>
+<td>7-е – <a href="https://novosibirsk.pandora-alarm.ru/">novosibirsk.pandora-alarm.ru</a></td>
+<td>отдельной страницы услуги нет – сделать рядом со StarLine</td>
+</tr>
+<tr>
+<td>установка сигнализации с автозапуском в новосибирске – 40</td>
+<td><strong>10-е</strong></td>
+<td>5-е – <a href="https://xenonshop54.ru/services/ustanovka-signalizatsiy-s-avtozapuskom/">xenonshop54.ru</a></td>
+<td>поднять выше 5-го: <a href="https://teyes-sibir.ru/services/alarm_installation">наша страница</a></td>
+</tr>
+<tr>
+<td>шумоизоляция авто новосибирск – 36</td>
+<td><strong>8-е</strong></td>
+<td>4-е – <a href="https://azartservice.ru/shumoizolyatsiya/novosibirsk">azartservice.ru</a></td>
+<td>поднять в тройку: <a href="https://teyes-sibir.ru/services/installing_sound_insulation">наша страница</a></td>
+</tr>
+<tr>
+<td>купить магнитолу в новосибирске – 49</td>
+<td>нет</td>
+<td>6-е – <a href="https://novosibirsk.globaltuning.com/catalog/avtozvuk/golovnye_ustroystva/">novosibirsk.globaltuning.com</a></td>
+<td>дожать раздел магазина: <a href="https://teyes-sibir.ru/store/catalog/200450602982-magnitoli">наша страница</a></td>
+</tr>
+<tr>
+<td>установка вебасто в новосибирске – 31</td>
+<td>нет</td>
+<td>8-е – <a href="https://nsk.reaktor24.ru/service/additional_equipment/predpuskovye-podogrevateli-webasto/">nsk.reaktor24.ru</a></td>
+<td>слова «вебасто» нет в заголовках – добавить: <a href="https://teyes-sibir.ru/services/installation_of_heating_devices">наша страница</a></td>
+</tr>
+<tr>
+<td>установка линз в фары в новосибирске – 33</td>
+<td>нет</td>
+<td>5-е – <a href="https://xenonshop54.ru/services/ustanovka/">xenonshop54.ru</a></td>
+<td>страницы нет. Делаем услугу – сделать</td>
+</tr>
+<tr>
+<td>автоэлектрик в новосибирске – 258</td>
+<td>нет</td>
+<td>9-е – <a href="https://novosibirsk.fitauto.ru/services/avtoelektrika/">novosibirsk.fitauto.ru</a></td>
+<td>страницы нет. Делаем услугу – сделать</td>
+</tr>
+<tr>
+<td>магнитола teyes – 4273</td>
+<td>нет</td>
+<td>1-е – <a href="https://teyes.com.ru/">teyes.com.ru</a></td>
+<td>дожать, спрос по всей стране: <a href="https://teyes-sibir.ru/services/installation_teyes">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://ngs.ru/text/longread/2026/05/07/76408543">ngs.ru</a> – большая статья главного городского СМИ, стоят трое конкурентов</li>
+<li><a href="https://novosibirsk.hh.ru/employer/49588">novosibirsk.hh.ru</a> – карточка работодателя, трое конкурентов</li>
+<li><a href="https://nsk.rabota.ru/company/nsk-avto12">nsk.rabota.ru</a> – то же, двое конкурентов</li>
+<li><a href="https://multigo.ru/autoTravel/poi/5df490e9d2453bb5600007ac">multigo.ru</a> – карта автосервисов</li>
+</ul>
+</details>
+<h3>EV Sibir, Новосибирск</h3>
+<p><strong>Ближе всех к верху: Zeekr на 2-м, ремонт электромобилей на 4-м. Дожать русификацию и сделать две страницы.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>русификация китайских автомобилей – 340</td>
+<td>нет</td>
+<td>4-е – <a href="https://axto.ru/">axto.ru</a></td>
+<td>дожать: <a href="https://evolutioncarservice.ru/rusifikaciya/">наша страница</a></td>
+</tr>
+<tr>
+<td>русификация changan – 220</td>
+<td>нет</td>
+<td>8-е – <a href="https://navimotors.ru/changan/">navimotors.ru</a></td>
+<td>дожать: <a href="https://evolutioncarservice.ru/rusifikaciya/changan/">наша страница</a></td>
+</tr>
+<tr>
+<td>сервис zeekr – 85</td>
+<td><strong>2-е</strong></td>
+<td>только агрегаторы</td>
+<td>держать, цель – 1-е: <a href="https://evolutioncarservice.ru/service/zeekr/">наша страница</a></td>
+</tr>
+<tr>
+<td>русификация авто новосибирск</td>
+<td>нет</td>
+<td>4-е – <a href="https://russification.ru/regions/novosibirsk/">russification.ru</a></td>
+<td>добавить город в заголовки: <a href="https://evolutioncarservice.ru/rusifikaciya/">наша страница</a></td>
+</tr>
+<tr>
+<td>гибрид сервис новосибирск</td>
+<td>нет</td>
+<td>1-е – <a href="https://hvvb.ru/">hvvb.ru</a></td>
+<td>есть только статьи – сделать страницу услуги</td>
+</tr>
+<tr>
+<td>ремонт электромобилей новосибирск</td>
+<td><strong>4-е</strong></td>
+<td>только агрегаторы</td>
+<td>сейчас ведёт главная – сделать отдельную страницу</td>
+</tr>
+<tr>
+<td>сервис китайских автомобилей новосибирск</td>
+<td>нет</td>
+<td>4-е – <a href="https://nsk.reaktor24.ru/service/car_brand_repair/remont-kitayskie-avtomobili/">nsk.reaktor24.ru</a></td>
+<td>дожать главную: <a href="https://evolutioncarservice.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>русификация мазда сх5 из китая – 133</td>
+<td>нет</td>
+<td>8-е – <a href="https://rusifikaciya-avto.ru/mazda/cx-5">rusifikaciya-avto.ru</a></td>
+<td>дожать: <a href="https://evolutioncarservice.ru/rusifikaciya/mazda/">наша страница</a></td>
+</tr>
+<tr>
+<td>esender китайский номер как получить – 167</td>
+<td>нет</td>
+<td>6-е – <a href="https://russification.ru/blog/kitayskiy-nomer-dlya-master-akkaunta/">russification.ru</a></td>
+<td>написать статью</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://autonews.ru/news/6b1a93f70cc5d70705cfad8b">autonews.ru</a> – федеральное автоиздание, ссылается на конкурента</li>
+<li><a href="http://potokmedia.ru/761907/rusifikaciya-avtomobilej-iz-kitaya-korei-i-yaponii-chto-nuzhno-znat">potokmedia.ru</a> – статья «Русификация автомобилей из Китая, Кореи и Японии»</li>
+<li><a href="https://chinamobil.ru/gac/trumpchi-gs8?view=chats&amp;chat=gac-gs8-ii-club&amp;topic=11098&amp;pageid=3">chinamobil.ru</a> – клубы владельцев китайских машин</li>
+</ul>
+</details>
+<h3>Evolution Car, Минск, пригон</h3>
+<p><strong>Страницы под спрос есть почти все, но в десятке нет ни одной. Новых не плодить: усилить эти и набрать ссылки.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>калькулятор растаможки авто в беларуси – 1049</td>
+<td>нет</td>
+<td>5-е – <a href="https://autogroup.by/customs-calculator/">autogroup.by</a></td>
+<td>дожать первым: <a href="https://evolutioncar.by/customs-calculator/">наша страница</a></td>
+</tr>
+<tr>
+<td>авто из кореи в беларусь – 270</td>
+<td>нет</td>
+<td>1-е – <a href="https://avtokorea.by/">avtokorea.by</a></td>
+<td>дожать: <a href="https://evolutioncar.by/korea/">наша страница</a></td>
+</tr>
+<tr>
+<td>авто из китая под заказ в беларусь – 247</td>
+<td>нет</td>
+<td>1-е – <a href="https://westmotors.by/catalog-avto-china">westmotors.by</a></td>
+<td>дожать: <a href="https://evolutioncar.by/china/">наша страница</a></td>
+</tr>
+<tr>
+<td>купить электромобиль в беларуси – 593</td>
+<td>нет</td>
+<td>1-е – <a href="https://ev-motors.by/catalog">ev-motors.by</a></td>
+<td>отдельной страницы не нашёл – сделать</td>
+</tr>
+<tr>
+<td>byd купить в минске – 621</td>
+<td>нет</td>
+<td>4-е – <a href="https://ev-motors.by/catalog/byd">ev-motors.by</a></td>
+<td>дожать: <a href="https://evolutioncar.by/catalog/byd/">наша страница</a></td>
+</tr>
+<tr>
+<td>джили купить в минске – 329</td>
+<td>нет</td>
+<td>1-е – <a href="https://geely-atlantm.by/">geely-atlantm.by</a></td>
+<td>дожать: <a href="https://evolutioncar.by/catalog/geely/">наша страница</a></td>
+</tr>
+<tr>
+<td>zeekr купить минск – 16</td>
+<td>нет</td>
+<td>4-е – <a href="https://westmotors.by/catalog-avto-china/zeekr">westmotors.by</a></td>
+<td>дожать: <a href="https://evolutioncar.by/catalog/zeekr/">наша страница</a></td>
+</tr>
+<tr>
+<td>deepal s05 купить в минске – 230</td>
+<td>нет</td>
+<td>4-е – <a href="https://westmotors.by/catalog-avto-china/deepal/shenlan-s05">westmotors.by</a></td>
+<td>дожать: <a href="https://evolutioncar.by/catalog/deepal/s05/">наша страница</a></td>
+</tr>
+<tr>
+<td>растаможка авто в беларуси – 820</td>
+<td>нет</td>
+<td>5-е – <a href="https://intercargo.by/customs/">intercargo.by</a></td>
+<td>дожать: <a href="https://evolutioncar.by/blog/rastamozhka-avto-belarus/">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://idriver.by/3602-intercargo">idriver.by</a> – карточка конкурента, передаёт вес</li>
+<li><a href="https://bobr.by/news/press-releases/183553">bobr.by</a> – пресс-релизы, двое конкурентов</li>
+<li><a href="https://miory.by/economy/12932-avto-iz-kitaya-v-belarusi-novyj-vzglyad-na-avtomobilnyj-rynok-i-vozmozhnosti-dl">miory.by</a> – статья «Авто из Китая в Беларуси»</li>
+<li><a href="https://autohubexport.com/exporters/autogarage">autohubexport.com</a> – каталог компаний по пригону, пятеро конкурентов</li>
+<li><a href="https://rabota.by/employer/9313366">rabota.by</a> – карточка работодателя, трое конкурентов</li>
+</ul>
+</details>
+<h3>Evolution Service, Минск, ремонт</h3>
+<p><strong>Пять запросов из восьми уже на 7–9 местах. Здесь самый короткий путь к тройке.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ремонт byd в минске – 24</td>
+<td><strong>9-е</strong></td>
+<td>2-е – <a href="https://electro-car-service.by/byd/">electro-car-service.by</a></td>
+<td>поднять: <a href="https://evolutioncarservice.com/brands/byd/">наша страница</a></td>
+</tr>
+<tr>
+<td>обслуживание электромобилей в минске – 13</td>
+<td><strong>9-е</strong></td>
+<td>1-е – <a href="https://electro-car-service.by/">electro-car-service.by</a></td>
+<td>есть статья – сделать страницу услуги</td>
+</tr>
+<tr>
+<td>русификация авто минск – 27</td>
+<td>нет</td>
+<td>4-е – <a href="https://ets-auto.by/servis/rusifikacziya-avto">ets-auto.by</a></td>
+<td>есть только статьи по маркам – сделать общую страницу</td>
+</tr>
+<tr>
+<td>ремонт электромобилей минск – 8</td>
+<td><strong>8-е</strong></td>
+<td>1-е – <a href="https://electro-car-service.by/">electro-car-service.by</a></td>
+<td>поднять в тройку, усилить главную: <a href="https://evolutioncarservice.com/">наша страница</a></td>
+</tr>
+<tr>
+<td>сервисный центр джили в минске – 11</td>
+<td>нет</td>
+<td>1-е – <a href="https://geely-service-minsk.by/">geely-service-minsk.by</a></td>
+<td>дожать: <a href="https://evolutioncarservice.com/brands/geely/">наша страница</a></td>
+</tr>
+<tr>
+<td>ремонт zeekr минск</td>
+<td><strong>7-е</strong></td>
+<td>1-е – <a href="https://zeekrminsk.by/">zeekrminsk.by</a></td>
+<td>поднять: <a href="https://evolutioncarservice.com/brands/zeekr/">наша страница</a></td>
+</tr>
+<tr>
+<td>ремонт пневмоподвески в минске – 11</td>
+<td>нет</td>
+<td>6-е – <a href="https://marscars.by/services/remont-uzlov-i-agregatov/remont-pnevmopodveski/">marscars.by</a></td>
+<td>есть статья, усилить: <a href="https://evolutioncarservice.com/blog/pnevmopodveska-kitayskogo-avto/">наша страница</a></td>
+</tr>
+<tr>
+<td>ремонт гибридов минск</td>
+<td><strong>9-е</strong></td>
+<td>1-е – <a href="https://hybrid-service.by/">hybrid-service.by</a></td>
+<td>поднять, усилить главную: <a href="https://evolutioncarservice.com/">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://smartpress.by/idea/avto/">smartpress.by</a> – материал «Кто в Беларуси занимается ремонтом китайских авто» – предложить себя экспертом</li>
+<li><a href="https://idriver.by/gibrid-servis">idriver.by</a> – карточка гибрид-сервиса, передаёт вес</li>
+<li><a href="https://nev.by/">nev.by</a> – белорусский сайт об электромобилях, двое конкурентов</li>
+</ul>
+</details>
+<h3>Balance, Краснодар</h3>
+<p><strong>В десятке нет ни одного из девяти запросов. Услуги спрятаны внутри страниц клубов, отдельных страниц на город нет.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>бассейн краснодар – 3212</td>
+<td>нет</td>
+<td>6-е – <a href="https://forma-fit.com/pool">forma-fit.com</a></td>
+<td>самый большой спрос. сделать страницу.</td>
+</tr>
+<tr>
+<td>пилатес краснодар – 274</td>
+<td>нет</td>
+<td>6-е – <a href="https://diggerfit.ru/uslugi/pilates/">diggerfit.ru</a></td>
+<td>сделать страницу.</td>
+</tr>
+<tr>
+<td>тренажерный зал краснодар – 245</td>
+<td>нет</td>
+<td>4-е – <a href="https://bcroc.ru/sir">bcroc.ru</a></td>
+<td>сделать страницу.</td>
+</tr>
+<tr>
+<td>фитнес клуб краснодар</td>
+<td>нет</td>
+<td>3-е – <a href="https://bcroc.ru/gruppovye-trenirovki">bcroc.ru</a></td>
+<td>усилить главную: <a href="https://balance-fit.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>спа краснодар – 787</td>
+<td>нет</td>
+<td>3-е – <a href="https://krasnodar.termoland.ru/spa/">krasnodar.termoland.ru</a></td>
+<td>дожать: <a href="https://balance-fit.ru/imperial/spa">наша страница</a></td>
+</tr>
+<tr>
+<td>плавание для детей краснодар – 133</td>
+<td>нет</td>
+<td>4-е – <a href="https://domfk-vostochka.ru/akuly/">domfk-vostochka.ru</a></td>
+<td>сделать страницу.</td>
+</tr>
+<tr>
+<td>йога краснодар</td>
+<td>нет</td>
+<td>5-е – <a href="https://yoga-krd.ru/raspisanie/">yoga-krd.ru</a></td>
+<td>есть статья. сделать страницу.</td>
+</tr>
+<tr>
+<td>бокс краснодар – 175</td>
+<td>нет</td>
+<td>5-е – <a href="https://gardclub.ru/">gardclub.ru</a></td>
+<td>есть в клубах? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>тайский массаж краснодар – 271</td>
+<td>нет</td>
+<td>1-е – <a href="https://krasnodar.tvoitaispa.ru/">krasnodar.tvoitaispa.ru</a></td>
+<td>есть в спа? Тогда сделать страницу.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://e.yuga.ru/krasnodar/sportzaly_fitnes-kluby/forma">e.yuga.ru</a> – справочник клубов города, двое конкурентов, передаёт вес</li>
+<li><a href="https://ki-news.ru/news/fitnes-landshaft-krasnodara-gde-trenirovatsya-s-komfortom-i-polzoj">ki-news.ru</a> – обзор «где тренироваться в Краснодаре»</li>
+<li><a href="https://dvnak.ru/stati/1467-top-5-populjarnyh-fitnes-centrov-krasnodara.html">dvnak.ru</a> – «Топ-5 фитнес-центров Краснодара» без нас</li>
+<li><a href="https://sportgyms.ru/krasnodar/page,1,2,922-forma.html">sportgyms.ru</a> – каталог залов</li>
+</ul>
+</details>
+<h3>GRAFIT, Москва</h3>
+<p><strong>Страницы по Lixiang, Zeekr, Voyah и русификации есть, но до десятки не дотянулись. По Geely, Chery и Haval страниц нет.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ремонт китайских автомобилей в москве – 54</td>
+<td>нет</td>
+<td>4-е – <a href="https://chinatown-service.ru/">chinatown-service.ru</a></td>
+<td>дожать главную: <a href="https://grafit-service.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>русификация китайских автомобилей в москве – 245</td>
+<td>нет</td>
+<td>2-е – <a href="https://russification.ru/">russification.ru</a></td>
+<td>дожать: <a href="https://grafit-service.ru/russification">наша страница</a></td>
+</tr>
+<tr>
+<td>сервис lixiang – 38</td>
+<td>нет</td>
+<td>1-е – <a href="https://helperservice.ru/">helperservice.ru</a></td>
+<td>дожать: <a href="https://grafit-service.ru/lixiang-service">наша страница</a></td>
+</tr>
+<tr>
+<td>сервис zeekr</td>
+<td>нет</td>
+<td>1-е – <a href="https://zeekrlab.ru/">zeekrlab.ru</a></td>
+<td>дожать: <a href="https://grafit-service.ru/zeekr-service">наша страница</a></td>
+</tr>
+<tr>
+<td>ремонт voyah – 9</td>
+<td>нет</td>
+<td>1-е – <a href="https://remont-voyah.pro/">remont-voyah.pro</a></td>
+<td>дожать: <a href="https://grafit-service.ru/voyah-service">наша страница</a></td>
+</tr>
+<tr>
+<td>автосервис geely москва – 12</td>
+<td>нет</td>
+<td>1-е – <a href="https://rusgeely.ru/">rusgeely.ru</a></td>
+<td>берут ли Geely? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>то джили монджаро в москве – 32</td>
+<td>нет</td>
+<td>1-е – <a href="https://geellux.ru/tekhobsluzhivanie/geely-monjaro/">geellux.ru</a></td>
+<td>то же, вместе с Geely</td>
+</tr>
+<tr>
+<td>автосервис chery москва</td>
+<td>нет</td>
+<td>2-е – <a href="https://www.autoservice-chery.ru/">autoservice-chery.ru</a></td>
+<td>берут ли Chery? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>автосервис haval москва</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.autoservice-haval.ru/">autoservice-haval.ru</a></td>
+<td>берут ли Haval? Тогда сделать страницу.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="http://tver24.com/2026/12/top-5-nadezhnyh-avtoservisov-dlya-planovogo-to-avtomobilej-changan-v-moskve">tver24.com</a> – свежая подборка сервисов Changan в Москве, передаёт вес</li>
+<li><a href="https://rabota.ru/company/u-servis2">rabota.ru</a> – карточка работодателя</li>
+</ul>
+</details>
+<h3>KitAccess, Минск</h3>
+<p><strong>Сайт молодой, но уже стоит на 4-м, 7-м и 8-м местах. Собрать раздел ковриков, дальше ссылки.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>запчасти для китайских автомобилей – 576</td>
+<td><strong>7-е</strong></td>
+<td>1-е – <a href="https://chinadetal.by/">chinadetal.by</a></td>
+<td>поднять, самый большой спрос: <a href="https://kitaccess.by/catalog/parts">наша страница</a></td>
+</tr>
+<tr>
+<td>аксессуары для zeekr</td>
+<td>нет</td>
+<td>10-е – <a href="https://china-parts.by/zeekr/">china-parts.by</a></td>
+<td>дожать: <a href="https://kitaccess.by/catalog/accessories/zeekr">наша страница</a></td>
+</tr>
+<tr>
+<td>аксессуары для lixiang</td>
+<td><strong>8-е</strong></td>
+<td>1-е – <a href="https://lixiang-store.by/accessories">lixiang-store.by</a></td>
+<td>поднять: <a href="https://kitaccess.by/catalog/accessories/lixiang">наша страница</a></td>
+</tr>
+<tr>
+<td>коврики lixiang l7</td>
+<td>нет</td>
+<td>4-е – <a href="https://lixiang-store.by/lishop">lixiang-store.by</a></td>
+<td>есть только товары – сделать раздел ковриков</td>
+</tr>
+<tr>
+<td>коврики для zeekr</td>
+<td>нет</td>
+<td>3-е – <a href="https://bamper.by/zchbu/zapchast_kovriki-v-salon/marka_zeekr/model_001/">bamper.by</a></td>
+<td>то же</td>
+</tr>
+<tr>
+<td>коврики в авто минск</td>
+<td>нет</td>
+<td>3-е – <a href="https://armtek.by/assortment/category/kovriki-v-salon-5552">armtek.by</a></td>
+<td>спрос шире наших марок, не первым</td>
+</tr>
+<tr>
+<td>аксессуары для китайских авто</td>
+<td><strong>4-е</strong></td>
+<td>2-е – <a href="https://chinadetal.by/">chinadetal.by</a></td>
+<td>поднять в тройку: <a href="https://kitaccess.by/catalog">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://texx.by/remont_kitayskikh_avtomobiley">texx.by</a> – страница о ремонте китайских авто</li>
+<li><a href="https://niti.by/card/43206">niti.by</a> – каталог, двое конкурентов</li>
+</ul>
+</details>
+<h3>Milovini, Самара</h3>
+<p><strong>Спрос большой, нас нет нигде. На главной нет слов «доставка цветов» в названии страницы и не найден главный заголовок.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>доставка цветов самара – 1986</td>
+<td>нет</td>
+<td>1-е – <a href="https://orangesmr.ru/hits">orangesmr.ru</a></td>
+<td>переписать заголовки главной: <a href="https://milovinisamara.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>цветы самара – 1871</td>
+<td>нет</td>
+<td>1-е – <a href="https://luxury-flowers.ru/">luxury-flowers.ru</a></td>
+<td>то же, главная: <a href="https://milovinisamara.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>клубника в шоколаде самара – 367</td>
+<td>нет</td>
+<td>5-е – <a href="https://samara.flowlove.ru/catalog/syedobnyye-bukety/bukety-iz-klubniki-v-shokolade/">samara.flowlove.ru</a></td>
+<td>если продаём – сделать раздел</td>
+</tr>
+<tr>
+<td>101 роза самара – 124</td>
+<td>нет</td>
+<td>5-е – <a href="https://samara-buket.ru/catalog/101-roza">samara-buket.ru</a></td>
+<td>есть только пост – сделать раздел</td>
+</tr>
+<tr>
+<td>букет невесты самара – 103</td>
+<td>нет</td>
+<td>1-е – <a href="https://luxury-flowers.ru/wedding/">luxury-flowers.ru</a></td>
+<td>сделать страницу.</td>
+</tr>
+<tr>
+<td>цветы оптом самара – 144</td>
+<td>нет</td>
+<td>1-е – <a href="https://flowerbase63.ru/">flowerbase63.ru</a></td>
+<td>продаём оптом? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>купить цветы в самаре – 321</td>
+<td>нет</td>
+<td>2-е – <a href="https://butonika.ru/">butonika.ru</a></td>
+<td>дожать: <a href="https://milovinisamara.ru/catalog">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://edagda.ru/samara/article/gde-pokupat-cvety-pyat-originalnykh-masterskikh-v-samare">edagda.ru</a> – «Где покупать цветы: пять мастерских Самары», трое конкурентов</li>
+<li><a href="https://samara.hh.ru/employer/5732921">samara.hh.ru</a> – карточка работодателя, четверо конкурентов</li>
+</ul>
+</details>
+<h3>Цветы без повода, Курск</h3>
+<p><strong>Главная заточена правильно, но сайту не хватает веса. Плюс нужны разделы: шары, 101 роза, поздняя доставка.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>доставка цветов курск – 1202</td>
+<td>нет</td>
+<td>5-е – <a href="https://vanda.su/monobukety/">vanda.su</a></td>
+<td>дожать главную ссылками: <a href="https://tsvetibezpovoda.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>цветы курск – 1554</td>
+<td>нет</td>
+<td>2-е – <a href="https://vanda.su/monobukety/">vanda.su</a></td>
+<td>то же, главная: <a href="https://tsvetibezpovoda.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>цветочный магазин курск – 200</td>
+<td>нет</td>
+<td>2-е – <a href="https://cvety-versal.ru/">cvety-versal.ru</a></td>
+<td>то же, главная: <a href="https://tsvetibezpovoda.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>цветы круглосуточно курск – 57</td>
+<td>нет</td>
+<td>1-е – <a href="https://vanda.su/contacts/">vanda.su</a></td>
+<td>работаем до 00:00 – честная страница «Доставка вечером»</td>
+</tr>
+<tr>
+<td>букеты курск – 70</td>
+<td>нет</td>
+<td>2-е – <a href="https://kupi-buket46.ru/">kupi-buket46.ru</a></td>
+<td>дожать: <a href="https://tsvetibezpovoda.ru/catalog/">наша страница</a></td>
+</tr>
+<tr>
+<td>шары курск – 140</td>
+<td>нет</td>
+<td>1-е – <a href="https://vanda.su/shariki/">vanda.su</a></td>
+<td>продаём? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>101 роза курск – 51</td>
+<td>нет</td>
+<td>7-е – <a href="https://kupi-buket46.ru/rozyi/101-roza/">kupi-buket46.ru</a></td>
+<td>сделать раздел</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://kursk.hh.ru/employer/5775461">kursk.hh.ru</a> – карточка работодателя, передаёт вес</li>
+<li><a href="https://spravkainform.ru/russia/kursk/oformlenie-prazdnikov-yubileev/vanda">spravkainform.ru</a> – карточка «Ванды», она лидер в Курске</li>
+</ul>
+</details>
+<h3>Elite Rose, Новосибирск</h3>
+<p><strong>В Яндексе сайта нет. Спрос есть, но ниша занята сильными магазинами: сначала решить, запускаем ли в бой.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>доставка цветов новосибирск – 2953</td>
+<td>нет</td>
+<td>3-е – <a href="https://flostyle.ru/">flostyle.ru</a></td>
+<td>главная будущего сайта</td>
+</tr>
+<tr>
+<td>цветы новосибирск – 1828</td>
+<td>нет</td>
+<td>2-е – <a href="https://de-la-flor.ru/">de-la-flor.ru</a></td>
+<td>то же</td>
+</tr>
+<tr>
+<td>цветочный магазин новосибирск – 272</td>
+<td>нет</td>
+<td>2-е – <a href="https://de-la-flor.ru/">de-la-flor.ru</a></td>
+<td>то же</td>
+</tr>
+<tr>
+<td>101 роза новосибирск – 61</td>
+<td>нет</td>
+<td>2-е – <a href="https://buketsib.ru/goods/101-roza-v-oformlenie">buketsib.ru</a></td>
+<td>раздел на старте</td>
+</tr>
+<tr>
+<td>цветы круглосуточно новосибирск – 58</td>
+<td>нет</td>
+<td>1-е – <a href="https://buketsib.ru/">buketsib.ru</a></td>
+<td>только если работаем ночью</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://novosibirsk.hh.ru/employer/6149374">novosibirsk.hh.ru</a> – карточка работодателя, трое конкурентов</li>
+</ul>
+</details>
+<h3>Газ-маг, Болотное</h3>
+<p><strong>В своём городе первые. По Новосибирску не видны: там начать с котлов.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>магазин газового оборудования в новосибирске – 113</td>
+<td>нет</td>
+<td>10-е – <a href="https://www.mirgaza.ru/novosibirsk/">mirgaza.ru</a></td>
+<td>дожать каталог: <a href="https://gaz-mag.ru/katalog">наша страница</a></td>
+</tr>
+<tr>
+<td>газовый котел купить в новосибирске – 80</td>
+<td>нет</td>
+<td>4-е – <a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/gazovye-kotly/">teplovoz-nsk.ru</a></td>
+<td>дожать первым: <a href="https://gaz-mag.ru/katalog/gazovye-kotly">наша страница</a></td>
+</tr>
+<tr>
+<td>электрокотел купить в новосибирске – 35</td>
+<td>нет</td>
+<td>4-е – <a href="https://teplovoz-nsk.ru/catalog/kotly-i-kotelnoe-oborudovanie/elektricheskie-kotly/">teplovoz-nsk.ru</a></td>
+<td>есть в наличии? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>газгольдер новосибирск – 32</td>
+<td>нет</td>
+<td>1-е – <a href="https://vezemgaz.ru/catalog/">vezemgaz.ru</a></td>
+<td>продаём? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>купить газовый баллон в новосибирске – 72</td>
+<td>нет</td>
+<td>7-е – <a href="https://www.mirgaza.ru/novosibirsk/catalog/ballony-propan/ballony-toroidalnye/">mirgaza.ru</a></td>
+<td>продаём? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>радиаторы отопления купить в новосибирске – 184</td>
+<td>нет</td>
+<td>1-е – <a href="https://novosibirsk.lemanapro.ru/catalogue/radiatory-otopleniya/">novosibirsk.lemanapro.ru</a></td>
+<td>продаём? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>газовое оборудование болотное</td>
+<td><strong>1-е</strong></td>
+<td>выше никого</td>
+<td>держать: <a href="https://gaz-mag.ru/">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://propan.ru/forum/viewtopic.php?t=8786">propan.ru</a> – профильный форум, двое конкурентов</li>
+</ul>
+</details>
+<h3>Звук на Волге, Ярославль</h3>
+<p><strong>Страницы услуг есть, в десятку не вошла ни одна. Сначала автозвук и StarLine, потом ссылки.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>автозвук ярославль – 229</td>
+<td>нет</td>
+<td>1-е – <a href="https://942112.ru/">942112.ru</a></td>
+<td>дожать первым: <a href="https://teyes-yar.ru/uslugi/avtozvuk/">наша страница</a></td>
+</tr>
+<tr>
+<td>установка сигнализации ярославль – 36</td>
+<td>нет</td>
+<td>4-е – <a href="https://pandora76.ru/services/ustanovka_avtosignalizatsiy/">pandora76.ru</a></td>
+<td>дожать: <a href="https://teyes-yar.ru/uslugi/ohrannye-sistemy/">наша страница</a></td>
+</tr>
+<tr>
+<td>шумоизоляция ярославль – 27</td>
+<td>нет</td>
+<td>8-е – <a href="https://yarlabdetailing.ru/uslugi/shumoizolyatsiya">yarlabdetailing.ru</a></td>
+<td>дожать: <a href="https://teyes-yar.ru/uslugi/shumoizolyaciya/">наша страница</a></td>
+</tr>
+<tr>
+<td>тонировка ярославль – 192</td>
+<td>нет</td>
+<td>2-е – <a href="https://гараж76.рф/">гараж76.рф</a></td>
+<td>делаем? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>старлайн ярославль – 83</td>
+<td>нет</td>
+<td>3-е – <a href="https://452121.ru/brands/starline">452121.ru</a></td>
+<td>есть только статья – сделать страницу услуги</td>
+</tr>
+<tr>
+<td>ремонт фар в ярославле – 45</td>
+<td>нет</td>
+<td>1-е – <a href="https://auto-light76.ru/services/remont-far/">auto-light76.ru</a></td>
+<td>делаем? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>полировка фар в ярославле – 33</td>
+<td>нет</td>
+<td>5-е – <a href="https://auto-light76.ru/services/detejling-far/polirovka-far-v-yaroslavle/">auto-light76.ru</a></td>
+<td>делаем? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>магнитолы ярославль</td>
+<td>нет</td>
+<td>1-е – <a href="https://942112.ru/">942112.ru</a></td>
+<td>дожать: <a href="https://teyes-yar.ru/uslugi/android-magnitoly/">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://76.ru/text/longread/2026/03/20/76320290">76.ru</a> – большая статья главного городского СМИ, двое конкурентов</li>
+<li><a href="https://yaroslavl.skidkom.ru/partner/pandora-magazin-avtoelektroniki/comment">yaroslavl.skidkom.ru</a> – городской каталог, трое конкурентов</li>
+<li><a href="https://dikidi.ru/ru/profile/yar_lab_detailing_1036298">dikidi.ru</a> – онлайн-запись, передаёт вес</li>
+</ul>
+</details>
+<h3>Анжела, Краснодар</h3>
+<p><strong>Весь сайт – одна страница, поэтому по отдельным услугам она не показывается. Начать с бровей и губ.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>перманентный макияж краснодар – 30</td>
+<td>нет</td>
+<td>6-е – <a href="https://www.olga-drobot-center.ru/">olga-drobot-center.ru</a></td>
+<td>дожать главную: <a href="https://permanentbogatyryova.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>татуаж бровей краснодар – 55</td>
+<td>нет</td>
+<td>1-е – <a href="https://iwantbrows.ru/uslugi/tatuazh-brovey/">iwantbrows.ru</a></td>
+<td>сделать страницу.</td>
+</tr>
+<tr>
+<td>татуаж губ краснодар – 39</td>
+<td>нет</td>
+<td>8-е – <a href="https://iwantbrows.ru/uslugi/tatuazh-gub/">iwantbrows.ru</a></td>
+<td>сделать страницу.</td>
+</tr>
+<tr>
+<td>удаление татуажа краснодар</td>
+<td>нет</td>
+<td>1-е – <a href="https://gargona-beauty.ru/">gargona-beauty.ru</a></td>
+<td>сделать страницу.</td>
+</tr>
+<tr>
+<td>курсы перманентного макияжа краснодар – 3</td>
+<td>нет</td>
+<td>2-е – <a href="https://akdr23.ru/permanent">akdr23.ru</a></td>
+<td>спроса почти нет, не делать</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://dikidi.net/profile/kotova_alma_851698">dikidi.net</a> – профиль мастера, передаёт вес</li>
+<li><a href="https://e.yuga.ru/krasnodar/kosmetologiya/studiya_krasoty_violetty_averyanovoj">e.yuga.ru</a> – городской справочник, передаёт вес</li>
+<li><a href="https://kleos.ru/krasnodar/cosmetic/65956-studiya-hochubrovi">kleos.ru</a> – каталог салонов, трое конкурентов</li>
+</ul>
+</details>
+<h3>МДС, Минск, детейлинг</h3>
+<p><strong>Четыре запроса в десятке, детейлинг на 2-м. Поднять полировку и антикор, дожать тонировку.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>тонировка авто в минске – 166</td>
+<td>нет</td>
+<td>10-е – <a href="https://nicecar-center.by/klassicheskaja-kleevaja-tonirovka/">nicecar-center.by</a></td>
+<td>дожать: <a href="https://mds.by/services/glasses_and_tinting/tinting">наша страница</a></td>
+</tr>
+<tr>
+<td>химчистка салона автомобиля в минске</td>
+<td><strong>10-е</strong></td>
+<td>5-е – <a href="https://glossguru.by/himchistka">glossguru.by</a></td>
+<td>поднять: <a href="https://mds.by/services/detailing_and_care/car_interior_cleaning">наша страница</a></td>
+</tr>
+<tr>
+<td>полировка фар минск – 62</td>
+<td>нет</td>
+<td>10-е – <a href="https://nicecar-center.by/polirovka-far/">nicecar-center.by</a></td>
+<td>страницы не нашёл – сделать</td>
+</tr>
+<tr>
+<td>беспокрасочное удаление вмятин в минске – 126</td>
+<td>нет</td>
+<td>1-е – <a href="https://bezvmyatin.by/">bezvmyatin.by</a></td>
+<td>делаем? Тогда сделать страницу.</td>
+</tr>
+<tr>
+<td>перетяжка руля в минске – 62</td>
+<td>нет</td>
+<td>5-е – <a href="https://avtotop.by/remont-salona/peretyashka-pokraska-rulya/">avtotop.by</a></td>
+<td>добавить отдельную страницу к разделу: <a href="https://mds.by/services/salon_and_interior/interior_tailoring_and_repair">наша страница</a></td>
+</tr>
+<tr>
+<td>антикоррозийная обработка автомобиля в минске</td>
+<td><strong>7-е</strong></td>
+<td>3-е – <a href="https://krown.by/">krown.by</a></td>
+<td>поднять: <a href="https://mds.by/services/anti-corrosion_treatment">наша страница</a></td>
+</tr>
+<tr>
+<td>полировка авто минск</td>
+<td><strong>5-е</strong></td>
+<td>2-е – <a href="https://avtopolirovka.by/uslugi/polirovka-avtomobilya/polirovka-kuzova">avtopolirovka.by</a></td>
+<td>ведёт главная – усилить страницу: <a href="https://mds.by/services/detailing_and_care/polishing">наша страница</a></td>
+</tr>
+<tr>
+<td>детейлинг минск</td>
+<td><strong>2-е</strong></td>
+<td>только агрегаторы</td>
+<td>держать: <a href="https://mds.by/">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://npr.by/avtomobil-mozhno-prosto-obsluzhit-a-mozhno-podarit-cheloveku-emociju-novaya-studiya-mxauto-v-mi">npr.by</a> – рассказ о новой студии-конкуренте, передаёт вес</li>
+<li><a href="https://101-auto.by/stati/obtyajka-ryley-avto.html">101-auto.by</a> – статья о перетяжке руля, двое конкурентов</li>
+<li><a href="https://kv.by/information/2015/08/17/gde-mozhno-zakazat-udalenie-vmyatin-bez-pokraski-v-minske-lichnyi-opyt">kv.by</a> – личный опыт: где убрать вмятины в Минске</li>
+</ul>
+</details>
+<h3>ALEX KROWN</h3>
+<p><strong>Чужой верх держат два магазина: crocshop и exotickozha. У нас нет разделов по коже и изделиям.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>сумка из питона купить – 16</td>
+<td>нет</td>
+<td>2-е – <a href="https://exotickozha.ru/category/izdelija-iz-kozhi/zmeja/sumki/">exotickozha.ru</a></td>
+<td>сделать раздел</td>
+</tr>
+<tr>
+<td>портмоне из крокодила</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.crocshop.ru/katalog/internet-magazin/koshelki-i-portmone/portmone">crocshop.ru</a></td>
+<td>сделать раздел</td>
+</tr>
+<tr>
+<td>обувь из крокодила</td>
+<td>нет</td>
+<td>2-е – <a href="https://www.crocshop.ru/katalog/internet-magazin/obuv-iz-ekzoticheskoj-kozhi">crocshop.ru</a></td>
+<td>дожать обувь: <a href="https://alex-krown.com/catalog/menshoes/">наша страница</a></td>
+</tr>
+<tr>
+<td>ремень из крокодила</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.crocshop.ru/katalog/internet-magazin/remni/iz_krokodila">crocshop.ru</a></td>
+<td>сделать раздел</td>
+</tr>
+<tr>
+<td>чехол для iphone из крокодила</td>
+<td>нет</td>
+<td>7-е – <a href="https://www.crocshop.ru/katalog/internet-magazin/izdeliya_po_vidam_kozhi/izdeliya_iz_kozhi_krokodila/chekhol_na_lyubuyu_model_iphone_iz_kozhi_krokodila_A8002BG">crocshop.ru</a></td>
+<td>сделать, если есть в продаже</td>
+</tr>
+<tr>
+<td>изделия из кожи питона – 12</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.crocshop.ru/">crocshop.ru</a></td>
+<td>сделать общий раздел</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://shopogolik.club/moskva/crocshop.html">shopogolik.club</a> – каталог магазинов, передаёт вес</li>
+<li><a href="https://masterveda.ru/kak-uznat-krokodilovuyu-kozhu">masterveda.ru</a> – статья «Как узнать крокодиловую кожу», двое конкурентов</li>
+</ul>
+</details>
+<h3>Розалии, венки</h3>
+<p><strong>Сайт только появился и в Кейсо ещё не виден. Первая цель – опт, потом Москва.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>венки оптом от производителя – 31</td>
+<td>нет</td>
+<td>1-е – <a href="https://nika-ritual.ru/catalog/venki-i-korziny/">nika-ritual.ru</a></td>
+<td>дожать первым: <a href="https://rozalii.ru/corparate">наша страница</a></td>
+</tr>
+<tr>
+<td>купить венок на похороны в москве – 194</td>
+<td>нет</td>
+<td>1-е – <a href="https://venokshop24.ru/">venokshop24.ru</a></td>
+<td>решить, возим ли в Москву в розницу</td>
+</tr>
+<tr>
+<td>траурные венки из живых цветов москва – 167</td>
+<td>нет</td>
+<td>1-е – <a href="https://venkionline24.ru/">venkionline24.ru</a></td>
+<td>делаем живые? Тогда сделать раздел</td>
+</tr>
+<tr>
+<td>венки сергиев посад</td>
+<td>нет</td>
+<td>1-е – <a href="https://sergiyev-posad.gs-ritual.ru/catalogs/venki/">sergiyev-posad.gs-ritual.ru</a></td>
+<td>дожать раздел: <a href="https://rozalii.ru/catalog/ritual_wreaths">наша страница</a></td>
+</tr>
+<tr>
+<td>корзины ритуальные оптом</td>
+<td>нет</td>
+<td>1-е – <a href="https://ritualopt.su/product-category/korziny">ritualopt.su</a></td>
+<td>дожать: <a href="https://rozalii.ru/catalog/ritual_baskets">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://versia.ru/v-moskve-otkrylos-novoe-evrejskoe-kladbishhe">versia.ru</a> – издание, ссылается на двух конкурентов</li>
+<li><a href="https://felomena.com/stati/dom-i-semya/traurnye-venki-na-poxorony-v-moskve">felomena.com</a> – статья «Траурные венки в Москве»</li>
+</ul>
+</details>
+<h3>Plutos Auto, Москва</h3>
+<p><strong>Возим из Европы, и этот спрос есть. На сайте всего одна посадочная страница, нужны страницы направления и марок.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>авто из европы под заказ – 394</td>
+<td>нет</td>
+<td>7-е – <a href="https://dss-g.com/services/europe/">dss-g.com</a></td>
+<td>дожать главную: <a href="https://plutosauto.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>пригон авто из европы – 463</td>
+<td>нет</td>
+<td>3-е – <a href="https://dss-g.com/services/europe/">dss-g.com</a></td>
+<td>то же, главная: <a href="https://plutosauto.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>авто из европы под ключ – 427</td>
+<td>нет</td>
+<td>2-е – <a href="https://dss-g.com/services/europe/">dss-g.com</a></td>
+<td>то же, главная: <a href="https://plutosauto.ru/">наша страница</a></td>
+</tr>
+<tr>
+<td>порше 911 цена – 2196</td>
+<td>нет</td>
+<td>1-е – <a href="https://auto.ru/cars/porsche/911/all/">auto.ru</a></td>
+<td>сделать страницу модели с ценой</td>
+</tr>
+<tr>
+<td>ламборгини урус цена – 301</td>
+<td>нет</td>
+<td>1-е – <a href="https://auto.ru/cars/lamborghini/urus/all/">auto.ru</a></td>
+<td>сделать страницу модели с ценой</td>
+</tr>
+<tr>
+<td>rolls royce cullinan цена – 262</td>
+<td>нет</td>
+<td>1-е – <a href="https://auto.ru/cars/rolls_royce/cullinan/all/">auto.ru</a></td>
+<td>сделать страницу модели с ценой</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://autohubexport.com/exporters/dss-group">autohubexport.com</a> – каталог компаний по пригону, трое конкурентов</li>
+<li><a href="https://hh.ru/employer/11780838">hh.ru</a> – карточка работодателя</li>
+</ul>
+</details>
+<h3>TargetFactory</h3>
+<p><strong>Сайт – одна страница про рекламу во ВКонтакте. Конкурент Posiflora берёт цветочников статьями.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>курсы флориста – 562</td>
+<td>нет</td>
+<td>4-е – <a href="https://lbacademy.ru/kursy-floristiki-v-moskve">lbacademy.ru</a></td>
+<td>не наша услуга, мимо</td>
+</tr>
+<tr>
+<td>как открыть цветочный магазин с нуля – 155</td>
+<td>нет</td>
+<td>10-е – <a href="https://posiflora.com/articles/kak-otkryt-czvetochnyj-magazin-s-nulya-poshagovoe-rukovodstvo-v-2026-godu/">posiflora.com</a></td>
+<td>статья под наших клиентов</td>
+</tr>
+<tr>
+<td>реклама цветочного магазина – 57</td>
+<td>нет</td>
+<td>2-е – <a href="https://posiflora.com/advertisement/">posiflora.com</a></td>
+<td>сделать первой: это наша услуга</td>
+</tr>
+<tr>
+<td>продвижение цветочного магазина – 3</td>
+<td>нет</td>
+<td>2-е – <a href="https://posiflora.com/articles/marketing-dlya-czvetochnogo-magazina-kak-privlech-klientov/">posiflora.com</a></td>
+<td>закрыть той же страницей</td>
+</tr>
+<tr>
+<td>цветочный бизнес – 151</td>
+<td>нет</td>
+<td>1-е – <a href="http://secrets.tbank.ru/biznes-s-nulya/otkryt-cvetochnyy-magazin/">secrets.tbank.ru</a></td>
+<td>статья, не первой</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Где взять ссылку:</strong></p>
+<ul>
+<li><a href="https://smolensk-i.ru/partners/gde-zakupayut-optom-czvety-dlya-czvetochnyh-magazinov_535122">smolensk-i.ru</a> – партнёрская статья про закупку цветов</li>
+</ul>
+</details>
+<h3>Автобалл</h3>
+<p><strong>Рейтинги автошкол и сервисов в Екатеринбурге есть, но в десятку не вошли. Чужие темы – рестораны и отели – не брать.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>рейтинг автошкол екатеринбурга – 35</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.drom.ru/pdd/avtoshkola/ekaterinburg/">drom.ru</a></td>
+<td>дожать: <a href="https://avtoball.ru/ekaterinburg/avtoshkoly/">наша страница</a></td>
+</tr>
+<tr>
+<td>лучшие автосервисы екатеринбурга – 9</td>
+<td>нет</td>
+<td>5-е – <a href="https://www.yell.ru/yekaterinburg/top/avtoservisy-i-tyuning/">yell.ru</a></td>
+<td>дожать: <a href="https://avtoball.ru/ekaterinburg/avtoservisy/">наша страница</a></td>
+</tr>
+<tr>
+<td>лучшие рестораны екатеринбурга – 493</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.tripadvisor.ru/Restaurants-g298540-Yekaterinburg_Sverdlovsk_Oblast_Urals_District.html">tripadvisor.ru</a></td>
+<td>не наша тема, мимо</td>
+</tr>
+<tr>
+<td>кардан сервис екатеринбург – 147</td>
+<td>нет</td>
+<td>1-е – <a href="https://kardan-servis.ru/">kardan-servis.ru</a></td>
+<td>запрос по названию компании, не первым</td>
+</tr>
+<tr>
+<td>гибрид сервис екатеринбург – 90</td>
+<td>нет</td>
+<td>1-е – <a href="https://hybridservis.ru/">hybridservis.ru</a></td>
+<td>дожать карточку: <a href="https://avtoball.ru/ekaterinburg/companies/gibrid-servis/">наша страница</a></td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<h3>Дефорд, Новосибирск</h3>
+<p><strong>Спрос в городе крошечный: 7–15 запросов в месяц. Ставку на эти слова не делать.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>создание сайтов в новосибирске – 15</td>
+<td>нет</td>
+<td>10-е – <a href="https://www.cosmos-web.ru/production/sites/">cosmos-web.ru</a></td>
+<td>не первым</td>
+</tr>
+<tr>
+<td>продвижение сайтов в новосибирске – 7</td>
+<td>нет</td>
+<td>2-е – <a href="https://itb-company.com/nsk">itb-company.com</a></td>
+<td>не первым</td>
+</tr>
+<tr>
+<td>разработка сайта для автосервиса</td>
+<td>нет</td>
+<td>1-е – <a href="https://fo.ru/autoservice">fo.ru</a></td>
+<td>сделать: это наша ниша</td>
+</tr>
+<tr>
+<td>smm агентство новосибирск – 12</td>
+<td>нет</td>
+<td>3-е – <a href="https://www.cosmos-web.ru/marketing/smm/">cosmos-web.ru</a></td>
+<td>не первым</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<h3>Дефорд, Минск</h3>
+<p><strong>Домен deford.by сейчас не находится в интернете: сначала вернуть его к жизни.</strong></p>
+<details>
+<summary>Запросы, места и ссылки</summary>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Запрос, раз в месяц</th>
+<th>Мы</th>
+<th>Кто выше</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>создание сайтов минск – 21</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.imedia.by/sozdanie-saitov/">imedia.by</a></td>
+<td>после починки домена</td>
+</tr>
+<tr>
+<td>разработка сайтов минск – 67</td>
+<td>нет</td>
+<td>1-е – <a href="https://www.imedia.by/">imedia.by</a></td>
+<td>после починки домена</td>
+</tr>
+<tr>
+<td>продвижение сайтов в минске – 18</td>
+<td>нет</td>
+<td>1-е – <a href="https://cropas.by/">cropas.by</a></td>
+<td>после починки домена</td>
+</tr>
+<tr>
+<td>контекстная реклама минск – 11</td>
+<td>нет</td>
+<td>1-е – <a href="https://cropas.by/kontekstnaya-reklama/">cropas.by</a></td>
+<td>после починки домена</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+<h2>4. Где взять ссылки</h2>
+<p><strong>Одни и те же справочники стоят у конкурентов почти во всех проектах. Один раз готовим набор карточек и проходим им по всем компаниям.</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Справочник</th>
+<th style="text-align: right;">В скольких проектах там конкуренты без нас</th>
+<th>Пример карточки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rubrikator.org</td>
+<td style="text-align: right;">15</td>
+<td><a href="https://rubrikator.org/russia/novosibirsk/reaktor-dfm">Реактор, Новосибирск</a></td>
+</tr>
+<tr>
+<td>spravkainform.ru</td>
+<td style="text-align: right;">13</td>
+<td><a href="https://spravkainform.ru/russia/kursk/oformlenie-prazdnikov-yubileev/vanda">Ванда, Курск</a></td>
+</tr>
+<tr>
+<td>orgzz.ru</td>
+<td style="text-align: right;">12</td>
+<td><a href="https://orgzz.ru/msk/co/u_servis/1456062">У Сервис, Москва</a></td>
+</tr>
+<tr>
+<td>2sp.me</td>
+<td style="text-align: right;">12</td>
+<td><a href="https://2sp.me/ru/moskva_1656367223/company/u-servis-sety-avtosalonov">У Сервис, Москва</a></td>
+</tr>
+<tr>
+<td>firms.city</td>
+<td style="text-align: right;">10</td>
+<td><a href="https://firms.city/russia/u-servis--6">У Сервис</a></td>
+</tr>
+<tr>
+<td>rting.ru</td>
+<td style="text-align: right;">10</td>
+<td><a href="https://rting.ru/novosibirsk/co/reaktor/2043203">Реактор, Новосибирск</a></td>
+</tr>
+<tr>
+<td>mestas.ru</td>
+<td style="text-align: right;">10</td>
+<td><a href="https://mestas.ru/mesto/reaktor/1755076">Реактор, Новосибирск</a></td>
+</tr>
+<tr>
+<td>asktel.ru</td>
+<td style="text-align: right;">8</td>
+<td><a href="https://asktel.ru/omsk/remont_hodovoj/page8">раздел автосервисов</a></td>
+</tr>
+<tr>
+<td>ruscatalog.org</td>
+<td style="text-align: right;">7</td>
+<td><a href="https://ruscatalog.org/khimki/2433856-u-servis-uaz">У Сервис, Химки</a></td>
+</tr>
+<tr>
+<td>lyubimiigorod.ru</td>
+<td style="text-align: right;">6, <strong>передаёт вес</strong></td>
+<td><a href="http://lyubimiigorod.ru/novosibirsk/l4c6Oj2f18">Реактор, Новосибирск</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Чего ждать от каждого вида:</p>
+<ul>
+<li><strong>Справочники</strong> почти не двигают места: вес передаёт только lyubimiigorod.ru. Они дают упоминания, а их читают нейросети.</li>
+<li><strong>Карточка работодателя</strong> на hh.ru, rabota.ru и rabota.by передаёт вес. Нужна живая вакансия, поэтому только тем, кто нанимает.</li>
+<li><strong>Городские СМИ</strong> сильнее всего: <a href="https://ngs.ru/text/longread/2026/05/07/76408543">ngs.ru</a> в Новосибирске, <a href="https://76.ru/text/longread/2026/03/20/76320290">76.ru</a> в Ярославле, <a href="https://edagda.ru/samara/article/gde-pokupat-cvety-pyat-originalnykh-masterskikh-v-samare">edagda.ru</a> в Самаре. Цены и условия я не узнавал.</li>
+</ul>
+<h2>5. Что делать, по очереди</h2>
+<ol>
+<li><strong>Поднять то, что уже на 4–10 местах.</strong> Evolution Service: BYD, Zeekr, электромобили, гибриды. EV Sibir: ремонт электромобилей. TEYES: шумка и автозапуск. МДС: полировка, антикор, химчистка. KitAccess: аксессуары и запчасти. Это самый короткий путь к заявкам.</li>
+<li><strong>Balance: страницы на город.</strong> Бассейн, пилатес, тренажёрный зал, детское плавание. Бассейн ищут 3 212 раз в месяц, это самый большой спрос на городскую услугу во всей проверке.</li>
+<li><strong>Milovini: переписать заголовки главной.</strong> «Доставка цветов самара» ищут 1 986 раз в месяц, а этих слов в названии страницы нет.</li>
+<li><strong>Справочники и СМИ</strong> для TEYES, Evolution Car, Курска, Ярославля и Газ-мага: там ссылок не хватает сильнее всего.</li>
+<li><strong>Новые страницы</strong> остальным проектам из раздела 3, после твоих ответов про услуги.</li>
+</ol>
+<p><strong>Не делать:</strong> рестораны и отели в Автобалле, курсы флориста в TargetFactory, «создание сайтов» в Новосибирске (15 запросов в месяц).</p>
+<p><strong>Что раскрыть:</strong> 1 – план по одному проекту; 2 – тексты карточек для справочников; 3 – чужая реклама под Директ; 4 – темы конкурентов целиком.</p>
+<details>
+<summary>Что не проверено и где данные слабее</summary>
+<ul>
+<li><strong>Места ниже десятого</strong> не смотрел.</li>
+<li><strong>Есть ли мы уже в справочниках,</strong> вживую не проверял. По Кейсо нас там нет. Перед размещением проверю каждый.</li>
+<li><strong>97 отчётов обрезаны нашим пределом:</strong> 3 000 запросов или 1 500 ссылок на сайт. Это в основном гиганты вроде westmotors.by.</li>
+<li><strong>Частоты</strong> – из Кейсо, это оценка. Перед новой страницей сверяем с Вордстатом.</li>
+<li><strong>Plutos:</strong> часть конкурентов возит из Кореи и Китая. Эти темы из выгрузки не берём, в таблице только Европа.</li>
+<li><strong>Часть площадок</strong> (ngs.ru, 76.ru, rabota.ru, dikidi.ru) не пустила мою автоматическую проверку. В браузере ссылки должны открыться.</li>
+<li><strong>Ключ работает до 3 января.</strong> Новый проект после этой даты так уже не снять.</li>
+</ul>
+</details>
+<p>Прошлые разборы: <a href="https://tema-mail.github.io/razbory/keysso-chto-snimat-7b3e94d1/">что снимать в Кейсо</a> и <a href="https://tema-mail.github.io/razbory/keysso-tolko-on-2c8f5a17/">что умеет только он</a>.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
