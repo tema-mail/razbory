@@ -1,0 +1,289 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Как наши действия двигают TEYES Sibir в поиске</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Как наши действия двигают TEYES Sibir в поиске</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p><strong>Вывод.</strong> На TEYES поиск растёт от новых страниц, а не от того, что старые поднимаются выше. Летом мы добавили 208 страниц по машинам, и визиты из Яндекса выросли с 66 до 158 в неделю. Остальной сайт прибавил немного. Ты прав в другом: с середины октября до 14 декабря новых страниц почти не было, и Яндекс всё это время стоит на месте.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Визиты из поиска за неделю</th>
+<th>Июнь</th>
+<th>12 октября – 20 декабря</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Яндекс, всего</td>
+<td>66</td>
+<td>158</td>
+</tr>
+<tr>
+<td>Из них новые страницы по машинам</td>
+<td>0</td>
+<td>79</td>
+</tr>
+<tr>
+<td>Из них весь остальной сайт</td>
+<td>66</td>
+<td>79</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Нужно от тебя:</strong> дать нашему ключу полный доступ в Google Search Console. Без него я не могу отправить Google карту сайта со 129 новыми страницами по сигнализациям. Страницу по Toyota я проверил 27.12: Google про неё ещё не знает.</p>
+<h2>1. Принцип: что происходит после нашего действия</h2>
+<p>Место в поиске – последнее звено, а не первое. Цепочка такая:</p>
+<ol>
+<li><strong>Мы выложили страницу.</strong> В поиске пока ничего.</li>
+<li><strong>Поисковик её нашёл и взял в базу.</strong> Без этого мест нет вообще.</li>
+<li><strong>Начал показывать.</strong> Растут показы и число запросов.</li>
+<li><strong>Поставил на место.</strong> Оно зависит от конкурентов и от того, насколько страница отвечает на запрос.</li>
+<li><strong>Люди кликнули.</strong> Сколько их будет, решает спрос на тему.</li>
+</ol>
+<p>Действия бывают двух видов, и ждать от них надо разного:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что сделали</th>
+<th>Что должно вырасти</th>
+<th>Чего ждать не надо</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Новая страница</td>
+<td>Показы, число запросов, потом клики</td>
+<td>Что поднимутся старые запросы</td>
+</tr>
+<tr>
+<td>Правка старой страницы, ссылки на неё</td>
+<td>Место этой страницы</td>
+<td>Что вырастет весь сайт</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2. Как это было на TEYES</h2>
+<p>Визиты из поиска Яндекса по неделям. Цифрами отмечены наши действия.</p>
+<section class="gf"><style>.gf svg{width:100%;height:auto;display:block}.gf svg text{font-size:11px;fill:var(--mut)}.gf .gr{stroke:var(--ln);stroke-width:.6}.gf .mk{stroke:var(--tx);stroke-width:.9;stroke-dasharray:3 2}.gf .mc{fill:var(--tx)}.gf svg text.mt{fill:var(--bg);font-weight:700}.gf .hit{fill:transparent}.gf .hit:hover{fill:var(--tx);fill-opacity:.1}.c1{fill:#257de0;background:#257de0}.c2{fill:#f47230;background:#f47230}html[data-theme=dark] .c1{fill:#338ced;background:#338ced}html[data-theme=dark] .c2{fill:#e76624;background:#e76624}.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}#gt{min-height:24px;font-size:14.5px;color:var(--mut);margin:6px 0}</style><p class="lg"><span><i class="c2"></i>Новые страницы по машинам</span><span><i class="c1"></i>Весь остальной сайт</span></p><svg viewBox="0 0 400 250" role="img" aria-label="Визиты из поиска Яндекса по неделям, июнь – декабрь 2026"><line x1="26" x2="396" y1="224.0" y2="224.0" class="gr"/><text x="22" y="227.0" text-anchor="end">0</text><line x1="26" x2="396" y1="176.5" y2="176.5" class="gr"/><text x="22" y="179.5" text-anchor="end">50</text><line x1="26" x2="396" y1="129.0" y2="129.0" class="gr"/><text x="22" y="132.0" text-anchor="end">100</text><line x1="26" x2="396" y1="81.5" y2="81.5" class="gr"/><text x="22" y="84.5" text-anchor="end">150</text><line x1="26" x2="396" y1="34.0" y2="34.0" class="gr"/><text x="22" y="37.0" text-anchor="end">200</text><rect class="c1" x="27.0" y="155.6" width="10.8" height="68.4"/><rect class="hit" x="26.0" y="34" width="12.8" height="190" data-t="1.06–7.06: всего 72, новые страницы 0, остальной сайт 72"><title>1.06: 72</title></rect><text x="27.0" y="240">июнь</text><rect class="c1" x="39.8" y="155.6" width="10.8" height="68.4"/><rect class="hit" x="38.8" y="34" width="12.8" height="190" data-t="8.06–14.06: всего 72, новые страницы 0, остальной сайт 72"><title>8.06: 72</title></rect><rect class="c1" x="52.5" y="156.6" width="10.8" height="67.4"/><rect class="hit" x="51.5" y="34" width="12.8" height="190" data-t="15.06–21.06: всего 71, новые страницы 0, остальной сайт 71"><title>15.06: 71</title></rect><rect class="c1" x="65.3" y="179.3" width="10.8" height="44.7"/><rect class="hit" x="64.3" y="34" width="12.8" height="190" data-t="22.06–28.06: всего 47, новые страницы 0, остальной сайт 47"><title>22.06: 47</title></rect><rect class="c1" x="78.0" y="163.2" width="10.8" height="60.8"/><rect class="hit" x="77.0" y="34" width="12.8" height="190" data-t="29.06–5.07: всего 64, новые страницы 0, остальной сайт 64"><title>29.06: 64</title></rect><rect class="c1" x="90.8" y="170.8" width="10.8" height="53.2"/><rect class="hit" x="89.8" y="34" width="12.8" height="190" data-t="6.07–12.07: всего 56, новые страницы 0, остальной сайт 56"><title>6.07: 56</title></rect><text x="90.8" y="240">июль</text><rect class="c1" x="103.6" y="180.3" width="10.8" height="43.7"/><rect class="hit" x="102.6" y="34" width="12.8" height="190" data-t="13.07–19.07: всего 46, новые страницы 0, остальной сайт 46"><title>13.07: 46</title></rect><rect class="c1" x="116.3" y="180.3" width="10.8" height="43.7"/><rect class="hit" x="115.3" y="34" width="12.8" height="190" data-t="20.07–26.07: всего 46, новые страницы 0, остальной сайт 46"><title>20.07: 46</title></rect><rect class="c1" x="129.1" y="181.2" width="10.8" height="42.8"/><rect class="c2" x="129.1" y="178.4" width="10.8" height="1.6"/><rect class="hit" x="128.1" y="34" width="12.8" height="190" data-t="27.07–2.08: всего 48, новые страницы 3, остальной сайт 45"><title>27.07: 48</title></rect><rect class="c1" x="141.8" y="175.6" width="10.8" height="48.4"/><rect class="c2" x="141.8" y="166.1" width="10.8" height="8.3"/><rect class="hit" x="140.8" y="34" width="12.8" height="190" data-t="3.08–9.08: всего 61, новые страницы 10, остальной сайт 51"><title>3.08: 61</title></rect><text x="141.8" y="240">авг</text><rect class="c1" x="154.6" y="165.1" width="10.8" height="58.9"/><rect class="c2" x="154.6" y="153.7" width="10.8" height="10.2"/><rect class="hit" x="153.6" y="34" width="12.8" height="190" data-t="10.08–16.08: всего 74, новые страницы 12, остальной сайт 62"><title>10.08: 74</title></rect><rect class="c1" x="167.3" y="163.2" width="10.8" height="60.8"/><rect class="c2" x="167.3" y="145.1" width="10.8" height="16.9"/><rect class="hit" x="166.3" y="34" width="12.8" height="190" data-t="17.08–23.08: всего 83, новые страницы 19, остальной сайт 64"><title>17.08: 83</title></rect><rect class="c1" x="180.1" y="141.3" width="10.8" height="82.7"/><rect class="c2" x="180.1" y="106.2" width="10.8" height="33.9"/><rect class="hit" x="179.1" y="34" width="12.8" height="190" data-t="24.08–30.08: всего 124, новые страницы 37, остальной сайт 87"><title>24.08: 124</title></rect><rect class="c1" x="192.9" y="158.4" width="10.8" height="65.6"/><rect class="c2" x="192.9" y="100.5" width="10.8" height="56.7"/><rect class="hit" x="191.9" y="34" width="12.8" height="190" data-t="31.08–6.09: всего 130, новые страницы 61, остальной сайт 69"><title>31.08: 130</title></rect><rect class="c1" x="205.6" y="153.7" width="10.8" height="70.3"/><rect class="c2" x="205.6" y="100.5" width="10.8" height="52.0"/><rect class="hit" x="204.6" y="34" width="12.8" height="190" data-t="7.09–13.09: всего 130, новые страницы 56, остальной сайт 74"><title>7.09: 130</title></rect><text x="205.6" y="240">сент</text><rect class="c1" x="218.4" y="138.5" width="10.8" height="85.5"/><rect class="c2" x="218.4" y="71.0" width="10.8" height="66.3"/><rect class="hit" x="217.4" y="34" width="12.8" height="190" data-t="14.09–20.09: всего 161, новые страницы 71, остальной сайт 90"><title>14.09: 161</title></rect><rect class="c1" x="231.1" y="147.1" width="10.8" height="76.9"/><rect class="c2" x="231.1" y="50.1" width="10.8" height="95.7"/><rect class="hit" x="230.1" y="34" width="12.8" height="190" data-t="21.09–27.09: всего 183, новые страницы 102, остальной сайт 81"><title>21.09: 183</title></rect><rect class="c1" x="243.9" y="133.8" width="10.8" height="90.2"/><rect class="c2" x="243.9" y="53.9" width="10.8" height="78.6"/><rect class="hit" x="242.9" y="34" width="12.8" height="190" data-t="28.09–4.10: всего 179, новые страницы 84, остальной сайт 95"><title>28.09: 179</title></rect><rect class="c1" x="256.7" y="143.2" width="10.8" height="80.8"/><rect class="c2" x="256.7" y="61.6" width="10.8" height="80.5"/><rect class="hit" x="255.7" y="34" width="12.8" height="190" data-t="5.10–11.10: всего 171, новые страницы 86, остальной сайт 85"><title>5.10: 171</title></rect><text x="256.7" y="240">окт</text><rect class="c1" x="269.4" y="145.1" width="10.8" height="78.9"/><rect class="c2" x="269.4" y="68.2" width="10.8" height="75.7"/><rect class="hit" x="268.4" y="34" width="12.8" height="190" data-t="12.10–18.10: всего 164, новые страницы 81, остальной сайт 83"><title>12.10: 164</title></rect><rect class="c1" x="282.2" y="146.1" width="10.8" height="77.9"/><rect class="c2" x="282.2" y="78.7" width="10.8" height="66.3"/><rect class="hit" x="281.2" y="34" width="12.8" height="190" data-t="19.10–25.10: всего 153, новые страницы 71, остальной сайт 82"><title>19.10: 153</title></rect><rect class="c1" x="294.9" y="153.7" width="10.8" height="70.3"/><rect class="c2" x="294.9" y="78.7" width="10.8" height="73.8"/><rect class="hit" x="293.9" y="34" width="12.8" height="190" data-t="26.10–1.11: всего 153, новые страницы 79, остальной сайт 74"><title>26.10: 153</title></rect><rect class="c1" x="307.7" y="148.0" width="10.8" height="76.0"/><rect class="c2" x="307.7" y="77.7" width="10.8" height="69.1"/><rect class="hit" x="306.7" y="34" width="12.8" height="190" data-t="2.11–8.11: всего 154, новые страницы 74, остальной сайт 80"><title>2.11: 154</title></rect><text x="307.7" y="240">ноя</text><rect class="c1" x="320.4" y="140.4" width="10.8" height="83.6"/><rect class="c2" x="320.4" y="43.5" width="10.8" height="95.7"/><rect class="hit" x="319.4" y="34" width="12.8" height="190" data-t="9.11–15.11: всего 190, новые страницы 102, остальной сайт 88"><title>9.11: 190</title></rect><rect class="c1" x="333.2" y="145.1" width="10.8" height="78.9"/><rect class="c2" x="333.2" y="69.2" width="10.8" height="74.8"/><rect class="hit" x="332.2" y="34" width="12.8" height="190" data-t="16.11–22.11: всего 163, новые страницы 80, остальной сайт 83"><title>16.11: 163</title></rect><rect class="c1" x="346.0" y="147.1" width="10.8" height="76.9"/><rect class="c2" x="346.0" y="77.7" width="10.8" height="68.2"/><rect class="hit" x="345.0" y="34" width="12.8" height="190" data-t="23.11–29.11: всего 154, новые страницы 73, остальной сайт 81"><title>23.11: 154</title></rect><rect class="c1" x="358.7" y="156.6" width="10.8" height="67.4"/><rect class="c2" x="358.7" y="88.2" width="10.8" height="67.2"/><rect class="hit" x="357.7" y="34" width="12.8" height="190" data-t="30.11–6.12: всего 143, новые страницы 72, остальной сайт 71"><title>30.11: 143</title></rect><rect class="c1" x="371.5" y="149.9" width="10.8" height="74.1"/><rect class="c2" x="371.5" y="75.8" width="10.8" height="72.9"/><rect class="hit" x="370.5" y="34" width="12.8" height="190" data-t="7.12–13.12: всего 156, новые страницы 78, остальной сайт 78"><title>7.12: 156</title></rect><text x="371.5" y="240">дек</text><rect class="c1" x="384.2" y="157.5" width="10.8" height="66.5"/><rect class="c2" x="384.2" y="83.4" width="10.8" height="72.9"/><rect class="hit" x="383.2" y="34" width="12.8" height="190" data-t="14.12–20.12: всего 148, новые страницы 78, остальной сайт 70"><title>14.12: 148</title></rect><line x1="122.6" x2="122.6" y1="22" y2="224.0" class="mk"/><circle cx="122.6" cy="13" r="9" class="mc"/><text x="122.6" y="17" text-anchor="middle" class="mt">1</text><line x1="180.9" x2="180.9" y1="22" y2="224.0" class="mk"/><circle cx="180.9" cy="13" r="9" class="mc"/><text x="180.9" y="17" text-anchor="middle" class="mt">2</text><line x1="266.6" x2="266.6" y1="22" y2="224.0" class="mk"/><circle cx="266.6" cy="13" r="9" class="mc"/><text x="266.6" y="17" text-anchor="middle" class="mt">3</text><line x1="383.2" x2="383.2" y1="22" y2="224.0" class="mk"/><circle cx="383.2" cy="13" r="9" class="mc"/><text x="383.2" y="17" text-anchor="middle" class="mt">4</text></svg><p id="gt" aria-live="polite">Нажми на столбик – покажу цифры недели.</p><script>(function(){var t=document.getElementById('gt');document.querySelectorAll('.gf .hit').forEach(function(r){function s(){t.textContent=r.getAttribute('data-t')}r.addEventListener('mouseenter',s);r.addEventListener('click',s)})})()</script></section>
+
+<ul>
+<li><strong>1 – 24 июля.</strong> Вышли первые страницы по машинам, к 22 августа их стало 22.</li>
+<li><strong>2 – 25 августа.</strong> За неделю вышло ещё 186 страниц.</li>
+<li><strong>3 – 11–12 октября.</strong> Вышли 8 страниц услуг: камеры, регистраторы, доводчики, подогрев, StarLine и другие.</li>
+<li><strong>4 – 14 декабря.</strong> Сайт переехал на код, вместе с ним вышел обновлённый магазин.</li>
+</ul>
+<p><strong>Пример 1. Яндекс ответил за месяц, Google – за три.</strong> Через четыре недели после 25 августа страницы по машинам давали в Яндексе 102 визита в неделю. Google по-настоящему взял эти же страницы только в середине ноября: от выхода до первого показа прошло обычно 87 дней. Почему именно тогда, я не нашёл, нашего действия в те дни не видно.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Google, показы за неделю</th>
+<th>2–8 ноября</th>
+<th>14–20 декабря</th>
+<th>Среднее место</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Страницы по машинам, которых раньше не показывал</td>
+<td>2</td>
+<td>1 706</td>
+<td>7,3</td>
+</tr>
+<tr>
+<td>Новые адреса магазина</td>
+<td>0</td>
+<td>1 209</td>
+<td>9,5</td>
+</tr>
+<tr>
+<td>Старые страницы сайта, без главной, магазина и машин</td>
+<td>1 028</td>
+<td>1 493</td>
+<td>7,7 → 7,6</td>
+</tr>
+</tbody>
+</table></div>
+<p>Старые страницы прибавили показов, но место у них то же. Часть адресов магазина – прежние товары, которые переехали на новый адрес.</p>
+<p><strong>Пример 2. Решает спрос, а не количество.</strong> Три страницы дали половину всех визитов раздела из Яндекса: Honda Stepwgn – 337, Honda Vezel – 230 и вторая страница про Vezel – 133. Из 186 августовских страниц 83 за четыре месяца не дали ни одного визита.</p>
+<p><strong>Пример 3. Одна страница услуги.</strong> Подогрев сидений вышел 11 октября. Google показал его через месяц, 12 ноября, и с тех пор привёл 17 кликов. Яндекс дал первый визит только в декабре. Сейчас в Новосибирской области страница стоит на 6–7 месте.</p>
+<p><strong>Пример 4. Магазин, ещё рано судить.</strong> После 14 декабря в поиске Яндекса стало 3 430 страниц вместо 1 199. Показы магазина выросли с 212 до 378 в неделю, кликов как было 4, так и осталось.</p>
+<h2>3. Почему тебе кажется, что ничего не меняется</h2>
+<ul>
+<li><strong>Новых страниц долго не было.</strong> После 12 октября и до 14 декабря новых страниц и статей я не нашёл, а план на 100 статей блога так и лежит в черновиках. Яндекс всё это время даёт 143–190 визитов в неделю.</li>
+<li><strong>Растёт не Новосибирск.</strong> Страницы по машинам Яндекс показал 3 533 раза за неделю, из них в Новосибирской области – 553. Остальные люди к нам на установку не приедут.</li>
+<li><strong>Услуги почти не двигались.</strong> По ним в области 519 показов и 6 кликов в неделю. Мы сидим на 7–12 месте, а там почти не кликают.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Услуга, Новосибирская область, 14–20 декабря</th>
+<th>Показы</th>
+<th>Клики</th>
+<th>Место</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Шумоизоляция</td>
+<td>250</td>
+<td>0</td>
+<td>10,7</td>
+</tr>
+<tr>
+<td>StarLine</td>
+<td>76</td>
+<td>1</td>
+<td>8,6</td>
+</tr>
+<tr>
+<td>Автозвук</td>
+<td>49</td>
+<td>0</td>
+<td>9,4</td>
+</tr>
+<tr>
+<td>Установка Teyes</td>
+<td>41</td>
+<td>0</td>
+<td>7,2</td>
+</tr>
+<tr>
+<td>Подогрев сидений</td>
+<td>30</td>
+<td>2</td>
+<td>6,6</td>
+</tr>
+</tbody>
+</table></div>
+<h2>4. Какие выводы делать из таблицы мест</h2>
+<p>Сначала смотри на показы, потом на место. Большинство наших запросов показывают 1–9 раз в неделю, и место у них скачет само.</p>
+<p>Я сравнил две недели декабря по 278 запросам. Если показов 3–9, девять запросов из десяти сдвигаются не больше чем на 2,3 места. Если показов 1–2, то не больше чем на 5 мест. Это обычные качели, а не результат работы.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что видишь в таблице</th>
+<th>Что это значит</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сдвиг до 3 мест или меньше 10 показов</td>
+<td>Шум</td>
+<td>Ничего, смотреть через 2 недели</td>
+</tr>
+<tr>
+<td>Показы растут, место стоит</td>
+<td>Поисковик взял новые страницы</td>
+<td>Ждать кликов, не трогать</td>
+</tr>
+<tr>
+<td>Показов много, место 7–15, кликов нет</td>
+<td>Страница рядом с топом, но слабая</td>
+<td>Дорабатывать её первой</td>
+</tr>
+<tr>
+<td>Место хорошее, показов мало</td>
+<td>Это почти никто не ищет</td>
+<td>Не тратить время</td>
+</tr>
+<tr>
+<td>Запрос важный, а нас нет в 30</td>
+<td>Нет подходящей страницы или Яндекс выбрал не ту</td>
+<td>Сделать страницу или усилить нужную</td>
+</tr>
+<tr>
+<td>Упало сразу много запросов</td>
+<td>Поломка или обновление поиска</td>
+<td>Проверять сайт в тот же день</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>На живом примере.</strong> «Магнитола teyes» в таблице опустилась с 9,3 на 12,1 места. Но это 7 показов в неделю, так что само падение – шум. А вот то, что 26 декабря нас не было в первых 30, уже важно. У нас есть раздел «Магнитолы Teyes» (/store/catalog_teyes), но Яндекс по этому запросу показывает то главную, то общий каталог. Значит, надо усилить нужный раздел и вести на него ссылки с главной и услуг.</p>
+<h2>5. Как проверим это на сигнализациях</h2>
+<p>26 декабря вышло 129 страниц по сигнализациям на марки и модели. Это чистая проверка: дата известна, до неё этих страниц не было. Сроки ниже – прикидка по августу, а не обещание.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Когда</th>
+<th>Что смотрим</th>
+<th>Что считаем нормой</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12 января</td>
+<td>Взял ли Яндекс страницы, есть ли показы</td>
+<td>Первые показы есть</td>
+</tr>
+<tr>
+<td>26 января</td>
+<td>Показы и первые клики в Новосибирске</td>
+<td>Показы растут, у части страниц ноль</td>
+</tr>
+<tr>
+<td>Конец марта</td>
+<td>То же в Google</td>
+<td>Больше половины страниц в показах</td>
+</tr>
+</tbody>
+</table></div>
+<p>Что делаю дальше по важности:</p>
+<ol>
+<li><strong>Шумоизоляция</strong> – больше всего показов среди услуг и ни одного клика.</li>
+<li><strong>Раздел «Магнитолы Teyes»</strong> – сделать его главным ответом на «магнитола teyes»: спрос в Новосибирске 1 879 в месяц вместе с длинными фразами.</li>
+<li><strong>Строка «что сделали» в недельной таблице</strong> – чтобы рядом с местами было видно, после чего они сдвинулись.</li>
+</ol>
+<p><strong>Что раскрыть:</strong> 1 – шумоизоляция: почему 10 место и что поправить. 2 – какие из 83 пустых страниц оставить. 3 – сколько заявок дали новые страницы.</p>
+<details>
+<summary>Откуда цифры</summary>
+<ul>
+<li>Визиты – Яндекс Метрика, переходы из поиска по страницам входа, 1 июня – 20 декабря 2026.</li>
+<li>Показы, места и число страниц в Яндексе – Вебмастер, 7–20 декабря, число страниц – на 25 декабря. Цифры по области – Новосибирская область целиком.</li>
+<li>Google – Search Console, 1 июня – 25 декабря.</li>
+<li>Даты выхода – с самих страниц и из журнала проекта.</li>
+<li>Сравнение «новые против остальных» показывает, откуда пришёл рост. На него могли влиять и сезон, и обновления поиска.</li>
+</ul>
+</details></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
