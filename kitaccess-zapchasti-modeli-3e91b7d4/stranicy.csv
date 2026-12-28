@@ -1,0 +1,184 @@
+﻿тип;волна;марка;модель или узел;адрес;запросов в месяц, Беларусь;интерес к модели, Минск;что ищут
+хаб марки;1;Geely;;/catalog/parts/geely;28620;;кузов 7200, фильтры 3914, стёкла 3520
+хаб марки;1;Belgee;;/catalog/parts/belgee;10830;;кузов 2660, диски колёсные 1864, стёкла 1634
+хаб марки;1;Dongfeng и Forthing;;/catalog/parts/dongfeng;1923;;кузов 582, накладки, дефлекторы 222, фильтры 167
+хаб марки;1;Changan;;/catalog/parts/changan;1623;;кузов 504, фильтры 394, стёкла 195
+хаб марки;1;Haval;;/catalog/parts/haval;1501;;кузов 357, диски колёсные 323, стёкла 263
+хаб марки;1;Chery;;/catalog/parts/chery;1332;;кузов 769, подвеска 198, тормоза 184
+хаб марки;1;JAC;;/catalog/parts/jac;556;;кузов 207, фильтры 88, фары и фонари 81
+хаб марки;1;FAW Bestune;;/catalog/parts/bestune;448;;кузов 107, фильтры 103, фары и фонари 71
+хаб марки;1;Deepal;;/catalog/parts/deepal;172;;диски колёсные 62, коврики 40, кузов 30
+хаб марки;1;GAC и Aion;;/catalog/parts/gac;113;;фильтры 34, диски колёсные 30, стёкла 16
+хаб марки;1;Tenet;;/catalog/parts/tenet;75;;дворники 35, кузов 21, радиаторы 8
+хаб марки;1;Jetour;;/catalog/parts/jetour;70;;кузов 25, фильтры 23, тормоза 13
+хаб марки;1;Avatr;;/catalog/parts/avatr;63;;коврики 34, фары и фонари 13, диски колёсные 8
+хаб марки;2;Tank;;/catalog/parts/tank;476;;защита 98, диски колёсные 95, фары и фонари 79
+хаб марки;2;Exeed;;/catalog/parts/exeed;44;;диски колёсные 20, кузов 14, фары и фонари 10
+хаб марки;2;Omoda и Jaecoo;;/catalog/parts/omoda-jaecoo;35;;дворники 14, рейлинги, фаркоп 11, кузов 6
+хаб марки;2;BAIC;;/catalog/parts/baic;32;;кузов 25, фары и фонари 6, тормоза 3
+хаб марки;2;Evolute;;/catalog/parts/evolute;29;;дворники 11, стёкла 5, кузов 4
+хаб марки;2;Leapmotor;;/catalog/parts/leapmotor;27;;кузов 15, фильтры 15, подвеска 5
+хаб марки;2;iCar;;/catalog/parts/icar;25;;диски колёсные 18, накладки, дефлекторы 4
+хаб марки;2;MG;;/catalog/parts/mg;155;;фильтры 58, диски колёсные 25, фары и фонари 22
+модель;1;Belgee;X50;/catalog/parts/belgee/x50;5064;10724;кузов 1042, диски колёсные 884, стёкла 878
+модель;1;Belgee;X70;/catalog/parts/belgee/x70;1100;4064;кузов 288, стёкла 191, диски колёсные 142
+модель;1;Belgee;S50;/catalog/parts/belgee/s50;713;3666;кузов 210, диски колёсные 210, фары и фонари 119
+модель;1;Belgee;X80;/catalog/parts/belgee/x80;210;2241;защита 44, диски колёсные 32, коврики 32
+модель;1;Geely;Atlas;/catalog/parts/geely/atlas;3987;9632;кузов 1068, фильтры 657, стёкла 435
+модель;1;Geely;Emgrand;/catalog/parts/geely/emgrand;4179;5192;кузов 1338, фары и фонари 536, тормоза 508
+модель;1;Geely;Coolray;/catalog/parts/geely/coolray;1200;3044;кузов 399, фильтры 233, тормоза 230
+модель;1;Geely;Monjaro (гибрид);/catalog/parts/geely/monjaro;1065;4303;фильтры 252, диски колёсные 238, кузов 224
+модель;1;Geely;Atlas Pro;/catalog/parts/geely/atlas-pro;747;1882;кузов 289, тормоза 114, дворники 90
+модель;1;Geely;Cityray;/catalog/parts/geely/cityray;423;1945;кузов 122, коврики 77, защита 72
+модель;1;Geely;EX5 / Galaxy E5;/catalog/parts/geely/ex5;380;2640;кузов 86, накладки, дефлекторы 64, диски колёсные 58
+модель;1;Geely;EX2 (Xingyuan);/catalog/parts/geely/ex2;334;2982;коврики 72, диски колёсные 65, дворники 52
+модель;1;Geely;Okavango;/catalog/parts/geely/okavango;228;1356;диски колёсные 66, фильтры 65, кузов 49
+модель;1;Geely;Tugella;/catalog/parts/geely/tugella;185;612;диски колёсные 75, тормоза 42, кузов 35
+модель;1;Geely;Boyue L (гибрид);/catalog/parts/geely/boyue-l;88;436;фильтры 46, стёкла 16, диски колёсные 10
+модель;1;Geely;Galaxy Starship 7 (Starray EM-i);/catalog/parts/geely/galaxy-starship-7;56;1028;кузов 29, диски колёсные 14, дворники 12
+модель;2;Geely;Preface;/catalog/parts/geely/preface;26;347;тормоза 8, фильтры 8, накладки, дефлекторы 7
+модель;1;BYD;Qin Plus;/catalog/parts/byd/qin-plus;181;801;кузов 93, диски колёсные 32, защита 29
+модель;1;BYD;Yuan Up (Atto 2);/catalog/parts/byd/yuan-up;160;595;кузов 100, дворники 22, стёкла 15
+модель;1;BYD;Han;/catalog/parts/byd/han;72;615;кузов 42, фары и фонари 11, стёкла 6
+модель;1;Haval;Jolion;/catalog/parts/haval/jolion;266;975;кузов 104, диски колёсные 60, стёкла 36
+модель;1;Haval;F7;/catalog/parts/haval/f7;179;1145;тормоза 68, диски колёсные 47, кузов 40
+модель;2;Haval;Dargo;/catalog/parts/haval/dargo;48;514;стёкла 14, рейлинги, фаркоп 14, фильтры 9
+модель;2;Haval;M6;/catalog/parts/haval/m6;47;341;кузов 25, накладки, дефлекторы 16, дворники 15
+модель;1;Dongfeng;Vigo;/catalog/parts/dongfeng/vigo;183;1449;диски колёсные 42, чехлы 38, накладки, дефлекторы 32
+модель;1;Dongfeng;Nammi 01 / Box;/catalog/parts/dongfeng/nammi-box;172;1312;кузов 79, чехлы 31, защита 16
+модель;1;Dongfeng;Aeolus Mage;/catalog/parts/dongfeng/mage;106;847;коврики 29, стёкла 23, накладки, дефлекторы 16
+модель;1;Dongfeng;Shine Max;/catalog/parts/dongfeng/shine-max;90;837;кузов 23, коврики 21, тормоза 8
+модель;2;Dongfeng;Aeolus Huge;/catalog/parts/dongfeng/huge;31;157;кузов 23, фары и фонари 5
+модель;1;Forthing;T5 EVO;/catalog/parts/dongfeng/forthing-t5-evo;73;628;тормоза 20, накладки, дефлекторы 16, коврики 14
+модель;1;Changan;CS55 Plus;/catalog/parts/changan/cs55-plus;100;240;фильтры 54, кузов 28, коврики 12
+модель;2;Changan;Qiyuan Q05;/catalog/parts/changan/q05;44;941;коврики 22, чехлы 21, диски колёсные 17
+модель;2;Changan;CS75 Plus;/catalog/parts/changan/cs75-plus;34;380;стёкла 15, фильтры 13, тормоза 6
+модель;2;Changan;UNI-S;/catalog/parts/changan/uni-s;32;265;кузов 27, диски колёсные 7, стёкла 5
+модель;2;Changan;UNI-V;/catalog/parts/changan/uni-v;26;306;кузов 17, диски колёсные 6, коврики 4
+модель;2;Changan;UNI-Z iDD;/catalog/parts/changan/uni-z;22;133;фильтры 12, дворники 7, стёкла 3
+модель;1;Chery;Tiggo 7;/catalog/parts/chery/tiggo-7;98;449;кузов 38, диски колёсные 33, тормоза 22
+модель;2;Chery;Tiggo 4;/catalog/parts/chery/tiggo-4;22;215;кузов 15, стёкла 10, тормоза 10
+модель;1;Deepal;S07;/catalog/parts/deepal/s07;79;1009;накладки, дефлекторы 22, диски колёсные 21, фильтры 14
+модель;1;Deepal;S05;/catalog/parts/deepal/s05;78;1007;коврики 28, тормоза 15, кузов 12
+модель;1;Avatr;07;/catalog/parts/avatr/07;52;199;коврики 34, фары и фонари 13, кузов 5
+модель;2;Bestune;T77;/catalog/parts/bestune/t77;48;142;диски колёсные 12, дворники 11, кузов 9
+модель;2;FAW Bestune;NAT;/catalog/parts/bestune/nat;35;658;кузов 10, защита 10, фильтры 6
+модель;2;JAC;T9;/catalog/parts/jac/t9;45;105;защита 23, кузов 14, фильтры 7
+модель;2;Tenet;T7;/catalog/parts/tenet/t7;35;319;дворники 18, кузов 9, стёкла 4
+модель;2;Jetour;Dashing;/catalog/parts/jetour/dashing;28;219;кузов 12, радиаторы 9, фильтры 6
+модель;2;Jetour;T1;/catalog/parts/jetour/t1;20;54;фильтры 13, тормоза 5
+модель;2;BAIC;U5 Plus;/catalog/parts/baic/u5-plus;28;145;кузов 24, фары и фонари 6, тормоза 3
+модель;2;GAC;GS8;/catalog/parts/gac/gs8;23;164;рейлинги, фаркоп 10, накладки, дефлекторы 7, фильтры 6
+модель;2;GAC Aion / Hyptec;Aion Y;/catalog/parts/gac/aion-y;20;221;диски колёсные 17
+модель;2;Exeed;TXL;/catalog/parts/exeed/txl;22;59;диски колёсные 13, кузов 8, фары и фонари 2
+марка × узел;2;Geely;кузов;/catalog/parts/geely/body;7200;;
+марка × узел;2;Geely;стёкла;/catalog/parts/geely/glass;3520;;
+марка × узел;2;Geely;фары и фонари;/catalog/parts/geely/optics;2348;;
+марка × узел;2;Geely;тормоза;/catalog/parts/geely/brakes;3149;;
+марка × узел;2;Geely;фильтры;/catalog/parts/geely/filters;3914;;
+марка × узел;2;Geely;подвеска;/catalog/parts/geely/suspension;1144;;
+марка × узел;2;Geely;радиаторы;/catalog/parts/geely/cooling;1051;;
+марка × узел;2;Belgee;кузов;/catalog/parts/belgee/body;2660;;
+марка × узел;2;Belgee;стёкла;/catalog/parts/belgee/glass;1634;;
+марка × узел;2;Belgee;фары и фонари;/catalog/parts/belgee/optics;758;;
+марка × узел;2;Belgee;тормоза;/catalog/parts/belgee/brakes;755;;
+марка × узел;2;Belgee;фильтры;/catalog/parts/belgee/filters;458;;
+марка × узел;2;Belgee;подвеска;/catalog/parts/belgee/suspension;128;;
+марка × узел;2;Belgee;радиаторы;/catalog/parts/belgee/cooling;201;;
+марка × узел;2;Dongfeng и Forthing;кузов;/catalog/parts/dongfeng/body;582;;
+марка × узел;2;Dongfeng и Forthing;стёкла;/catalog/parts/dongfeng/glass;74;;
+марка × узел;2;Dongfeng и Forthing;фары и фонари;/catalog/parts/dongfeng/optics;153;;
+марка × узел;2;Dongfeng и Forthing;тормоза;/catalog/parts/dongfeng/brakes;84;;
+марка × узел;2;Dongfeng и Forthing;фильтры;/catalog/parts/dongfeng/filters;167;;
+марка × узел;2;Dongfeng и Forthing;подвеска;/catalog/parts/dongfeng/suspension;94;;
+марка × узел;2;Dongfeng и Forthing;радиаторы;/catalog/parts/dongfeng/cooling;96;;
+марка × узел;2;Changan;кузов;/catalog/parts/changan/body;504;;
+марка × узел;2;Changan;стёкла;/catalog/parts/changan/glass;195;;
+марка × узел;2;Changan;фары и фонари;/catalog/parts/changan/optics;52;;
+марка × узел;2;Changan;тормоза;/catalog/parts/changan/brakes;59;;
+марка × узел;2;Changan;фильтры;/catalog/parts/changan/filters;394;;
+марка × узел;2;Changan;радиаторы;/catalog/parts/changan/cooling;72;;
+марка × узел;2;Haval;кузов;/catalog/parts/haval/body;357;;
+марка × узел;2;Haval;стёкла;/catalog/parts/haval/glass;263;;
+марка × узел;2;Haval;фары и фонари;/catalog/parts/haval/optics;86;;
+марка × узел;2;Haval;тормоза;/catalog/parts/haval/brakes;217;;
+марка × узел;2;Haval;фильтры;/catalog/parts/haval/filters;249;;
+марка × узел;2;Chery;кузов;/catalog/parts/chery/body;769;;
+марка × узел;2;Chery;стёкла;/catalog/parts/chery/glass;124;;
+марка × узел;2;Chery;фары и фонари;/catalog/parts/chery/optics;110;;
+марка × узел;2;Chery;тормоза;/catalog/parts/chery/brakes;184;;
+марка × узел;2;Chery;фильтры;/catalog/parts/chery/filters;181;;
+марка × узел;2;Chery;подвеска;/catalog/parts/chery/suspension;198;;
+марка × узел;2;Chery;радиаторы;/catalog/parts/chery/cooling;65;;
+марка × узел;2;JAC;кузов;/catalog/parts/jac/body;207;;
+марка × узел;2;JAC;фары и фонари;/catalog/parts/jac/optics;81;;
+марка × узел;2;JAC;тормоза;/catalog/parts/jac/brakes;68;;
+марка × узел;2;JAC;фильтры;/catalog/parts/jac/filters;88;;
+марка × узел;2;FAW Bestune;кузов;/catalog/parts/bestune/body;107;;
+марка × узел;2;FAW Bestune;фары и фонари;/catalog/parts/bestune/optics;71;;
+марка × узел;2;FAW Bestune;фильтры;/catalog/parts/bestune/filters;103;;
+марка × узел;2;FAW Bestune;подвеска;/catalog/parts/bestune/suspension;51;;
+марка × узел;2;MG;фильтры;/catalog/parts/mg/filters;58;;
+модель × узел;3;Belgee X50;кузов;/catalog/parts/belgee/x50/body;1042;;
+модель × узел;3;Belgee X50;стёкла;/catalog/parts/belgee/x50/glass;878;;
+модель × узел;3;Belgee X50;фары и фонари;/catalog/parts/belgee/x50/optics;376;;
+модель × узел;3;Belgee X50;тормоза;/catalog/parts/belgee/x50/brakes;421;;
+модель × узел;3;Belgee X50;фильтры;/catalog/parts/belgee/x50/filters;307;;
+модель × узел;3;Belgee X50;радиаторы;/catalog/parts/belgee/x50/cooling;114;;
+модель × аксессуар;3;Belgee X50;диски колёсные;/catalog/wheels/belgee/x50;884;;
+модель × аксессуар;3;Belgee X50;дворники;/catalog/accessories/belgee/x50/wipers;269;;
+модель × аксессуар;3;Belgee X50;коврики;/catalog/accessories/belgee/x50/mats;548;;
+модель × аксессуар;3;Belgee X50;чехлы;/catalog/accessories/belgee/x50/covers;290;;
+модель × аксессуар;3;Belgee X50;защита;/catalog/accessories/belgee/x50/protection;235;;
+модель × аксессуар;3;Belgee X50;накладки, дефлекторы;/catalog/accessories/belgee/x50/deflectors;377;;
+модель × узел;3;Belgee X70;кузов;/catalog/parts/belgee/x70/body;288;;
+модель × узел;3;Belgee X70;стёкла;/catalog/parts/belgee/x70/glass;191;;
+модель × узел;3;Belgee X70;фары и фонари;/catalog/parts/belgee/x70/optics;114;;
+модель × аксессуар;3;Belgee X70;диски колёсные;/catalog/wheels/belgee/x70;142;;
+модель × аксессуар;3;Belgee X70;накладки, дефлекторы;/catalog/accessories/belgee/x70/deflectors;126;;
+модель × узел;3;Belgee S50;кузов;/catalog/parts/belgee/s50/body;210;;
+модель × узел;3;Belgee S50;стёкла;/catalog/parts/belgee/s50/glass;117;;
+модель × узел;3;Belgee S50;фары и фонари;/catalog/parts/belgee/s50/optics;119;;
+модель × аксессуар;3;Belgee S50;диски колёсные;/catalog/wheels/belgee/s50;210;;
+модель × аксессуар;3;Belgee S50;дворники;/catalog/accessories/belgee/s50/wipers;111;;
+модель × узел;3;Geely Atlas;кузов;/catalog/parts/geely/atlas/body;1068;;
+модель × узел;3;Geely Atlas;стёкла;/catalog/parts/geely/atlas/glass;435;;
+модель × узел;3;Geely Atlas;фары и фонари;/catalog/parts/geely/atlas/optics;389;;
+модель × узел;3;Geely Atlas;тормоза;/catalog/parts/geely/atlas/brakes;418;;
+модель × узел;3;Geely Atlas;фильтры;/catalog/parts/geely/atlas/filters;657;;
+модель × узел;3;Geely Atlas;подвеска;/catalog/parts/geely/atlas/suspension;356;;
+модель × узел;3;Geely Atlas;радиаторы;/catalog/parts/geely/atlas/cooling;274;;
+модель × аксессуар;3;Geely Atlas;диски колёсные;/catalog/wheels/geely/atlas;300;;
+модель × аксессуар;3;Geely Atlas;дворники;/catalog/accessories/geely/atlas/wipers;265;;
+модель × аксессуар;3;Geely Atlas;коврики;/catalog/accessories/geely/atlas/mats;144;;
+модель × аксессуар;3;Geely Atlas;защита;/catalog/accessories/geely/atlas/protection;304;;
+модель × аксессуар;3;Geely Atlas;накладки, дефлекторы;/catalog/accessories/geely/atlas/deflectors;216;;
+модель × узел;3;Geely Emgrand;кузов;/catalog/parts/geely/emgrand/body;1338;;
+модель × узел;3;Geely Emgrand;стёкла;/catalog/parts/geely/emgrand/glass;283;;
+модель × узел;3;Geely Emgrand;фары и фонари;/catalog/parts/geely/emgrand/optics;536;;
+модель × узел;3;Geely Emgrand;тормоза;/catalog/parts/geely/emgrand/brakes;508;;
+модель × узел;3;Geely Emgrand;фильтры;/catalog/parts/geely/emgrand/filters;486;;
+модель × узел;3;Geely Emgrand;подвеска;/catalog/parts/geely/emgrand/suspension;327;;
+модель × узел;3;Geely Emgrand;радиаторы;/catalog/parts/geely/emgrand/cooling;194;;
+модель × аксессуар;3;Geely Emgrand;диски колёсные;/catalog/wheels/geely/emgrand;506;;
+модель × аксессуар;3;Geely Emgrand;дворники;/catalog/accessories/geely/emgrand/wipers;150;;
+модель × аксессуар;3;Geely Emgrand;чехлы;/catalog/accessories/geely/emgrand/covers;108;;
+модель × аксессуар;3;Geely Emgrand;защита;/catalog/accessories/geely/emgrand/protection;100;;
+модель × аксессуар;3;Geely Emgrand;накладки, дефлекторы;/catalog/accessories/geely/emgrand/deflectors;172;;
+модель × узел;3;Geely Coolray;кузов;/catalog/parts/geely/coolray/body;399;;
+модель × узел;3;Geely Coolray;стёкла;/catalog/parts/geely/coolray/glass;160;;
+модель × узел;3;Geely Coolray;фары и фонари;/catalog/parts/geely/coolray/optics;120;;
+модель × узел;3;Geely Coolray;тормоза;/catalog/parts/geely/coolray/brakes;230;;
+модель × узел;3;Geely Coolray;фильтры;/catalog/parts/geely/coolray/filters;233;;
+модель × аксессуар;3;Geely Coolray;диски колёсные;/catalog/wheels/geely/coolray;169;;
+модель × узел;3;Geely Monjaro (гибрид);кузов;/catalog/parts/geely/monjaro/body;224;;
+модель × узел;3;Geely Monjaro (гибрид);стёкла;/catalog/parts/geely/monjaro/glass;121;;
+модель × узел;3;Geely Monjaro (гибрид);фильтры;/catalog/parts/geely/monjaro/filters;252;;
+модель × аксессуар;3;Geely Monjaro (гибрид);диски колёсные;/catalog/wheels/geely/monjaro;238;;
+модель × аксессуар;3;Geely Monjaro (гибрид);коврики;/catalog/accessories/geely/monjaro/mats;127;;
+модель × аксессуар;3;Geely Monjaro (гибрид);накладки, дефлекторы;/catalog/accessories/geely/monjaro/deflectors;121;;
+модель × узел;3;Geely Atlas Pro;кузов;/catalog/parts/geely/atlas-pro/body;289;;
+модель × узел;3;Geely Atlas Pro;тормоза;/catalog/parts/geely/atlas-pro/brakes;114;;
+модель × узел;3;Geely Cityray;кузов;/catalog/parts/geely/cityray/body;122;;
+модель × узел;3;BYD Yuan Up (Atto 2);кузов;/catalog/parts/byd/yuan-up/body;100;;
+модель × узел;3;Haval Jolion;кузов;/catalog/parts/haval/jolion/body;104;;

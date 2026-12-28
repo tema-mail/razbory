@@ -1,0 +1,863 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>KitAccess: страницы «марка + модель» поднимать стоит, сразу – 72 штуки</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>KitAccess: страницы «марка + модель» поднимать стоит, сразу – 72 штуки</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Да, смысл есть, и у KitAccess он больше, чем у Evolution: в Беларуси по таким фразам в топе стоят каталоги запчастей, а не сервисы. Сейчас можно поднять <strong>72 страницы: 21 марку и 51 модель</strong>. Ещё 111 страниц по деталям – второй очередью, когда клиент подтвердит поставку и цены.</p>
+<p>Копировать страницы Evolution один в один не советую: там работают марки, а модели почти не дают переходов.</p>
+<h2>Что показали страницы Evolution</h2>
+<p>Раздел стоит с 30 ноября, снято за 1–27 декабря (Метрика) и 21–27 декабря (Google).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Страницы</th>
+<th>Визиты из поиска</th>
+<th>Визиты из рекламы</th>
+<th>Вывод</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Общая «Запчасти»</td>
+<td>15</td>
+<td>5</td>
+<td>работает</td>
+</tr>
+<tr>
+<td>11 марок</td>
+<td>24</td>
+<td>55</td>
+<td>работают Geely, Dongfeng, Changan</td>
+</tr>
+<tr>
+<td>6 моделей</td>
+<td>1</td>
+<td>2</td>
+<td>почти пусто</td>
+</tr>
+<tr>
+<td><strong>Всего</strong></td>
+<td><strong>40</strong></td>
+<td><strong>62</strong></td>
+<td>половина трафика – реклама</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Ещё 21 визит – прямые и прочие, всего 123.</li>
+<li>Все 40 визитов из поиска – Google. Яндекс дал ноль, хотя 17 из 18 страниц у него в поиске.</li>
+<li>Из 40 поисковых визитов 7 закончились обращением или кликом по телефону. Процент высокий, но визитов мало, опираться на него рано.</li>
+<li>На страницах моделей нет списка деталей и цен, а на вопрос о сроке написано «скажем при заказе». Поисковику и покупателю там не за что зацепиться.</li>
+</ul>
+<h2>Почему у KitAccess получится лучше</h2>
+<p><strong>1. Ищут деталь, а не слово «запчасти».</strong> «Запчасти Geely» в Беларуси – 813 запросов в месяц, а бамперы, фильтры, стёкла, колодки и аксессуары для Geely – около 28 600. Поэтому страница модели должна быть списком деталей.</p>
+<p><strong>2. Топ занят страницами «марка / модель».</strong> По «запчасти Haval Jolion», «запчасти Belgee X50», «запчасти Voyah Free» в Яндексе и Google стоят bamper.by, remzona.by, abw.by, chinadetal.by – у каждого отдельная страница на модель. Без своей страницы туда не попасть.</p>
+<p><strong>3. KitAccess так уже умеет.</strong> По «запчасти zeekr 001» его страница модели пятая в Google по Беларуси. По BYD, LiXiang L7 и Voyah Free страницы есть, но в первую десятку пока не вошли; по Geely, Belgee, Haval, Chery и Changan страниц нет вовсе.</p>
+<p><strong>4. Главный спрос – бензиновый.</strong> Geely и Belgee больше всех остальных марок вместе взятых. По электромобилям спрос на детали пока маленький: BYD Seagull 6 запросов в месяц, Zeekr 7X тоже 6.</p>
+<h2>21 марка</h2>
+<p>Числа – запросы в месяц по Беларуси: детали и аксессуары вместе.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Адрес</th>
+<th>Запросов</th>
+<th>Что ищут чаще</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geely</td>
+<td><code>/catalog/parts/geely</code></td>
+<td>28 620</td>
+<td>кузов 7200, фильтры 3914, стёкла 3520</td>
+</tr>
+<tr>
+<td>Belgee</td>
+<td><code>/catalog/parts/belgee</code></td>
+<td>10 830</td>
+<td>кузов 2660, диски колёсные 1864, стёкла 1634</td>
+</tr>
+<tr>
+<td>Dongfeng и Forthing</td>
+<td><code>/catalog/parts/dongfeng</code></td>
+<td>1 923</td>
+<td>кузов 582, накладки, дефлекторы 222, фильтры 167</td>
+</tr>
+<tr>
+<td>Changan</td>
+<td><code>/catalog/parts/changan</code></td>
+<td>1 623</td>
+<td>кузов 504, фильтры 394, стёкла 195</td>
+</tr>
+<tr>
+<td>Haval</td>
+<td><code>/catalog/parts/haval</code></td>
+<td>1 501</td>
+<td>кузов 357, диски колёсные 323, стёкла 263</td>
+</tr>
+<tr>
+<td>Chery</td>
+<td><code>/catalog/parts/chery</code></td>
+<td>1 332</td>
+<td>кузов 769, подвеска 198, тормоза 184</td>
+</tr>
+<tr>
+<td>JAC</td>
+<td><code>/catalog/parts/jac</code></td>
+<td>556</td>
+<td>кузов 207, фильтры 88, фары и фонари 81</td>
+</tr>
+<tr>
+<td>Tank</td>
+<td><code>/catalog/parts/tank</code></td>
+<td>476</td>
+<td>защита 98, диски колёсные 95, фары и фонари 79</td>
+</tr>
+<tr>
+<td>FAW Bestune</td>
+<td><code>/catalog/parts/bestune</code></td>
+<td>448</td>
+<td>кузов 107, фильтры 103, фары и фонари 71</td>
+</tr>
+<tr>
+<td>Deepal</td>
+<td><code>/catalog/parts/deepal</code></td>
+<td>172</td>
+<td>диски колёсные 62, коврики 40, кузов 30</td>
+</tr>
+<tr>
+<td>MG</td>
+<td><code>/catalog/parts/mg</code></td>
+<td>155</td>
+<td>фильтры 58, диски колёсные 25, фары и фонари 22</td>
+</tr>
+<tr>
+<td>GAC и Aion</td>
+<td><code>/catalog/parts/gac</code></td>
+<td>113</td>
+<td>фильтры 34, диски колёсные 30, стёкла 16</td>
+</tr>
+<tr>
+<td>Tenet</td>
+<td><code>/catalog/parts/tenet</code></td>
+<td>75</td>
+<td>дворники 35, кузов 21, радиаторы 8</td>
+</tr>
+<tr>
+<td>Jetour</td>
+<td><code>/catalog/parts/jetour</code></td>
+<td>70</td>
+<td>кузов 25, фильтры 23, тормоза 13</td>
+</tr>
+<tr>
+<td>Avatr</td>
+<td><code>/catalog/parts/avatr</code></td>
+<td>63</td>
+<td>коврики 34, фары и фонари 13, диски колёсные 8</td>
+</tr>
+<tr>
+<td>Exeed</td>
+<td><code>/catalog/parts/exeed</code></td>
+<td>44</td>
+<td>диски колёсные 20, кузов 14, фары и фонари 10</td>
+</tr>
+<tr>
+<td>Omoda и Jaecoo</td>
+<td><code>/catalog/parts/omoda-jaecoo</code></td>
+<td>35</td>
+<td>дворники 14, рейлинги, фаркоп 11, кузов 6</td>
+</tr>
+<tr>
+<td>BAIC</td>
+<td><code>/catalog/parts/baic</code></td>
+<td>32</td>
+<td>кузов 25, фары и фонари 6, тормоза 3</td>
+</tr>
+<tr>
+<td>Evolute</td>
+<td><code>/catalog/parts/evolute</code></td>
+<td>29</td>
+<td>дворники 11, стёкла 5, кузов 4</td>
+</tr>
+<tr>
+<td>Leapmotor</td>
+<td><code>/catalog/parts/leapmotor</code></td>
+<td>27</td>
+<td>кузов 15, фильтры 15, подвеска 5</td>
+</tr>
+<tr>
+<td>iCar</td>
+<td><code>/catalog/parts/icar</code></td>
+<td>25</td>
+<td>диски колёсные 18, накладки, дефлекторы 4</td>
+</tr>
+</tbody>
+</table></div>
+<p>LiXiang, Zeekr, Voyah, BYD и AITO на сайте уже есть.</p>
+<h2>51 модель</h2>
+<p>«Интерес» – сколько раз в месяц в Минске ищут саму машину.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>№</th>
+<th>Модель</th>
+<th>Адрес</th>
+<th>Запросов</th>
+<th>Интерес, Минск</th>
+<th>Что ищут чаще</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Belgee X50</td>
+<td><code>/catalog/parts/belgee/x50</code></td>
+<td>5 064</td>
+<td>10 724</td>
+<td>кузов 1042, диски колёсные 884, стёкла 878</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Geely Emgrand</td>
+<td><code>/catalog/parts/geely/emgrand</code></td>
+<td>4 179</td>
+<td>5 192</td>
+<td>кузов 1338, фары и фонари 536, тормоза 508</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Geely Atlas</td>
+<td><code>/catalog/parts/geely/atlas</code></td>
+<td>3 987</td>
+<td>9 632</td>
+<td>кузов 1068, фильтры 657, стёкла 435</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Geely Coolray</td>
+<td><code>/catalog/parts/geely/coolray</code></td>
+<td>1 200</td>
+<td>3 044</td>
+<td>кузов 399, фильтры 233, тормоза 230</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Belgee X70</td>
+<td><code>/catalog/parts/belgee/x70</code></td>
+<td>1 100</td>
+<td>4 064</td>
+<td>кузов 288, стёкла 191, диски колёсные 142</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Geely Monjaro</td>
+<td><code>/catalog/parts/geely/monjaro</code></td>
+<td>1 065</td>
+<td>4 303</td>
+<td>фильтры 252, диски колёсные 238, кузов 224</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Geely Atlas Pro</td>
+<td><code>/catalog/parts/geely/atlas-pro</code></td>
+<td>747</td>
+<td>1 882</td>
+<td>кузов 289, тормоза 114, дворники 90</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Belgee S50</td>
+<td><code>/catalog/parts/belgee/s50</code></td>
+<td>713</td>
+<td>3 666</td>
+<td>кузов 210, диски колёсные 210, фары и фонари 119</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Geely Cityray</td>
+<td><code>/catalog/parts/geely/cityray</code></td>
+<td>423</td>
+<td>1 945</td>
+<td>кузов 122, коврики 77, защита 72</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Geely EX5</td>
+<td><code>/catalog/parts/geely/ex5</code></td>
+<td>380</td>
+<td>2 640</td>
+<td>кузов 86, накладки, дефлекторы 64, диски колёсные 58</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Geely EX2</td>
+<td><code>/catalog/parts/geely/ex2</code></td>
+<td>334</td>
+<td>2 982</td>
+<td>коврики 72, диски колёсные 65, дворники 52</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Haval Jolion</td>
+<td><code>/catalog/parts/haval/jolion</code></td>
+<td>266</td>
+<td>975</td>
+<td>кузов 104, диски колёсные 60, стёкла 36</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Geely Okavango</td>
+<td><code>/catalog/parts/geely/okavango</code></td>
+<td>228</td>
+<td>1 356</td>
+<td>диски колёсные 66, фильтры 65, кузов 49</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Belgee X80</td>
+<td><code>/catalog/parts/belgee/x80</code></td>
+<td>210</td>
+<td>2 241</td>
+<td>защита 44, диски колёсные 32, коврики 32</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Geely Tugella</td>
+<td><code>/catalog/parts/geely/tugella</code></td>
+<td>185</td>
+<td>612</td>
+<td>диски колёсные 75, тормоза 42, кузов 35</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Dongfeng Vigo</td>
+<td><code>/catalog/parts/dongfeng/vigo</code></td>
+<td>183</td>
+<td>1 449</td>
+<td>диски колёсные 42, чехлы 38, накладки, дефлекторы 32</td>
+</tr>
+<tr>
+<td>17</td>
+<td>BYD Qin Plus</td>
+<td><code>/catalog/parts/byd/qin-plus</code></td>
+<td>181</td>
+<td>801</td>
+<td>кузов 93, диски колёсные 32, защита 29</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Haval F7</td>
+<td><code>/catalog/parts/haval/f7</code></td>
+<td>179</td>
+<td>1 145</td>
+<td>тормоза 68, диски колёсные 47, кузов 40</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Dongfeng Nammi Box</td>
+<td><code>/catalog/parts/dongfeng/nammi-box</code></td>
+<td>172</td>
+<td>1 312</td>
+<td>кузов 79, чехлы 31, защита 16</td>
+</tr>
+<tr>
+<td>20</td>
+<td>BYD Yuan Up</td>
+<td><code>/catalog/parts/byd/yuan-up</code></td>
+<td>160</td>
+<td>595</td>
+<td>кузов 100, дворники 22, стёкла 15</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Dongfeng Mage</td>
+<td><code>/catalog/parts/dongfeng/mage</code></td>
+<td>106</td>
+<td>847</td>
+<td>коврики 29, стёкла 23, накладки, дефлекторы 16</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Changan CS55 Plus</td>
+<td><code>/catalog/parts/changan/cs55-plus</code></td>
+<td>100</td>
+<td>240</td>
+<td>фильтры 54, кузов 28, коврики 12</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Chery Tiggo 7</td>
+<td><code>/catalog/parts/chery/tiggo-7</code></td>
+<td>98</td>
+<td>449</td>
+<td>кузов 38, диски колёсные 33, тормоза 22</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Dongfeng Shine Max</td>
+<td><code>/catalog/parts/dongfeng/shine-max</code></td>
+<td>90</td>
+<td>837</td>
+<td>кузов 23, коврики 21, тормоза 8</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Geely Boyue L</td>
+<td><code>/catalog/parts/geely/boyue-l</code></td>
+<td>88</td>
+<td>436</td>
+<td>фильтры 46, стёкла 16, диски колёсные 10</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Deepal S07</td>
+<td><code>/catalog/parts/deepal/s07</code></td>
+<td>79</td>
+<td>1 009</td>
+<td>накладки, дефлекторы 22, диски колёсные 21, фильтры 14</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Deepal S05</td>
+<td><code>/catalog/parts/deepal/s05</code></td>
+<td>78</td>
+<td>1 007</td>
+<td>коврики 28, тормоза 15, кузов 12</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Forthing T5 EVO</td>
+<td><code>/catalog/parts/dongfeng/forthing-t5-evo</code></td>
+<td>73</td>
+<td>628</td>
+<td>тормоза 20, накладки, дефлекторы 16, коврики 14</td>
+</tr>
+<tr>
+<td>29</td>
+<td>BYD Han</td>
+<td><code>/catalog/parts/byd/han</code></td>
+<td>72</td>
+<td>615</td>
+<td>кузов 42, фары и фонари 11, стёкла 6</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Geely Galaxy Starship 7</td>
+<td><code>/catalog/parts/geely/galaxy-starship-7</code></td>
+<td>56</td>
+<td>1 028</td>
+<td>кузов 29, диски колёсные 14, дворники 12</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Avatr 07</td>
+<td><code>/catalog/parts/avatr/07</code></td>
+<td>52</td>
+<td>199</td>
+<td>коврики 34, фары и фонари 13, кузов 5</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Haval Dargo</td>
+<td><code>/catalog/parts/haval/dargo</code></td>
+<td>48</td>
+<td>514</td>
+<td>стёкла 14, рейлинги, фаркоп 14, фильтры 9</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Bestune T77</td>
+<td><code>/catalog/parts/bestune/t77</code></td>
+<td>48</td>
+<td>142</td>
+<td>диски колёсные 12, дворники 11, кузов 9</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Haval M6</td>
+<td><code>/catalog/parts/haval/m6</code></td>
+<td>47</td>
+<td>341</td>
+<td>кузов 25, накладки, дефлекторы 16, дворники 15</td>
+</tr>
+<tr>
+<td>35</td>
+<td>JAC T9</td>
+<td><code>/catalog/parts/jac/t9</code></td>
+<td>45</td>
+<td>105</td>
+<td>защита 23, кузов 14, фильтры 7</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Changan Q05</td>
+<td><code>/catalog/parts/changan/q05</code></td>
+<td>44</td>
+<td>941</td>
+<td>коврики 22, чехлы 21, диски колёсные 17</td>
+</tr>
+<tr>
+<td>37</td>
+<td>Bestune NAT</td>
+<td><code>/catalog/parts/bestune/nat</code></td>
+<td>35</td>
+<td>658</td>
+<td>кузов 10, защита 10, фильтры 6</td>
+</tr>
+<tr>
+<td>38</td>
+<td>Tenet T7</td>
+<td><code>/catalog/parts/tenet/t7</code></td>
+<td>35</td>
+<td>319</td>
+<td>дворники 18, кузов 9, стёкла 4</td>
+</tr>
+<tr>
+<td>39</td>
+<td>Changan CS75 Plus</td>
+<td><code>/catalog/parts/changan/cs75-plus</code></td>
+<td>34</td>
+<td>380</td>
+<td>стёкла 15, фильтры 13, тормоза 6</td>
+</tr>
+<tr>
+<td>40</td>
+<td>Changan UNI-S</td>
+<td><code>/catalog/parts/changan/uni-s</code></td>
+<td>32</td>
+<td>265</td>
+<td>кузов 27, диски колёсные 7, стёкла 5</td>
+</tr>
+<tr>
+<td>41</td>
+<td>Dongfeng Huge</td>
+<td><code>/catalog/parts/dongfeng/huge</code></td>
+<td>31</td>
+<td>157</td>
+<td>кузов 23, фары и фонари 5</td>
+</tr>
+<tr>
+<td>42</td>
+<td>Jetour Dashing</td>
+<td><code>/catalog/parts/jetour/dashing</code></td>
+<td>28</td>
+<td>219</td>
+<td>кузов 12, радиаторы 9, фильтры 6</td>
+</tr>
+<tr>
+<td>43</td>
+<td>BAIC U5 Plus</td>
+<td><code>/catalog/parts/baic/u5-plus</code></td>
+<td>28</td>
+<td>145</td>
+<td>кузов 24, фары и фонари 6, тормоза 3</td>
+</tr>
+<tr>
+<td>44</td>
+<td>Geely Preface</td>
+<td><code>/catalog/parts/geely/preface</code></td>
+<td>26</td>
+<td>347</td>
+<td>тормоза 8, фильтры 8, накладки, дефлекторы 7</td>
+</tr>
+<tr>
+<td>45</td>
+<td>Changan UNI-V</td>
+<td><code>/catalog/parts/changan/uni-v</code></td>
+<td>26</td>
+<td>306</td>
+<td>кузов 17, диски колёсные 6, коврики 4</td>
+</tr>
+<tr>
+<td>46</td>
+<td>GAC GS8</td>
+<td><code>/catalog/parts/gac/gs8</code></td>
+<td>23</td>
+<td>164</td>
+<td>рейлинги, фаркоп 10, накладки, дефлекторы 7, фильтры 6</td>
+</tr>
+<tr>
+<td>47</td>
+<td>Changan UNI-Z</td>
+<td><code>/catalog/parts/changan/uni-z</code></td>
+<td>22</td>
+<td>133</td>
+<td>фильтры 12, дворники 7, стёкла 3</td>
+</tr>
+<tr>
+<td>48</td>
+<td>Chery Tiggo 4</td>
+<td><code>/catalog/parts/chery/tiggo-4</code></td>
+<td>22</td>
+<td>215</td>
+<td>кузов 15, стёкла 10, тормоза 10</td>
+</tr>
+<tr>
+<td>49</td>
+<td>Exeed TXL</td>
+<td><code>/catalog/parts/exeed/txl</code></td>
+<td>22</td>
+<td>59</td>
+<td>диски колёсные 13, кузов 8, фары и фонари 2</td>
+</tr>
+<tr>
+<td>50</td>
+<td>Jetour T1</td>
+<td><code>/catalog/parts/jetour/t1</code></td>
+<td>20</td>
+<td>54</td>
+<td>фильтры 13, тормоза 5</td>
+</tr>
+<tr>
+<td>51</td>
+<td>GAC Aion Y</td>
+<td><code>/catalog/parts/gac/aion-y</code></td>
+<td>20</td>
+<td>221</td>
+<td>диски колёсные 17</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>BYD Song Plus (596 запросов) и BYD e2 (84) отдельно не заводим: страницы есть, их надо дописать под этот спрос.</li>
+<li>У Emgrand и Atlas в спрос попали и старые поколения. На странице пишем только про нынешние, поэтому реальная доля меньше.</li>
+<li>Перед сборкой сверяем, продаются ли новыми с 2025 года Atlas Pro, Tugella, Haval M6, Bestune T77, BAIC U5 Plus и Changan UNI-S.</li>
+</ul>
+<h2>Вторая очередь: 111 страниц по деталям</h2>
+<p>Их поднимаем, когда есть артикулы и цены. Без товаров это были бы пустые страницы под запрос, а за такое поисковики понижают весь сайт.</p>
+<p><strong>Марка + деталь, 48 страниц</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Марка</th>
+<th>Страниц</th>
+<th>Деталь и запросов в месяц</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geely</td>
+<td>7</td>
+<td>кузов 7 200, фильтры 3 914, стёкла 3 520, тормоза 3 149, фары и фонари 2 348, подвеска 1 144, радиаторы 1 051</td>
+</tr>
+<tr>
+<td>Belgee</td>
+<td>7</td>
+<td>кузов 2 660, стёкла 1 634, фары и фонари 758, тормоза 755, фильтры 458, радиаторы 201, подвеска 128</td>
+</tr>
+<tr>
+<td>Dongfeng и Forthing</td>
+<td>7</td>
+<td>кузов 582, фильтры 167, фары и фонари 153, радиаторы 96, подвеска 94, тормоза 84, стёкла 74</td>
+</tr>
+<tr>
+<td>Changan</td>
+<td>6</td>
+<td>кузов 504, фильтры 394, стёкла 195, радиаторы 72, тормоза 59, фары и фонари 52</td>
+</tr>
+<tr>
+<td>Haval</td>
+<td>5</td>
+<td>кузов 357, стёкла 263, фильтры 249, тормоза 217, фары и фонари 86</td>
+</tr>
+<tr>
+<td>Chery</td>
+<td>7</td>
+<td>кузов 769, подвеска 198, тормоза 184, фильтры 181, стёкла 124, фары и фонари 110, радиаторы 65</td>
+</tr>
+<tr>
+<td>JAC</td>
+<td>4</td>
+<td>кузов 207, фильтры 88, фары и фонари 81, тормоза 68</td>
+</tr>
+<tr>
+<td>FAW Bestune</td>
+<td>4</td>
+<td>кузов 107, фильтры 103, фары и фонари 71, подвеска 51</td>
+</tr>
+<tr>
+<td>MG</td>
+<td>1</td>
+<td>фильтры 58</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Модель + деталь или аксессуар, 63 страницы</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Модель</th>
+<th>Страниц</th>
+<th>Деталь и запросов в месяц</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Belgee X50</td>
+<td>12</td>
+<td>кузов 1 042, диски колёсные 884, стёкла 878, коврики 548, тормоза 421, накладки, дефлекторы 377, фары и фонари 376, фильтры 307, чехлы 290, дворники 269, защита 235, радиаторы 114</td>
+</tr>
+<tr>
+<td>Belgee X70</td>
+<td>5</td>
+<td>кузов 288, стёкла 191, диски колёсные 142, накладки, дефлекторы 126, фары и фонари 114</td>
+</tr>
+<tr>
+<td>Belgee S50</td>
+<td>5</td>
+<td>кузов 210, диски колёсные 210, фары и фонари 119, стёкла 117, дворники 111</td>
+</tr>
+<tr>
+<td>Geely Atlas</td>
+<td>12</td>
+<td>кузов 1 068, фильтры 657, стёкла 435, тормоза 418, фары и фонари 389, подвеска 356, защита 304, диски колёсные 300, радиаторы 274, дворники 265, накладки, дефлекторы 216, коврики 144</td>
+</tr>
+<tr>
+<td>Geely Emgrand</td>
+<td>12</td>
+<td>кузов 1 338, фары и фонари 536, тормоза 508, диски колёсные 506, фильтры 486, подвеска 327, стёкла 283, радиаторы 194, накладки, дефлекторы 172, дворники 150, чехлы 108, защита 100</td>
+</tr>
+<tr>
+<td>Geely Coolray</td>
+<td>6</td>
+<td>кузов 399, фильтры 233, тормоза 230, диски колёсные 169, стёкла 160, фары и фонари 120</td>
+</tr>
+<tr>
+<td>Geely Monjaro</td>
+<td>6</td>
+<td>фильтры 252, диски колёсные 238, кузов 224, коврики 127, стёкла 121, накладки, дефлекторы 121</td>
+</tr>
+<tr>
+<td>Geely Atlas Pro</td>
+<td>2</td>
+<td>кузов 289, тормоза 114</td>
+</tr>
+<tr>
+<td>Geely Cityray</td>
+<td>1</td>
+<td>кузов 122</td>
+</tr>
+<tr>
+<td>BYD Yuan Up</td>
+<td>1</td>
+<td>кузов 100</td>
+</tr>
+<tr>
+<td>Haval Jolion</td>
+<td>1</td>
+<td>кузов 104</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="stranicy.csv">Весь список, 183 адреса, таблицей</a></p>
+<h2>Кого не берём</h2>
+<ul>
+<li><strong>Спроса на детали почти нет:</strong> Nio, Xpeng, Hongqi, Denza, Lynk &amp; Co, AITO, Yangwang, Wuling, Polestar, Luxeed, HiPhi, Neta и ещё десяток. Их закрывает страница «Запчасти под заказ» с подбором по VIN.</li>
+<li><strong>Ищут другое:</strong> Xiaomi – фильтры для пылесосов, Jetta – старый Volkswagen, Foton – грузовики, Great Wall – в основном старые Hover.</li>
+<li><strong>Модели меньше 20 запросов</strong> (Zeekr 8X, Jetour T2, Tank 300, Haval H9, UNI-K) идут разделом на странице марки.</li>
+</ul>
+<h2>Какой должна быть страница</h2>
+<ol>
+<li>Список деталей этой модели по узлам, сверху то, что ищут чаще: у Belgee X50 – кузов, диски, стёкла.</li>
+<li>Артикул, цена «от» и срок у каждой позиции, где они известны.</li>
+<li>Отличия по годам и комплектациям: какие детали не взаимозаменяемы.</li>
+<li>Свои вопросы по этой модели и подбор по VIN.</li>
+<li>Свой текст: с Evolution не совпадает, соседние страницы похожи не больше чем на 70 %. Не прошла проверку – не открываем для поиска.</li>
+</ol>
+<h2>Сколько это даст</h2>
+<p>Моя оценка, не обещание. Если новые страницы будут показываться как у Evolution (около 11 показов на страницу в неделю), 72 страницы дадут до 10 000 показов за полный квартал. С учётом разгона в I квартале реальнее <strong>около 5 000 показов, 350 переходов и 15 обращений</strong>.</p>
+<p>Цель по показам и переходам это закрывает, 100 лидов – нет. Для лидов нужны цены на запчасти.</p>
+<h2>Варианты</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Вариант</th>
+<th>Что поднимаем</th>
+<th>Себестоимость</th>
+<th>Минимум клиенту</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>А, советую</strong></td>
+<td>72 страницы: 21 марка и 51 модель</td>
+<td>28 440 ₽</td>
+<td>82 500 ₽</td>
+</tr>
+<tr>
+<td>Б</td>
+<td>44 страницы: 13 марок и 31 модель с самым большим спросом</td>
+<td>17 380 ₽</td>
+<td>50 400 ₽</td>
+</tr>
+<tr>
+<td>В</td>
+<td>все 183 сразу</td>
+<td>72 300 ₽</td>
+<td>209 800 ₽</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ставка часа в расчёте от 6 ноября, перед разговором с клиентом её надо обновить.</p>
+<h2>Риски</h2>
+<ul>
+<li><strong>Срок.</strong> Обычная доставка 45–60 дней, срочная 20. Колодки и фильтры столько ждать не будут, поэтому вперёд ставим кузов, стёкла, оптику и диски.</li>
+<li><strong>Наличие.</strong> В каталоге сейчас нет ни одной запчасти для Geely, Belgee, Changan, Haval, Chery.</li>
+<li><strong>Конкуренты с наличием.</strong> bamper.by и remzona.by стоят первыми почти по каждой фразе. Начинать проще с новых моделей, где у них меньше деталей; это предположение, проверим по позициям.</li>
+</ul>
+<h2>Нужно от тебя</h2>
+<ol>
+<li>Вариант: А, Б или В.</li>
+<li>Спросить клиента: возит ли он детали для бензиновых Geely, Belgee, Haval, Chery, Changan и может ли дать прайс хотя бы на кузов, стёкла и оптику.</li>
+</ol>
+<h2>Как считал</h2>
+<ul>
+<li>Спрос: Вордстат, Беларусь и Минск, последние 30 дней, снято 28 декабря. 1 236 запросов без пропусков, 31 ₽. Новое здесь – бензиновые марки и детали: раньше по моделям снимали только электро и гибриды.</li>
+<li>Складывал фразы без вложенных повторов, убрал «как открыть», «размер», б/у и старые кузова. Это порядок величины, а не точный счёт.</li>
+<li>Интерес к электромобилям и гибридам взят из съёма 6 декабря, к бензиновым – 28 декабря.</li>
+<li>Порог: от 20 запросов в месяц – своя страница.</li>
+<li>Выдача: 15 фраз, 28 декабря, Яндекс по Минску и Google по Беларуси. Яндекс по 4 фразам не ответил, у Google в части ответов первые места пришли без адресов.</li>
+</ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
