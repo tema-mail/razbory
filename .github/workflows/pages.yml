@@ -13,11 +13,21 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 15  # 28.12.2026: скачивание зависло на 20 минут и держало очередь всех чатов
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - id: kod
+        uses: actions/checkout@v4
+        timeout-minutes: 3
+        continue-on-error: true
+        with:
+          path: src
+      - name: Скачать ещё раз, если зависло
+        if: steps.kod.outcome != 'success'
+        uses: actions/checkout@v4
+        timeout-minutes: 5
         with:
           path: src
       - name: Собрать сайт
