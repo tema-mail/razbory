@@ -51,7 +51,7 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 .op{border:1px solid var(--ln);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px;position:relative}
 .op.rec{border:2px solid #2fb39a}.op .tag{position:absolute;top:-10px;right:10px;background:#2fb39a;color:#04201c;font-size:12px;font-weight:700;padding:2px 8px;border-radius:20px}
 .op b.l{font-size:18px}.op .t{font-size:14.5px;line-height:1.4}.op .pr{font-size:13px;color:var(--mut);border-top:1px dashed var(--ln);padding-top:6px}
-.m{height:176px;position:relative;overflow:hidden;border-radius:10px;background:#00413f;color:#eaf4f2;font:12px/1.35 -apple-system,system-ui,sans-serif;padding:10px}
+.m{height:214px;position:relative;overflow:hidden;border-radius:10px;background:#00413f;color:#eaf4f2;font:12px/1.35 -apple-system,system-ui,sans-serif;padding:10px}
 .m .cap{color:rgba(255,255,255,.55);font-size:11px;margin-bottom:4px}
 .m .card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:6px 8px;margin:5px 0}
 .m .ok{color:#8ff0c8}.m .red{color:#ff9a8a}.m .gr{color:rgba(255,255,255,.55)}
@@ -126,152 +126,58 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <p>Чего не сделано: в основную программу ничего не слито, в бой не выложено, отправка событий выключена. Последнее слияние (с актом приёма) лежит локально и уйдёт на GitHub, когда чат CRM TEYES отправит туда основную ветку. Сторож, который предупредит о застрявших событиях, не сделан – он нужен до включения отправки.</p>
 <h2>Выбери буквы</h2>
 <p>Оба вопроса – про сторону CRM, но без ответов приём событий не начать. Цена – оценка в часах, себестоимость по 1 000 ₽ за час; точную скажет чат CRM TEYES.</p>
-<div class="rq">
+<div markdown="0" class="rq">
 <h3>1. Клиент приехал без заявки в CRM – что CRM делает с «приехал» и «оплатил»</h3>
 <p class="why">Позвонил сам или пришёл с улицы, приёмщик записал его прямо в Учёте. Номера заявки у такого заказ-наряда нет.</p>
-<div class="ro">
-<div class="op rec">
-<p><span class="tag">совет</span><b class="l">А</b></p>
-<div class="m">
-<div class="cap">
-<p>Учёт → CRM</p>
-</div>
-<div class="card a6" style="animation-name:s1">
-<p>ЗН-812 оплачен · 14 500 ₽ · тел. …30-40</p>
-</div>
-<div class="card a6" style="animation-name:s2">
-<p><span class="gr">ищу сделку по телефону за 90 дней</span></p>
-</div>
-<div class="card a6" style="animation-name:s3">
-<p>Сделка № 31 → <span class="pill">Оплачено</span> <span class="ok">14 500 ₽</span><br><span class="gr">не нашлась – «без заявки» в аналитике</span></p>
-</div>
-</div>
-<div class="t">
-<p>Ищем сделку по телефону за 90 дней. Нашлась – двигаем её. Нет – сделку не заводим, выручка идёт в аналитику строкой «без заявки».</p>
-</div>
-<div class="pr">
-<p>входит в приём событий ≈16 ч · себестоимость ≈16 тыс. ₽</p>
-</div>
-</div>
-<div class="op">
-<p><b class="l">Б</b></p>
-<div class="m">
-<div class="cap">
-<p>Учёт → CRM</p>
-</div>
-<div class="card a6" style="animation-name:s1">
-<p>ЗН-812 оплачен · 14 500 ₽ · тел. …30-40</p>
-</div>
-<div class="card a6" style="animation-name:s2">
-<ul>
-<li>новая сделка № 58 <span class="pill g">из Учёта</span></li>
-</ul>
-</div>
-<div class="card a6" style="animation-name:s3">
-<p>Сделка № 58 → <span class="pill">Оплачено</span> <span class="ok">14 500 ₽</span></p>
-</div>
-</div>
-<div class="t">
-<p>На каждый такой заказ-наряд CRM заводит новую сделку. Воронка CRM полная, но у менеджеров появятся карточки, с которыми они не говорили.</p>
-</div>
-<div class="pr">
-<p>≈19 ч · себестоимость ≈19 тыс. ₽</p>
-</div>
-</div>
-<div class="op">
-<p><b class="l">В</b></p>
-<div class="m">
-<div class="cap">
-<p>Учёт → CRM</p>
-</div>
-<div class="card a6" style="animation-name:gone">
-<p>ЗН-812 оплачен · 14 500 ₽ · тел. …30-40</p>
-</div>
-<div class="card a6" style="animation-name:s3">
-<p><span class="red">пропущено: заявки нет</span><br><span class="gr">в CRM этой выручки не видно</span></p>
-</div>
-</div>
-<div class="t">
-<p>События без заявки CRM не берёт. Дешевле всего, но повторный клиент, который позвонил сам, в CRM останется «Записан» навсегда.</p>
-</div>
-<div class="pr">
-<p>≈14 ч · себестоимость ≈14 тыс. ₽</p>
-</div>
-</div>
-</div>
-</div>
-<div class="rq">
+<div markdown="0" class="ro">
+<div markdown="0" class="op rec"><span class="tag">совет</span><b class="l">А</b>
+<div markdown="0" class="m"><div markdown="0" class="cap">Учёт → CRM</div>
+<div markdown="0" class="card a6" style="animation-name:s1">ЗН-812 оплачен · 14 500 ₽</div>
+<div markdown="0" class="card a6" style="animation-name:s2"><span class="gr">поиск сделки по тел. …30-40 за 90 дней</span></div>
+<div markdown="0" class="card a6" style="animation-name:s3">Сделка № 31 → <span class="pill">Оплачено</span> <span class="ok">14 500 ₽</span><br><span class="gr">нет сделки – строка «без заявки»</span></div></div>
+<div markdown="0" class="t">Ищем сделку по телефону за 90 дней. Нашлась – двигаем её. Нет – сделку не заводим, выручка идёт в аналитику строкой «без заявки».</div>
+<div markdown="0" class="pr">входит в приём событий ≈16 ч · себестоимость ≈16 тыс. ₽</div></div>
+<div markdown="0" class="op"><b class="l">Б</b>
+<div markdown="0" class="m"><div markdown="0" class="cap">Учёт → CRM</div>
+<div markdown="0" class="card a6" style="animation-name:s1">ЗН-812 оплачен · 14 500 ₽</div>
+<div markdown="0" class="card a6" style="animation-name:s2">новая сделка № 58 <span class="pill g">из Учёта</span></div>
+<div markdown="0" class="card a6" style="animation-name:s3">Сделка № 58 → <span class="pill">Оплачено</span> <span class="ok">14 500 ₽</span></div></div>
+<div markdown="0" class="t">На каждый такой заказ-наряд CRM заводит новую сделку. Воронка CRM полная, но у менеджеров появятся карточки, с которыми они не говорили.</div>
+<div markdown="0" class="pr">≈19 ч · себестоимость ≈19 тыс. ₽</div></div>
+<div markdown="0" class="op"><b class="l">В</b>
+<div markdown="0" class="m"><div markdown="0" class="cap">Учёт → CRM</div>
+<div markdown="0" class="card a6" style="animation-name:gone">ЗН-812 оплачен · 14 500 ₽</div>
+<div markdown="0" class="card a6" style="animation-name:s3"><span class="red">пропущено: заявки нет</span><br><span class="gr">в CRM этой выручки не видно</span></div></div>
+<div markdown="0" class="t">События без заявки CRM не берёт. Дешевле всего, но повторный клиент, который позвонил сам, в CRM останется «Записан» навсегда.</div>
+<div markdown="0" class="pr">≈14 ч · себестоимость ≈14 тыс. ₽</div></div>
+</div></div>
+
+<div markdown="0" class="rq">
 <h3>2. Поле «Оплата, ₽» в сделке CRM, которое менеджер заполняет руками</h3>
 <p class="why">Когда оплата начнёт приходить из Учёта сама, ручное поле даст вторую сумму по той же сделке.</p>
-<div class="ro">
-<div class="op rec">
-<p><span class="tag">совет</span><b class="l">А</b></p>
-<div class="m">
-<div class="cap">
-<p>Карточка сделки</p>
-</div>
-<div class="card a6" style="animation-name:hide;overflow:hidden">
-<p>Оплата, ₽ <span class="inp">15 000</span> <span class="gr">руками</span></p>
-</div>
-<div class="card a6" style="animation-name:s3">
-<p>Оплата <span class="ok">14 500 ₽</span> <span class="pill g">из Учёта</span></p>
-</div>
-<div class="card">
-<p><span class="gr">сначала проверка на живых заказах, потом поле скрываем</span></p>
-</div>
-</div>
-<div class="t">
-<p>Оставить, пока оплата из Учёта не проверена на живых заказах. После проверки скрыть.</p>
-</div>
-<div class="pr">
-<p>сейчас 0 ч · потом ≈1 ч, себестоимость ≈1 тыс. ₽</p>
-</div>
-</div>
-<div class="op">
-<p><b class="l">Б</b></p>
-<div class="m">
-<div class="cap">
-<p>Карточка сделки</p>
-</div>
-<div class="card a6" style="animation-name:gone">
-<p>Оплата, ₽ <span class="inp">15 000</span> <span class="gr">руками</span></p>
-</div>
-<div class="card a6" style="animation-name:s3">
-<p>Оплата <span class="red">–</span><br><span class="gr">пока события не идут, суммы в сделке нет</span></p>
-</div>
-</div>
-<div class="t">
-<p>Убрать поле сразу. До запуска приёма событий сделки останутся без суммы.</p>
-</div>
-<div class="pr">
-<p>≈1 ч · себестоимость ≈1 тыс. ₽</p>
-</div>
-</div>
-<div class="op">
-<p><b class="l">В</b></p>
-<div class="m">
-<div class="cap">
-<p>Карточка сделки</p>
-</div>
-<div class="card">
-<p>Оплата, ₽ <span class="inp">15 000</span> <span class="gr">руками</span></p>
-</div>
-<div class="card a6" style="animation-name:s2">
-<p>Оплата <span class="ok">14 500 ₽</span> <span class="pill g">из Учёта</span></p>
-</div>
-<div class="card a6" style="animation-name:s3">
-<p><span class="red">две суммы по одной сделке</span></p>
-</div>
-</div>
-<div class="t">
-<p>Оставить оба поля навсегда как запасной ввод. В отчётах придётся решать, какой сумме верить.</p>
-</div>
-<div class="pr">
-<p>0 ч</p>
-</div>
-</div>
-</div>
-</div>
+<div markdown="0" class="ro">
+<div markdown="0" class="op rec"><span class="tag">совет</span><b class="l">А</b>
+<div markdown="0" class="m"><div markdown="0" class="cap">Карточка сделки</div>
+<div markdown="0" class="card a6" style="animation-name:hide;overflow:hidden">Оплата, ₽ <span class="inp">15 000</span> <span class="gr">руками</span></div>
+<div markdown="0" class="card a6" style="animation-name:s3">Оплата <span class="ok">14 500 ₽</span> <span class="pill g">из Учёта</span></div>
+<div markdown="0" class="card"><span class="gr">после проверки на живых заказах ручное поле скрыто</span></div></div>
+<div markdown="0" class="t">Оставить, пока оплата из Учёта не проверена на живых заказах. После проверки скрыть.</div>
+<div markdown="0" class="pr">сейчас 0 ч · потом ≈1 ч, себестоимость ≈1 тыс. ₽</div></div>
+<div markdown="0" class="op"><b class="l">Б</b>
+<div markdown="0" class="m"><div markdown="0" class="cap">Карточка сделки</div>
+<div markdown="0" class="card a6" style="animation-name:gone">Оплата, ₽ <span class="inp">15 000</span> <span class="gr">руками</span></div>
+<div markdown="0" class="card a6" style="animation-name:s3">Оплата <span class="red">–</span><br><span class="gr">пока события не идут, суммы в сделке нет</span></div></div>
+<div markdown="0" class="t">Убрать поле сразу. До запуска приёма событий сделки останутся без суммы.</div>
+<div markdown="0" class="pr">≈1 ч · себестоимость ≈1 тыс. ₽</div></div>
+<div markdown="0" class="op"><b class="l">В</b>
+<div markdown="0" class="m"><div markdown="0" class="cap">Карточка сделки</div>
+<div markdown="0" class="card">Оплата, ₽ <span class="inp">15 000</span> <span class="gr">руками</span></div>
+<div markdown="0" class="card a6" style="animation-name:s2">Оплата <span class="ok">14 500 ₽</span> <span class="pill g">из Учёта</span></div>
+<div markdown="0" class="card a6" style="animation-name:s3"><span class="red">две суммы по одной сделке</span></div></div>
+<div markdown="0" class="t">Оставить оба поля навсегда как запасной ввод. В отчётах придётся решать, какой сумме верить.</div>
+<div markdown="0" class="pr">0 ч</div></div>
+</div></div>
+
 <p>Третий вопрос – как делить TEYES и EV в одной CRM – уже нарисован чатом CRM TEYES тремя вариантами: https://tema-mail.github.io/razbory/crm-teyes-ev-varianty-eba48400/ . Сейчас все 22 сделки в CRM – EV Sibir, каналы TEYES к CRM не подключены, поэтому «только TEYES» в аналитике CRM даст пусто.</p>
 <h2>Нужно от тебя</h2>
 <ol>
