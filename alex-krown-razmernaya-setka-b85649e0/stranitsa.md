@@ -11,7 +11,7 @@
 - **Верх** – грудь и талия.
 - **Низ** – талия и бёдра.
 - **Костюмы, платья, комбинезоны, боди, мантии** – все три замера.
-- **Обувь** – длина стельки и как её измерить.
+- **Обувь** – длина стельки, схема стельки с Тильды и как её измерить.
 
 Посмотреть: [кроссовки](https://alex-krown.com/catalog/menshoes/krossovki-black-demons-hi/), [футболка](https://alex-krown.com/catalog/man/t-shirts/futbolka-white-cross/), [женские джоггеры](https://alex-krown.com/catalog/woman/joggers/dzhoggery-cardiogram-black-woman/).
 
