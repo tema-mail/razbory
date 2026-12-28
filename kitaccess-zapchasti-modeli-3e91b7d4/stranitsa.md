@@ -34,29 +34,29 @@
 
 Числа – запросы в месяц по Беларуси: детали и аксессуары вместе.
 
-| Марка | Адрес | Запросов | Что ищут чаще |
+| Марка | Запросов | Что ищут чаще | Адрес |
 |---|---|---|---|
-| Geely | `/catalog/parts/geely` | 28 620 | кузов 7200, фильтры 3914, стёкла 3520 |
-| Belgee | `/catalog/parts/belgee` | 10 830 | кузов 2660, диски колёсные 1864, стёкла 1634 |
-| Dongfeng и Forthing | `/catalog/parts/dongfeng` | 1 923 | кузов 582, накладки, дефлекторы 222, фильтры 167 |
-| Changan | `/catalog/parts/changan` | 1 623 | кузов 504, фильтры 394, стёкла 195 |
-| Haval | `/catalog/parts/haval` | 1 501 | кузов 357, диски колёсные 323, стёкла 263 |
-| Chery | `/catalog/parts/chery` | 1 332 | кузов 769, подвеска 198, тормоза 184 |
-| JAC | `/catalog/parts/jac` | 556 | кузов 207, фильтры 88, фары и фонари 81 |
-| Tank | `/catalog/parts/tank` | 476 | защита 98, диски колёсные 95, фары и фонари 79 |
-| FAW Bestune | `/catalog/parts/bestune` | 448 | кузов 107, фильтры 103, фары и фонари 71 |
-| Deepal | `/catalog/parts/deepal` | 172 | диски колёсные 62, коврики 40, кузов 30 |
-| MG | `/catalog/parts/mg` | 155 | фильтры 58, диски колёсные 25, фары и фонари 22 |
-| GAC и Aion | `/catalog/parts/gac` | 113 | фильтры 34, диски колёсные 30, стёкла 16 |
-| Tenet | `/catalog/parts/tenet` | 75 | дворники 35, кузов 21, радиаторы 8 |
-| Jetour | `/catalog/parts/jetour` | 70 | кузов 25, фильтры 23, тормоза 13 |
-| Avatr | `/catalog/parts/avatr` | 63 | коврики 34, фары и фонари 13, диски колёсные 8 |
-| Exeed | `/catalog/parts/exeed` | 44 | диски колёсные 20, кузов 14, фары и фонари 10 |
-| Omoda и Jaecoo | `/catalog/parts/omoda-jaecoo` | 35 | дворники 14, рейлинги, фаркоп 11, кузов 6 |
-| BAIC | `/catalog/parts/baic` | 32 | кузов 25, фары и фонари 6, тормоза 3 |
-| Evolute | `/catalog/parts/evolute` | 29 | дворники 11, стёкла 5, кузов 4 |
-| Leapmotor | `/catalog/parts/leapmotor` | 27 | кузов 15, фильтры 15, подвеска 5 |
-| iCar | `/catalog/parts/icar` | 25 | диски колёсные 18, накладки, дефлекторы 4 |
+| Geely | 28 620 | кузов 7200, фильтры 3914, стёкла 3520 | `/catalog/parts/geely` |
+| Belgee | 10 830 | кузов 2660, диски колёсные 1864, стёкла 1634 | `/catalog/parts/belgee` |
+| Dongfeng и Forthing | 1 923 | кузов 582, накладки, дефлекторы 222, фильтры 167 | `/catalog/parts/dongfeng` |
+| Changan | 1 623 | кузов 504, фильтры 394, стёкла 195 | `/catalog/parts/changan` |
+| Haval | 1 501 | кузов 357, диски колёсные 323, стёкла 263 | `/catalog/parts/haval` |
+| Chery | 1 332 | кузов 769, подвеска 198, тормоза 184 | `/catalog/parts/chery` |
+| JAC | 556 | кузов 207, фильтры 88, фары и фонари 81 | `/catalog/parts/jac` |
+| Tank | 476 | защита 98, диски колёсные 95, фары и фонари 79 | `/catalog/parts/tank` |
+| FAW Bestune | 448 | кузов 107, фильтры 103, фары и фонари 71 | `/catalog/parts/bestune` |
+| Deepal | 172 | диски колёсные 62, коврики 40, кузов 30 | `/catalog/parts/deepal` |
+| MG | 155 | фильтры 58, диски колёсные 25, фары и фонари 22 | `/catalog/parts/mg` |
+| GAC и Aion | 113 | фильтры 34, диски колёсные 30, стёкла 16 | `/catalog/parts/gac` |
+| Tenet | 75 | дворники 35, кузов 21, радиаторы 8 | `/catalog/parts/tenet` |
+| Jetour | 70 | кузов 25, фильтры 23, тормоза 13 | `/catalog/parts/jetour` |
+| Avatr | 63 | коврики 34, фары и фонари 13, диски колёсные 8 | `/catalog/parts/avatr` |
+| Exeed | 44 | диски колёсные 20, кузов 14, фары и фонари 10 | `/catalog/parts/exeed` |
+| Omoda и Jaecoo | 35 | дворники 14, рейлинги, фаркоп 11, кузов 6 | `/catalog/parts/omoda-jaecoo` |
+| BAIC | 32 | кузов 25, фары и фонари 6, тормоза 3 | `/catalog/parts/baic` |
+| Evolute | 29 | дворники 11, стёкла 5, кузов 4 | `/catalog/parts/evolute` |
+| Leapmotor | 27 | кузов 15, фильтры 15, подвеска 5 | `/catalog/parts/leapmotor` |
+| iCar | 25 | диски колёсные 18, накладки, дефлекторы 4 | `/catalog/parts/icar` |
 
 LiXiang, Zeekr, Voyah, BYD и AITO на сайте уже есть.
 
@@ -64,59 +64,59 @@ LiXiang, Zeekr, Voyah, BYD и AITO на сайте уже есть.
 
 «Интерес» – сколько раз в месяц в Минске ищут саму машину.
 
-| № | Модель | Адрес | Запросов | Интерес, Минск | Что ищут чаще |
+| № | Модель | Запросов | Интерес, Минск | Что ищут чаще | Адрес |
 |---|---|---|---|---|---|
-| 1 | Belgee X50 | `/catalog/parts/belgee/x50` | 5 064 | 10 724 | кузов 1042, диски колёсные 884, стёкла 878 |
-| 2 | Geely Emgrand | `/catalog/parts/geely/emgrand` | 4 179 | 5 192 | кузов 1338, фары и фонари 536, тормоза 508 |
-| 3 | Geely Atlas | `/catalog/parts/geely/atlas` | 3 987 | 9 632 | кузов 1068, фильтры 657, стёкла 435 |
-| 4 | Geely Coolray | `/catalog/parts/geely/coolray` | 1 200 | 3 044 | кузов 399, фильтры 233, тормоза 230 |
-| 5 | Belgee X70 | `/catalog/parts/belgee/x70` | 1 100 | 4 064 | кузов 288, стёкла 191, диски колёсные 142 |
-| 6 | Geely Monjaro | `/catalog/parts/geely/monjaro` | 1 065 | 4 303 | фильтры 252, диски колёсные 238, кузов 224 |
-| 7 | Geely Atlas Pro | `/catalog/parts/geely/atlas-pro` | 747 | 1 882 | кузов 289, тормоза 114, дворники 90 |
-| 8 | Belgee S50 | `/catalog/parts/belgee/s50` | 713 | 3 666 | кузов 210, диски колёсные 210, фары и фонари 119 |
-| 9 | Geely Cityray | `/catalog/parts/geely/cityray` | 423 | 1 945 | кузов 122, коврики 77, защита 72 |
-| 10 | Geely EX5 | `/catalog/parts/geely/ex5` | 380 | 2 640 | кузов 86, накладки, дефлекторы 64, диски колёсные 58 |
-| 11 | Geely EX2 | `/catalog/parts/geely/ex2` | 334 | 2 982 | коврики 72, диски колёсные 65, дворники 52 |
-| 12 | Haval Jolion | `/catalog/parts/haval/jolion` | 266 | 975 | кузов 104, диски колёсные 60, стёкла 36 |
-| 13 | Geely Okavango | `/catalog/parts/geely/okavango` | 228 | 1 356 | диски колёсные 66, фильтры 65, кузов 49 |
-| 14 | Belgee X80 | `/catalog/parts/belgee/x80` | 210 | 2 241 | защита 44, диски колёсные 32, коврики 32 |
-| 15 | Geely Tugella | `/catalog/parts/geely/tugella` | 185 | 612 | диски колёсные 75, тормоза 42, кузов 35 |
-| 16 | Dongfeng Vigo | `/catalog/parts/dongfeng/vigo` | 183 | 1 449 | диски колёсные 42, чехлы 38, накладки, дефлекторы 32 |
-| 17 | BYD Qin Plus | `/catalog/parts/byd/qin-plus` | 181 | 801 | кузов 93, диски колёсные 32, защита 29 |
-| 18 | Haval F7 | `/catalog/parts/haval/f7` | 179 | 1 145 | тормоза 68, диски колёсные 47, кузов 40 |
-| 19 | Dongfeng Nammi Box | `/catalog/parts/dongfeng/nammi-box` | 172 | 1 312 | кузов 79, чехлы 31, защита 16 |
-| 20 | BYD Yuan Up | `/catalog/parts/byd/yuan-up` | 160 | 595 | кузов 100, дворники 22, стёкла 15 |
-| 21 | Dongfeng Mage | `/catalog/parts/dongfeng/mage` | 106 | 847 | коврики 29, стёкла 23, накладки, дефлекторы 16 |
-| 22 | Changan CS55 Plus | `/catalog/parts/changan/cs55-plus` | 100 | 240 | фильтры 54, кузов 28, коврики 12 |
-| 23 | Chery Tiggo 7 | `/catalog/parts/chery/tiggo-7` | 98 | 449 | кузов 38, диски колёсные 33, тормоза 22 |
-| 24 | Dongfeng Shine Max | `/catalog/parts/dongfeng/shine-max` | 90 | 837 | кузов 23, коврики 21, тормоза 8 |
-| 25 | Geely Boyue L | `/catalog/parts/geely/boyue-l` | 88 | 436 | фильтры 46, стёкла 16, диски колёсные 10 |
-| 26 | Deepal S07 | `/catalog/parts/deepal/s07` | 79 | 1 009 | накладки, дефлекторы 22, диски колёсные 21, фильтры 14 |
-| 27 | Deepal S05 | `/catalog/parts/deepal/s05` | 78 | 1 007 | коврики 28, тормоза 15, кузов 12 |
-| 28 | Forthing T5 EVO | `/catalog/parts/dongfeng/forthing-t5-evo` | 73 | 628 | тормоза 20, накладки, дефлекторы 16, коврики 14 |
-| 29 | BYD Han | `/catalog/parts/byd/han` | 72 | 615 | кузов 42, фары и фонари 11, стёкла 6 |
-| 30 | Geely Galaxy Starship 7 | `/catalog/parts/geely/galaxy-starship-7` | 56 | 1 028 | кузов 29, диски колёсные 14, дворники 12 |
-| 31 | Avatr 07 | `/catalog/parts/avatr/07` | 52 | 199 | коврики 34, фары и фонари 13, кузов 5 |
-| 32 | Haval Dargo | `/catalog/parts/haval/dargo` | 48 | 514 | стёкла 14, рейлинги, фаркоп 14, фильтры 9 |
-| 33 | Bestune T77 | `/catalog/parts/bestune/t77` | 48 | 142 | диски колёсные 12, дворники 11, кузов 9 |
-| 34 | Haval M6 | `/catalog/parts/haval/m6` | 47 | 341 | кузов 25, накладки, дефлекторы 16, дворники 15 |
-| 35 | JAC T9 | `/catalog/parts/jac/t9` | 45 | 105 | защита 23, кузов 14, фильтры 7 |
-| 36 | Changan Q05 | `/catalog/parts/changan/q05` | 44 | 941 | коврики 22, чехлы 21, диски колёсные 17 |
-| 37 | Bestune NAT | `/catalog/parts/bestune/nat` | 35 | 658 | кузов 10, защита 10, фильтры 6 |
-| 38 | Tenet T7 | `/catalog/parts/tenet/t7` | 35 | 319 | дворники 18, кузов 9, стёкла 4 |
-| 39 | Changan CS75 Plus | `/catalog/parts/changan/cs75-plus` | 34 | 380 | стёкла 15, фильтры 13, тормоза 6 |
-| 40 | Changan UNI-S | `/catalog/parts/changan/uni-s` | 32 | 265 | кузов 27, диски колёсные 7, стёкла 5 |
-| 41 | Dongfeng Huge | `/catalog/parts/dongfeng/huge` | 31 | 157 | кузов 23, фары и фонари 5 |
-| 42 | Jetour Dashing | `/catalog/parts/jetour/dashing` | 28 | 219 | кузов 12, радиаторы 9, фильтры 6 |
-| 43 | BAIC U5 Plus | `/catalog/parts/baic/u5-plus` | 28 | 145 | кузов 24, фары и фонари 6, тормоза 3 |
-| 44 | Geely Preface | `/catalog/parts/geely/preface` | 26 | 347 | тормоза 8, фильтры 8, накладки, дефлекторы 7 |
-| 45 | Changan UNI-V | `/catalog/parts/changan/uni-v` | 26 | 306 | кузов 17, диски колёсные 6, коврики 4 |
-| 46 | GAC GS8 | `/catalog/parts/gac/gs8` | 23 | 164 | рейлинги, фаркоп 10, накладки, дефлекторы 7, фильтры 6 |
-| 47 | Changan UNI-Z | `/catalog/parts/changan/uni-z` | 22 | 133 | фильтры 12, дворники 7, стёкла 3 |
-| 48 | Chery Tiggo 4 | `/catalog/parts/chery/tiggo-4` | 22 | 215 | кузов 15, стёкла 10, тормоза 10 |
-| 49 | Exeed TXL | `/catalog/parts/exeed/txl` | 22 | 59 | диски колёсные 13, кузов 8, фары и фонари 2 |
-| 50 | Jetour T1 | `/catalog/parts/jetour/t1` | 20 | 54 | фильтры 13, тормоза 5 |
-| 51 | GAC Aion Y | `/catalog/parts/gac/aion-y` | 20 | 221 | диски колёсные 17 |
+| 1 | Belgee X50 | 5 064 | 10 724 | кузов 1042, диски колёсные 884, стёкла 878 | `/catalog/parts/belgee/x50` |
+| 2 | Geely Emgrand | 4 179 | 5 192 | кузов 1338, фары и фонари 536, тормоза 508 | `/catalog/parts/geely/emgrand` |
+| 3 | Geely Atlas | 3 987 | 9 632 | кузов 1068, фильтры 657, стёкла 435 | `/catalog/parts/geely/atlas` |
+| 4 | Geely Coolray | 1 200 | 3 044 | кузов 399, фильтры 233, тормоза 230 | `/catalog/parts/geely/coolray` |
+| 5 | Belgee X70 | 1 100 | 4 064 | кузов 288, стёкла 191, диски колёсные 142 | `/catalog/parts/belgee/x70` |
+| 6 | Geely Monjaro | 1 065 | 4 303 | фильтры 252, диски колёсные 238, кузов 224 | `/catalog/parts/geely/monjaro` |
+| 7 | Geely Atlas Pro | 747 | 1 882 | кузов 289, тормоза 114, дворники 90 | `/catalog/parts/geely/atlas-pro` |
+| 8 | Belgee S50 | 713 | 3 666 | кузов 210, диски колёсные 210, фары и фонари 119 | `/catalog/parts/belgee/s50` |
+| 9 | Geely Cityray | 423 | 1 945 | кузов 122, коврики 77, защита 72 | `/catalog/parts/geely/cityray` |
+| 10 | Geely EX5 | 380 | 2 640 | кузов 86, накладки, дефлекторы 64, диски колёсные 58 | `/catalog/parts/geely/ex5` |
+| 11 | Geely EX2 | 334 | 2 982 | коврики 72, диски колёсные 65, дворники 52 | `/catalog/parts/geely/ex2` |
+| 12 | Haval Jolion | 266 | 975 | кузов 104, диски колёсные 60, стёкла 36 | `/catalog/parts/haval/jolion` |
+| 13 | Geely Okavango | 228 | 1 356 | диски колёсные 66, фильтры 65, кузов 49 | `/catalog/parts/geely/okavango` |
+| 14 | Belgee X80 | 210 | 2 241 | защита 44, диски колёсные 32, коврики 32 | `/catalog/parts/belgee/x80` |
+| 15 | Geely Tugella | 185 | 612 | диски колёсные 75, тормоза 42, кузов 35 | `/catalog/parts/geely/tugella` |
+| 16 | Dongfeng Vigo | 183 | 1 449 | диски колёсные 42, чехлы 38, накладки, дефлекторы 32 | `/catalog/parts/dongfeng/vigo` |
+| 17 | BYD Qin Plus | 181 | 801 | кузов 93, диски колёсные 32, защита 29 | `/catalog/parts/byd/qin-plus` |
+| 18 | Haval F7 | 179 | 1 145 | тормоза 68, диски колёсные 47, кузов 40 | `/catalog/parts/haval/f7` |
+| 19 | Dongfeng Nammi Box | 172 | 1 312 | кузов 79, чехлы 31, защита 16 | `/catalog/parts/dongfeng/nammi-box` |
+| 20 | BYD Yuan Up | 160 | 595 | кузов 100, дворники 22, стёкла 15 | `/catalog/parts/byd/yuan-up` |
+| 21 | Dongfeng Mage | 106 | 847 | коврики 29, стёкла 23, накладки, дефлекторы 16 | `/catalog/parts/dongfeng/mage` |
+| 22 | Changan CS55 Plus | 100 | 240 | фильтры 54, кузов 28, коврики 12 | `/catalog/parts/changan/cs55-plus` |
+| 23 | Chery Tiggo 7 | 98 | 449 | кузов 38, диски колёсные 33, тормоза 22 | `/catalog/parts/chery/tiggo-7` |
+| 24 | Dongfeng Shine Max | 90 | 837 | кузов 23, коврики 21, тормоза 8 | `/catalog/parts/dongfeng/shine-max` |
+| 25 | Geely Boyue L | 88 | 436 | фильтры 46, стёкла 16, диски колёсные 10 | `/catalog/parts/geely/boyue-l` |
+| 26 | Deepal S07 | 79 | 1 009 | накладки, дефлекторы 22, диски колёсные 21, фильтры 14 | `/catalog/parts/deepal/s07` |
+| 27 | Deepal S05 | 78 | 1 007 | коврики 28, тормоза 15, кузов 12 | `/catalog/parts/deepal/s05` |
+| 28 | Forthing T5 EVO | 73 | 628 | тормоза 20, накладки, дефлекторы 16, коврики 14 | `/catalog/parts/dongfeng/forthing-t5-evo` |
+| 29 | BYD Han | 72 | 615 | кузов 42, фары и фонари 11, стёкла 6 | `/catalog/parts/byd/han` |
+| 30 | Geely Galaxy Starship 7 | 56 | 1 028 | кузов 29, диски колёсные 14, дворники 12 | `/catalog/parts/geely/galaxy-starship-7` |
+| 31 | Avatr 07 | 52 | 199 | коврики 34, фары и фонари 13, кузов 5 | `/catalog/parts/avatr/07` |
+| 32 | Haval Dargo | 48 | 514 | стёкла 14, рейлинги, фаркоп 14, фильтры 9 | `/catalog/parts/haval/dargo` |
+| 33 | Bestune T77 | 48 | 142 | диски колёсные 12, дворники 11, кузов 9 | `/catalog/parts/bestune/t77` |
+| 34 | Haval M6 | 47 | 341 | кузов 25, накладки, дефлекторы 16, дворники 15 | `/catalog/parts/haval/m6` |
+| 35 | JAC T9 | 45 | 105 | защита 23, кузов 14, фильтры 7 | `/catalog/parts/jac/t9` |
+| 36 | Changan Q05 | 44 | 941 | коврики 22, чехлы 21, диски колёсные 17 | `/catalog/parts/changan/q05` |
+| 37 | Bestune NAT | 35 | 658 | кузов 10, защита 10, фильтры 6 | `/catalog/parts/bestune/nat` |
+| 38 | Tenet T7 | 35 | 319 | дворники 18, кузов 9, стёкла 4 | `/catalog/parts/tenet/t7` |
+| 39 | Changan CS75 Plus | 34 | 380 | стёкла 15, фильтры 13, тормоза 6 | `/catalog/parts/changan/cs75-plus` |
+| 40 | Changan UNI-S | 32 | 265 | кузов 27, диски колёсные 7, стёкла 5 | `/catalog/parts/changan/uni-s` |
+| 41 | Dongfeng Huge | 31 | 157 | кузов 23, фары и фонари 5 | `/catalog/parts/dongfeng/huge` |
+| 42 | Jetour Dashing | 28 | 219 | кузов 12, радиаторы 9, фильтры 6 | `/catalog/parts/jetour/dashing` |
+| 43 | BAIC U5 Plus | 28 | 145 | кузов 24, фары и фонари 6, тормоза 3 | `/catalog/parts/baic/u5-plus` |
+| 44 | Geely Preface | 26 | 347 | тормоза 8, фильтры 8, накладки, дефлекторы 7 | `/catalog/parts/geely/preface` |
+| 45 | Changan UNI-V | 26 | 306 | кузов 17, диски колёсные 6, коврики 4 | `/catalog/parts/changan/uni-v` |
+| 46 | GAC GS8 | 23 | 164 | рейлинги, фаркоп 10, накладки, дефлекторы 7, фильтры 6 | `/catalog/parts/gac/gs8` |
+| 47 | Changan UNI-Z | 22 | 133 | фильтры 12, дворники 7, стёкла 3 | `/catalog/parts/changan/uni-z` |
+| 48 | Chery Tiggo 4 | 22 | 215 | кузов 15, стёкла 10, тормоза 10 | `/catalog/parts/chery/tiggo-4` |
+| 49 | Exeed TXL | 22 | 59 | диски колёсные 13, кузов 8, фары и фонари 2 | `/catalog/parts/exeed/txl` |
+| 50 | Jetour T1 | 20 | 54 | фильтры 13, тормоза 5 | `/catalog/parts/jetour/t1` |
+| 51 | GAC Aion Y | 20 | 221 | диски колёсные 17 | `/catalog/parts/gac/aion-y` |
 
 - BYD Song Plus (596 запросов) и BYD e2 (84) отдельно не заводим: страницы есть, их надо дописать под этот спрос.
 - У Emgrand и Atlas в спрос попали и старые поколения. На странице пишем только про нынешние, поэтому реальная доля меньше.
