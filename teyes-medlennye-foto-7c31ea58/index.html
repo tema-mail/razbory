@@ -46,9 +46,8 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <h2>Почему было медленно</h2>
 <ul>
 <li><strong>Фото были слишком большие.</strong> На <a href="https://teyes-sibir.ru/services/parking-sensors">странице парктроников</a> карточка шириной около 190 точек грузила кадр 1200 × 1600. Все 14 фото весили 2,1 МБ. Это моя недоработка: я сдал страницу, не проверив вес.</li>
-<li><strong>Связь между твоим маком и сервером иногда подвисает.</strong> Из 25 запросов с мака 6 шли дольше двух секунд, самый долгий – 8. С нашего сервера в Нидерландах не подвис ни один. Почему так, я пока не установил.</li>
+<li><strong>Интернет твоего мака иногда подвисает.</strong> Весь он идёт через наш сервер в Нидерландах: у мака и сервера один внешний адрес. С мака из 25 запросов к сайту 6 шли дольше двух секунд, самый долгий – 8. Яндекс и GitHub с мака тоже подвисают, по одному запросу из 20. С самого сервера сайт не подвис ни разу, значит дело не в сайте.</li>
 </ul>
-<p>Раньше я писал про VPN. Это была ошибка, VPN у тебя нет.</p>
 <h2>Что стало</h2>
 <p>Вес фото на живом сайте, 29 декабря:</p>
 <div class="tw"><table>
@@ -90,17 +89,18 @@ document.documentElement.setAttribute('data-theme',t)})();</script></head><body>
 <ul>
 <li>Лёгкие копии получили 2 727 фото на 2 431 странице.</li>
 <li>На чётком экране, как у Mac, фото тяжелее: например, X-Trail – 1,3 МБ. Иначе кадры стали бы мутными.</li>
+<li>Несколько старых страниц с широкими фото, например <a href="https://teyes-sibir.ru/lexus_gx470_teyes_cc4_pro">Lexus GX470</a>, пока весят около 1 МБ. Правка готова и выйдет со следующей выкладкой.</li>
 <li>Вид страниц не изменился: 13 страниц сравнил до и после, на компьютере и телефоне. Битых фото нет.</li>
 </ul>
 <h2>Какое правило поставил</h2>
 <ol>
 <li><strong>Сборка сайта TEYES</strong> сама делает копии каждого фото и подставляет нужную.</li>
-<li><strong>Проверка для любого сайта</strong> открывает страницы на компьютере и телефоне и показывает лишний вес, битые и мутные фото. Она запускается сама после каждой проверки выложенного сайта.</li>
+<li><strong>Проверка для любого сайта</strong> открывает страницы на компьютере и телефоне и показывает лишний вес, битые и мутные фото. Она запускается вместе с проверкой защиты после каждой выкладки.</li>
 <li><strong>Запись в общих правилах</strong>, стандарте вёрстки и у технического проверяющего: сайт с тяжёлыми фото не сдаём.</li>
 </ol>
 <p>На других сайтах лёгкие копии появятся, когда в них будет следующая работа: сам я туда не лез.</p>
 <h2>Что нужно от тебя</h2>
-<p>Открой страницу парктроников ещё раз. Если снова зависнет, напиши время: проверю связь с сервером в этот момент.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+<p>Открой страницу парктроников ещё раз. Если снова зависнет, открой её с телефона через мобильный интернет: так увидишь скорость, как у клиентов.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
