@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Екатеринбург на поддомен: переводим DNS домена с Тильды на Beget, сам домен остаётся в Тильде</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Поддомен Екатеринбурга в Тильде: прописываем ekb и ставим переход на наш сайт</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
 main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
 h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
@@ -41,85 +41,37 @@ html[data-theme=dark] img{filter:brightness(.92)}
 html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
-document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Екатеринбург на поддомен: переводим DNS домена с Тильды на Beget, сам домен остаётся в Тильде</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Поправка.</strong> Раньше здесь был текст клиенту «добавьте A-запись в Тильде». Это была моя ошибка, не пересылай его. По <a href="https://help-ru.tilda.cc/domain">справке Тильды</a>, у них можно добавить только TXT и MX. Для поддомена на чужом сервере они предлагают сменить NS-серверы.</p>
-<p>Основной сайт и Уфа остаются на Тильде. Оплата и владелец домена не меняются.</p>
-<h2>Шаг 1. Завести домен на Beget</h2>
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Поддомен Екатеринбурга в Тильде: прописываем ekb и ставим переход на наш сайт</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Домен остаётся на Тильде, серверы имён не трогаем. Прежняя инструкция про смену серверов отменена.</p>
+<p><strong>Как это работает.</strong> Тильда открывает поддомен только под свой проект, на чужой сервер напрямую не пускает. Поэтому делаем в Тильде проект из одной страницы, и она сразу переводит человека на наш сайт. В адресной строке после перехода будет grafit.deford.ru/ekb.</p>
+<h2>Шаг 1. Проект</h2>
 <ol>
-<li>Войди в <a href="https://cp.beget.com">панель Beget</a> и открой «Домены и поддомены».</li>
-<li>В поле добавления впиши <code>grafit-service.ru</code>.</li>
-<li>В списке под полем выбери «Не направлять на сайт» и нажми «Добавить домены».</li>
+<li>В том же аккаунте, где домен, создай новый сайт «Екатеринбург».</li>
+<li>Открой «Настройки сайта» → «Домен», впиши <code>ekb.grafit-service.ru</code> и сохрани.</li>
 </ol>
-<h2>Шаг 2. Внести четыре записи</h2>
-<p>Открой раздел «DNS» и выбери grafit-service.ru. Для www, ufa и ekb добавь подзоны. У каждого имени должна остаться одна A-запись:</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Имя</th>
-<th>Тип</th>
-<th>Значение</th>
-<th>Что это</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>grafit-service.ru</td>
-<td>A</td>
-<td>176.57.64.154</td>
-<td>основной сайт на Тильде</td>
-</tr>
-<tr>
-<td>www</td>
-<td>A</td>
-<td>176.57.64.154</td>
-<td>он же с www</td>
-</tr>
-<tr>
-<td>ufa</td>
-<td>A</td>
-<td>176.57.67.83</td>
-<td>живой сайт Уфы на Тильде</td>
-</tr>
-<tr>
-<td>ekb</td>
-<td>A</td>
-<td>168.113.179.49</td>
-<td>Екатеринбург, наш сервер</td>
-</tr>
-</tbody>
-</table></div>
-<p>Beget сам подставляет свой адрес, например 5.101.152.161. Его надо заменить на адрес из таблицы.</p>
-<h2>Шаг 3. Написать мне «записи готовы»</h2>
-<p>Я сверю все четыре записи на серверах Beget. <strong>До моего «можно» NS не меняй:</strong> с неверными записями пропадут основной сайт и Уфа.</p>
-<h2>Шаг 4. Сменить NS в Тильде</h2>
+<h2>Шаг 2. Поддомен</h2>
 <ol>
-<li>В Тильде открой «Домены» и выбери grafit-service.ru.</li>
-<li>До смены пришли мне скрин блока «DNS-записи»: сверю, что ничего не забыли.</li>
-<li>В блоке «Изменение NS-серверов» нажми «Изменить».</li>
-<li>Удали <code>ns1.tildadns.com</code> и <code>ns2.tildadns.com</code>, впиши:</li>
+<li>Открой «Домены» → grafit-service.ru → «Управление DNS-записями» → «Управлять».</li>
+<li>В блоке «Поддомены» нажми «Добавить поддомен».</li>
+<li>Впиши <code>ekb</code>, нажми «Проверить», на вопрос про DNS ответь «Да».</li>
 </ol>
-<pre><code>ns1.beget.com
-ns2.beget.com
-ns1.beget.pro
-ns2.beget.pro
+<h2>Шаг 3. Страница с переходом</h2>
+<ol>
+<li>В проекте создай пустую страницу и добавь блок T123 «HTML-код».</li>
+<li>Вставь:</li>
+</ol>
+<pre><code>&lt;script&gt;location.replace('https://grafit.deford.ru/ekb/')&lt;/script&gt;
 </code></pre>
-<ol start="5">
-<li>Сохрани. Обновление занимает до 24–72 часов, сайты всё это время работают: записи на старых и новых серверах одинаковые.</li>
+<ol start="3">
+<li>В настройках сайта сделай эту страницу главной и опубликуй.</li>
 </ol>
-<h2>Шаг 5. Дальше я</h2>
-<p>Когда ekb.grafit-service.ru начнёт отвечать, поставлю https, проверю сайт вживую и напишу тебе. Следующие города – одна строка на Beget, NS больше не трогаем.</p>
-<p><strong>Если что-то пойдёт не так:</strong> верни в Тильде ns1.tildadns.com и ns2.tildadns.com.</p>
-<h2>Что проверено</h2>
-<ul>
-<li>Сейчас у домена нашлись только основной адрес, www и Уфа. Почтовых записей и TXT у него нет.</li>
-<li>На Beget этого домена ещё нет.</li>
-<li>Екатеринбург лежит на нашем сервере: 46 страниц, битых ссылок нет.</li>
-</ul>
+<h2>Шаг 4. Напиши мне «прописал»</h2>
+<p>Проверю, что поддомен открывается и ведёт на Екатеринбург. Записи обновляются до 24 часов.</p>
 <h2>Помнить</h2>
 <ul>
-<li><strong>Предупреди клиента:</strong> записи домена будут управляться из твоего Beget.</li>
-<li><strong>Продление:</strong> домен оплачен до 21.01.2027. В реестре он помечен как неподтверждённый (UNVERIFIED), Тильда может попросить владельца подтвердить его через Госуслуги.</li>
-<li><strong>Заявки:</strong> бот не подключён, нужны токен и чат. Телефон на сайте пока московский, от поиска поддомен закрыт до «в бой».</li>
+<li>Основной сайт и Уфа не затрагиваются.</li>
+<li>Чтобы сайт открывался прямо на ekb.grafit-service.ru с нашего сервера, домен надо увести с серверов имён Тильды, например перенести на reg.ru. Это лучше сделать при запуске в бой. Сборка под этот адрес на нашем сервере уже лежит.</li>
+<li>Домен оплачен до 21.01.2027, клиенту продлить.</li>
 </ul></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
