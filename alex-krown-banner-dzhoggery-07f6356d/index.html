@@ -42,20 +42,17 @@ html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!impor
 </style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
 if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>ALEX KROWN: баннер на джоггеры под первым экраном</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
-<p><strong>Баннер стоит отдельным блоком сразу под первым экраном.</strong> Первый экран и остальные блоки не тронуты: видео, имя бренда, «Новая коллекция» и всё ниже идут как сейчас. Это макет, на сайте ничего не менялось.</p>
-<p><a href="v.html">Открыть главную с баннером</a></p>
+<p><strong>Светлый баннер из варианта А стоит сразу под первым экраном.</strong> Первый экран и остальные блоки не тронуты. Это макет, на сайте ничего не менялось.</p>
+<p><a href="banner.html">Открыть главную с баннером</a></p>
 <h2>На компьютере</h2>
-<p><img loading="lazy" alt="Главная с баннером под первым экраном на компьютере" src="pk-v.webp" /></p>
-<h2>На телефоне: первый экран, переход, баннер</h2>
-<p><img loading="lazy" alt="Главная с баннером на телефоне" src="telefon-v.webp" /></p>
-<h2>Бегущая строка</h2>
-<p>Сверху осталась строка про 500 баллов за регистрацию и оплату баллами до 50 % суммы покупки. Она сдвигает первый экран вниз на толщину полосы, сам экран прежний.</p>
+<p><img loading="lazy" alt="Главная с баннером под первым экраном на компьютере" src="pk-banner.webp" /></p>
+<h2>На телефоне</h2>
+<p><img loading="lazy" alt="Первый экран и баннер под ним на телефоне" src="telefon-banner.webp" /></p>
 <h2>Что нужно от тебя</h2>
 <ol>
 <li><strong>Согласовать</strong> или дать правки.</li>
 <li><strong>Какая скидка и до какого числа.</strong> Старая цена сейчас стоит у 2 джоггеров из 26. Перед запуском новые цены нужны у всех.</li>
-</ol>
-<p>Прошлые варианты: <a href="a.html">А, полоса под видео</a> · <a href="b.html">Б, вместо первого экрана</a>.</p></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+</ol></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
 function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
 b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
 upd();document.body.appendChild(b)})();</script></body></html>
