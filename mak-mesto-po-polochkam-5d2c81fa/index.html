@@ -1,0 +1,453 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Больше половины занятого места на маке – наше: около 99 ГБ из 192</title><style>:root{--bg:#f6f6f4;--card:#fff;--tx:#1b1c1e;--mut:#6b6e74;--ln:#e2e2de;--ac:#3d6fd8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 90px}
+h1{font-size:30px;line-height:1.15;margin:0 0 14px}h2{font-size:22px;margin:40px 0 10px}h3{font-size:18px;margin:26px 0 8px}
+a{color:var(--ac);overflow-wrap:anywhere}p{margin:10px 0}ul,ol{padding-left:22px}li{margin:5px 0}
+img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--ln);cursor:zoom-in}
+blockquote{margin:12px 0;padding:10px 16px;border-left:3px solid var(--ac);background:var(--card);border-radius:0 10px 10px 0}
+pre{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:13.5px;line-height:1.45}
+code{font:13.5px/1.45 ui-monospace,Menlo,monospace}p code,li code,td code{background:#ececea;padding:1px 5px;border-radius:5px}
+.tw{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:8px;border:1px solid var(--ln);vertical-align:top}th{color:var(--mut);font-weight:600;font-size:13.5px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:14px 0}audio{width:100%;margin-top:6px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;cursor:default;border:0}#lb button{position:absolute;top:12px;right:16px;font-size:32px;background:none;border:0;color:#fff;cursor:pointer}
+html[data-theme=dark]{--bg:#141518;--card:#1f2125;--tx:#e4e4e2;--mut:#a9abb0;--ln:#33363c;--ac:#82a3ff}
+html[data-theme=dark] p code,html[data-theme=dark] li code,html[data-theme=dark] td code{background:#2a2d33}
+@media(max-width:640px){h1{font-size:25px}}</style><style data-tema-v1>
+html[data-theme=dark]{color-scheme:dark}
+html[data-theme=dark] body{background:#141518!important;color:#e4e4e2!important}
+html[data-theme=dark] a{color:#8ab8ff}
+html[data-theme=dark] .w-btn:not(.ghost){background:#e4e4e2!important;color:#141518!important;border-color:#e4e4e2!important}
+html[data-theme=dark] .w-btn.ghost{background:transparent!important;color:#e4e4e2!important;border-color:#e4e4e2!important}
+html[data-theme=dark] :is(.t,.box,.card,details,.kit,.nav,.code button,button,.btn,textarea,input,select){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] button.main,html[data-theme=dark] .nav a,html[data-theme=dark] .step span{background:#e4e4e2!important;color:#141518!important}
+html[data-theme=dark] :is(.chip,.int,code,th){background:#2a2d33!important;color:#e4e4e2!important}
+html[data-theme=dark] :is(.flag,.note){background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] .ready{background:#1f3320!important;color:#d6ecd0!important}
+html[data-theme=dark] .stop{background:#3b2222!important;color:#f3d6d3!important}
+html[data-theme=dark] :is(td,th,details[open] summary){border-color:#33363c!important}
+html[data-theme=dark] :is(.sub,.meta,.top,small,.ex small,details){color:#a9abb0!important}
+html[data-theme=dark] :is(h1,h2,h3,.day,dt,summary){color:#f2f2f0!important}
+/* комплект ч/б прототипа marketolog/prototip (w-*, p-*) – светлые плашки и панели */
+html[data-theme=dark] :is(.w-sticky,.w-header,.w-footer,.w-bar){background:#141518!important}
+html[data-theme=dark] :is(.w-card,.w-cta,.w-success,.w-logic,.w-media,.w-steps li,.w-faq details,.w-form,.w-table th,.p-box,.p-res div,.p-flag,.p-formula,.p-chips label){background:#1f2125!important;color:#e4e4e2!important;border-color:#3a3c42!important}
+html[data-theme=dark] :is(.w-muted,.w-hint,.w-descr,.p-res span,.p-flag span,.w-table td small){color:#a9abb0!important}
+html[data-theme=dark] .w-ask{background:#3b2222!important;color:#f3b4ad!important}
+html[data-theme=dark] .w-note{background:#3a3220!important;color:#f1e6c8!important}
+html[data-theme=dark] :is(.w-block,.w-table td,.w-table th){border-color:#3a3c42!important}
+html[data-theme=dark] img{filter:brightness(.92)}
+#tema-btn{position:fixed;right:14px;bottom:14px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #ccc;background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+html[data-theme=dark] #tema-btn{background:#2a2d33!important;color:#f2f2f0!important;border-color:#44474e!important}
+</style><script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script></head><body><main><h1>Больше половины занятого места на маке – наше: около 99 ГБ из 192</h1><div class="box"><b>Послушать итог голосом</b><audio controls preload="none" src="itog.mp3"></audio></div>
+<p>Догадка про 30 % верна с запасом: сделанное Claude, Codex и другими нейросетями занимает около 52 %. Свободно сейчас 12 ГБ из 228. Первым шагом можно убрать 11,3 ГБ черновиков старых чатов, проекты это не затронет.</p>
+<p>Замер 30.12.2026. Размеры в гигабайтах.</p>
+<h2>Чьё это место</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Чьё</th>
+<th>ГБ</th>
+<th>Что внутри</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Наше: Claude, Codex, другие нейросети</td>
+<td>около 99</td>
+<td>проекты, черновики чатов, память чатов, модели и инструменты</td>
+</tr>
+<tr>
+<td>Спорное</td>
+<td>около 12</td>
+<td>остальные папки Документов: базы, статьи, записи встреч</td>
+</tr>
+<tr>
+<td>Ваше личное из измеренного</td>
+<td>около 8</td>
+<td>рабочий стол 6, Telegram 1,3, профиль Chrome 1</td>
+</tr>
+<tr>
+<td>Программы, система и закрытые папки</td>
+<td>остальное, около 72</td>
+<td>программы, macOS; Фото, Почту и Корзину измерить нельзя без доступа</td>
+</tr>
+</tbody>
+</table></div>
+<p>Правило: «нашим» считал всё в папке Sites, включая фото клиентов внутри проектов. Без фото доля будет меньше.</p>
+<h2>Из чего складываются наши 99 ГБ</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Что</th>
+<th>ГБ</th>
+<th>Зачем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Проекты в Sites</td>
+<td>44,4</td>
+<td>сайты, кабинеты, боты, отчёты</td>
+</tr>
+<tr>
+<td>Черновики чатов</td>
+<td>18,2</td>
+<td>временные сборки, снимки, проверки; после чата почти не нужны</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>7,7</td>
+<td>почти всё – история его чатов</td>
+</tr>
+<tr>
+<td>Модели и промежуточные файлы</td>
+<td>7,3</td>
+<td>распознавание речи, подготовка картинок</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>6,1</td>
+<td>почти всё – память чатов</td>
+</tr>
+<tr>
+<td>Codex и Kimi в Документах</td>
+<td>4,3</td>
+<td>рабочие папки</td>
+</tr>
+<tr>
+<td>Программы нейросетей</td>
+<td>2,6</td>
+<td>их данные</td>
+</tr>
+<tr>
+<td>Инструменты и мелочь</td>
+<td>около 8,5</td>
+<td>голос, монтаж роликов, другие среды</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Что можно удалить</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Шаг</th>
+<th>Что</th>
+<th>ГБ</th>
+<th>Чем грозит</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Черновики старых чатов: 1121 папка, сутки без изменений, никем не заняты, неотправленного кода нет</td>
+<td>11,3</td>
+<td>пропадут временные сборки и снимки тех чатов</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Собранные файлы и библиотеки проектов</td>
+<td>8,6</td>
+<td>перед работой проект соберётся заново, это время и интернет</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Черновики одного живого чата</td>
+<td>5,4</td>
+<td>только когда тот чат закончит</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Видеообои macOS</td>
+<td>3,3</td>
+<td>скачаются снова, если включите</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Инструменты Python у пяти проектов</td>
+<td>4,3</td>
+<td>переустановка перед работой</td>
+</tr>
+</tbody>
+</table></div>
+<p>После шага 1 станет около 23 ГБ свободно, после шага 2 – около 32.</p>
+<p>Не трогаем: память чатов Claude и Codex (12,9 ГБ), модели речи, голос, ваше личное.</p>
+<h2>Проекты по полочкам</h2>
+<h3>Папка Sites</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Проект</th>
+<th>ГБ</th>
+<th>Зачем</th>
+<th>Что весит</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>teyes-sibir-kod</td>
+<td>6,0</td>
+<td>сайт teyes-sibir.ru на коде</td>
+<td>картинки 3,5</td>
+</tr>
+<tr>
+<td>ALEX KROWN, 5 папок</td>
+<td>5,6</td>
+<td>магазин и его версии</td>
+<td>картинки 2,3, сборки 1,4</td>
+</tr>
+<tr>
+<td>razbory</td>
+<td>3,5</td>
+<td>страницы-отчёты</td>
+<td>история 1,7, видео 1,1</td>
+</tr>
+<tr>
+<td>balance-stati</td>
+<td>3,1</td>
+<td>статьи Balance (по названию папки)</td>
+<td>картинки 2,5</td>
+</tr>
+<tr>
+<td>teyes-keysy</td>
+<td>3,0</td>
+<td>кейсы TEYES</td>
+<td>картинки 2,1</td>
+</tr>
+<tr>
+<td>vstrechi</td>
+<td>2,0</td>
+<td>свой Zoom с расшифровкой</td>
+<td>инструменты 1,5</td>
+</tr>
+<tr>
+<td>teyes-case-studio</td>
+<td>1,8</td>
+<td>студия кейсов</td>
+<td>картинки 0,8</td>
+</tr>
+<tr>
+<td>evolution-car-by, 3 папки</td>
+<td>1,8</td>
+<td>сайт пригона, Минск</td>
+<td>картинки 0,7, сборки 0,6</td>
+</tr>
+<tr>
+<td>baza-znaniy</td>
+<td>1,8</td>
+<td>база курсов</td>
+<td>–</td>
+</tr>
+<tr>
+<td>deford-studio, deford-nsk, deford-poteri</td>
+<td>1,5</td>
+<td>сайты студии</td>
+<td>–</td>
+</tr>
+<tr>
+<td>ii-konsultant</td>
+<td>1,3</td>
+<td>ИИ-консультант</td>
+<td>сборка почти целиком</td>
+</tr>
+<tr>
+<td>reyting-avto, reytingi</td>
+<td>1,3</td>
+<td>сайты-рейтинги</td>
+<td>сборки 0,7</td>
+</tr>
+<tr>
+<td>balance-fit, balance-fit-novyy, balans-prays-vitrina</td>
+<td>1,3</td>
+<td>сайт Balance; зачем витрина, не знаю</td>
+<td>–</td>
+</tr>
+<tr>
+<td>shop-modules, 5 папок</td>
+<td>1,2</td>
+<td>модули магазинов</td>
+<td>библиотеки почти целиком</td>
+</tr>
+<tr>
+<td>doctor-e</td>
+<td>1,1</td>
+<td>сайт и кабинет Doctor E</td>
+<td>–</td>
+</tr>
+<tr>
+<td>rozalii</td>
+<td>0,8</td>
+<td>rozalii.ru, венки</td>
+<td>–</td>
+</tr>
+<tr>
+<td>kitaccess, 2 папки</td>
+<td>0,7</td>
+<td>перенос kitaccess.by</td>
+<td>–</td>
+</tr>
+<tr>
+<td>avtostati</td>
+<td>0,7</td>
+<td>автовыкладка статей</td>
+<td>картинки</td>
+</tr>
+<tr>
+<td>zavod-ai-sfera, artem-galimov, masla-rashodniki, artem-portfolio, klientam</td>
+<td>0,7</td>
+<td>завод, блог, справочник масел, портфолио, страницы клиентам</td>
+<td>–</td>
+</tr>
+<tr>
+<td>ev-sibir, 2 папки</td>
+<td>0,7</td>
+<td>EV Sibir</td>
+<td>–</td>
+</tr>
+<tr>
+<td>evolution-service-minsk-deford</td>
+<td>0,6</td>
+<td>техцентр в Минске</td>
+<td>–</td>
+</tr>
+<tr>
+<td>teyes-magazin</td>
+<td>0,6</td>
+<td>магазин TEYES</td>
+<td>–</td>
+</tr>
+<tr>
+<td>grafit-site</td>
+<td>0,6</td>
+<td>сайт GRAFIT</td>
+<td>–</td>
+</tr>
+<tr>
+<td>seo-razbory, seo-instrumenty</td>
+<td>0,6</td>
+<td>разборы и инструменты SEO</td>
+<td>–</td>
+</tr>
+<tr>
+<td>shtab, milovini-samara, murashki-spa</td>
+<td>0,6</td>
+<td>Штаб, Milovini, Мурашки</td>
+<td>–</td>
+</tr>
+<tr>
+<td>baza-blokov</td>
+<td>0,5</td>
+<td>база блоков</td>
+<td>–</td>
+</tr>
+<tr>
+<td>bot-na-stole</td>
+<td>0,4</td>
+<td>бот на рабочем столе</td>
+<td>–</td>
+</tr>
+<tr>
+<td>avtostil-kontent</td>
+<td>0,4</td>
+<td>«Звук на Волге»</td>
+<td>–</td>
+</tr>
+<tr>
+<td>ещё 67 папок</td>
+<td>1,4</td>
+<td>каждая меньше 0,1 ГБ, по одной не разбирали</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Документы</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Папка</th>
+<th>ГБ</th>
+<th>Зачем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Codex</td>
+<td>3,4</td>
+<td>рабочие папки Codex</td>
+</tr>
+<tr>
+<td>Teyes-контент</td>
+<td>2,6</td>
+<td>база контента TEYES</td>
+</tr>
+<tr>
+<td>Телемост, keysso, grafit-seo, evolution-car-by-seo, КП-Дефорд</td>
+<td>1,7</td>
+<td>записи встреч, выгрузки SEO, КП</td>
+</tr>
+<tr>
+<td>Кейсы Teyes на сайт</td>
+<td>1,2</td>
+<td>сайт кейсов</td>
+</tr>
+<tr>
+<td>Kimi.ai</td>
+<td>1,2</td>
+<td>работа Kimi, подбор голосов</td>
+</tr>
+<tr>
+<td>Статьи и товары TEYES</td>
+<td>1,1</td>
+<td>статьи по моделям, товары</td>
+</tr>
+<tr>
+<td>Видео, Дизайн, скилы, Смета+КП</td>
+<td>1,4</td>
+<td>монтаж, макеты, скиллы, генератор смет</td>
+</tr>
+<tr>
+<td>Проекты и личная папка</td>
+<td>1,0</td>
+<td>разное</td>
+</tr>
+<tr>
+<td>SEO базовое</td>
+<td>0,5</td>
+<td>сервис SEO Контур</td>
+</tr>
+<tr>
+<td>brand-research, teyes-podbor</td>
+<td>0,4</td>
+<td>исследования, подбор</td>
+</tr>
+<tr>
+<td>teyes-seo-admin</td>
+<td>0,3</td>
+<td>SEO-админка</td>
+</tr>
+<tr>
+<td>Остальное</td>
+<td>1,1</td>
+<td>мелкие папки, часть назначений не знаю</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Что лежит без копии на GitHub</h2>
+<p>Это не мусор, а риск: сломается мак – пропадёт. Есть ли копии на Google Диске, не проверял.</p>
+<ul>
+<li><strong>Нет адреса на GitHub:</strong> bot-na-stole (553 несохранённых изменения), murashki-spa, grafit-brendbuk, deford-grafit, ii-fotograf, geo-karty, stendy, sndc-oplata, crm-stend.</li>
+<li><strong>То же в Документах:</strong> Кейсы Teyes на сайт, Статьи Teyes, Товары на сайт, Смета+КП, скилы, Дизайн.</li>
+<li><strong>Адрес есть, но не всё отправлено:</strong> SEO базовое (50 изменений), teyes-seo-admin (33).</li>
+</ul>
+<h2>Уже удалено сегодня</h2>
+<p>Три обновления Telegram, кэши Chrome, npm, Codex, pip, Zoom, Firefox и Electron. Свободно было 2,1 ГБ, стало 12.</p>
+<h2>Нужно от тебя</h2>
+<ol>
+<li>«Да» на шаг 1: удалить черновики старых чатов, 11,3 ГБ.</li>
+<li>«Да» на копии: отправить проекты без копии в закрытые репозитории GitHub.</li>
+</ol></main><div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div><script>document.querySelectorAll("main img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script><script data-tema-v1>(function(){var b=document.createElement('button');b.id='tema-btn';b.type='button';
+function upd(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.textContent=d?'☀':'☾';b.title=d?'Светлая тема':'Тёмная тема';b.setAttribute('aria-label',b.title)}
+b.onclick=function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('tema',n)}catch(e){}upd()};
+upd();document.body.appendChild(b)})();</script></body></html>
